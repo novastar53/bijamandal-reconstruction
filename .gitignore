@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+node_modules/
+dist/
+test-results/
+playwright-report/
+viewer/generated/
+geometry/*.glb
+!geometry/gavaksha_v1.glb
+!geometry/jangha_v1.glb
+!geometry/mahanasi_v1.glb
+!geometry/portal_v1.glb

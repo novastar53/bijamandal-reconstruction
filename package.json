@@ -1,0 +1,24 @@
+{
+  "name": "bijamandal-reconstruction",
+  "version": "10.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:models": "vite build --mode reconstruction",
+    "models": "node scripts/prepare-model.mjs",
+    "preview": "vite preview",
+    "test": "playwright test"
+  },
+  "engines": { "node": ">=22.12" },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "@playwright/test": "1.65.2",
+    "meshoptimizer": "1.0.1",
+    "vite": "8.4.1"
+  }
+}
