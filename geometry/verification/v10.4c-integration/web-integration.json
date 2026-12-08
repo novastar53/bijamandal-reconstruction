@@ -1,0 +1,29 @@
+{
+  "h1": {
+    "repeats_per_face": 54,
+    "compressed_glb_bytes": 25370680,
+    "removed_legacy_nodes": 160,
+    "retained_mesh_nodes": 1150,
+    "instances": 4,
+    "shared_ornament_meshes": 1,
+    "preserved_web_geometry_hashes_and_transforms_verified": true
+  },
+  "h2": {
+    "repeats_per_face": 58,
+    "compressed_glb_bytes": 25609768,
+    "removed_legacy_nodes": 160,
+    "retained_mesh_nodes": 1150,
+    "instances": 4,
+    "shared_ornament_meshes": 1,
+    "preserved_web_geometry_hashes_and_transforms_verified": true
+  },
+  "h3": {
+    "repeats_per_face": 74,
+    "compressed_glb_bytes": 31176668,
+    "removed_legacy_nodes": 208,
+    "retained_mesh_nodes": 1222,
+    "instances": 4,
+    "shared_ornament_meshes": 1,
+    "preserved_web_geometry_hashes_and_transforms_verified": true
+  }
+}

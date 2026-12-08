@@ -55,6 +55,8 @@ jobs:
           done
           for job in "${jobs[@]}"; do wait "$job"; done
           npm run models
+          python geometry/bijamandal_v10_4c_integration.py web
+          node scripts/prepare-lata-integration.mjs
           npm run build:models
       - name: Build the local-file viewer
         if: '!inputs.include_models'

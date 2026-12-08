@@ -134,3 +134,11 @@ The accepted comparative grid and backing now carry a broader connected ornament
 ### v10.4c curved cardinal latā prototypes under review
 
 The v10.4b flat panel and independent pipal leaf were architecturally accepted. The v10.4c studies apply the approved Bézier ornament and 12:4:2:6:1 grid to one east cardinal face in each v10.3 hypothesis. They retain the existing tower curvature, spine, rails, mahānāsī seat and vedī. The physical scaling follows the inherited taper. The constant and width-proportional pitch schedules share the same repeat counts and remain alternatives for review. The fragment and comparative drawing do not prescribe the vertical schedule, provisional 0.34 u peak or terminal mouldings. [Curved study specification](https://github.com/novastar53/bijamandal-reconstruction/issues/9) · [Comparison, sections and numerical verification](v10.4c-curved-lata-study.md)
+
+### v10.4c density selection and integrated review
+
+The width-proportional phase, curved backing, rails, and terminal interfaces were accepted. The comparative density study selects 54, 58 and 74 repeats for H1, H2 and H3 because their transformed motif ratios approximate the 6:4 relation of the accepted flat design. These counts are modelling choices. The revised jāla is instanced on four cardinal faces in each review model. The v10.3 architecture and numerical records supply the retained baseline. The revised full assemblies await review before deployment. [Density trials, integration and verification](v10.4c-density-integration.md)
+
+### v10.4c architectural acceptance
+
+The accepted reconstruction retains 54, 58 and 74 repeats for H1, H2 and H3, respectively, with width-proportional pitch and provisional 0.34 u relief. All three heights, the physical base, taper, cardinal rails and terminal interfaces carry through from the reviewed models. The production viewer opens on v10.4c H1 and retains the v10.3 and v10.2 hypotheses as archives. The repeat counts remain comparative design choices. [Final architectural review](https://github.com/novastar53/bijamandal-reconstruction/pull/12)

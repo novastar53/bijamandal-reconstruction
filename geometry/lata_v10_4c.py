@@ -73,11 +73,14 @@ class Pitch:
     phases: np.ndarray
 
     @classmethod
-    def for_elevation(cls, elevation, strategy):
+    def for_elevation(cls, elevation, strategy, *, repeats=None):
         if strategy not in STRATEGIES:
             raise ValueError(f"Unknown pitch strategy {strategy!r}")
         low, high = MAHA_TOP + .23, elevation.tower_top - .28
-        repeats = 3 * round(N * len(elevation.tier_units) / 6)
+        if repeats is None:
+            repeats = 3 * round(N * len(elevation.tier_units) / 6)
+        if repeats < 1 or not isinstance(repeats, int):
+            raise ValueError("Repeat count must be a positive integer.")
         z = np.linspace(low, high, 8193)
         weights = np.ones_like(z) if strategy == "constant" else 1 / elevation.taper(z)
         integral = cumulative_trapezoid(weights, z, initial=0)

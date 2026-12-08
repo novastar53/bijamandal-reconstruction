@@ -38,15 +38,20 @@ PALETTE = {"constant": "#466984", "diminishing": "#ac623c"}
 class Context:
     """Unmodified reference geometry from a single v10.3 archive."""
 
-    def __init__(self, archive, elevation):
+    def __init__(self, archive, elevation, quarter=0):
         self.elevation = elevation
-        self.spine_mesh = native_mesh(archive, "lata_spine_0")
-        self.rail_meshes = {f"{side}_{rail}": native_mesh(archive, f"lata_rail_{side}_{rail}_0")
+        to_east = tm.transformations.rotation_matrix(-quarter * np.pi / 2, (0, 0, 1))
+
+        def in_face_frame(node):
+            return native_mesh(archive, node).apply_transform(to_east)
+
+        self.spine_mesh = in_face_frame(f"lata_spine_{quarter}")
+        self.rail_meshes = {f"{side}_{rail}": in_face_frame(f"lata_rail_{side}_{rail}_{quarter}")
                             for side in (-1, 1) for rail in range(3)}
-        self.maha_meshes = {name: native_mesh(archive, name) for name in archive.graph.nodes_geometry
-                            if name.startswith("mahanasi_") and name.endswith("_0")}
-        self.vedi_mesh = native_mesh(archive, "crown_vedi_skandha")
-        self.maha = Slice(self.maha_meshes["mahanasi_seat_0"])
+        self.maha_meshes = {name: in_face_frame(name) for name in archive.graph.nodes_geometry
+                            if name.startswith("mahanasi_") and name.endswith(f"_{quarter}")}
+        self.vedi_mesh = in_face_frame("crown_vedi_skandha")
+        self.maha = Slice(self.maha_meshes[f"mahanasi_seat_{quarter}"])
         self.vedi = Slice(self.vedi_mesh)
         self.spine = Slice(self.spine_mesh)
         self.rails = {name: Slice(mesh) for name, mesh in self.rail_meshes.items()}
@@ -60,12 +65,12 @@ class Context:
             corners = tm.bounds.corners(bounds)
             # T is known; using the exact world-space envelope establishes a
             # lower bound for objects kept out of the triangle-cut candidates.
-            world = tm.transform_points(corners, Ti @ pose)
+            world = tm.transform_points(corners, to_east @ Ti @ pose)
             lo, hi = world.min(axis=0), world.max(axis=0)
             plan = box(lo[0], lo[1], hi[0], hi[1])
             row = (name, lo[2], hi[2], plan)
             if hi[0] > 0 and lo[1] < 7.2 and hi[1] > -7.2:
-                self.neighbours.append((*row, Slice(native_mesh(archive, name))))
+                self.neighbours.append((*row, Slice(in_face_frame(name))))
             else:
                 self.other_neighbours.append(row)
         assert self.neighbours and self.other_neighbours

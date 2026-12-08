@@ -1,0 +1,123 @@
+import { writeFile } from 'node:fs/promises';
+import { arch, cpus, platform, release } from 'node:os';
+import { chromium, expect } from '@playwright/test';
+import { preview } from 'vite';
+
+const publicUrl = process.argv[2] === '-' ? null : process.argv[2];
+const output = process.argv[3];
+const trials = Number(process.env.BIJAMANDAL_BENCH_TRIALS ?? 2);
+if (!Number.isInteger(trials) || trials < 1) throw new Error('Choose a positive trial count.');
+const viewport = { width: 1280, height: 900 };
+const rendererArgs = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'];
+const server = publicUrl ? null : await preview({ preview: { host: '127.0.0.1', port: 4195, strictPort: true } });
+const baseUrl = publicUrl ?? 'http://127.0.0.1:4195/';
+const browser = await chromium.launch({ executablePath: process.env.BIJAMANDAL_CHROMIUM, args: rendererArgs });
+const results = [];
+try {
+  for (const id of ['h1', 'h2', 'h3']) {
+    for (const version of ['v10.3', 'v10.4c']) {
+      const model = `${version}-${id}`;
+      for (let trial = 1; trial <= trials; trial++) {
+        const context = await browser.newContext({ viewport, deviceScaleFactor: 1 });
+        const page = await context.newPage();
+        const cdp = await context.newCDPSession(page);
+        try {
+          await cdp.send('Network.enable');
+          await cdp.send('Network.setCacheDisabled', { cacheDisabled: true });
+          await page.route('**/generated/*.glb', route => route.request().url().endsWith(`/${model}.glb`) ? route.continue() : route.abort());
+          await page.addInitScript(() => {
+            const frames = [];
+            const data = [];
+            const contexts = new WeakMap();
+            const api = WebGL2RenderingContext.prototype;
+            const originalClear = api.clear;
+            const originalBind = api.bindBuffer;
+            const originalData = api.bufferData;
+            const originalDelete = api.deleteBuffer;
+            const bufferState = (gl) => {
+              if (!contexts.has(gl)) contexts.set(gl, { bindings: new Map(), sizes: new Map(), total: 0 });
+              return contexts.get(gl);
+            };
+            api.clear = function (...args) {
+              if (this.canvas.id === 'canvas' && (args[0] & this.COLOR_BUFFER_BIT) &&
+                  !document.querySelector('#metrics')?.hidden) frames.push(performance.now());
+              return originalClear.apply(this, args);
+            };
+            api.bindBuffer = function (target, buffer) {
+              if (this.canvas.id === 'canvas') bufferState(this).bindings.set(target, buffer);
+              return originalBind.call(this, target, buffer);
+            };
+            api.bufferData = function (target, source, ...rest) {
+              if (this.canvas.id === 'canvas') {
+                const state = bufferState(this);
+                const buffer = state.bindings.get(target);
+                if (buffer) {
+                  const bytes = typeof source === 'number' ? source : source?.byteLength ?? 0;
+                  state.total += bytes - (state.sizes.get(buffer) ?? 0);
+                  state.sizes.set(buffer, bytes);
+                  data[0] = state.total;
+                }
+              }
+              return originalData.call(this, target, source, ...rest);
+            };
+            api.deleteBuffer = function (buffer) {
+              if (this.canvas.id === 'canvas') {
+                const state = bufferState(this);
+                state.total -= state.sizes.get(buffer) ?? 0;
+                state.sizes.delete(buffer);
+                data[0] = state.total;
+              }
+              return originalDelete.call(this, buffer);
+            };
+            window.viewerBench = { frames, data };
+          });
+          await page.goto(baseUrl, { waitUntil: 'domcontentloaded' });
+          const chooser = page.getByLabel('Model version');
+          if (model !== 'v10.4c-h1') await chooser.selectOption(model);
+          await expect(chooser).toHaveValue(model);
+          await page.waitForFunction(id => document.querySelector('#status')?.textContent === '' &&
+            document.querySelector('#stats')?.textContent.includes('draw calls') &&
+            performance.getEntriesByType('resource').some(entry => entry.name.endsWith(`/${id}.glb`) && entry.responseEnd > 0), model,
+          { timeout: 90_000 });
+          await expect(page.getByRole('alert')).toBeHidden();
+          await expect(page.getByLabel('Gavākṣa jāla', { exact: true })).toHaveCount(version === 'v10.4c' ? 1 : 0);
+          const initial = await page.evaluate(id => {
+            const row = performance.getEntriesByType('resource').find(item => item.name.endsWith(`/${id}.glb`));
+            const frame = window.viewerBench.frames.find(t => t >= row.responseEnd);
+            const gl = document.querySelector('#canvas').getContext('webgl2');
+            const debug = gl.getExtension('WEBGL_debug_renderer_info');
+            return { requestMs: row.duration, transferBytes: row.transferSize, payloadBytes: row.encodedBodySize,
+              modelRequestToFirstFrameMs: frame - row.startTime, initialPageToModelFrameMs: frame,
+              trackedGlBufferBytes: window.viewerBench.data[0] ?? 0,
+              renderer: debug ? gl.getParameter(debug.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER),
+              firstFrameStats: document.querySelector('#stats').textContent };
+          }, model);
+          await cdp.send('HeapProfiler.collectGarbage');
+          const heap = await cdp.send('Runtime.getHeapUsage');
+          await page.getByText('Display', { exact: true }).click();
+          await page.getByLabel('Show markers on model').uncheck();
+          await page.evaluate(() => { window.viewerBench.frames.length = 0; });
+          await page.getByLabel('Auto-rotate').check();
+          await page.waitForFunction(() => window.viewerBench.frames.length >= 14, null, { timeout: 45_000 });
+          await page.getByLabel('Auto-rotate').uncheck();
+          const frameIntervals = await page.evaluate(() => {
+            const times = window.viewerBench.frames.slice(2, 14);
+            return times.slice(1).map((t, i) => t - times[i]);
+          });
+          results.push({ model, trial, ...initial, heap, frameIntervalsMs: frameIntervals });
+          const average = frameIntervals.reduce((sum, ms) => sum + ms, 0) / frameIntervals.length;
+          console.log(`${model} trial ${trial}: ${Math.round(initial.modelRequestToFirstFrameMs)} ms to first model frame, ${Math.round(average)} ms per orbit frame`);
+        } finally {
+          await context.close();
+        }
+      }
+    }
+  }
+} finally {
+  const record = { url: baseUrl, browser: browser.version(), host: { platform: platform(), arch: arch(), release: release(), cpu: cpus()[0]?.model },
+    viewport, rendererArgs, trials, results };
+  if (output) await writeFile(output, `${JSON.stringify(record, null, 2)}\n`);
+  else console.log(JSON.stringify(record, null, 2));
+  await browser.close();
+  if (server) await new Promise(resolve => server.httpServer.close(resolve));
+}

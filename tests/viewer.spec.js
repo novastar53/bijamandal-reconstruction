@@ -14,6 +14,7 @@ test('interface loads under the Pages project path and rejects an invalid file',
     await expect(page.getByLabel('Model version')).toBeHidden();
     expect((await page.request.get('./generated/v10.1.glb')).status()).toBe(404);
     expect((await page.request.get('./generated/v10.3-h3.glb')).status()).toBe(404);
+    expect((await page.request.get('./generated/v10.4c-h1.glb')).status()).toBe(404);
     expect((await page.request.get('./poster.png')).status()).toBe(404);
   }
   await page.getByLabel('Open local GLB').setInputFiles({
@@ -32,13 +33,15 @@ test('compares each refined hypothesis with its v10.2 baseline at the same ortho
   const compare = page.getByRole('button', { name: 'Compare at same scale' });
   const scale = page.locator('#scale-bar');
   await expect(page.locator('#height')).toHaveText('82.49 m');
-  await expect(choice).toHaveValue('v10.3-h1');
+  await expect(choice).toHaveValue('v10.4c-h1');
+  await choice.selectOption('v10.3-h1');
+  await expect(page.getByLabel('Gavākṣa jāla')).toHaveCount(0);
   await page.getByLabel('Show markers on model').uncheck();
   await compare.click();
   await expect(page.getByRole('button', { name: 'Front', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(scale).toBeVisible();
+  await expect.poll(async () => (await scale.boundingBox())?.width ?? 0).toBeGreaterThan(40);
   const width = (await scale.boundingBox()).width;
-  expect(width).toBeGreaterThan(40);
   await page.addStyleTag({ content: '.stage-top, #scale-bar { visibility: hidden }' });
   const canvas = page.locator('canvas');
   for (const [id, height, tiers, rule, vedi] of [
@@ -77,7 +80,8 @@ test('v10.1 renders, stops drawing when idle, and supports annotations, layers a
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   page.on('console', (message) => {
-    if (message.type() === 'error') errors.push(message.text());
+    const url = message.location().url;
+    if (message.type() === 'error' && !url.endsWith('/favicon.ico')) errors.push({ message: message.text(), url });
   });
   await page.addInitScript(() => {
     window.draws = 0;
@@ -149,4 +153,41 @@ test('opens the original archival GLB locally without network upload', async ({ 
   await expect(page.locator('#annotation-panel')).toBeHidden();
   await expect(page.getByRole('alert')).toBeHidden();
   expect(outbound).toEqual([]);
+});
+
+test('defaults to v10.4c H1 and toggles the instanced gavākṣa jāla independently', async ({ page }) => {
+  test.skip(!hasModels, 'Run npm run build:models for the production viewer.');
+  test.setTimeout(150_000);
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.goto('./');
+  const choice = page.getByLabel('Model version');
+  const stats = page.locator('#stats');
+  const jala = page.getByLabel('Gavākṣa jāla', { exact: true });
+  const spine = page.getByLabel('Mahānāsīs & latās', { exact: true });
+  await expect(choice).toHaveValue('v10.4c-h1');
+  await expect(jala).toBeChecked();
+  for (const release of ['v10.2', 'v10.3']) {
+    for (const hypothesis of ['h1', 'h2', 'h3']) {
+      await expect(choice.locator(`option[value="${release}-${hypothesis}"]`)).toHaveCount(1);
+    }
+  }
+  await page.getByText('Display', { exact: true }).click();
+  const drawCalls = async () => Number((await stats.textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
+  for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
+    const version = `v10.4c-${id}`;
+    if (await choice.inputValue() !== version) await choice.selectOption(version);
+    await expect(jala).toBeChecked();
+    await expect(page.locator('#height')).toHaveText(height);
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    const withOrnament = await drawCalls();
+    expect(withOrnament).toBeGreaterThan(1);
+    await jala.uncheck();
+    await expect(spine).toBeChecked();
+    await expect.poll(drawCalls).toBe(withOrnament - 1);
+    await jala.check();
+    await expect.poll(drawCalls).toBe(withOrnament);
+  }
+  await expect(page.getByRole('alert')).toBeHidden();
+  expect(errors).toEqual([]);
 });

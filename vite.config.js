@@ -23,7 +23,7 @@ export default defineConfig(({ command, mode }) => {
           const fileName = `generated/${id}.glb`;
           const source = await readFile(new URL(`./viewer/${fileName}`, import.meta.url));
           if (source.toString('ascii', 0, 4) !== 'glTF') {
-            throw new Error(`Invalid GLB at ${fileName}. Run npm run models first.`);
+            throw new Error(`Invalid GLB at ${fileName}. Prepare the GLBs before building the viewer.`);
           }
           this.emitFile({ type: 'asset', fileName, source });
         }
