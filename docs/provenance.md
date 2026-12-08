@@ -142,3 +142,7 @@ The width-proportional phase, curved backing, rails, and terminal interfaces wer
 ### v10.4c architectural acceptance
 
 The accepted reconstruction retains 54, 58 and 74 repeats for H1, H2 and H3, respectively, with width-proportional pitch and provisional 0.34 u relief. All three heights, the physical base, taper, cardinal rails and terminal interfaces carry through from the reviewed models. The production viewer opens on v10.4c H1 and retains the v10.3 and v10.2 hypotheses as archives. The repeat counts remain comparative design choices. [Final architectural review](https://github.com/novastar53/bijamandal-reconstruction/pull/12)
+
+### v10.5 mahānāsī and cardinal shrine study under review
+
+The first study compares an onion-framed monumental gavākṣa and embedded barrel-roofed śālā against the accepted v10.4c cardinal face. Hardy's Un and Udayeśvara figures supply comparative morphology and relationships. The Bijamaṇḍal latā fragment and catalogue entries provide evidence of the site's carved fabric while leaving the monumental aperture and its iconography unresolved. The first shallow and deep bowl trials are independent of the production models. [Evidence, component drawings and contextual studies](v10.5-mahanasi-study.md)
