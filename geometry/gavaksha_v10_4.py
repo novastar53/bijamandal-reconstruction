@@ -183,7 +183,7 @@ def jala_layers(repeats=3):
     return layers
 
 
-def relief_grid(layers, bounds, depth, pitch=.038):
+def relief_grid(layers, bounds, depth, pitch=.038, *, bevel_width=.096):
     """Use a bevelled height field with a shared stone backing and no internal shells."""
     x0, z0, x1, z1 = bounds
     x = np.linspace(x0, x1, int(np.ceil((x1 - x0) / pitch)) + 1)
@@ -193,10 +193,11 @@ def relief_grid(layers, bounds, depth, pitch=.038):
     # Rasterize the carving footprint on a subpixel lattice before sampling the bevel.
     # Use a padded mask so an edge that reaches the stone boundary keeps its shape.
     subpixels = 4
-    padding = int(np.ceil(.12 * subpixels / min(dx, dz)))
+    margin = max(.14, bevel_width + .044)
+    padding = int(np.ceil(max(.12, bevel_width + .024) * subpixels / min(dx, dz)))
     nx = (len(x) - 1) * subpixels + 1 + 2 * padding
     nz = (len(z) - 1) * subpixels + 1 + 2 * padding
-    limits = box(x0 - .14, z0 - .14, x1 + .14, z1 + .14)
+    limits = box(x0 - margin, z0 - margin, x1 + margin, z1 + margin)
 
     def pixels(coords):
         return [(round((px - x0) * subpixels / dx) + padding,
@@ -212,7 +213,7 @@ def relief_grid(layers, bounds, depth, pitch=.038):
         distance = distance_transform_edt(np.asarray(mask, dtype=bool),
                                           sampling=(dz / subpixels, dx / subpixels))
         sampled = distance[padding:-padding:subpixels, padding:-padding:subpixels]
-        lip = np.clip((sampled - min(dx, dz) / (2 * subpixels)) / .096, 0, 1)
+        lip = np.clip((sampled - min(dx, dz) / (2 * subpixels)) / bevel_width, 0, 1)
         bevel = lip**2 * (3 - 2 * lip)
         np.maximum(front, depth * level * bevel, out=front)
     return x, z, front

@@ -1,0 +1,503 @@
+{
+  "panel_grid_u": [
+    12.0,
+    4.0,
+    2.0,
+    6.0,
+    1.0
+  ],
+  "depth_u": 0.34,
+  "backing_u": 0.52,
+  "ornamental_plan_coverage": {
+    "v10.4": 0.33570265986665226,
+    "v10.4b": 0.4945303585689876
+  },
+  "connected_central_stone_plan_faces": 1,
+  "live_relief_cutoff_u": 0.08,
+  "junction_overlap_plan_u2": {
+    "x-4-z0-to-course-pier": 0.6373871888390624,
+    "x+4-z0-to-course-pier": 0.6373871888390625,
+    "x-2-z2-to-axial-z0": 0.31830053352451293,
+    "x-2-z2-to-axial-z4": 0.19422340911335534,
+    "x+2-z2-to-axial-z0": 0.3183005335245129,
+    "x+2-z2-to-axial-z4": 0.19422340911335528,
+    "x-4-z4-to-course-pier": 0.6439733282905029,
+    "x+4-z4-to-course-pier": 0.6439733282905029,
+    "x-2-z6-to-axial-z4": 0.3183005335245129,
+    "x-2-z6-to-axial-z8": 0.19422340911335534,
+    "x+2-z6-to-axial-z4": 0.3183005335245128,
+    "x+2-z6-to-axial-z8": 0.19422340911335534,
+    "x-4-z8-to-course-pier": 0.528386139451441,
+    "x+4-z8-to-course-pier": 0.528386139451441,
+    "axial-crest-foot-z4": 0.2636592166617554,
+    "axial-crest-foot-z8": 0.26365921666175435
+  },
+  "joints": {
+    "outer_partials_to_bays": 6,
+    "inner_partial_to_axial_overlaps": 8,
+    "axial_crest_foot_joints": 2
+  },
+  "nominal_connectivity": {
+    "raised_components": 59,
+    "largest_component_fraction": 0.9976753588033151,
+    "coverage_in_central_field": 0.3938341510016022,
+    "joint_area_in_largest_component_u2": {
+      "x-4-z0-to-course-pier": 0.5492355905124763,
+      "x+4-z0-to-course-pier": 0.5492355905124763,
+      "x-2-z2-to-axial-z0": 0.27533857687108393,
+      "x-2-z2-to-axial-z4": 0.14703944942853697,
+      "x+2-z2-to-axial-z0": 0.27533857687108393,
+      "x+2-z2-to-axial-z4": 0.14703944942853697,
+      "x-4-z4-to-course-pier": 0.537703084674944,
+      "x+4-z4-to-course-pier": 0.537703084674944,
+      "x-2-z6-to-axial-z4": 0.27678014010077545,
+      "x-2-z6-to-axial-z8": 0.13550694359100465,
+      "x+2-z6-to-axial-z4": 0.27678014010077545,
+      "x+2-z6-to-axial-z8": 0.13550694359100465,
+      "x-4-z8-to-course-pier": 0.44544303797468554,
+      "x+4-z8-to-course-pier": 0.44544303797468554,
+      "axial-crest-foot-z4": 0.25083200196632777,
+      "axial-crest-foot-z8": 0.23641636966941237
+    }
+  },
+  "sections": {
+    "Jāla · through the arches and rectangular bays": {
+      "v10.4 · review baseline": {
+        "axis": "z",
+        "cut_u": 5.2,
+        "min_u": 0.0,
+        "max_u": 0.3094
+      },
+      "v10.4b · revised stone and recessed fields": {
+        "axis": "z",
+        "cut_u": 5.2,
+        "min_u": 0.0,
+        "max_u": 0.323
+      }
+    },
+    "Jāla · through the crest curls and inner pendant": {
+      "v10.4 · review baseline": {
+        "axis": "x",
+        "cut_u": -0.34,
+        "min_u": 0.0,
+        "max_u": 0.3094
+      },
+      "v10.4b · revised stone and recessed fields": {
+        "axis": "x",
+        "cut_u": -0.34,
+        "min_u": 0.0,
+        "max_u": 0.323
+      }
+    },
+    "Pipal leaf · through the returning ribs": {
+      "v10.4 · review baseline": {
+        "axis": "z",
+        "cut_u": 2.63,
+        "min_u": 0.0,
+        "max_u": 0.31620000000000004
+      },
+      "v10.4b · Bijamaṇḍal leaf from Figure 34": {
+        "axis": "z",
+        "cut_u": 2.63,
+        "min_u": 0.0,
+        "max_u": 0.34
+      }
+    },
+    "Jāla · through a course pier and treads": {
+      "v10.4 · review baseline": {
+        "axis": "x",
+        "cut_u": -3.5,
+        "min_u": 0.0,
+        "max_u": 0.29426906597924213
+      },
+      "v10.4b · revised stone and recessed fields": {
+        "axis": "x",
+        "cut_u": -3.5,
+        "min_u": 0.0,
+        "max_u": 0.323
+      }
+    }
+  },
+  "glbs": {
+    "jala-middle": {
+      "vertices": 132378,
+      "faces": 264752,
+      "watertight": true,
+      "bounds_xyz": [
+        [
+          -7.82,
+          -0.52,
+          0.0
+        ],
+        [
+          7.82,
+          0.34,
+          12.0
+        ]
+      ],
+      "peak_u": 0.34
+    },
+    "pipal-leaf": {
+      "vertices": 38185,
+      "faces": 76366,
+      "watertight": true,
+      "bounds_xyz": [
+        [
+          -2.24,
+          -0.52,
+          0.0
+        ],
+        [
+          2.24,
+          0.34,
+          5.55
+        ]
+      ],
+      "peak_u": 0.34
+    },
+    "linear-complete": {
+      "vertices": 40665,
+      "faces": 81326,
+      "watertight": true,
+      "bounds_xyz": [
+        [
+          -3.18,
+          -0.52,
+          -0.08
+        ],
+        [
+          3.18,
+          0.34,
+          4.1
+        ]
+      ],
+      "peak_u": 0.34
+    },
+    "partial-inboard": {
+      "vertices": 11632,
+      "faces": 23260,
+      "watertight": true,
+      "bounds_xyz": [
+        [
+          -2.34,
+          -0.52,
+          -0.04
+        ],
+        [
+          0.24,
+          0.3332,
+          2.8
+        ]
+      ],
+      "peak_u": 0.3332
+    },
+    "partial-outboard": {
+      "vertices": 11632,
+      "faces": 23260,
+      "watertight": true,
+      "bounds_xyz": [
+        [
+          -2.34,
+          -0.52,
+          -0.04
+        ],
+        [
+          0.24,
+          0.3332,
+          2.8
+        ]
+      ],
+      "peak_u": 0.3332
+    }
+  },
+  "sensitivity": [
+    {
+      "requested_pitch_u": 0.055,
+      "maximum_mesh_interval_u": 0.05487719298245608,
+      "bevel_u": 0.055,
+      "faces": 127854,
+      "watertight_single_stone": true,
+      "peak_u": 0.34,
+      "volume_u3": 120.93707620748602,
+      "rms_depth_delta_from_fine_nominal_u": 0.035981273468551,
+      "max_depth_delta_from_fine_nominal_u": 0.2565533522160006,
+      "raised_components": 29,
+      "largest_component_fraction": 0.9969331033160821,
+      "coverage_in_central_field": 0.4351125938281902,
+      "joint_area_in_largest_component_u2": {
+        "x-4-z0-to-course-pier": 0.6555193463109822,
+        "x+4-z0-to-course-pier": 0.6555193463109822,
+        "x-2-z2-to-axial-z0": 0.28265513097812994,
+        "x-2-z2-to-axial-z4": 0.14734150444604646,
+        "x+2-z2-to-axial-z0": 0.28265513097812994,
+        "x+2-z2-to-axial-z4": 0.14734150444604646,
+        "x-4-z4-to-course-pier": 0.6705541937034359,
+        "x+4-z4-to-course-pier": 0.6705541937034359,
+        "x-2-z6-to-axial-z4": 0.28265513097812994,
+        "x-2-z6-to-axial-z8": 0.14734150444604646,
+        "x+2-z6-to-axial-z4": 0.28265513097812994,
+        "x+2-z6-to-axial-z8": 0.14734150444604646,
+        "x-4-z8-to-course-pier": 0.5562893535207877,
+        "x+4-z8-to-course-pier": 0.5562893535207877,
+        "axial-crest-foot-z4": 0.27664119202114845,
+        "axial-crest-foot-z8": 0.27664119202114845
+      }
+    },
+    {
+      "requested_pitch_u": 0.055,
+      "maximum_mesh_interval_u": 0.05487719298245608,
+      "bevel_u": 0.09,
+      "faces": 127854,
+      "watertight_single_stone": true,
+      "peak_u": 0.34,
+      "volume_u3": 117.67577003513615,
+      "rms_depth_delta_from_fine_nominal_u": 0.018318997997543305,
+      "max_depth_delta_from_fine_nominal_u": 0.17685627643403048,
+      "raised_components": 45,
+      "largest_component_fraction": 0.9963651913619842,
+      "coverage_in_central_field": 0.39007506255212676,
+      "joint_area_in_largest_component_u2": {
+        "x-4-z0-to-course-pier": 0.5262196587358802,
+        "x+4-z0-to-course-pier": 0.5262196587358802,
+        "x-2-z2-to-axial-z0": 0.27062725306416696,
+        "x-2-z2-to-axial-z4": 0.129299687575102,
+        "x+2-z2-to-axial-z0": 0.27062725306416696,
+        "x+2-z2-to-axial-z4": 0.129299687575102,
+        "x-4-z4-to-course-pier": 0.5382475366498432,
+        "x+4-z4-to-course-pier": 0.5382475366498432,
+        "x-2-z6-to-axial-z4": 0.27062725306416696,
+        "x-2-z6-to-axial-z8": 0.129299687575102,
+        "x+2-z6-to-axial-z4": 0.27062725306416696,
+        "x+2-z6-to-axial-z8": 0.129299687575102,
+        "x-4-z8-to-course-pier": 0.43601057438115787,
+        "x+4-z8-to-course-pier": 0.43601057438115787,
+        "axial-crest-foot-z4": 0.27664119202114845,
+        "axial-crest-foot-z8": 0.27664119202114845
+      }
+    },
+    {
+      "requested_pitch_u": 0.055,
+      "maximum_mesh_interval_u": 0.05487719298245608,
+      "bevel_u": 0.135,
+      "faces": 127854,
+      "watertight_single_stone": true,
+      "peak_u": 0.34,
+      "volume_u3": 113.90316209008262,
+      "rms_depth_delta_from_fine_nominal_u": 0.04350712399965035,
+      "max_depth_delta_from_fine_nominal_u": 0.20800211236349864,
+      "raised_components": 13,
+      "largest_component_fraction": 0.9988951632703167,
+      "coverage_in_central_field": 0.3396997497914929,
+      "joint_area_in_largest_component_u2": {
+        "x-4-z0-to-course-pier": 0.49614996395097277,
+        "x+4-z0-to-course-pier": 0.49614996395097277,
+        "x-2-z2-to-axial-z0": 0.258599375150204,
+        "x-2-z2-to-axial-z4": 0.11125787070415753,
+        "x+2-z2-to-axial-z0": 0.258599375150204,
+        "x+2-z2-to-axial-z4": 0.11125787070415753,
+        "x-4-z4-to-course-pier": 0.5021639029079542,
+        "x+4-z4-to-course-pier": 0.5021639029079542,
+        "x-2-z6-to-axial-z4": 0.258599375150204,
+        "x-2-z6-to-axial-z8": 0.11125787070415753,
+        "x+2-z6-to-axial-z4": 0.258599375150204,
+        "x+2-z6-to-axial-z8": 0.11125787070415753,
+        "x-4-z8-to-course-pier": 0.4149617880317227,
+        "x+4-z8-to-course-pier": 0.4149617880317227,
+        "axial-crest-foot-z4": 0.258599375150204,
+        "axial-crest-foot-z8": 0.258599375150204
+      }
+    },
+    {
+      "requested_pitch_u": 0.038,
+      "maximum_mesh_interval_u": 0.0379746835443038,
+      "bevel_u": 0.055,
+      "faces": 264752,
+      "watertight_single_stone": true,
+      "peak_u": 0.34,
+      "volume_u3": 121.03974185656308,
+      "rms_depth_delta_from_fine_nominal_u": 0.03631049546009425,
+      "max_depth_delta_from_fine_nominal_u": 0.26459898623720257,
+      "raised_components": 21,
+      "largest_component_fraction": 0.9992116490447042,
+      "coverage_in_central_field": 0.42918130342624566,
+      "joint_area_in_largest_component_u2": {
+        "x-4-z0-to-course-pier": 0.5996903035516802,
+        "x+4-z0-to-course-pier": 0.5996903035516802,
+        "x-2-z2-to-axial-z0": 0.2897542091679993,
+        "x-2-z2-to-axial-z4": 0.16001351849576081,
+        "x+2-z2-to-axial-z0": 0.2897542091679993,
+        "x+2-z2-to-axial-z4": 0.16001351849576081,
+        "x-4-z4-to-course-pier": 0.5982487403219886,
+        "x+4-z4-to-course-pier": 0.5982487403219886,
+        "x-2-z6-to-axial-z4": 0.29119577239769084,
+        "x-2-z6-to-axial-z8": 0.15713039203637774,
+        "x+2-z6-to-axial-z4": 0.29119577239769084,
+        "x+2-z6-to-axial-z8": 0.15713039203637774,
+        "x-4-z8-to-course-pier": 0.4973393142435809,
+        "x+4-z8-to-course-pier": 0.4973393142435809,
+        "axial-crest-foot-z4": 0.25083200196632777,
+        "axial-crest-foot-z8": 0.25083200196632777
+      }
+    },
+    {
+      "requested_pitch_u": 0.038,
+      "maximum_mesh_interval_u": 0.0379746835443038,
+      "bevel_u": 0.09,
+      "faces": 264752,
+      "watertight_single_stone": true,
+      "peak_u": 0.34,
+      "volume_u3": 117.67054696838174,
+      "rms_depth_delta_from_fine_nominal_u": 0.01081866947405024,
+      "max_depth_delta_from_fine_nominal_u": 0.15305034751339022,
+      "raised_components": 59,
+      "largest_component_fraction": 0.9976753588033151,
+      "coverage_in_central_field": 0.3938341510016022,
+      "joint_area_in_largest_component_u2": {
+        "x-4-z0-to-course-pier": 0.5492355905124763,
+        "x+4-z0-to-course-pier": 0.5492355905124763,
+        "x-2-z2-to-axial-z0": 0.27533857687108393,
+        "x-2-z2-to-axial-z4": 0.14703944942853697,
+        "x+2-z2-to-axial-z0": 0.27533857687108393,
+        "x+2-z2-to-axial-z4": 0.14703944942853697,
+        "x-4-z4-to-course-pier": 0.537703084674944,
+        "x+4-z4-to-course-pier": 0.537703084674944,
+        "x-2-z6-to-axial-z4": 0.27678014010077545,
+        "x-2-z6-to-axial-z8": 0.13550694359100465,
+        "x+2-z6-to-axial-z4": 0.27678014010077545,
+        "x+2-z6-to-axial-z8": 0.13550694359100465,
+        "x-4-z8-to-course-pier": 0.44544303797468554,
+        "x+4-z8-to-course-pier": 0.44544303797468554,
+        "axial-crest-foot-z4": 0.25083200196632777,
+        "axial-crest-foot-z8": 0.23641636966941237
+      }
+    },
+    {
+      "requested_pitch_u": 0.038,
+      "maximum_mesh_interval_u": 0.0379746835443038,
+      "bevel_u": 0.135,
+      "faces": 264752,
+      "watertight_single_stone": true,
+      "peak_u": 0.34,
+      "volume_u3": 113.9441253469273,
+      "rms_depth_delta_from_fine_nominal_u": 0.04097344378294784,
+      "max_depth_delta_from_fine_nominal_u": 0.19077751140934504,
+      "raised_components": 33,
+      "largest_component_fraction": 0.9911907123271688,
+      "coverage_in_central_field": 0.34115176785518814,
+      "joint_area_in_largest_component_u2": {
+        "x-4-z0-to-course-pier": 0.5117549465404964,
+        "x+4-z0-to-course-pier": 0.5117549465404964,
+        "x-2-z2-to-axial-z0": 0.2551566916554024,
+        "x-2-z2-to-axial-z4": 0.10523411576748234,
+        "x+2-z2-to-axial-z0": 0.2551566916554024,
+        "x+2-z2-to-axial-z4": 0.10523411576748234,
+        "x-4-z4-to-course-pier": 0.5088718200811132,
+        "x+4-z4-to-course-pier": 0.5088718200811132,
+        "x-2-z6-to-axial-z4": 0.25371512842571087,
+        "x-2-z6-to-axial-z8": 0.11100036868624849,
+        "x+2-z6-to-axial-z4": 0.25371512842571087,
+        "x+2-z6-to-axial-z8": 0.11100036868624849,
+        "x-4-z8-to-course-pier": 0.4194948998402378,
+        "x+4-z8-to-course-pier": 0.4194948998402378,
+        "axial-crest-foot-z4": 0.23065011675064623,
+        "axial-crest-foot-z8": 0.23065011675064623
+      }
+    },
+    {
+      "requested_pitch_u": 0.025,
+      "maximum_mesh_interval_u": 0.025,
+      "bevel_u": 0.055,
+      "faces": 607596,
+      "watertight_single_stone": true,
+      "peak_u": 0.34,
+      "volume_u3": 121.03772913127017,
+      "rms_depth_delta_from_fine_nominal_u": 0.040074489355396446,
+      "max_depth_delta_from_fine_nominal_u": 0.13931161744277243,
+      "raised_components": 5,
+      "largest_component_fraction": 0.9999599523432885,
+      "coverage_in_central_field": 0.4317106167418018,
+      "joint_area_in_largest_component_u2": {
+        "x-4-z0-to-course-pier": 0.605238019169339,
+        "x+4-z0-to-course-pier": 0.605238019169339,
+        "x-2-z2-to-axial-z0": 0.2948115015974489,
+        "x-2-z2-to-axial-z4": 0.15802396166134444,
+        "x+2-z2-to-axial-z0": 0.2948115015974489,
+        "x+2-z2-to-axial-z4": 0.15802396166134444,
+        "x-4-z4-to-course-pier": 0.612108626198093,
+        "x+4-z4-to-course-pier": 0.612108626198093,
+        "x-2-z6-to-axial-z4": 0.2948115015974489,
+        "x-2-z6-to-axial-z8": 0.15802396166134444,
+        "x+2-z6-to-axial-z4": 0.2948115015974489,
+        "x+2-z6-to-axial-z8": 0.15802396166134444,
+        "x-4-z8-to-course-pier": 0.5078003194888262,
+        "x+4-z8-to-course-pier": 0.5078003194888262,
+        "axial-crest-foot-z4": 0.2367236421725278,
+        "axial-crest-foot-z8": 0.2367236421725278
+      }
+    },
+    {
+      "requested_pitch_u": 0.025,
+      "maximum_mesh_interval_u": 0.025,
+      "bevel_u": 0.09,
+      "faces": 607596,
+      "watertight_single_stone": true,
+      "peak_u": 0.34,
+      "volume_u3": 117.70555724276589,
+      "rms_depth_delta_from_fine_nominal_u": 0.0,
+      "max_depth_delta_from_fine_nominal_u": 0.0,
+      "raised_components": 37,
+      "largest_component_fraction": 0.9991453740631985,
+      "coverage_in_central_field": 0.39448308055376663,
+      "joint_area_in_largest_component_u2": {
+        "x-4-z0-to-course-pier": 0.5427779552715744,
+        "x+4-z0-to-course-pier": 0.5427779552715744,
+        "x-2-z2-to-axial-z0": 0.28044568690096305,
+        "x-2-z2-to-axial-z4": 0.13428913738019388,
+        "x+2-z2-to-axial-z0": 0.28044568690096305,
+        "x+2-z2-to-axial-z4": 0.13428913738019388,
+        "x-4-z4-to-course-pier": 0.5496485623003284,
+        "x+4-z4-to-course-pier": 0.5496485623003284,
+        "x-2-z6-to-axial-z4": 0.28044568690096305,
+        "x-2-z6-to-axial-z8": 0.13428913738019388,
+        "x+2-z6-to-axial-z4": 0.28044568690096305,
+        "x+2-z6-to-axial-z8": 0.13428913738019388,
+        "x-4-z8-to-course-pier": 0.453460063897771,
+        "x+4-z8-to-course-pier": 0.453460063897771,
+        "axial-crest-foot-z4": 0.23172683706070665,
+        "axial-crest-foot-z8": 0.23172683706070665
+      }
+    },
+    {
+      "requested_pitch_u": 0.025,
+      "maximum_mesh_interval_u": 0.025,
+      "bevel_u": 0.135,
+      "faces": 607596,
+      "watertight_single_stone": true,
+      "peak_u": 0.34,
+      "volume_u3": 114.01347622179246,
+      "rms_depth_delta_from_fine_nominal_u": 0.038946711280202016,
+      "max_depth_delta_from_fine_nominal_u": 0.11768062162932744,
+      "raised_components": 79,
+      "largest_component_fraction": 0.9947359926502539,
+      "coverage_in_central_field": 0.34814424211513606,
+      "joint_area_in_largest_component_u2": {
+        "x-4-z0-to-course-pier": 0.5171693290734909,
+        "x+4-z0-to-course-pier": 0.5171693290734909,
+        "x-2-z2-to-axial-z0": 0.262956869009589,
+        "x-2-z2-to-axial-z4": 0.11242811501597627,
+        "x+2-z2-to-axial-z0": 0.262956869009589,
+        "x+2-z2-to-axial-z4": 0.11242811501597627,
+        "x-4-z4-to-course-pier": 0.5227907348242897,
+        "x+4-z4-to-course-pier": 0.5227907348242897,
+        "x-2-z6-to-axial-z4": 0.262956869009589,
+        "x-2-z6-to-axial-z8": 0.11242811501597627,
+        "x+2-z6-to-axial-z4": 0.262956869009589,
+        "x+2-z6-to-axial-z8": 0.11242811501597627,
+        "x-4-z8-to-course-pier": 0.43534664536741924,
+        "x+4-z8-to-course-pier": 0.43534664536741924,
+        "axial-crest-foot-z4": 0.22298242811501962,
+        "axial-crest-foot-z8": 0.22298242811501962
+      }
+    }
+  ]
+}
