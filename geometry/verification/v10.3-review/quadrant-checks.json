@@ -1,0 +1,104 @@
+{
+  "H1": {
+    "archived_total_height_m": 82.49,
+    "bhumi_boundaries_m": [
+      53.07421053,
+      58.15842105,
+      62.69789474
+    ],
+    "quadrant_azimuth_deg": [
+      0,
+      90
+    ],
+    "principal_per_tier": 5,
+    "embedded_nandi_per_tier": 4,
+    "ratha_ids": [
+      "S1-2",
+      "N1-1",
+      "S1-3",
+      "N1-2",
+      "S1-4",
+      "N1-3",
+      "S1-5",
+      "N1-4",
+      "S1-6"
+    ],
+    "sections_checked": 242,
+    "minimum_chain_clearance_m": 0.49215075,
+    "minimum_lata_clearance_m": 1.47535803,
+    "minimum_structural_attachment_m2": 0.01078365,
+    "tier_joint": {
+      "elevation_m": 58.15842105,
+      "minimum_contact_area_m2": 0.02989142,
+      "maximum_bearing_deviation_m": 0.0
+    }
+  },
+  "H2": {
+    "archived_total_height_m": 85.75842105,
+    "bhumi_boundaries_m": [
+      54.16368421,
+      59.97421053,
+      65.42157895
+    ],
+    "quadrant_azimuth_deg": [
+      0,
+      90
+    ],
+    "principal_per_tier": 5,
+    "embedded_nandi_per_tier": 4,
+    "ratha_ids": [
+      "S1-2",
+      "N1-1",
+      "S1-3",
+      "N1-2",
+      "S1-4",
+      "N1-3",
+      "S1-5",
+      "N1-4",
+      "S1-6"
+    ],
+    "sections_checked": 242,
+    "minimum_chain_clearance_m": 0.4979665,
+    "minimum_lata_clearance_m": 1.48987233,
+    "minimum_structural_attachment_m2": 0.01077287,
+    "tier_joint": {
+      "elevation_m": 59.97421053,
+      "minimum_contact_area_m2": 0.0309419,
+      "maximum_bearing_deviation_m": 0.0
+    }
+  },
+  "H3": {
+    "archived_total_height_m": 96.29,
+    "bhumi_boundaries_m": [
+      54.16368421,
+      59.97421053,
+      65.42157895
+    ],
+    "quadrant_azimuth_deg": [
+      0,
+      90
+    ],
+    "principal_per_tier": 5,
+    "embedded_nandi_per_tier": 4,
+    "ratha_ids": [
+      "S1-2",
+      "N1-1",
+      "S1-3",
+      "N1-2",
+      "S1-4",
+      "N1-3",
+      "S1-5",
+      "N1-4",
+      "S1-6"
+    ],
+    "sections_checked": 242,
+    "minimum_chain_clearance_m": 0.45971157,
+    "minimum_lata_clearance_m": 1.76149233,
+    "minimum_structural_attachment_m2": 0.02474746,
+    "tier_joint": {
+      "elevation_m": 59.97421053,
+      "minimum_contact_area_m2": 0.05458432,
+      "maximum_bearing_deviation_m": 0.0
+    }
+  }
+}

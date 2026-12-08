@@ -38,3 +38,49 @@ The three hypotheses share the v10.1 base, entrance architecture, lower cardinal
 Each model starts its second bhūmi at five bhāgas and subtracts the selected diminution once per subsequent tier. The height is the fixed first-bhūmi top plus the upper tiers and vedī in units of 55.2/38 m, plus the common crown. The upper tiers and vedī are generated from section profiles. The existing quadratic retreat is normalized over each tower’s span, with width factors distributed from 0.96 to 0.60 across its upper tiers. The latā repeat count follows the ratio of upper tiers to the six in v10.1, giving 10 repeats per face in H1/H2 and 13 in H3. These choices for the transition, taper and latā density are modelling assumptions. The crown retains its mesh proportions and moves vertically as a unit.
 
 The [same-scale south elevations](figures/v10.2-elevations.png) compare all three hypotheses with v10.1. The [numerical verification](../geometry/verification/v10.2/) includes 409 sampled upper sections each for H1 and H2 and 545 for H3. The minimum exposed chain clearances are 0.439, 0.440, and 0.442 m respectively. The smallest sampled clearance between the chains and the cardinal relief envelopes is 1.541 m. The section checks establish positive core attachment, zero sampled exposed overlap, and full coverage by the vedī seat. Export checks verify shared meshes and placements, the first-bhūmi joint, fixed crown and skandha dimensions, and total heights. The clearance checks use sampled sections and conservative relief envelopes. They leave unsampled collisions, structural feasibility, and the historical tier count unresolved.
+
+## v10.3 kūṭastambha review study
+
+These studies propose a principal kūṭastambha and an independently parameterized embedded nandī. The review models occupy bhūmis 6 and 7 in the northeast quadrant of H1, H2, and H3. They use the archived tier elevations, ratha azimuths, radial centerlines, and quadratic retreat. The complete models and v10.2 verification files are the comparison baseline. [Research specification and review gate](https://github.com/novastar53/bijamandal-reconstruction/issues/4)
+
+### Measured comparative proportions
+
+In Hardy's analysis of the Udayeśvara elevation, the five bhāgas of the second bhūmi comprise 2½ bhāgas for the kūṭa, 1¾ for the shaft, and ¾ for the pillar mouldings. The principal design carries over the corresponding 50%, 35%, and 15% subdivision. The split within the 15% between the plinth and capital is a modelling choice. The 50:35:15 ratio comes from a comparative monument. This study has no equivalent measurement from Bijamaṇḍal. [Hardy (2023), p. 282 and Plate 9.9](https://doi.org/10.1515/9783110979855-009)
+
+### Comparative inferences
+
+Udayeśvara is the primary guide for the alternation of pillars and miniature crowns across the Bhūmija tower, as well as the use of gavākṣa forms. The review translates that architectural hierarchy into a shaft framed by pilasters, a stepped capital, and a compound roof with eaves, paired pavilion forms, and a ribbed crest. Goṇḍeśvara at Sinnar is a secondary comparison for the repetition of aedicules and for reading the tall shrine forms as parts of the tower and wall. The new roof registers use rectilinear steps and retain the project's inherited tower curve. [Krishna Deva (1975), pp. 98–99 and 103–104, Plates 11–16 and 33–34](https://doi.org/10.5281/zenodo.4287069) · [Hardy (2007), Fig. 35](https://easaa.org/wp-content/uploads/2018/01/05-Hardy.pdf#page=15)
+
+### Conjectural details
+
+The number and spacing of the roof registers, placement of the pavilions, blind arches, ribbed crest, and bearing shapes are design studies. At a normalized height of 1 m, the principal measures 0.49 m wide by 0.43 m deep. The subsidiary measures 0.29 m wide by 0.31 m deep and uses two roof registers, a simpler front, and a broader rear seat relative to its width. Its independent roof, shaft, and moulding shares are 53%, 30%, and 17%. The relief fields remain unfigured.
+
+### Slenderness and geometric verification
+
+The archived `P` profile governs the roof half, `S` varies the shaft and capital through the lower half, and `Q` supplies a common stepped plan. The v10.2 generator multiplies each horizontal profile by both the quadratic tower taper and a per-tier width factor trending from 0.96 to 0.60. The two factors reduce the principal eave width relative to its height by about 41–50% from bhūmi 2 to the last bhūmi. That is a measured change in the model. The historic target width remains uncertain.
+
+The trial restores 30% of the separate tier-width reduction for principals and 10% for the embedded nandīs. Its eave depth stays at the archived value and its centerline follows the original ratha at every elevation. These widths are candidates for review.
+
+| Hypothesis | Bhūmi 2 principal width ÷ height | Last bhūmi | Archived last-tier ratio | Trial last-tier ratio |
+| --- | ---: | ---: | ---: | ---: |
+| H1 | 0.365 | 7 | 0.216 | 0.260 |
+| H2 | 0.365 | 7 | 0.182 | 0.218 |
+| H3 | 0.367 | 9 | 0.204 | 0.245 |
+
+The final column is an eave calculation throughout the tower. The 3D placement tests cover bhūmis 6 and 7. Those tiers contain five principals and four embedded nandīs per quadrant. The study checked 242 horizontal sections per hypothesis. Actual triangle sections provide the load-bearing footprints used for core attachment. Convex envelopes of the visible parts and conservative latā envelopes are used for separation checks. All nine modeled rathas have exposed envelopes at every sampled height. Adjacent tiers share bearing footprints at the joint.
+
+| Hypothesis | Minimum chain clearance | Minimum latā clearance | Minimum core attachment area | Minimum tier bearing area |
+| --- | ---: | ---: | ---: | ---: |
+| H1 | 0.492 m | 1.475 m | 0.0108 m² | 0.0299 m² |
+| H2 | 0.498 m | 1.490 m | 0.0108 m² | 0.0309 m² |
+| H3 | 0.460 m | 1.761 m | 0.0247 m² | 0.0546 m² |
+
+The isolated principal and nandī have 26 and 17 closed stone parts respectively. Sampled positive overlaps connect every part to its assembly. The quadrant checks establish positive sampled attachment and clearance, and confirm coincident bearings within a 0.0000001 m tolerance. Unsampled interferences, the first-bhūmi and vedī junctions, terminal H3 placement, structural performance, and the final treatment of the component silhouettes remain open for review. [Geometric verification](../geometry/verification/v10.3-review/)
+
+### Review renders and models
+
+- [Isolated front, side, and oblique orthographic views](figures/v10.3-isolated-components.png)
+- [Matched v10.2 and v10.3 quadrant views](figures/v10.3-quadrant-baseline-comparison.png)
+- [Two-bhūmi quadrants of H1, H2, and H3](figures/v10.3-quadrant-hypotheses.png)
+
+Run `python geometry/study_v10_3_kutastambhas.py isolated` for the component stage, or run it with `quadrants` for the two-bhūmi studies. Each stage writes the GLBs, plates and check data to `viewer/generated/v10.3-review/` by default. Use **Open local GLB** in the existing viewer to examine the meshes. Integration into the complete hypotheses follows review.
