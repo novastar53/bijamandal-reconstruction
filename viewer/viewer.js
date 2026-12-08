@@ -1,5 +1,6 @@
 import { LoadingManager, Vector3 } from 'three';
 import { annotations, layers } from './architecture.js';
+import { defaultModel, hypotheses, modelCatalog } from './model-catalog.js';
 import { createStage, disposeScene } from './scene.js';
 
 const $ = (id) => document.getElementById(id);
@@ -9,12 +10,15 @@ const error = $('stage-error');
 const views = [...document.querySelectorAll('[data-view]')];
 const position = new Vector3();
 const projected = new Vector3();
+const comparisonHeight = Math.max(...modelCatalog.map((model) => model.targetHeightM));
+const fractions = new Map([[0.25, '¼'], [0.375, '⅜'], [1.125, '1⅛'], [1.5, '1½'], [2, '2']]);
 let stage;
 let bounds;
 let modelKind;
 let modelBytes;
 let activeLoad;
 let loader;
+let comparing = false;
 let markers = [];
 let visible = new Set();
 
@@ -35,15 +39,34 @@ async function parseGLB(buffer) {
 }
 
 function selectView(view, reverse = false) {
+  if (comparing && (view !== 'front' || reverse)) setComparison(false);
   stage.setView(view, reverse);
   for (const button of views) button.setAttribute('aria-pressed', button.dataset.view === view && !reverse);
 }
 
+function setComparison(active) {
+  comparing = active;
+  $('compare-elevations').setAttribute('aria-pressed', active);
+  $('scale-bar').hidden = !active;
+  document.querySelector('.hint').hidden = active;
+  $('ortho').disabled = $('spin').disabled = active;
+  if (active) {
+    $('spin').checked = false;
+    $('section-axis').value = '';
+    setSection();
+  }
+  stage.setComparison(active ? comparisonHeight : 0);
+  if (active) selectView('front');
+  else stage.setOrthographic($('ortho').checked);
+}
+
 function updateFrame(camera, renderInfo, plane) {
   const { width, height } = canvas.getBoundingClientRect();
+  if (comparing) $('scale-bar').style.width = `${10 * height / (camera.top - camera.bottom)}px`;
   const showMarkers = $('labels').checked;
   for (const { note, marker } of markers) {
     position.fromArray(note.at);
+    if (note.id === 'crown') position.y += bounds.max.y - 82.49;
     projected.copy(position).project(camera);
     const onSide = camera.position.z > 0 || Math.abs(position.z) < 9;
     marker.hidden = !showMarkers || !onSide || !visible.has(note.layer) ||
@@ -165,6 +188,7 @@ async function loadModel(name, version, getBuffer) {
     bounds = model.bounds;
     modelKind = version;
     modelBytes = buffer.byteLength;
+    const record = modelCatalog.find(({ id }) => id === version);
     makeLayers(model.keys);
     makeAnnotations(Boolean(version));
     $('model-title').textContent = version ? 'Reconstruction' : name;
@@ -172,13 +196,20 @@ async function loadModel(name, version, getBuffer) {
     for (const id of ['metrics', 'section-panel', 'layer-panel', 'display-panel']) $(id).hidden = false;
     for (const element of document.querySelectorAll('[data-canonical]')) element.hidden = !version;
     $('annotation-panel').hidden = !version;
+    $('comparison-options').hidden = !version;
+    $('bhumi-count').textContent = record?.bhumis ?? '';
+    $('hypothesis-metrics').hidden = !record?.diminution;
+    if (record?.diminution) {
+      $('diminution').textContent = fractions.get(record.diminution) + ' bhāga';
+      $('vedi-units').textContent = fractions.get(record.vedi) + (record.vedi === 2 ? ' bhāgas' : ' bhāga');
+    }
     $('section-axis').value = '';
     $('section-offset').value = 50;
     $('section-flip').checked = false;
     setSection();
     $('version').value = version || '';
-    stage.setOrthographic($('ortho').checked);
-    selectView('orbit');
+    setComparison(Boolean(version) && comparing);
+    if (!comparing) selectView('orbit');
     status.textContent = '';
   } catch (issue) {
     if (request.signal.aborted) return;
@@ -190,7 +221,7 @@ async function loadModel(name, version, getBuffer) {
 }
 
 function loadVersion(version) {
-  if (!version) return;
+  if (!modelCatalog.some(({ id }) => id === version)) return;
   loadModel(version, version, async (signal) => {
     const response = await fetch(`./generated/${version}.glb`, { signal });
     if (!response.ok || response.headers.get('content-type')?.includes('text/html')) {
@@ -203,6 +234,18 @@ function loadVersion(version) {
 function initialize() {
   stage = createStage(canvas, updateFrame);
   $('model-picker').hidden = !__MODEL_BUNDLE__;
+  const options = document.createElement('optgroup');
+  options.label = 'v10.2 elevation hypotheses';
+  for (const model of modelCatalog) {
+    const option = new Option(model.label, model.id);
+    if (hypotheses.includes(model)) options.append(option);
+    else $('version').append(option);
+  }
+  $('version').append(options);
+  $('compare-elevations').addEventListener('click', () => {
+    setComparison(!comparing);
+    if (!comparing) selectView('orbit');
+  });
   $('version').addEventListener('change', () => loadVersion($('version').value));
   $('file').addEventListener('change', (event) => {
     const [file] = event.target.files;
@@ -216,7 +259,10 @@ function initialize() {
   });
   $('clay').addEventListener('change', () => stage.setStone($('clay').checked));
   $('labels').addEventListener('change', stage.invalidate);
-  $('section-axis').addEventListener('change', () => setSection(true));
+  $('section-axis').addEventListener('change', () => {
+    if (comparing && $('section-axis').value) setComparison(false);
+    setSection(true);
+  });
   $('section-offset').addEventListener('input', () => setSection());
   $('section-flip').addEventListener('change', () => setSection(true));
   for (const control of views) control.addEventListener('click', () => selectView(control.dataset.view));
@@ -246,12 +292,15 @@ function initialize() {
       r: () => selectView('orbit'),
     };
     const action = keys[event.key];
-    if (bounds && action) {
+    if (bounds && action && !comparing) {
       event.preventDefault();
       action();
     }
   });
-  if (__MODEL_BUNDLE__) loadVersion('v10.1');
+  if (__MODEL_BUNDLE__) {
+    $('version').value = defaultModel;
+    loadVersion(defaultModel);
+  }
   else status.textContent = 'Open a local GLB to explore the model.';
 }
 

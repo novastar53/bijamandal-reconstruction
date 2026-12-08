@@ -113,6 +113,17 @@ canvas:focus-visible { outline-offset: -4px; }
   font-size: 0.75rem;
   pointer-events: none;
 }
+#scale-bar {
+  position: absolute;
+  bottom: 0.9rem;
+  left: 0.85rem;
+  margin: 0;
+  border-bottom: 2px solid var(--accent);
+  text-align: center;
+  color: var(--accent);
+  font-size: 0.75rem;
+  pointer-events: none;
+}
 .marker {
   position: absolute;
   max-width: min(160px, 35%);
@@ -135,6 +146,11 @@ canvas:focus-visible { outline-offset: -4px; }
 }
 aside { overflow: auto; padding: 1.1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
 .model-heading { display: flex; gap: 0.5rem; align-items: center; justify-content: space-between; }
+#model-picker { min-width: 0; }
+#version { max-width: 100%; }
+#comparison-options { margin-bottom: 0.85rem; }
+.elevation-metrics { margin-bottom: 0; }
+#comparison-options dd { font-size: 0.98rem; }
 h2 { font: 500 1.25rem/1.2 Georgia, serif; margin: 0; overflow-wrap: anywhere; }
 .metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.7rem 0.85rem; margin: 1rem 0; }
 .metrics dt { font-size: 0.72rem; color: var(--muted); }

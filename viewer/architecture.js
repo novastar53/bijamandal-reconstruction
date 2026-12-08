@@ -43,7 +43,7 @@ export const annotations = [
   {
     id: 'bhumis', label: 'Bhūmis', kind: 'Comparative reconstruction', layer: 'tower',
     at: [9, 40, 12.6], view: 'orbit',
-    description: 'Seven tiers of miniature shrines (kūṭastambhas) flank the cardinal bands. The layout is drawn from Bhūmija comparanda.',
+    description: 'Tiers of miniature shrines (kūṭastambhas) flank the cardinal bands. The layout is drawn from Bhūmija comparanda.',
   },
   {
     id: 'crown', label: 'Āmalaka', kind: 'Comparative reconstruction', layer: 'crown',

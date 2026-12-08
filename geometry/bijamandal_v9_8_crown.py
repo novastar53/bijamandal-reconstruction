@@ -11,6 +11,7 @@ from bijamandal_v9_4_first_bhumi import T,Ti
 import bijamandal_v9_7_latas as prev
 D=Path(__file__).resolve().parent
 TOP=57.49526315789474; B=23*2.4/38; SHOULDER=13.8; DIAM=16.0
+VEDI_PROFILE=[(0,0),(.09,0),(.13,.07),(.22,.10),(.28,.10),(.38,.24),(.48,.39),(.56,.39),(.68,.64),(.82,.86),(.90,1),(1,1)]
 # Each band: label, vertical units, profile (fraction of band height, fraction of maximum radius, rib depth fraction), ribs
 # Radial proportions estimated from Plate 9.9 image; not text prescriptions.
 A=SHOULDER/DIAM
@@ -39,8 +40,7 @@ def main():
  angles=np.sort(np.r_[np.linspace(0,2*np.pi,960,endpoint=False),np.mod(np.arctan2(*np.asarray(poly.exterior.coords)[:-1,::-1].T),2*np.pi)])
  angles=angles[np.r_[True,np.diff(angles)>1e-7]];xy=rings(poly,angles);r=np.linalg.norm(xy,axis=1);u=xy/r[:,None]
  # Same angular sampling, smooth transition with sharp horizontal band definitions.
- profile=[(0,0),(.09,0),(.13,.07),(.22,.10),(.28,.10),(.38,.24),(.48,.39),(.56,.39),(.68,.64),(.82,.86),(.90,1),(1,1)]
- rr=[u*(r*(1-t)+SHOULDER/2*t)[:,None] for h,t in profile];zz=[TOP+h*1.125*B for h,t in profile]
+ rr=[u*(r*(1-t)+SHOULDER/2*t)[:,None] for h,t in VEDI_PROFILE];zz=[TOP+h*1.125*B for h,t in VEDI_PROFILE]
  # final circular boundary shared with griva to sub-millimetric radial accuracy
  G={'vedi_skandha':loft(rr,zz,(181,142,105))}; z=zz[-1]; dims=[dict(part='vedi_skandha',height_m=1.125*B,bottom_m=TOP,top_m=z)]
  for j,(name,units,p,n) in enumerate(BANDS):

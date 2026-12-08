@@ -1,0 +1,29 @@
+{
+  "verticalModule": { "heightM": 55.2, "divisions": 38 },
+  "hypotheses": [
+    {
+      "id": "v10.2-h1",
+      "label": "H1 · Udayeśvara comparison",
+      "bhumis": 7,
+      "diminution": 0.375,
+      "vedi": 1.125,
+      "targetHeightM": 82.49
+    },
+    {
+      "id": "v10.2-h2",
+      "label": "H2 · Śataśṛṅga tier rule",
+      "bhumis": 7,
+      "diminution": 0.25,
+      "vedi": 1.5,
+      "targetHeightM": 85.76
+    },
+    {
+      "id": "v10.2-h3",
+      "label": "H3 · Nine-tier comparison",
+      "bhumis": 9,
+      "diminution": 0.25,
+      "vedi": 2,
+      "targetHeightM": 96.29
+    }
+  ]
+}
