@@ -1,0 +1,894 @@
+{
+  "h1-constant": {
+    "retained_temple_height_m": 82.49000000000001,
+    "tier_boundaries_m": [
+      27.29,
+      34.55315789473684,
+      41.271578947368425,
+      47.445263157894736,
+      53.07421052631579,
+      58.15842105263158,
+      62.69789473684211
+    ],
+    "ornamental_span_m": [
+      28.668421052631576,
+      62.41789473684211
+    ],
+    "repeats": 30,
+    "sampled_sections_per_resolution": 286,
+    "measured_strips": {
+      "standard": {
+        "triangles": 895722,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.216401488488449,
+        "direct_triangle_section_difference_m2": 1.9164200946017105e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00476006,
+            -1.35733616,
+            28.08842105
+          ],
+          [
+            16.77084712,
+            1.35733616,
+            62.69789474
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 18068488
+      },
+      "web_source": {
+        "triangles": 510586,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.223857091012482,
+        "direct_triangle_section_difference_m2": 7.912596182811714e-10,
+        "native_bounds_xyz_m": [
+          [
+            9.00476006,
+            -1.35733616,
+            28.08842105
+          ],
+          [
+            16.77084712,
+            1.35733616,
+            62.69789474
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 10365764
+      },
+      "lower": {
+        "triangles": 329410,
+        "watertight_stone_shells": 1,
+        "volume_m3": 1.4373923935453756,
+        "direct_triangle_section_difference_m2": 1.099909330985812e-09,
+        "native_bounds_xyz_m": [
+          [
+            16.33601948,
+            -1.35733616,
+            28.08842105
+          ],
+          [
+            16.77084712,
+            1.35733616,
+            32.53398088
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 7246720,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0036079816665775485,
+          "p95_absolute_radial_error_m": 0.008498322291249139,
+          "max_absolute_radial_error_m": 0.025908095599334047
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0057246702287593225,
+          "p95_absolute_radial_error_m": 0.013447655588697668,
+          "max_absolute_radial_error_m": 0.04019364370043377
+        }
+      },
+      "upper": {
+        "triangles": 263050,
+        "watertight_stone_shells": 1,
+        "volume_m3": 0.385541680735102,
+        "direct_triangle_section_difference_m2": 1.0928215757445327e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00476006,
+            -0.84066476,
+            59.26794386
+          ],
+          [
+            10.40680792,
+            0.84066476,
+            62.69789474
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 5303132,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0020438022866731635,
+          "p95_absolute_radial_error_m": 0.004913895882795313,
+          "max_absolute_radial_error_m": 0.016155110687394725
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.003360128154548159,
+          "p95_absolute_radial_error_m": 0.007606450319029532,
+          "max_absolute_radial_error_m": 0.02490877003204872
+        }
+      }
+    },
+    "period_before_edge_matching_max_delta_u": 0.0,
+    "minimum_spine_attachment_m2": 0.06828934057004582,
+    "minimum_rail_attachment_m2": 0.0005764112483096489,
+    "minimum_shrine_gap_bound_m": 1.4688830339974868,
+    "minimum_web_shrine_gap_bound_m": 1.4688830339974868,
+    "minimum_web_rail_attachment_m2": 0.0005764112483096489,
+    "minimum_mahanasi_contact_m2": 0.27318451775513636,
+    "maximum_phase_or_tier_radial_delta_m": 0.0001444927914704408,
+    "interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+      "vedi_contact_m2": 0.08019614906064426,
+      "period_edge_delta_after_weld_u": 0.0
+    },
+    "web_interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+      "vedi_contact_m2": 0.08019614906064426,
+      "period_edge_delta_after_weld_u": 0.0
+    }
+  },
+  "h1-diminishing": {
+    "retained_temple_height_m": 82.49000000000001,
+    "tier_boundaries_m": [
+      27.29,
+      34.55315789473684,
+      41.271578947368425,
+      47.445263157894736,
+      53.07421052631579,
+      58.15842105263158,
+      62.69789473684211
+    ],
+    "ornamental_span_m": [
+      28.668421052631576,
+      62.41789473684211
+    ],
+    "repeats": 30,
+    "sampled_sections_per_resolution": 286,
+    "measured_strips": {
+      "standard": {
+        "triangles": 895722,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.216041301887495,
+        "direct_triangle_section_difference_m2": 9.572274160800807e-10,
+        "native_bounds_xyz_m": [
+          [
+            9.00476006,
+            -1.35733616,
+            28.08842105
+          ],
+          [
+            16.76998106,
+            1.35733616,
+            62.69789474
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 18068488
+      },
+      "web_source": {
+        "triangles": 510586,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.223472557101559,
+        "direct_triangle_section_difference_m2": 1.5910992693527772e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00476006,
+            -1.35733616,
+            28.08842105
+          ],
+          [
+            16.76998106,
+            1.35733616,
+            62.69789474
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 10365768
+      },
+      "lower": {
+        "triangles": 273320,
+        "watertight_stone_shells": 1,
+        "volume_m3": 1.43805817704479,
+        "direct_triangle_section_difference_m2": 2.61005819008148e-09,
+        "native_bounds_xyz_m": [
+          [
+            16.33601948,
+            -1.35733616,
+            28.08842105
+          ],
+          [
+            16.76998106,
+            1.35733616,
+            32.53398088
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 6124920,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0036237781256280967,
+          "p95_absolute_radial_error_m": 0.008463933127631405,
+          "max_absolute_radial_error_m": 0.025170817468396223
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.005716763290111363,
+          "p95_absolute_radial_error_m": 0.012998995262616825,
+          "max_absolute_radial_error_m": 0.040327831836250994
+        }
+      },
+      "upper": {
+        "triangles": 358640,
+        "watertight_stone_shells": 1,
+        "volume_m3": 0.38581879434730126,
+        "direct_triangle_section_difference_m2": 8.628159176525261e-10,
+        "native_bounds_xyz_m": [
+          [
+            9.00476006,
+            -0.84066476,
+            59.26794386
+          ],
+          [
+            10.40680792,
+            0.84066476,
+            62.69789474
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 7214932,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.00215126124349331,
+          "p95_absolute_radial_error_m": 0.0050007312930986795,
+          "max_absolute_radial_error_m": 0.014938878776391107
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0034035869344614302,
+          "p95_absolute_radial_error_m": 0.008025413978199575,
+          "max_absolute_radial_error_m": 0.022233905132845067
+        }
+      }
+    },
+    "period_before_edge_matching_max_delta_u": 0.0,
+    "minimum_spine_attachment_m2": 0.06828934057004582,
+    "minimum_rail_attachment_m2": 0.0005764112483096489,
+    "minimum_shrine_gap_bound_m": 1.4688830339974868,
+    "minimum_web_shrine_gap_bound_m": 1.4688830339974868,
+    "minimum_web_rail_attachment_m2": 0.0005764112483096489,
+    "minimum_mahanasi_contact_m2": 0.27318451775513636,
+    "maximum_phase_or_tier_radial_delta_m": 0.00014555064541177387,
+    "interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+      "vedi_contact_m2": 0.08019614906064426,
+      "period_edge_delta_after_weld_u": 0.0
+    },
+    "web_interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+      "vedi_contact_m2": 0.08019614906064426,
+      "period_edge_delta_after_weld_u": 0.0
+    }
+  },
+  "h2-constant": {
+    "retained_temple_height_m": 85.75842105263159,
+    "tier_boundaries_m": [
+      27.29,
+      34.55315789473684,
+      41.45315789473684,
+      47.99,
+      54.16368421052632,
+      59.974210526315794,
+      65.42157894736843
+    ],
+    "ornamental_span_m": [
+      28.668421052631576,
+      65.14157894736843
+    ],
+    "repeats": 30,
+    "sampled_sections_per_resolution": 286,
+    "measured_strips": {
+      "standard": {
+        "triangles": 895722,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.886793876333286,
+        "direct_triangle_section_difference_m2": 1.4760541403415494e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00020225,
+            -1.35767347,
+            28.08842105
+          ],
+          [
+            16.77877664,
+            1.35767347,
+            65.42157895
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 18083352
+      },
+      "web_source": {
+        "triangles": 510586,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.894872211842085,
+        "direct_triangle_section_difference_m2": 1.6414098508440257e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00020225,
+            -1.35767347,
+            28.08842105
+          ],
+          [
+            16.77877664,
+            1.35767347,
+            65.42157895
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 10380628
+      },
+      "lower": {
+        "triangles": 329410,
+        "watertight_stone_shells": 1,
+        "volume_m3": 1.5419442301301085,
+        "direct_triangle_section_difference_m2": 2.327520038932127e-09,
+        "native_bounds_xyz_m": [
+          [
+            16.35328553,
+            -1.35767347,
+            28.08842105
+          ],
+          [
+            16.77877664,
+            1.35767347,
+            32.84466852
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 7246732,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.003533996035658063,
+          "p95_absolute_radial_error_m": 0.008467175270262571,
+          "max_absolute_radial_error_m": 0.026604478827877642
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.005518337363132016,
+          "p95_absolute_radial_error_m": 0.012894954829736347,
+          "max_absolute_radial_error_m": 0.03846686373382724
+        }
+      },
+      "upper": {
+        "triangles": 263050,
+        "watertight_stone_shells": 1,
+        "volume_m3": 0.41414274112724075,
+        "direct_triangle_section_difference_m2": 7.951670328223799e-10,
+        "native_bounds_xyz_m": [
+          [
+            9.00020225,
+            -0.84064982,
+            61.73741754
+          ],
+          [
+            10.40662296,
+            0.84064982,
+            65.42157895
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 5299688,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0021035501175397,
+          "p95_absolute_radial_error_m": 0.005063908101315556,
+          "max_absolute_radial_error_m": 0.015742803641975556
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0033809478282080013,
+          "p95_absolute_radial_error_m": 0.007829527787421848,
+          "max_absolute_radial_error_m": 0.024907490520700293
+        }
+      }
+    },
+    "period_before_edge_matching_max_delta_u": 0.0,
+    "minimum_spine_attachment_m2": 0.06821904596785563,
+    "minimum_rail_attachment_m2": 0.0005758298273936979,
+    "minimum_shrine_gap_bound_m": 1.481725326517935,
+    "minimum_web_shrine_gap_bound_m": 1.481725326517935,
+    "minimum_web_rail_attachment_m2": 0.0005758298273936979,
+    "minimum_mahanasi_contact_m2": 0.2733885241688197,
+    "maximum_phase_or_tier_radial_delta_m": 0.0001424175532029892,
+    "interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+      "vedi_contact_m2": 0.08011498618215067,
+      "period_edge_delta_after_weld_u": 0.0
+    },
+    "web_interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+      "vedi_contact_m2": 0.08011498618215067,
+      "period_edge_delta_after_weld_u": 0.0
+    }
+  },
+  "h2-diminishing": {
+    "retained_temple_height_m": 85.75842105263159,
+    "tier_boundaries_m": [
+      27.29,
+      34.55315789473684,
+      41.45315789473684,
+      47.99,
+      54.16368421052632,
+      59.974210526315794,
+      65.42157894736843
+    ],
+    "ornamental_span_m": [
+      28.668421052631576,
+      65.14157894736843
+    ],
+    "repeats": 30,
+    "sampled_sections_per_resolution": 286,
+    "measured_strips": {
+      "standard": {
+        "triangles": 895722,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.886406833128072,
+        "direct_triangle_section_difference_m2": 1.830767589552579e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00020225,
+            -1.35767347,
+            28.08842105
+          ],
+          [
+            16.7779608,
+            1.35767347,
+            65.42157895
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 18083348
+      },
+      "web_source": {
+        "triangles": 510586,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.894458899160554,
+        "direct_triangle_section_difference_m2": 1.1205966825875235e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00020225,
+            -1.35767347,
+            28.08842105
+          ],
+          [
+            16.7779608,
+            1.35767347,
+            65.42157895
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 10380628
+      },
+      "lower": {
+        "triangles": 273320,
+        "watertight_stone_shells": 1,
+        "volume_m3": 1.5426723057480178,
+        "direct_triangle_section_difference_m2": 1.8368856856512326e-09,
+        "native_bounds_xyz_m": [
+          [
+            16.35328553,
+            -1.35767347,
+            28.08842105
+          ],
+          [
+            16.7779608,
+            1.35767347,
+            32.84466852
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 6124932,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0035434055996941046,
+          "p95_absolute_radial_error_m": 0.008515338806196125,
+          "max_absolute_radial_error_m": 0.024022426373665695
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.005621672500569352,
+          "p95_absolute_radial_error_m": 0.01305654322172671,
+          "max_absolute_radial_error_m": 0.04072363155858483
+        }
+      },
+      "upper": {
+        "triangles": 358640,
+        "watertight_stone_shells": 1,
+        "volume_m3": 0.41445170986131075,
+        "direct_triangle_section_difference_m2": 9.65785859600317e-10,
+        "native_bounds_xyz_m": [
+          [
+            9.00020225,
+            -0.84064982,
+            61.73741754
+          ],
+          [
+            10.40662296,
+            0.84064982,
+            65.42157895
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 7211488,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0020834579069045913,
+          "p95_absolute_radial_error_m": 0.0049645133421876144,
+          "max_absolute_radial_error_m": 0.012794135407867557
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0033968678809622567,
+          "p95_absolute_radial_error_m": 0.007950198514959435,
+          "max_absolute_radial_error_m": 0.023393580692667726
+        }
+      }
+    },
+    "period_before_edge_matching_max_delta_u": 0.0,
+    "minimum_spine_attachment_m2": 0.06821904596785563,
+    "minimum_rail_attachment_m2": 0.0005758298273936979,
+    "minimum_shrine_gap_bound_m": 1.481725326517935,
+    "minimum_web_shrine_gap_bound_m": 1.481725326517935,
+    "minimum_web_rail_attachment_m2": 0.0005758298273936979,
+    "minimum_mahanasi_contact_m2": 0.2733885241688197,
+    "maximum_phase_or_tier_radial_delta_m": 0.00013503065894404642,
+    "interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+      "vedi_contact_m2": 0.08011498618215067,
+      "period_edge_delta_after_weld_u": 0.0
+    },
+    "web_interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+      "vedi_contact_m2": 0.08011498618215067,
+      "period_edge_delta_after_weld_u": 0.0
+    }
+  },
+  "h3-constant": {
+    "retained_temple_height_m": 96.29,
+    "tier_boundaries_m": [
+      27.29,
+      34.55315789473684,
+      41.45315789473684,
+      47.99,
+      54.16368421052632,
+      59.974210526315794,
+      65.42157894736843,
+      70.50578947368422,
+      75.22684210526316
+    ],
+    "ornamental_span_m": [
+      28.668421052631576,
+      74.94684210526316
+    ],
+    "repeats": 39,
+    "sampled_sections_per_resolution": 308,
+    "measured_strips": {
+      "standard": {
+        "triangles": 1158134,
+        "watertight_stone_shells": 1,
+        "volume_m3": 11.304960369296168,
+        "direct_triangle_section_difference_m2": 1.4458350011829236e-09,
+        "native_bounds_xyz_m": [
+          [
+            8.98935903,
+            -1.35847593,
+            28.08842105
+          ],
+          [
+            16.79839875,
+            1.35847593,
+            75.22684211
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 23316728
+      },
+      "web_source": {
+        "triangles": 659014,
+        "watertight_stone_shells": 1,
+        "volume_m3": 11.315316588252244,
+        "direct_triangle_section_difference_m2": 1.6567194345644107e-09,
+        "native_bounds_xyz_m": [
+          [
+            8.98935903,
+            -1.35847593,
+            28.08842105
+          ],
+          [
+            16.79839875,
+            1.35847593,
+            75.22684211
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 13334324
+      },
+      "lower": {
+        "triangles": 330200,
+        "watertight_stone_shells": 1,
+        "volume_m3": 1.5201816251961116,
+        "direct_triangle_section_difference_m2": 2.241214005645671e-09,
+        "native_bounds_xyz_m": [
+          [
+            16.46723411,
+            -1.35847593,
+            28.08842105
+          ],
+          [
+            16.79839875,
+            1.35847593,
+            32.74750106
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 7259636,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.003670859556360481,
+          "p95_absolute_radial_error_m": 0.009135940889147773,
+          "max_absolute_radial_error_m": 0.02707885827913259
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.005551485221379098,
+          "p95_absolute_radial_error_m": 0.013165967599075401,
+          "max_absolute_radial_error_m": 0.039280385641447424
+        }
+      },
+      "upper": {
+        "triangles": 263050,
+        "watertight_stone_shells": 1,
+        "volume_m3": 0.3924863206265788,
+        "direct_triangle_section_difference_m2": 1.1191102797715752e-09,
+        "native_bounds_xyz_m": [
+          [
+            8.98935903,
+            -0.81834739,
+            71.6242888
+          ],
+          [
+            10.13053535,
+            0.81834739,
+            75.22684211
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 5297520,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0020436586903266668,
+          "p95_absolute_radial_error_m": 0.004931433441104712,
+          "max_absolute_radial_error_m": 0.01399543904686773
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.003317861560447759,
+          "p95_absolute_radial_error_m": 0.00773554631639257,
+          "max_absolute_radial_error_m": 0.024297931535947725
+        }
+      }
+    },
+    "period_before_edge_matching_max_delta_u": 0.0,
+    "minimum_spine_attachment_m2": 0.06805760872825353,
+    "minimum_rail_attachment_m2": 0.0005744388341711145,
+    "minimum_shrine_gap_bound_m": 1.4420296545720932,
+    "minimum_web_shrine_gap_bound_m": 1.4420296545720932,
+    "minimum_web_rail_attachment_m2": 0.0005744388341711145,
+    "minimum_mahanasi_contact_m2": 0.27387417041265494,
+    "maximum_phase_or_tier_radial_delta_m": 0.00015402784045370765,
+    "interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+      "vedi_contact_m2": 0.07992206130773957,
+      "period_edge_delta_after_weld_u": 0.0
+    },
+    "web_interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+      "vedi_contact_m2": 0.07992206130773957,
+      "period_edge_delta_after_weld_u": 0.0
+    }
+  },
+  "h3-diminishing": {
+    "retained_temple_height_m": 96.29,
+    "tier_boundaries_m": [
+      27.29,
+      34.55315789473684,
+      41.45315789473684,
+      47.99,
+      54.16368421052632,
+      59.974210526315794,
+      65.42157894736843,
+      70.50578947368422,
+      75.22684210526316
+    ],
+    "ornamental_span_m": [
+      28.668421052631576,
+      74.94684210526316
+    ],
+    "repeats": 39,
+    "sampled_sections_per_resolution": 308,
+    "measured_strips": {
+      "standard": {
+        "triangles": 1158134,
+        "watertight_stone_shells": 1,
+        "volume_m3": 11.304588685767612,
+        "direct_triangle_section_difference_m2": 8.053690363598442e-10,
+        "native_bounds_xyz_m": [
+          [
+            8.98935903,
+            -1.35847593,
+            28.08842105
+          ],
+          [
+            16.7978824,
+            1.35847593,
+            75.22684211
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 23316728
+      },
+      "web_source": {
+        "triangles": 659014,
+        "watertight_stone_shells": 1,
+        "volume_m3": 11.314919420793103,
+        "direct_triangle_section_difference_m2": 6.253836908778004e-10,
+        "native_bounds_xyz_m": [
+          [
+            8.98935903,
+            -1.35847593,
+            28.08842105
+          ],
+          [
+            16.7978824,
+            1.35847593,
+            75.22684211
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 13334324
+      },
+      "lower": {
+        "triangles": 273320,
+        "watertight_stone_shells": 1,
+        "volume_m3": 1.5209049331623987,
+        "direct_triangle_section_difference_m2": 1.5409635292927461e-09,
+        "native_bounds_xyz_m": [
+          [
+            16.46723411,
+            -1.35847593,
+            28.08842105
+          ],
+          [
+            16.7978824,
+            1.35847593,
+            32.74750106
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 6122036,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.003549313544939973,
+          "p95_absolute_radial_error_m": 0.008451973647482446,
+          "max_absolute_radial_error_m": 0.026826203817186922
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.005621969828992701,
+          "p95_absolute_radial_error_m": 0.013190410385573153,
+          "max_absolute_radial_error_m": 0.04064944299006612
+        }
+      },
+      "upper": {
+        "triangles": 364960,
+        "watertight_stone_shells": 1,
+        "volume_m3": 0.3931745023550519,
+        "direct_triangle_section_difference_m2": 5.762779397462886e-10,
+        "native_bounds_xyz_m": [
+          [
+            8.98935903,
+            -0.81834739,
+            71.6242888
+          ],
+          [
+            10.13053535,
+            0.81834739,
+            75.22684211
+          ]
+        ],
+        "front_normals_outward": true,
+        "glb_bytes": 7335720,
+        "standard_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.002085270879570431,
+          "p95_absolute_radial_error_m": 0.00502350937413496,
+          "max_absolute_radial_error_m": 0.014140142308198378
+        },
+        "web_vs_detail": {
+          "samples": 19869,
+          "rms_radial_error_m": 0.0033224680712625456,
+          "p95_absolute_radial_error_m": 0.007774698583986248,
+          "max_absolute_radial_error_m": 0.022383192588494083
+        }
+      }
+    },
+    "period_before_edge_matching_max_delta_u": 0.0,
+    "minimum_spine_attachment_m2": 0.06805760872825353,
+    "minimum_rail_attachment_m2": 0.0005744388341711145,
+    "minimum_shrine_gap_bound_m": 1.4420296545720932,
+    "minimum_web_shrine_gap_bound_m": 1.4420296545720932,
+    "minimum_web_rail_attachment_m2": 0.0005744388341711145,
+    "minimum_mahanasi_contact_m2": 0.27387417041265494,
+    "maximum_phase_or_tier_radial_delta_m": 0.00015630178710424047,
+    "interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+      "vedi_contact_m2": 0.07992206130773957,
+      "period_edge_delta_after_weld_u": 0.0
+    },
+    "web_interfaces": {
+      "mahanasi_overlap_height_m": 0.3500000000000014,
+      "panel_at_mahanasi_head_uncovered_m2": 0.0,
+      "vedi_panel_uncovered_m2": 0.0,
+      "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+      "vedi_contact_m2": 0.07992206130773957,
+      "period_edge_delta_after_weld_u": 0.0
+    }
+  }
+}

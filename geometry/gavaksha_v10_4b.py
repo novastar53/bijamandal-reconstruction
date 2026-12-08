@@ -158,10 +158,10 @@ def partial(*, inboard):
     return Carving(land.union(ear).union(pier), union_all((outer, inner, notch)), ((ear, .98),))
 
 
-def courses_and_fields():
+def courses_and_fields(phases=range(5)):
     """Stepped sockets link the arches. Each holds a lower rectangular field and courses."""
     frames, sockets, treads = [], [], []
-    for phase in range(5):
+    for phase in phases:
         z = phase * STAGGER
         for x in ((-4.,) if phase % 2 == 0 else (-6., -2.)):
             frames.append(box(x - .12, z + .08, x + 1.16, z + 2.06))
@@ -171,11 +171,11 @@ def courses_and_fields():
     return tuple(paired(union_all(shapes)) for shapes in (frames, sockets, treads))
 
 
-def panel():
-    """The complete panel cut from a single height field, with joined live relief."""
+def compose(layout, course_phases, crest_joints, shoulder_stations):
+    """Join the authored ornaments and course bays over a supplied phase schedule."""
     whole, outer, inset = complete(), partial(inboard=False), partial(inboard=True)
     motifs = []
-    for kind, x, z in placements():
+    for kind, x, z in layout:
         design = whole if kind == "complete" else outer if abs(x) == 4 else inset
         reflect = kind == "right partial"
 
@@ -185,22 +185,29 @@ def panel():
         motifs.append((kind, x, z, place(design.land), place(design.cuts)))
     land = union_all([motif[3] for motif in motifs])
     windows = union_all([motif[4] for motif in motifs])
-    frames, sockets, treads = courses_and_fields()
-    necks = union_all([box(-.66, z - .19, .66, z + .19) for z in (REPEAT, 2 * REPEAT)])
+    frames, sockets, treads = courses_and_fields(course_phases)
+    necks = union_all([box(-.66, z - .19, .66, z + .19) for z in crest_joints])
     joinery = frames.difference(sockets).union(necks)
     # Broad outer webs link the rib to the course pier around the short curled slots.
     saddle = closed((-3.31, 1.96), ((-3.24, 2.30), (-3.02, 2.39), (-2.66, 2.28)),
                     ((-2.41, 2.25), (-2.30, 2.43), (-2.14, 2.37)),
                     ((-2.38, 2.01), (-2.75, 1.36), (-2.99, 1.31)),
                     ((-3.17, 1.37), (-3.36, 1.64), (-3.31, 1.96)))
-    saddles = union_all([paired(affinity.translate(saddle, 0, z)) for z in (0., REPEAT, 2 * REPEAT)])
-    slots = union_all([paired(curl(-3.02, z + 1.41, -.57, .72)) for z in (0., REPEAT, 2 * REPEAT)])
+    saddles = union_all([paired(affinity.translate(saddle, 0, z)) for z in shoulder_stations])
+    slots = union_all([paired(curl(-3.02, z + 1.41, -.57, .72)) for z in shoulder_stations])
     windows = windows.union(slots)
     joinery = joinery.union(saddles).difference(windows)
     main = land.union(joinery).difference(windows)
-    trim = [(paired(affinity.translate(shape, 6.5, 0)), level) for shape, level in border_layers(PANEL_HEIGHT)]
-    layers = [(main, .95), (sockets.difference(windows), .18), (treads.difference(windows), .60), *trim]
+    layers = [(main, .95), (sockets.difference(windows), .18), (treads.difference(windows), .60)]
     return layers, motifs, joinery, main
+
+
+def panel():
+    """The complete panel cut from a single height field, with joined live relief."""
+    layers, motifs, joinery, main = compose(placements(), range(5), (REPEAT, 2 * REPEAT),
+                                           (0., REPEAT, 2 * REPEAT))
+    trim = [(paired(affinity.translate(shape, 6.5, 0)), level) for shape, level in border_layers(PANEL_HEIGHT)]
+    return [*layers, *trim], motifs, joinery, main
 
 
 def pipal():
