@@ -1,0 +1,115 @@
+{
+  "hypothesis": "v10.3-h3",
+  "baseline": "v10.2-h3",
+  "archived_nodes_retained": 1142,
+  "refined_component_instances": 288,
+  "unique_refined_components": 72,
+  "exported_extents_m": [
+    56.400002,
+    96.289999,
+    56.400002
+  ],
+  "tiers": [
+    {
+      "bhumi": 2,
+      "bottom_m": 27.29,
+      "top_m": 34.55315789,
+      "section_count": 501,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 3,
+      "bottom_m": 34.55315789,
+      "top_m": 41.45315789,
+      "section_count": 500,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 4,
+      "bottom_m": 41.45315789,
+      "top_m": 47.99,
+      "section_count": 500,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 5,
+      "bottom_m": 47.99,
+      "top_m": 54.16368421,
+      "section_count": 500,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 6,
+      "bottom_m": 54.16368421,
+      "top_m": 59.97421053,
+      "section_count": 501,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 7,
+      "bottom_m": 59.97421053,
+      "top_m": 65.42157895,
+      "section_count": 504,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 8,
+      "bottom_m": 65.42157895,
+      "top_m": 70.50578947,
+      "section_count": 504,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 9,
+      "bottom_m": 70.50578947,
+      "top_m": 75.22684211,
+      "section_count": 504,
+      "decorative_placements_per_quadrant": 324
+    }
+  ],
+  "section_count": 4014,
+  "minimum_chain_clearance_m": 0.20981006,
+  "minimum_cross_quadrant_gap_bound_m": 4.37076491,
+  "minimum_cardinal_clearance_m": 1.19560619,
+  "minimum_attachment_m2": 0.01073844,
+  "minimum_visible_nandi_share": 0.27577235,
+  "retained_bearings_checked": 72,
+  "minimum_retained_bearing_coverage": 1.0,
+  "internal_joints": [
+    {
+      "elevation_m": 34.55315789,
+      "minimum_contact_area_m2": 0.14270425,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 41.45315789,
+      "minimum_contact_area_m2": 0.11900568,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 47.99,
+      "minimum_contact_area_m2": 0.09546352,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 54.16368421,
+      "minimum_contact_area_m2": 0.07365571,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 59.97421053,
+      "minimum_contact_area_m2": 0.05458432,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 65.42157895,
+      "minimum_contact_area_m2": 0.03874567,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 70.50578947,
+      "minimum_contact_area_m2": 0.02622895,
+      "maximum_bearing_deviation_m": 0.0
+    }
+  ]
+}

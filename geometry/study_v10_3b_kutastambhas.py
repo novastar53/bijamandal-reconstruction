@@ -114,7 +114,7 @@ def section_schedule(placements, rows, tier):
     return np.unique(fractions.round(5)), count
 
 
-def cut_clearances(placements, rows, tier, elevation, base):
+def cut_clearances(placements, rows, tier, elevation, base, *, quadrant_boundary=False):
     all_slices = {
         key: {name: Slice(mesh) for name, mesh in parts.items()} for key, parts in placements.items()
     }
@@ -141,9 +141,14 @@ def cut_clearances(placements, rows, tier, elevation, base):
                 nandis.append(visible.area / full.area)
         chain = min(a.distance(b) for a, b in combinations(outside, 2))
         latas = None if cardinal.is_empty else min(a.distance(cardinal) for a in outside)
-        if chain <= TOL or min(attachments) <= TOL or (latas is not None and latas <= TOL):
+        # The other quadrants are exact rotations. Across a shared cardinal
+        # plane two exposed footprints must each cross at least this margin.
+        margin = min(min(section.bounds[:2]) for section in outside) if quadrant_boundary else None
+        if chain <= TOL or min(attachments) <= TOL or (latas is not None and latas <= TOL) or (
+            margin is not None and margin <= TOL
+        ):
             raise ValueError(f"Bhūmi {tier.number}, {z:.6f} m: chain gap {chain:.7f}, "
-                             f"attachment {min(attachments):.7f}, cardinal gap {latas}")
+                             f"attachment {min(attachments):.7f}, cardinal gap {latas}, quadrant margin {margin}")
         results.append({
             "bhumi": tier.number, "height_m": round(z, 8),
             "chain_clearance_m": round(chain, 8),
@@ -151,6 +156,8 @@ def cut_clearances(placements, rows, tier, elevation, base):
             "attachment_m2": round(min(attachments), 8),
             "smallest_nandi_exposed_share": round(min(nandis), 8),
         })
+        if quadrant_boundary:
+            results[-1]["minimum_cross_quadrant_gap_bound_m"] = round(2 * margin, 8)
     return results, decorative_count
 
 
@@ -179,7 +186,7 @@ def fit_bearing(mesh, seat, z):
     return caploft(profiles, levels, tuple(mesh.visual.face_colors[0, :3]))
 
 
-def fit_archived_junction(archive, placements, rows, z, side):
+def fit_archived_junction(archive, placements, rows, z, side, *, fit=True):
     """Fit the trial end only; measure contact against the retained mesh cap."""
     results = []
     vedi = None
@@ -201,7 +208,7 @@ def fit_archived_junction(archive, placements, rows, z, side):
         seat = bearing_face(mesh, z)
         standard_area = seat.area
         overhang = seat.difference(footprint).area
-        if overhang > TOL:
+        if fit and overhang > TOL:
             fitted = seat.intersection(footprint.buffer(-ARCHIVE_CUT, join_style=2))
             if fitted.geom_type != "Polygon" or fitted.area <= TOL:
                 raise ValueError(f"Could not fit a continuous bearing at {side} for {key}.")

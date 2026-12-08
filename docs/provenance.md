@@ -108,3 +108,17 @@ The standard first-bhūmi bearing overhung the retained stone by up to 0.0894 m�
 - [H1 bhūmis 6–7](figures/v10.3b-h1-bhumis-6-7.png), [H2 bhūmis 6–7](figures/v10.3b-h2-bhumis-6-7.png), and [H3 bhūmis 8–9](figures/v10.3b-h3-bhumis-8-9.png), each with the retained vedī
 
 Run `python geometry/study_v10_3b_kutastambhas.py all` with the v10.2 full-detail GLBs in `viewer/generated/`. The script writes the review meshes, figures, and measurements to `viewer/generated/v10.3b-review/`. Integration into the complete models follows review. The Gaussian splat and archaeological wireframe overlay follow their separate track.
+
+## v10.3 full-model integration
+
+After review, the v10.3b principal kūṭastambhas and embedded nandīs were placed on all 36 rathas above the first bhūmi in each hypothesis. The original v10.2 meshes supply the base, first bhūmi, tower core, cardinal relief, vedī and crown. The new components follow the inherited centerlines, tier elevations and taper. Each hypothesis retains its own v10.2 dimensions. The northeastern quadrant supplies geometry for four rotated instances, with the trial bearing faces fitted to the retained first-bhūmi and vedī surfaces.
+
+| Hypothesis | Full height | Refined components | Sampled clearance planes | Retained-interface seats checked |
+| --- | ---: | ---: | ---: | ---: |
+| H1 | 82.49 m | 216 | 3,011 | 72 |
+| H2 | 85.76 m | 216 | 3,012 | 72 |
+| H3 | 96.29 m | 288 | 4,014 | 72 |
+
+The exported models preserve the 56.40 m maximum footprint, all archived tier heights, and the vertices, faces, vertex colors and placement of every retained mesh. The 10,037 sampled planes cover all revised tiers and include decorative extrema. The smallest sampled gap between shrine chains is 0.209 m. Minimum sampled clearance from the cardinal relief envelopes is 1.196 m, and the minimum sampled core attachment is 0.0107 m². Exposed components stay inside their own quadrants at the sampled heights. The 216 retained-interface seats were checked against the archived stone in all four quadrants and have full coverage within tolerance. The faces at each joint between revised tiers match. These results are sampled geometric checks. Structural feasibility and archaeological attribution remain open. [Integration checks](../geometry/verification/v10.3/) · [Matched full elevations](figures/v10.3-full-elevations.png)
+
+The viewer includes the v10.2 elevation hypotheses alongside the v10.3 integrated models. It can display them with the same scale and datum, and the refined kūṭastambhas have a dedicated layer. The Meshopt derivatives preserve the refined shrine geometry and share it across rotational instances.

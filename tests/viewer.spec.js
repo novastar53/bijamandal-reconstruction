@@ -13,7 +13,7 @@ test('interface loads under the Pages project path and rejects an invalid file',
     await expect(page.getByRole('status')).toHaveText('Open a local GLB to explore the model.');
     await expect(page.getByLabel('Model version')).toBeHidden();
     expect((await page.request.get('./generated/v10.1.glb')).status()).toBe(404);
-    expect((await page.request.get('./generated/v10.2-h3.glb')).status()).toBe(404);
+    expect((await page.request.get('./generated/v10.3-h3.glb')).status()).toBe(404);
     expect((await page.request.get('./poster.png')).status()).toBe(404);
   }
   await page.getByLabel('Open local GLB').setInputFiles({
@@ -23,7 +23,7 @@ test('interface loads under the Pages project path and rejects an invalid file',
   expect(errors).toEqual([]);
 });
 
-test('compares the archived baseline and all three hypotheses at the same orthographic scale', async ({ page }, info) => {
+test('compares each refined hypothesis with its v10.2 baseline at the same orthographic scale', async ({ page }, info) => {
   test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
@@ -32,6 +32,7 @@ test('compares the archived baseline and all three hypotheses at the same orthog
   const compare = page.getByRole('button', { name: 'Compare at same scale' });
   const scale = page.locator('#scale-bar');
   await expect(page.locator('#height')).toHaveText('82.49 m');
+  await expect(choice).toHaveValue('v10.3-h1');
   await page.getByLabel('Show markers on model').uncheck();
   await compare.click();
   await expect(page.getByRole('button', { name: 'Front', exact: true })).toHaveAttribute('aria-pressed', 'true');
@@ -40,15 +41,18 @@ test('compares the archived baseline and all three hypotheses at the same orthog
   expect(width).toBeGreaterThan(40);
   await page.addStyleTag({ content: '.stage-top, #scale-bar { visibility: hidden }' });
   const canvas = page.locator('canvas');
-  await canvas.screenshot({ path: info.outputPath('baseline.png') });
-
-  let previous;
   for (const [id, height, tiers, rule, vedi] of [
-    ['v10.2-h1', '82.49 m', '7', '⅜ bhāga', '1⅛ bhāga'],
-    ['v10.2-h2', '85.76 m', '7', '¼ bhāga', '1½ bhāga'],
-    ['v10.2-h3', '96.29 m', '9', '¼ bhāga', '2 bhāgas'],
+    ['h1', '82.49 m', '7', '⅜ bhāga', '1⅛ bhāga'],
+    ['h2', '85.76 m', '7', '¼ bhāga', '1½ bhāga'],
+    ['h3', '96.29 m', '9', '¼ bhāga', '2 bhāgas'],
   ]) {
-    await choice.selectOption(id);
+    const refined = page.getByLabel('Refined kūṭastambhas');
+    await choice.selectOption('v10.2-' + id);
+    await expect(refined).toHaveCount(0);
+    await expect(page.locator('#height')).toHaveText(height);
+    const baseline = await canvas.screenshot({ path: info.outputPath('v10.2-' + id + '.png') });
+    await choice.selectOption('v10.3-' + id);
+    await expect(refined).toBeChecked();
     await expect(page.locator('#hypothesis-metrics')).toBeVisible();
     await expect(page.locator('#height')).toHaveText(height);
     await expect(page.locator('#bhumi-count')).toHaveText(tiers);
@@ -56,9 +60,13 @@ test('compares the archived baseline and all three hypotheses at the same orthog
     await expect(page.locator('#vedi-units')).toHaveText(vedi);
     await expect(compare).toHaveAttribute('aria-pressed', 'true');
     expect((await scale.boundingBox()).width).toBeCloseTo(width, 2);
-    const render = await canvas.screenshot({ path: info.outputPath(id + '.png') });
-    if (previous) expect(render.equals(previous)).toBe(false);
-    previous = render;
+    const render = await canvas.screenshot({ path: info.outputPath('v10.3-' + id + '.png') });
+    expect(render.equals(baseline)).toBe(false);
+    if (id === 'h1') {
+      await refined.uncheck();
+      expect((await canvas.screenshot()).equals(render)).toBe(false);
+      await refined.check();
+    }
   }
   await expect(page.getByRole('alert')).toBeHidden();
   expect(errors).toEqual([]);
@@ -83,6 +91,8 @@ test('v10.1 renders, stops drawing when idle, and supports annotations, layers a
   });
   await page.goto('./');
   await expect(page.locator('#height')).toHaveText('82.49 m');
+  await page.getByLabel('Model version').selectOption('v10.1');
+  await expect(page.getByLabel('Refined kūṭastambhas')).toHaveCount(0);
   await page.getByText('Display', { exact: true }).click();
   await expect(page.locator('#stats')).toContainText(/draw calls.*triangles.*MB/);
   const draws = await page.evaluate(() => window.draws);

@@ -45,7 +45,7 @@ for (const version of versions.length ? versions : Object.keys(sources)) {
   for (const mesh of document.getRoot().listMeshes()) {
     // Preserve thin masonry courses and the new relief exactly. The repeating
     // carvings and dense tower backings account for most of the triangle load.
-    if (/^(access_|bhadra_|cornice$)/.test(mesh.getName())) continue;
+    if (/^(access_|bhadra_|kutastambha_|cornice$)/.test(mesh.getName())) continue;
     for (const primitive of mesh.listPrimitives()) {
       if (primitive.getIndices().getCount() < 3000) continue;
       simplifyPrimitive(primitive, {

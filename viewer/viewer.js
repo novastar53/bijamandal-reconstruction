@@ -1,6 +1,6 @@
 import { LoadingManager, Vector3 } from 'three';
 import { annotations, layers } from './architecture.js';
-import { defaultModel, hypotheses, modelCatalog } from './model-catalog.js';
+import { defaultModel, modelCatalog } from './model-catalog.js';
 import { createStage, disposeScene } from './scene.js';
 
 const $ = (id) => document.getElementById(id);
@@ -234,14 +234,21 @@ function loadVersion(version) {
 function initialize() {
   stage = createStage(canvas, updateFrame);
   $('model-picker').hidden = !__MODEL_BUNDLE__;
-  const options = document.createElement('optgroup');
-  options.label = 'v10.2 elevation hypotheses';
+  const groups = new Map();
   for (const model of modelCatalog) {
     const option = new Option(model.label, model.id);
-    if (hypotheses.includes(model)) options.append(option);
-    else $('version').append(option);
+    if (!model.group) {
+      $('version').append(option);
+      continue;
+    }
+    if (!groups.has(model.group)) {
+      const group = document.createElement('optgroup');
+      group.label = model.group;
+      $('version').append(group);
+      groups.set(model.group, group);
+    }
+    groups.get(model.group).append(option);
   }
-  $('version').append(options);
   $('compare-elevations').addEventListener('click', () => {
     setComparison(!comparing);
     if (!comparing) selectView('orbit');
