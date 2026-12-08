@@ -1,0 +1,15 @@
+{
+  "height_m": 36.06894736842105,
+  "tier_heights": [
+    7.2631578947368425,
+    6.718421052631579
+  ],
+  "sampled_sections": 137,
+  "min_clearance_m": 0.4427849963896462,
+  "max_exposed_overlap_m2": 0.0,
+  "min_attachment_m2": 0.1008657092860102,
+  "first_junction_max_coordinate_error_m": 0.0,
+  "new_meshes": 37,
+  "watertight_new": 37,
+  "note": "All pairs checked at sampled sections; not exhaustive mesh collision. Solid upper core; no cardinal latas, portals or missing vedibandha."
+}

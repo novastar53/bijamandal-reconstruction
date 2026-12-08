@@ -1,0 +1,18 @@
+{
+  "height_m": 57.49526315789474,
+  "tiles_per_lata": 10,
+  "motifs_rows_per_lata": 30,
+  "mahanasi_width_m": 5.05,
+  "mahanasi_height_m": 4.9,
+  "lata_backing_base_width_m": 3.55,
+  "lata_panel_width_m": 2.72,
+  "sampled_sections": 489,
+  "min_envelope_gap_m": 1.0952626294929555,
+  "max_envelope_overlap_m2": 0.0,
+  "min_envelope_attachment_m2": 4.908768384795681,
+  "watertight_new_backings": 8,
+  "new_backings": 8,
+  "unique_meshes": 162,
+  "instances": 831,
+  "note": "Conservative section envelopes tested against analytic chain polygons, not exhaustive triangle intersections. Original reliefs not all watertight. Fourfold symmetry conjectural. Crown, upper vedi and portals deferred."
+}

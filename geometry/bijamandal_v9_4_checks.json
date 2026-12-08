@@ -1,0 +1,18 @@
+{
+  "principal": 20,
+  "nandi": 16,
+  "sampled_sections": 79,
+  "min_exposed_gap_m": 0.45104912688855026,
+  "max_exposed_overlap_m2": 0.0,
+  "min_core_attachment_m2": 0.13871259365206323,
+  "max_full_overlap_m2": 0.0,
+  "min_seat_fraction": 0.8797183810748137,
+  "width_multiplier": 1,
+  "principal_width_m": 2.8,
+  "nandi_width_m": 1.02,
+  "new_meshes": 38,
+  "watertight_new": 38,
+  "height_m": 22.08736842105263,
+  "unique_meshes": 58,
+  "note": "Solid backing and cornice blockout; no portals, additional vedibandha or cardinal pediments. Sampled tests of nearby chains only."
+}

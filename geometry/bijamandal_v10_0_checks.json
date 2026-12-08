@@ -1,0 +1,32 @@
+{
+  "bounds_m": [
+    56.400001525878906,
+    82.49000035336144,
+    56.400001525878906
+  ],
+  "height_m": 82.48999999999998,
+  "jagati_m": 51,
+  "missing_vedibandha_m": 5.2026315789473685,
+  "door_floor_m": 5.14,
+  "door_clear_width_m": 2.61,
+  "nominal_door_clear_height_m": 5.8500000000000005,
+  "risers": [
+    5,
+    13
+  ],
+  "riser_heights_m": [
+    0.286,
+    0.2853846153846154
+  ],
+  "wall_bottom_m": 10.342631578947369,
+  "portal_height_m": 9.0,
+  "portal_width_m": 5.7,
+  "clear_head_above_wall_bottom_m": 0.9623684210526307,
+  "stair_start_m": -28.2,
+  "stair_end_m": -16.5,
+  "base_course_solids": 388,
+  "wall_course_solids": 40,
+  "base_slot_sections_checked": 232,
+  "max_base_slot_overlap_m2": 0.0,
+  "note": "Four open passages, lowered sanctum and portal shape are conjectural. Individually closed stacked courses, not unioned. Interior unfinished; no exhaustive collision or engineering analysis."
+}

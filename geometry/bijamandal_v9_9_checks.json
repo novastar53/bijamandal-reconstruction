@@ -1,0 +1,30 @@
+{
+  "bounds_m": [
+    69.18000030517578,
+    82.49000035336144,
+    69.18000030517578
+  ],
+  "height_m": 82.48999999999998,
+  "jagati_m": 51,
+  "missing_vedibandha_m": 5.2026315789473685,
+  "door_floor_m": 10.342631578947369,
+  "door_clear_width_m": 2.61,
+  "nominal_door_clear_height_m": 4.875,
+  "risers": [
+    5,
+    13,
+    19
+  ],
+  "riser_heights_m": [
+    0.286,
+    0.2853846153846154,
+    0.2738227146814404
+  ],
+  "stair_start_m": -34.589999999999996,
+  "stair_end_m": -16.5,
+  "base_course_solids": 250,
+  "wall_course_solids": 45,
+  "base_slot_sections_checked": 250,
+  "max_base_slot_overlap_m2": 0.0,
+  "note": "Four open passages and longer stairs are conjectural. Individually closed stacked courses, not unioned. Interior unfinished; no exhaustive collision or engineering analysis."
+}

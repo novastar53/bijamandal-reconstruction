@@ -1,0 +1,17 @@
+{
+  "height_m": 9.68421052631579,
+  "wall_bottom_m": 5.14,
+  "wall_top_m": 14.824210526315788,
+  "primary_tips": 20,
+  "decorated_faces": 40,
+  "nandi_count": 16,
+  "bhadras": 4,
+  "valid_sections": 18,
+  "wall_shell_watertight": true,
+  "conservative_panel_overlap_pairs": 0,
+  "unique_meshes": 20,
+  "instances": 488,
+  "wall_sanctum_size_m": 13.8,
+  "missing_vedibandha_nominal_m": 5.206124536693848,
+  "note": "No portals; shell open at top; panels empty; core/relief intentionally intersect internally; no claim of whole-scene watertightness."
+}

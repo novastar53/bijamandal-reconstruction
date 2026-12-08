@@ -1,0 +1,74 @@
+{
+  "height_m": 77.2873684210526,
+  "additional_height_m": 19.792105263157865,
+  "shoulder_diameter_m": 13.8,
+  "amalaka_diameter_m": 16.0,
+  "vedi_base_width_m": 18.42912322998054,
+  "top_footprint_uncovered_m2": 0.0,
+  "new_watertight": 9,
+  "new_meshes": 9,
+  "bounds_m": [
+    51.0,
+    77.28736877441406,
+    51.0
+  ],
+  "bands": [
+    {
+      "part": "vedi_skandha",
+      "height_m": 1.6342105263157893,
+      "bottom_m": 57.49526315789474,
+      "top_m": 59.12947368421053
+    },
+    {
+      "part": "griva",
+      "height_m": 2.9052631578947365,
+      "bottom_m": 59.12947368421053,
+      "top_m": 62.03473684210527
+    },
+    {
+      "part": "amalaka",
+      "height_m": 2.1789473684210523,
+      "bottom_m": 62.03473684210527,
+      "top_m": 64.21368421052632
+    },
+    {
+      "part": "cap_course_1",
+      "height_m": 1.4526315789473683,
+      "bottom_m": 64.21368421052632,
+      "top_m": 65.66631578947369
+    },
+    {
+      "part": "cap_course_2",
+      "height_m": 1.4526315789473683,
+      "bottom_m": 65.66631578947369,
+      "top_m": 67.11894736842105
+    },
+    {
+      "part": "cap_course_3",
+      "height_m": 1.4526315789473683,
+      "bottom_m": 67.11894736842105,
+      "top_m": 68.57157894736841
+    },
+    {
+      "part": "cap_course_4",
+      "height_m": 1.4526315789473683,
+      "bottom_m": 68.57157894736841,
+      "top_m": 70.02421052631577
+    },
+    {
+      "part": "kalasa",
+      "height_m": 4.357894736842105,
+      "bottom_m": 70.02421052631577,
+      "top_m": 74.38210526315787
+    },
+    {
+      "part": "bijapuraka",
+      "height_m": 2.9052631578947365,
+      "bottom_m": 74.38210526315787,
+      "top_m": 77.2873684210526
+    }
+  ],
+  "missing_vedibandha_m": 5.2026315789473685,
+  "with_missing_vedibandha_m": 82.48999999999998,
+  "note": "Crown radial proportions approximate; vedi transitions existing wide tower backing to 6/10 shoulder. Top footprint check uses analytic backing and convex hulls of top mesh vertices. No full collision/structural analysis."
+}

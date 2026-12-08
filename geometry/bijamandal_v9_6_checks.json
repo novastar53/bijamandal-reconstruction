@@ -1,0 +1,22 @@
+{
+  "height_m": 57.49526315789473,
+  "tier_heights": [
+    7.2631578947368425,
+    6.718421052631579,
+    6.173684210526316,
+    5.628947368421053,
+    5.08421052631579,
+    4.5394736842105265
+  ],
+  "first_roof_height": 3.6315789473684212,
+  "upper_core_width_m": 18.102468724990985,
+  "taper_at_top": 0.5402194285588188,
+  "sampled_sections": 409,
+  "min_clearance_m": 0.43893311233078874,
+  "max_exposed_overlap_m2": 0.0,
+  "min_attachment_m2": 0.01457332973736332,
+  "first_junction_max_coordinate_error_m": 0.0,
+  "new_meshes": 37,
+  "watertight_new": 37,
+  "note": "All pairs checked at sampled sections; not exhaustive mesh collision. Solid upper core; no cardinal latas, portals or missing vedibandha."
+}
