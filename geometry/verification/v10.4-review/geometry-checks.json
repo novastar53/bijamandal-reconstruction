@@ -1,0 +1,208 @@
+{
+  "linear-complete": {
+    "bounds_xyz": [
+      [
+        -3.16,
+        -0.52,
+        -0.12
+      ],
+      [
+        3.16,
+        0.306,
+        4.12
+      ]
+    ],
+    "faces": 82480,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_stone_bodies": 1,
+    "volume_units_cubed": 15.633183512388761,
+    "maximum_sample_interval": 0.025902,
+    "recess_to_peak": 0.306,
+    "backing_depth": 0.52,
+    "recess_fraction": 0.68707
+  },
+  "linear-partial": {
+    "bounds_xyz": [
+      [
+        -2.14,
+        -0.52,
+        -0.12
+      ],
+      [
+        0.0,
+        0.306,
+        2.78
+      ]
+    ],
+    "faces": 19762,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_stone_bodies": 1,
+    "volume_units_cubed": 3.5599134538800086,
+    "maximum_sample_interval": 0.025893,
+    "recess_to_peak": 0.306,
+    "backing_depth": 0.52,
+    "recess_fraction": 0.68626
+  },
+  "pipal-leaf": {
+    "bounds_xyz": [
+      [
+        -2.24,
+        -0.52,
+        0.0
+      ],
+      [
+        2.24,
+        0.3162,
+        4.96
+      ]
+    ],
+    "faces": 68270,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_stone_bodies": 1,
+    "volume_units_cubed": 12.717368605362696,
+    "maximum_sample_interval": 0.025969,
+    "recess_to_peak": 0.3162,
+    "backing_depth": 0.52,
+    "recess_fraction": 0.69552
+  },
+  "cardinal-border": {
+    "bounds_xyz": [
+      [
+        -0.59,
+        -0.52,
+        0.0
+      ],
+      [
+        1.32,
+        0.34,
+        4.0
+      ]
+    ],
+    "faces": 24160,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_stone_bodies": 1,
+    "volume_units_cubed": 4.559010303262881,
+    "maximum_sample_interval": 0.025974,
+    "recess_to_peak": 0.34,
+    "backing_depth": 0.52,
+    "recess_fraction": 0.4769
+  },
+  "jala-shallow": {
+    "bounds_xyz": [
+      [
+        -7.82,
+        -0.52,
+        0.0
+      ],
+      [
+        7.82,
+        0.18,
+        12.0
+      ]
+    ],
+    "faces": 264752,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_stone_bodies": 1,
+    "volume_units_cubed": 104.13452592061502,
+    "maximum_sample_interval": 0.037975,
+    "recess_to_peak": 0.18,
+    "backing_depth": 0.52,
+    "recess_fraction": 0.61165
+  },
+  "jala-middle": {
+    "bounds_xyz": [
+      [
+        -7.82,
+        -0.52,
+        0.0
+      ],
+      [
+        7.82,
+        0.34,
+        12.0
+      ]
+    ],
+    "faces": 264752,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_stone_bodies": 1,
+    "volume_units_cubed": 109.94868229449501,
+    "maximum_sample_interval": 0.037975,
+    "recess_to_peak": 0.34,
+    "backing_depth": 0.52,
+    "recess_fraction": 0.61165
+  },
+  "jala-deep": {
+    "bounds_xyz": [
+      [
+        -7.82,
+        -0.52,
+        0.0
+      ],
+      [
+        7.82,
+        0.56,
+        12.0
+      ]
+    ],
+    "faces": 264752,
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_stone_bodies": 1,
+    "volume_units_cubed": 117.94314730858001,
+    "maximum_sample_interval": 0.037975,
+    "recess_to_peak": 0.56,
+    "backing_depth": 0.52,
+    "recess_fraction": 0.61165
+  },
+  "sections": {
+    "jala-shallow": {
+      "z": 5.1645569620253164,
+      "section_min_depth": 0.0,
+      "section_max_depth": 0.18
+    },
+    "jala-middle": {
+      "z": 5.1645569620253164,
+      "section_min_depth": 0.0,
+      "section_max_depth": 0.34
+    },
+    "jala-deep": {
+      "z": 5.1645569620253164,
+      "section_min_depth": 0.0,
+      "section_max_depth": 0.56
+    },
+    "linear-complete": {
+      "z": 1.4829268292682927,
+      "section_min_depth": 0.0,
+      "section_max_depth": 0.30600000000000005
+    },
+    "pipal-leaf": {
+      "z": 2.2073298429319372,
+      "section_min_depth": 0.0,
+      "section_max_depth": 0.31620000000000004
+    },
+    "cardinal-border": {
+      "x": 0.8812162162162164,
+      "section_min_depth": 0.0,
+      "section_max_depth": 0.34
+    }
+  },
+  "jala_pattern": {
+    "nominal_field_width": 12.0,
+    "panel_height": 12.0,
+    "central_motif_repeat": 4.0,
+    "stagger": 2.0,
+    "complete_placements": 3,
+    "partial_placements": 10,
+    "inboard_partial_overlap_with_adjacent_whole_units_squared": [
+      0.138164,
+      0.104648
+    ],
+    "normalized_front_identical_across_depth_trials": true
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "reference": "Hardy Fig. 49 drawing, developed central field. No photographic pixels.",
+  "registration": "x = (col - 316) * 12/444, z = (471 - row) * 4/151. No fitted offset or rotation.",
+  "developed_window": "Central field with unfinished lower outlines and blank top corners excluded. See source_masks().",
+  "axial_window": "x within ±2.16 u, z within .23–2.59 u above each central baseline.",
+  "nominal_ink_threshold": 125,
+  "opening_iterations": 2,
+  "classification": "Dark infill is recessed. Light paper within the evaluated area is treated as stone, including lightly outlined courses. Model plan excludes the low bay seats.",
+  "statistics_by_threshold": {
+    "98": {
+      "v10.4": {
+        "developed_field": {
+          "samples": 178765,
+          "reference_positive_fraction": 0.6584230693927783,
+          "model_positive_fraction": 0.37346796073056804,
+          "agreement": 0.4668866948228121,
+          "positive_iou": 0.31870692859798117,
+          "negative_iou": 0.28976099803999017
+        },
+        "three_axial_window_belts": {
+          "samples": 42453,
+          "reference_positive_fraction": 0.4796127482156738,
+          "model_positive_fraction": 0.34143641203212965,
+          "agreement": 0.6144913198124985,
+          "positive_iou": 0.36097770489242903,
+          "negative_iou": 0.5071669477234402
+        }
+      },
+      "v10.4b": {
+        "developed_field": {
+          "samples": 178765,
+          "reference_positive_fraction": 0.6584230693927783,
+          "model_positive_fraction": 0.5443850865661622,
+          "agreement": 0.6470002517271278,
+          "positive_iou": 0.5462167953862306,
+          "negative_iou": 0.3861896563463577
+        },
+        "three_axial_window_belts": {
+          "samples": 42453,
+          "reference_positive_fraction": 0.4796127482156738,
+          "model_positive_fraction": 0.43631781028431443,
+          "agreement": 0.6609426895625751,
+          "positive_iou": 0.459664401816885,
+          "negative_iou": 0.5235037076271186
+        }
+      }
+    },
+    "125": {
+      "v10.4": {
+        "developed_field": {
+          "samples": 178765,
+          "reference_positive_fraction": 0.6322210723575644,
+          "model_positive_fraction": 0.37346796073056804,
+          "agreement": 0.4725701339747713,
+          "positive_iou": 0.3119517783907643,
+          "negative_iou": 0.3068072373306278
+        },
+        "three_axial_window_belts": {
+          "samples": 42453,
+          "reference_positive_fraction": 0.4573292817939839,
+          "model_positive_fraction": 0.34143641203212965,
+          "agreement": 0.6155748710338492,
+          "positive_iou": 0.35018913000199087,
+          "negative_iou": 0.5151227048547151
+        }
+      },
+      "v10.4b": {
+        "developed_field": {
+          "samples": 178765,
+          "reference_positive_fraction": 0.6322210723575644,
+          "model_positive_fraction": 0.5443850865661622,
+          "agreement": 0.6378038206584062,
+          "positive_iou": 0.5292492475025811,
+          "negative_iou": 0.3890026516688528
+        },
+        "three_axial_window_belts": {
+          "samples": 42453,
+          "reference_positive_fraction": 0.4573292817939839,
+          "model_positive_fraction": 0.43631781028431443,
+          "agreement": 0.657456481285186,
+          "positive_iou": 0.4458079268292683,
+          "negative_iou": 0.5271663144204194
+        }
+      }
+    },
+    "157": {
+      "v10.4": {
+        "developed_field": {
+          "samples": 178765,
+          "reference_positive_fraction": 0.5959947416999972,
+          "model_positive_fraction": 0.37346796073056804,
+          "agreement": 0.47995412972337986,
+          "positive_iou": 0.3017215478908785,
+          "negative_iou": 0.3292254410332263
+        },
+        "three_axial_window_belts": {
+          "samples": 42453,
+          "reference_positive_fraction": 0.4297929474948767,
+          "model_positive_fraction": 0.34143641203212965,
+          "agreement": 0.6176713070925494,
+          "positive_iou": 0.3371314220370824,
+          "negative_iou": 0.5253816012632317
+        }
+      },
+      "v10.4b": {
+        "developed_field": {
+          "samples": 178765,
+          "reference_positive_fraction": 0.5959947416999972,
+          "model_positive_fraction": 0.5443850865661622,
+          "agreement": 0.6242888708639834,
+          "positive_iou": 0.504368616801464,
+          "negative_iou": 0.3917241004555458
+        },
+        "three_axial_window_belts": {
+          "samples": 42453,
+          "reference_positive_fraction": 0.4297929474948767,
+          "model_positive_fraction": 0.43631781028431443,
+          "agreement": 0.6535227192424564,
+          "positive_iou": 0.42853257702319436,
+          "negative_iou": 0.5319033828724183
+        }
+      }
+    }
+  }
+}
