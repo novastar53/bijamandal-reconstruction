@@ -1,6 +1,6 @@
 import { LoadingManager, Vector3 } from 'three';
 import { annotations, layers } from './architecture.js';
-import { defaultModel, modelCatalog } from './model-catalog.js';
+import { defaultModel, lataReviewModels, modelCatalog } from './model-catalog.js';
 import { createStage, disposeScene } from './scene.js';
 
 const $ = (id) => document.getElementById(id);
@@ -10,7 +10,8 @@ const error = $('stage-error');
 const views = [...document.querySelectorAll('[data-view]')];
 const position = new Vector3();
 const projected = new Vector3();
-const comparisonHeight = Math.max(...modelCatalog.map((model) => model.targetHeightM));
+const availableModels = __LATA_REVIEW__ ? [...modelCatalog, ...lataReviewModels] : modelCatalog;
+const comparisonHeight = Math.max(...availableModels.map((model) => model.targetHeightM));
 const fractions = new Map([[0.25, '¼'], [0.375, '⅜'], [1.125, '1⅛'], [1.5, '1½'], [2, '2']]);
 let stage;
 let bounds;
@@ -188,7 +189,7 @@ async function loadModel(name, version, getBuffer) {
     bounds = model.bounds;
     modelKind = version;
     modelBytes = buffer.byteLength;
-    const record = modelCatalog.find(({ id }) => id === version);
+    const record = availableModels.find(({ id }) => id === version);
     makeLayers(model.keys);
     makeAnnotations(Boolean(version));
     $('model-title').textContent = version ? 'Reconstruction' : name;
@@ -221,7 +222,7 @@ async function loadModel(name, version, getBuffer) {
 }
 
 function loadVersion(version) {
-  if (!modelCatalog.some(({ id }) => id === version)) return;
+  if (!availableModels.some(({ id }) => id === version)) return;
   loadModel(version, version, async (signal) => {
     const response = await fetch(`./generated/${version}.glb`, { signal });
     if (!response.ok || response.headers.get('content-type')?.includes('text/html')) {
@@ -235,7 +236,7 @@ function initialize() {
   stage = createStage(canvas, updateFrame);
   $('model-picker').hidden = !__MODEL_BUNDLE__;
   const groups = new Map();
-  for (const model of modelCatalog) {
+  for (const model of availableModels) {
     const option = new Option(model.label, model.id);
     if (!model.group) {
       $('version').append(option);

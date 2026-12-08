@@ -7,6 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "build:models": "vite build --mode reconstruction",
+    "build:review": "vite build --mode reconstruction-review",
+    "dev:review": "vite --mode reconstruction-review",
     "models": "node scripts/prepare-model.mjs",
     "preview": "vite preview",
     "test": "playwright test"

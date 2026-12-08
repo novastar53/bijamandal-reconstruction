@@ -4,6 +4,7 @@ export const layers = {
   bhadra: 'Cardinal bhadras',
   tower: 'Bhūmis & miniature shrines',
   refined: 'Refined kūṭastambhas',
+  jala: 'Gavākṣa jāla',
   relief: 'Mahānāsīs & latās',
   crown: 'Crown',
   other: 'Other geometry',
@@ -11,6 +12,7 @@ export const layers = {
 
 export function layerOf(name) {
   if (/^kutastambha_/i.test(name)) return 'refined';
+  if (/^gavaksha_jala(?:_|$)/i.test(name)) return 'jala';
   if (/^bhadra_/i.test(name)) return 'bhadra';
   if (/^crown_/i.test(name)) return 'crown';
   if (/^(lata_|mahanasi_)/i.test(name)) return 'relief';

@@ -12,3 +12,7 @@ export const modelCatalog = [
   { id: 'v10.1', label: 'v10.1 baseline', bhumis: 7, targetHeightM: 82.49 },
   ...hypotheses,
 ];
+
+export const lataReviewModels = study.hypotheses.map((model) => ({
+  ...model, id: model.id.replace('v10.2', 'v10.4c'), group: 'v10.4c latā review',
+}));

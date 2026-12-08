@@ -37,8 +37,8 @@ test('compares each refined hypothesis with its v10.2 baseline at the same ortho
   await compare.click();
   await expect(page.getByRole('button', { name: 'Front', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(scale).toBeVisible();
+  await expect.poll(async () => (await scale.boundingBox())?.width ?? 0).toBeGreaterThan(40);
   const width = (await scale.boundingBox()).width;
-  expect(width).toBeGreaterThan(40);
   await page.addStyleTag({ content: '.stage-top, #scale-bar { visibility: hidden }' });
   const canvas = page.locator('canvas');
   for (const [id, height, tiers, rule, vedi] of [
@@ -77,7 +77,8 @@ test('v10.1 renders, stops drawing when idle, and supports annotations, layers a
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   page.on('console', (message) => {
-    if (message.type() === 'error') errors.push(message.text());
+    const url = message.location().url;
+    if (message.type() === 'error' && !url.endsWith('/favicon.ico')) errors.push({ message: message.text(), url });
   });
   await page.addInitScript(() => {
     window.draws = 0;
@@ -149,4 +150,35 @@ test('opens the original archival GLB locally without network upload', async ({ 
   await expect(page.locator('#annotation-panel')).toBeHidden();
   await expect(page.getByRole('alert')).toBeHidden();
   expect(outbound).toEqual([]);
+});
+
+test('toggles the instanced gavākṣa jāla independently on the integrated review models', async ({ page }) => {
+  test.skip(!existsSync('dist/generated/v10.4c-h1.glb'), 'Run npm run build:review for the integrated review models.');
+  test.setTimeout(150_000);
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.goto('./');
+  const choice = page.getByLabel('Model version');
+  const stats = page.locator('#stats');
+  const jala = page.getByLabel('Gavākṣa jāla', { exact: true });
+  const spine = page.getByLabel('Mahānāsīs & latās', { exact: true });
+  await expect(choice).toHaveValue('v10.3-h1');
+  await expect(jala).toHaveCount(0);
+  await page.getByText('Display', { exact: true }).click();
+  const drawCalls = async () => Number((await stats.textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
+  for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
+    await choice.selectOption(`v10.4c-${id}`);
+    await expect(jala).toBeChecked();
+    await expect(page.locator('#height')).toHaveText(height);
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    const withOrnament = await drawCalls();
+    expect(withOrnament).toBeGreaterThan(1);
+    await jala.uncheck();
+    await expect(spine).toBeChecked();
+    await expect.poll(drawCalls).toBe(withOrnament - 1);
+    await jala.check();
+    await expect.poll(drawCalls).toBe(withOrnament);
+  }
+  await expect(page.getByRole('alert')).toBeHidden();
+  expect(errors).toEqual([]);
 });

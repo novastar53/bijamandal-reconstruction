@@ -1,0 +1,605 @@
+{
+  "h1": {
+    "selection": {
+      "hypothesis": "H1",
+      "repeats": 54,
+      "first_height_m": 0.7717800319539414,
+      "last_height_m": 0.42799788579034015,
+      "first_width_m": 1.160064259858096,
+      "last_width_m": 0.643337555757083,
+      "mean_width_over_height": 1.5031152021962424,
+      "mean_absolute_error_from_flat_aspect": 0.0031152021962421728
+    },
+    "export": {
+      "archive_strip": {
+        "triangles": 1593066,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.21778748042334,
+        "direct_triangle_section_difference_m2": 1.8063714942797308e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00476006,
+            -1.35733616,
+            28.08842105
+          ],
+          [
+            16.77199082,
+            1.35733616,
+            62.69789474
+          ]
+        ],
+        "front_normals_outward": true
+      },
+      "web_strip": {
+        "triangles": 904570,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.225274995911755,
+        "direct_triangle_section_difference_m2": 1.2891965474641298e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00476006,
+            -1.35733616,
+            28.08842105
+          ],
+          [
+            16.77199082,
+            1.35733616,
+            62.69789474
+          ]
+        ],
+        "front_normals_outward": true
+      },
+      "retained_nodes": 1150,
+      "retained_meshes": 223,
+      "removed_nodes": 160,
+      "added_instances": 4,
+      "unique_ornament_meshes": 1,
+      "height_m": 82.48999939767938,
+      "dimensions_m": [
+        56.400001525878906,
+        82.48999939767938,
+        56.400001525878906
+      ],
+      "preserved_raw_baseline_geometry_and_transforms_verified": true,
+      "raw_glb_bytes": 148518008,
+      "lower_detail": {
+        "triangles": 379180,
+        "watertight_stone_shells": 1,
+        "volume_m3": 1.181529680244921,
+        "direct_triangle_section_difference_m2": 8.07744233697247e-10,
+        "native_bounds_xyz_m": [
+          [
+            16.40416307,
+            -1.35733616,
+            28.08842105
+          ],
+          [
+            16.77199082,
+            1.35733616,
+            31.74183279
+          ]
+        ],
+        "front_normals_outward": true
+      },
+      "upper_detail": {
+        "triangles": 368910,
+        "watertight_stone_shells": 1,
+        "volume_m3": 0.21595143562961283,
+        "direct_triangle_section_difference_m2": 6.987049006337324e-10,
+        "native_bounds_xyz_m": [
+          [
+            9.00476006,
+            -0.79886828,
+            60.65881769
+          ],
+          [
+            9.88939836,
+            0.79886828,
+            62.69789474
+          ]
+        ],
+        "front_normals_outward": true
+      }
+    },
+    "cardinals": {
+      "east": {
+        "sections_per_resolution": 334,
+        "continuity_planes": 58,
+        "minimum_clearance_m": 1.4686996523259612,
+        "minimum_spine_overlap_m2": 0.06828934057004582,
+        "minimum_inner_rail_overlap_m2": 0.0005764112483096489,
+        "minimum_mahanasi_overlap_m2": 0.27318451775513636,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+          "vedi_contact_m2": 0.08019614906064426,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+          "vedi_contact_m2": 0.08019614906064426,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      },
+      "north": {
+        "sections_per_resolution": 334,
+        "continuity_planes": 58,
+        "minimum_clearance_m": 1.4686996523259592,
+        "minimum_spine_overlap_m2": 0.06828934057004582,
+        "minimum_inner_rail_overlap_m2": 0.0005764112483096489,
+        "minimum_mahanasi_overlap_m2": 0.27318451775513636,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+          "vedi_contact_m2": 0.08019614906064426,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+          "vedi_contact_m2": 0.08019614906064426,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      },
+      "west": {
+        "sections_per_resolution": 334,
+        "continuity_planes": 58,
+        "minimum_clearance_m": 1.4686996523259592,
+        "minimum_spine_overlap_m2": 0.06828934057004582,
+        "minimum_inner_rail_overlap_m2": 0.0005764112483096489,
+        "minimum_mahanasi_overlap_m2": 0.27318451775513636,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+          "vedi_contact_m2": 0.08019614906064426,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+          "vedi_contact_m2": 0.08019614906064426,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      },
+      "south": {
+        "sections_per_resolution": 334,
+        "continuity_planes": 58,
+        "minimum_clearance_m": 1.4686996523259586,
+        "minimum_spine_overlap_m2": 0.06828934057004582,
+        "minimum_inner_rail_overlap_m2": 0.0005764112483096489,
+        "minimum_mahanasi_overlap_m2": 0.27318451775513636,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+          "vedi_contact_m2": 0.08019614906064426,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 3.1320671922685506e-07,
+          "vedi_contact_m2": 0.08019614906064426,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      }
+    }
+  },
+  "h2": {
+    "selection": {
+      "hypothesis": "H2",
+      "repeats": 58,
+      "first_height_m": 0.776182247755898,
+      "last_height_m": 0.4293826935672058,
+      "first_width_m": 1.1607723264438086,
+      "last_width_m": 0.6421486578403002,
+      "mean_width_over_height": 1.4955008044014977,
+      "mean_absolute_error_from_flat_aspect": 0.0044991955985022765
+    },
+    "export": {
+      "archive_strip": {
+        "triangles": 1709290,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.888455806506576,
+        "direct_triangle_section_difference_m2": 1.6880764652192795e-09,
+        "native_bounds_xyz_m": [
+          [
+            9.00020225,
+            -1.35767347,
+            28.08842105
+          ],
+          [
+            16.78002149,
+            1.35767347,
+            65.42157895
+          ]
+        ],
+        "front_normals_outward": true
+      },
+      "web_strip": {
+        "triangles": 970234,
+        "watertight_stone_shells": 1,
+        "volume_m3": 8.896573952875011,
+        "direct_triangle_section_difference_m2": 7.308998636235593e-10,
+        "native_bounds_xyz_m": [
+          [
+            9.00020225,
+            -1.35767347,
+            28.08842105
+          ],
+          [
+            16.78002149,
+            1.35767347,
+            65.42157895
+          ]
+        ],
+        "front_normals_outward": true
+      },
+      "retained_nodes": 1150,
+      "retained_meshes": 223,
+      "removed_nodes": 160,
+      "added_instances": 4,
+      "unique_ornament_meshes": 1,
+      "height_m": 85.75842045031095,
+      "dimensions_m": [
+        56.400001525878906,
+        85.75842045031095,
+        56.400001525878906
+      ],
+      "preserved_raw_baseline_geometry_and_transforms_verified": true,
+      "raw_glb_bytes": 149889204,
+      "lower_detail": {
+        "triangles": 379180,
+        "watertight_stone_shells": 1,
+        "volume_m3": 1.190352123845012,
+        "direct_triangle_section_difference_m2": 1.8418568349069725e-09,
+        "native_bounds_xyz_m": [
+          [
+            16.43628434,
+            -1.35767347,
+            28.08842105
+          ],
+          [
+            16.78002149,
+            1.35767347,
+            31.76102807
+          ]
+        ],
+        "front_normals_outward": true
+      },
+      "upper_detail": {
+        "triangles": 368910,
+        "watertight_stone_shells": 1,
+        "volume_m3": 0.21486105407815378,
+        "direct_triangle_section_difference_m2": 9.292660832173346e-10,
+        "native_bounds_xyz_m": [
+          [
+            9.00020225,
+            -0.79446722,
+            63.37967033
+          ],
+          [
+            9.83491649,
+            0.79446722,
+            65.42157895
+          ]
+        ],
+        "front_normals_outward": true
+      }
+    },
+    "cardinals": {
+      "east": {
+        "sections_per_resolution": 342,
+        "continuity_planes": 62,
+        "minimum_clearance_m": 1.4819774239219243,
+        "minimum_spine_overlap_m2": 0.06821904596785563,
+        "minimum_inner_rail_overlap_m2": 0.0005758298273936979,
+        "minimum_mahanasi_overlap_m2": 0.2733885241688197,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+          "vedi_contact_m2": 0.08011498618215067,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+          "vedi_contact_m2": 0.08011498618215067,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      },
+      "north": {
+        "sections_per_resolution": 342,
+        "continuity_planes": 62,
+        "minimum_clearance_m": 1.4819774239219243,
+        "minimum_spine_overlap_m2": 0.06821904596785563,
+        "minimum_inner_rail_overlap_m2": 0.0005758298273936979,
+        "minimum_mahanasi_overlap_m2": 0.2733885241688197,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+          "vedi_contact_m2": 0.08011498618215067,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+          "vedi_contact_m2": 0.08011498618215067,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      },
+      "west": {
+        "sections_per_resolution": 342,
+        "continuity_planes": 62,
+        "minimum_clearance_m": 1.4819774239219243,
+        "minimum_spine_overlap_m2": 0.06821904596785563,
+        "minimum_inner_rail_overlap_m2": 0.0005758298273936979,
+        "minimum_mahanasi_overlap_m2": 0.2733885241688197,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+          "vedi_contact_m2": 0.08011498618215067,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+          "vedi_contact_m2": 0.08011498618215067,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      },
+      "south": {
+        "sections_per_resolution": 342,
+        "continuity_planes": 62,
+        "minimum_clearance_m": 1.4819774239219243,
+        "minimum_spine_overlap_m2": 0.06821904596785563,
+        "minimum_inner_rail_overlap_m2": 0.0005758298273936979,
+        "minimum_mahanasi_overlap_m2": 0.2733885241688197,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+          "vedi_contact_m2": 0.08011498618215067,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 1.4937551497951063e-06,
+          "vedi_contact_m2": 0.08011498618215067,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      }
+    }
+  },
+  "h3": {
+    "selection": {
+      "hypothesis": "H3",
+      "repeats": 74,
+      "first_height_m": 0.77073696314811,
+      "last_height_m": 0.4235982856185103,
+      "first_width_m": 1.162482863041102,
+      "last_width_m": 0.6389099140179224,
+      "mean_width_over_height": 1.5082818043403312,
+      "mean_absolute_error_from_flat_aspect": 0.008281804340331236
+    },
+    "export": {
+      "archive_strip": {
+        "triangles": 2175094,
+        "watertight_stone_shells": 1,
+        "volume_m3": 11.306544851067883,
+        "direct_triangle_section_difference_m2": 1.0963143056417147e-09,
+        "native_bounds_xyz_m": [
+          [
+            8.98935903,
+            -1.35847593,
+            28.08842105
+          ],
+          [
+            16.79917054,
+            1.35847593,
+            75.22684211
+          ]
+        ],
+        "front_normals_outward": true
+      },
+      "web_strip": {
+        "triangles": 1233574,
+        "watertight_stone_shells": 1,
+        "volume_m3": 11.316938757564003,
+        "direct_triangle_section_difference_m2": 1.7713367865998825e-09,
+        "native_bounds_xyz_m": [
+          [
+            8.98935903,
+            -1.35847593,
+            28.08842105
+          ],
+          [
+            16.79917054,
+            1.35847593,
+            75.22684211
+          ]
+        ],
+        "front_normals_outward": true
+      },
+      "retained_nodes": 1222,
+      "retained_meshes": 241,
+      "removed_nodes": 208,
+      "added_instances": 4,
+      "unique_ornament_meshes": 1,
+      "height_m": 96.28999939767937,
+      "dimensions_m": [
+        56.400001525878906,
+        96.28999939767937,
+        56.400001525878906
+      ],
+      "preserved_raw_baseline_geometry_and_transforms_verified": true,
+      "raw_glb_bytes": 170057996,
+      "lower_detail": {
+        "triangles": 379180,
+        "watertight_stone_shells": 1,
+        "volume_m3": 1.1906575665850216,
+        "direct_triangle_section_difference_m2": 1.7185627568315694e-09,
+        "native_bounds_xyz_m": [
+          [
+            16.5172726,
+            -1.35847593,
+            28.08842105
+          ],
+          [
+            16.79925124,
+            1.35847593,
+            31.74355242
+          ]
+        ],
+        "front_normals_outward": true
+      },
+      "upper_detail": {
+        "triangles": 368910,
+        "watertight_stone_shells": 1,
+        "volume_m3": 0.2074760609130332,
+        "direct_triangle_section_difference_m2": 1.1490407749134738e-09,
+        "native_bounds_xyz_m": [
+          [
+            8.98935903,
+            -0.78156107,
+            73.21729914
+          ],
+          [
+            9.67514796,
+            0.78156107,
+            75.22684211
+          ]
+        ],
+        "front_normals_outward": true
+      }
+    },
+    "cardinals": {
+      "east": {
+        "sections_per_resolution": 378,
+        "continuity_planes": 80,
+        "minimum_clearance_m": 1.4421251846806364,
+        "minimum_spine_overlap_m2": 0.06805760872825353,
+        "minimum_inner_rail_overlap_m2": 0.0005744388341711145,
+        "minimum_mahanasi_overlap_m2": 0.27387417041265494,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+          "vedi_contact_m2": 0.07992206130773957,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+          "vedi_contact_m2": 0.07992206130773957,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      },
+      "north": {
+        "sections_per_resolution": 378,
+        "continuity_planes": 80,
+        "minimum_clearance_m": 1.442125184680636,
+        "minimum_spine_overlap_m2": 0.06805760872825353,
+        "minimum_inner_rail_overlap_m2": 0.0005744388341711145,
+        "minimum_mahanasi_overlap_m2": 0.27387417041265494,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+          "vedi_contact_m2": 0.07992206130773957,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+          "vedi_contact_m2": 0.07992206130773957,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      },
+      "west": {
+        "sections_per_resolution": 378,
+        "continuity_planes": 80,
+        "minimum_clearance_m": 1.442125184680636,
+        "minimum_spine_overlap_m2": 0.06805760872825353,
+        "minimum_inner_rail_overlap_m2": 0.0005744388341711145,
+        "minimum_mahanasi_overlap_m2": 0.27387417041265494,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+          "vedi_contact_m2": 0.07992206130773957,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+          "vedi_contact_m2": 0.07992206130773957,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      },
+      "south": {
+        "sections_per_resolution": 378,
+        "continuity_planes": 80,
+        "minimum_clearance_m": 1.4421251846806358,
+        "minimum_spine_overlap_m2": 0.06805760872825353,
+        "minimum_inner_rail_overlap_m2": 0.0005744388341711145,
+        "minimum_mahanasi_overlap_m2": 0.27387417041265494,
+        "interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+          "vedi_contact_m2": 0.07992206130773957,
+          "period_edge_delta_after_weld_u": 0.0
+        },
+        "web_interfaces": {
+          "mahanasi_overlap_height_m": 0.3500000000000014,
+          "panel_at_mahanasi_head_uncovered_m2": 0.0,
+          "vedi_panel_uncovered_m2": 0.0,
+          "vedi_cap_elevation_error_m": 2.6823344967397134e-06,
+          "vedi_contact_m2": 0.07992206130773957,
+          "period_edge_delta_after_weld_u": 0.0
+        }
+      }
+    }
+  }
+}
