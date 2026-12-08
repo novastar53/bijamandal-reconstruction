@@ -1,0 +1,44 @@
+{
+  "h1-constant": {
+    "raw_web_source_bytes": 10365764,
+    "compressed_web_bytes": 1725060,
+    "mesh_count": 11,
+    "scene_triangles": 521758,
+    "unchanged_mesh_bounds_and_triangle_counts_after_decode": true
+  },
+  "h1-diminishing": {
+    "raw_web_source_bytes": 10365768,
+    "compressed_web_bytes": 1731492,
+    "mesh_count": 11,
+    "scene_triangles": 521758,
+    "unchanged_mesh_bounds_and_triangle_counts_after_decode": true
+  },
+  "h2-constant": {
+    "raw_web_source_bytes": 10380628,
+    "compressed_web_bytes": 1735436,
+    "mesh_count": 12,
+    "scene_triangles": 522196,
+    "unchanged_mesh_bounds_and_triangle_counts_after_decode": true
+  },
+  "h2-diminishing": {
+    "raw_web_source_bytes": 10380628,
+    "compressed_web_bytes": 1735436,
+    "mesh_count": 12,
+    "scene_triangles": 522196,
+    "unchanged_mesh_bounds_and_triangle_counts_after_decode": true
+  },
+  "h3-constant": {
+    "raw_web_source_bytes": 13334324,
+    "compressed_web_bytes": 2223272,
+    "mesh_count": 11,
+    "scene_triangles": 670186,
+    "unchanged_mesh_bounds_and_triangle_counts_after_decode": true
+  },
+  "h3-diminishing": {
+    "raw_web_source_bytes": 13334324,
+    "compressed_web_bytes": 2222876,
+    "mesh_count": 11,
+    "scene_triangles": 670186,
+    "unchanged_mesh_bounds_and_triangle_counts_after_decode": true
+  }
+}
