@@ -1,0 +1,80 @@
+{
+  "source": "Hardy (2007), p. 83, Fig. 49, lower-right comparative drawing",
+  "method": "Manual image landmarks. Pixel origin is the upper left of the crop. No physical scale.",
+  "raster": {
+    "dpi": 230,
+    "pdf_page_number": 19,
+    "crop_left_top_right_bottom": [
+      770,
+      1360,
+      1405,
+      2005
+    ]
+  },
+  "landmarks_px": {
+    "central_baselines_y": [
+      169,
+      321,
+      471
+    ],
+    "staggered_baselines_y": [
+      245,
+      396
+    ],
+    "interior_border_edges_x": [
+      94,
+      538
+    ],
+    "exterior_border_edges_x": [
+      54,
+      574
+    ],
+    "terminal_ear_extents_x": [
+      207,
+      426
+    ],
+    "main_envelope_extents_x": [
+      223,
+      399
+    ]
+  },
+  "landmark_selection_uncertainty_px": {
+    "baseline": 3,
+    "border_edge": 4,
+    "terminal_ear": 6
+  },
+  "calibration_px_per_unit": 37.75,
+  "main_envelope_width_excluding_ears_units": 4.662,
+  "ratios": {
+    "Central field": {
+      "drawing_px": 444,
+      "drawing_units": 11.762,
+      "design_units": 12.0
+    },
+    "Central repeat": {
+      "drawing_px": 151.0,
+      "drawing_units": 4.0,
+      "design_units": 4.0
+    },
+    "Stagger": {
+      "drawing_px": 75.5,
+      "drawing_units": 2.0,
+      "design_units": 2.0
+    },
+    "Complete motif, including terminal ears": {
+      "drawing_px": 219,
+      "drawing_units": 5.801,
+      "design_units": 6.0
+    },
+    "Ornamental strip, left": {
+      "drawing_px": 40,
+      "drawing_units": 1.06,
+      "design_units": 1.0
+    },
+    "Ornamental strip, right": {
+      "drawing_px": 36,
+      "drawing_units": 0.954,
+      "design_units": 1.0
+    }
+  }
+}
