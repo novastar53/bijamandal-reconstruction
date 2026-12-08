@@ -108,6 +108,7 @@ export function createStage(canvas, onFrame) {
   let frame = null;
   let aspect = 1;
   let orthoHalfHeight = 1;
+  let comparisonHeight = 0;
   let originalMaterials = new Map();
   const clippingPlane = new THREE.Plane();
   let clipping = false;
@@ -125,10 +126,11 @@ export function createStage(canvas, onFrame) {
   function updateProjection() {
     perspective.aspect = aspect;
     perspective.updateProjectionMatrix();
-    orthographic.left = -orthoHalfHeight * aspect;
-    orthographic.right = orthoHalfHeight * aspect;
-    orthographic.top = orthoHalfHeight;
-    orthographic.bottom = -orthoHalfHeight;
+    const halfHeight = comparisonHeight ? Math.max(comparisonHeight * 0.57, 32 / aspect) : orthoHalfHeight;
+    orthographic.left = -halfHeight * aspect;
+    orthographic.right = halfHeight * aspect;
+    orthographic.top = halfHeight;
+    orthographic.bottom = -halfHeight;
     orthographic.updateProjectionMatrix();
   }
 
@@ -147,6 +149,7 @@ export function createStage(canvas, onFrame) {
     if (!bounds) return;
     const target = bounds.getCenter(new THREE.Vector3());
     const size = bounds.getSize(new THREE.Vector3());
+    if (comparisonHeight) target.y = bounds.min.y + comparisonHeight / 2;
     if (name === 'entrance') {
       target.y = bounds.min.y + size.y * 0.19;
       target.z = bounds.min.z + size.z * 0.81;
@@ -241,6 +244,15 @@ export function createStage(canvas, onFrame) {
     setModel,
     setView,
     setOrthographic,
+    setComparison(height) {
+      comparisonHeight = height;
+      controls.enabled = !height;
+      if (height) {
+        controls.autoRotate = false;
+        setOrthographic(true);
+        setView('front');
+      }
+    },
     setLayer(key, visible) {
       model.groups.get(key).visible = visible;
       invalidate();

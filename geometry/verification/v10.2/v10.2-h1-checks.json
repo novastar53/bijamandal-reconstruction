@@ -1,0 +1,53 @@
+{
+  "id": "v10.2-h1",
+  "bhumi_count": 7,
+  "diminution_bhaga": 0.375,
+  "bhumi_1_height_m": 3.63157895,
+  "bhumi_2_onward_bhaga": [
+    5.0,
+    4.625,
+    4.25,
+    3.875,
+    3.5,
+    3.125
+  ],
+  "bhumi_2_onward_m": [
+    7.26315789,
+    6.71842105,
+    6.17368421,
+    5.62894737,
+    5.08421053,
+    4.53947368
+  ],
+  "vedi_bhaga": 1.125,
+  "tower_top_m": 62.69789474,
+  "vedi_height_m": 1.63421053,
+  "skandha_elevation_m": 64.33210526,
+  "crown_height_m": 18.15789474,
+  "target_height_m": 82.49,
+  "calculated_height_m": 82.49,
+  "exported_extents_m": [
+    56.400002,
+    82.489999,
+    56.400002
+  ],
+  "fixed_geometry": {
+    "vertical_module_m": 1.4526315789473685,
+    "construction_square_m": 23.0,
+    "jagati_width_m": 51.0,
+    "garbhagriha_width_m": 13.799999999999999,
+    "first_bhumi_bottom_m": 23.65842105,
+    "first_bhumi_top_m": 27.29,
+    "preserved_baseline_nodes": 896,
+    "translated_crown_nodes": 8,
+    "verified_skandha_width_m": 13.800001
+  },
+  "sampled_sections": 409,
+  "minimum_chain_clearance_m": 0.43893311,
+  "minimum_cardinal_clearance_m": 1.56723725,
+  "minimum_chain_attachment_m2": 0.01457333,
+  "minimum_cardinal_attachment_m2": 4.90876838,
+  "tier_1_joint_coordinate_error_m": 0.0,
+  "uncovered_vedi_footprint_m2": 0.0,
+  "lata_tiles_per_face": 10
+}

@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       include_models:
-        description: Include the approved v10.0 and v10.1 web models
+        description: Include the approved web models and elevation hypotheses
         type: boolean
         default: false
 
@@ -47,6 +47,7 @@ jobs:
           git lfs fsck
           python -m pip install -r requirements.txt
           python geometry/bijamandal_v10_1_bhadras.py
+          python geometry/bijamandal_v10_2_hypotheses.py
           npm run models
           npm run build:models
       - name: Build the local-file viewer

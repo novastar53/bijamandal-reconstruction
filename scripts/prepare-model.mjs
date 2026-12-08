@@ -4,6 +4,7 @@ import { NodeIO } from '@gltf-transform/core';
 import { EXTMeshoptCompression } from '@gltf-transform/extensions';
 import { prune, reorder, simplifyPrimitive, weld } from '@gltf-transform/functions';
 import { MeshoptDecoder, MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer';
+import { hypotheses } from '../viewer/model-catalog.js';
 
 const path = (relative) => fileURLToPath(new URL(relative, import.meta.url));
 const generated = path('../viewer/generated/');
@@ -24,13 +25,17 @@ function triangles(document) {
 const sources = {
   'v10.0': path('../viewer/models/bijamandal_v10_0_access.glb'),
   'v10.1': generated + 'bijamandal_v10_1.glb',
+  ...Object.fromEntries(hypotheses.map(({ id }) =>
+    [id, generated + `bijamandal_${id.replace('.', '_')}.glb`])),
 };
 const versions = process.argv.slice(2);
 await MeshoptSimplifier.ready;
 await mkdir(generated, { recursive: true });
 for (const version of versions.length ? versions : Object.keys(sources)) {
   const input = sources[version];
-  if (!input) throw new Error('Expected v10.0 or v10.1.');
+  if (!Object.hasOwn(sources, version)) {
+    throw new Error(`Unknown model "${version}". Choose ${Object.keys(sources).join(', ')}.`);
+  }
   const output = generated + version + '.glb';
   const sourceSize = (await stat(input)).size;
   if (sourceSize < 200) throw new Error('The archive is a Git LFS pointer. Run git lfs pull.');

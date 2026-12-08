@@ -13,12 +13,54 @@ test('interface loads under the Pages project path and rejects an invalid file',
     await expect(page.getByRole('status')).toHaveText('Open a local GLB to explore the model.');
     await expect(page.getByLabel('Model version')).toBeHidden();
     expect((await page.request.get('./generated/v10.1.glb')).status()).toBe(404);
+    expect((await page.request.get('./generated/v10.2-h3.glb')).status()).toBe(404);
     expect((await page.request.get('./poster.png')).status()).toBe(404);
   }
   await page.getByLabel('Open local GLB').setInputFiles({
     name: 'invalid.glb', mimeType: 'model/gltf-binary', buffer: Buffer.from('invalid'),
   });
   await expect(page.getByRole('alert')).toContainText('Choose a valid GLB file.');
+  expect(errors).toEqual([]);
+});
+
+test('compares the archived baseline and all three hypotheses at the same orthographic scale', async ({ page }, info) => {
+  test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.goto('./');
+  const choice = page.getByLabel('Model version');
+  const compare = page.getByRole('button', { name: 'Compare at same scale' });
+  const scale = page.locator('#scale-bar');
+  await expect(page.locator('#height')).toHaveText('82.49 m');
+  await page.getByLabel('Show markers on model').uncheck();
+  await compare.click();
+  await expect(page.getByRole('button', { name: 'Front', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await expect(scale).toBeVisible();
+  const width = (await scale.boundingBox()).width;
+  expect(width).toBeGreaterThan(40);
+  await page.addStyleTag({ content: '.stage-top, #scale-bar { visibility: hidden }' });
+  const canvas = page.locator('canvas');
+  await canvas.screenshot({ path: info.outputPath('baseline.png') });
+
+  let previous;
+  for (const [id, height, tiers, rule, vedi] of [
+    ['v10.2-h1', '82.49 m', '7', '⅜ bhāga', '1⅛ bhāga'],
+    ['v10.2-h2', '85.76 m', '7', '¼ bhāga', '1½ bhāga'],
+    ['v10.2-h3', '96.29 m', '9', '¼ bhāga', '2 bhāgas'],
+  ]) {
+    await choice.selectOption(id);
+    await expect(page.locator('#hypothesis-metrics')).toBeVisible();
+    await expect(page.locator('#height')).toHaveText(height);
+    await expect(page.locator('#bhumi-count')).toHaveText(tiers);
+    await expect(page.locator('#diminution')).toHaveText(rule);
+    await expect(page.locator('#vedi-units')).toHaveText(vedi);
+    await expect(compare).toHaveAttribute('aria-pressed', 'true');
+    expect((await scale.boundingBox()).width).toBeCloseTo(width, 2);
+    const render = await canvas.screenshot({ path: info.outputPath(id + '.png') });
+    if (previous) expect(render.equals(previous)).toBe(false);
+    previous = render;
+  }
+  await expect(page.getByRole('alert')).toBeHidden();
   expect(errors).toEqual([]);
 });
 
