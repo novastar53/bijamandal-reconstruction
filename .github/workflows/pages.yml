@@ -48,6 +48,12 @@ jobs:
           python -m pip install -r requirements.txt
           python geometry/bijamandal_v10_1_bhadras.py
           python geometry/bijamandal_v10_2_hypotheses.py
+          jobs=()
+          for hypothesis in h1 h2 h3; do
+            python geometry/bijamandal_v10_3_integration.py "$hypothesis" --checks-dir viewer/generated/v10.3-checks &
+            jobs+=("$!")
+          done
+          for job in "${jobs[@]}"; do wait "$job"; done
           npm run models
           npm run build:models
       - name: Build the local-file viewer

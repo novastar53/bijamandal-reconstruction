@@ -1,0 +1,91 @@
+{
+  "hypothesis": "v10.3-h2",
+  "baseline": "v10.2-h2",
+  "archived_nodes_retained": 1094,
+  "refined_component_instances": 216,
+  "unique_refined_components": 54,
+  "exported_extents_m": [
+    56.400002,
+    85.75842,
+    56.400002
+  ],
+  "tiers": [
+    {
+      "bhumi": 2,
+      "bottom_m": 27.29,
+      "top_m": 34.55315789,
+      "section_count": 500,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 3,
+      "bottom_m": 34.55315789,
+      "top_m": 41.45315789,
+      "section_count": 500,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 4,
+      "bottom_m": 41.45315789,
+      "top_m": 47.99,
+      "section_count": 501,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 5,
+      "bottom_m": 47.99,
+      "top_m": 54.16368421,
+      "section_count": 504,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 6,
+      "bottom_m": 54.16368421,
+      "top_m": 59.97421053,
+      "section_count": 503,
+      "decorative_placements_per_quadrant": 324
+    },
+    {
+      "bhumi": 7,
+      "bottom_m": 59.97421053,
+      "top_m": 65.42157895,
+      "section_count": 504,
+      "decorative_placements_per_quadrant": 324
+    }
+  ],
+  "section_count": 3012,
+  "minimum_chain_clearance_m": 0.20915791,
+  "minimum_cross_quadrant_gap_bound_m": 4.49017826,
+  "minimum_cardinal_clearance_m": 1.20031394,
+  "minimum_attachment_m2": 0.01076443,
+  "minimum_visible_nandi_share": 0.27577477,
+  "retained_bearings_checked": 72,
+  "minimum_retained_bearing_coverage": 1.0,
+  "internal_joints": [
+    {
+      "elevation_m": 34.55315789,
+      "minimum_contact_area_m2": 0.13990597,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 41.45315789,
+      "minimum_contact_area_m2": 0.10709819,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 47.99,
+      "minimum_contact_area_m2": 0.07660929,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 54.16368421,
+      "minimum_contact_area_m2": 0.05086214,
+      "maximum_bearing_deviation_m": 0.0
+    },
+    {
+      "elevation_m": 59.97421053,
+      "minimum_contact_area_m2": 0.0309419,
+      "maximum_bearing_deviation_m": 0.0
+    }
+  ]
+}

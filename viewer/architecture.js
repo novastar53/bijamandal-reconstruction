@@ -3,12 +3,14 @@ export const layers = {
   wall: 'Wall & portals',
   bhadra: 'Cardinal bhadras',
   tower: 'Bhūmis & miniature shrines',
+  refined: 'Refined kūṭastambhas',
   relief: 'Mahānāsīs & latās',
   crown: 'Crown',
   other: 'Other geometry',
 };
 
 export function layerOf(name) {
+  if (/^kutastambha_/i.test(name)) return 'refined';
   if (/^bhadra_/i.test(name)) return 'bhadra';
   if (/^crown_/i.test(name)) return 'crown';
   if (/^(lata_|mahanasi_)/i.test(name)) return 'relief';
