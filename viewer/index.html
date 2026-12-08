@@ -1,4 +1,106 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bijamaṇḍal | Reconstruction explorer</title><link rel="stylesheet" href="style.css"><script defer src="viewer.js"></script></head><body>
-<header><div><div class="eyebrow">ARCHITECTURAL RECONSTRUCTION / VIDISHA</div><h1>Bijamaṇḍal</h1><p>Paramāra-era Bhūmija shrine · v10.0 comparative hypothesis</p></div><label class="file">Open GLB<input id="file" type="file" accept=".glb,model/gltf-binary"></label></header>
-<main><section id="stage" aria-label="Interactive three-dimensional model"><canvas id="canvas" tabindex="0" aria-label="3D temple. Arrow keys rotate, plus and minus zoom, R resets."></canvas><img id="poster" src="poster.png" alt="Preview of the reconstruction"><div id="status" role="status" aria-live="polite">Loading model…</div><div class="toolbar"><button data-view="orbit">Perspective</button><button data-view="front">Front</button><button data-view="side">Side</button><button data-view="top">Top</button><button data-view="entrance">Entrance</button><button id="reset">Reset</button><button id="full">Fullscreen</button></div><div class="hint">Drag to rotate · right-drag / Shift-drag to pan · scroll or pinch to zoom</div></section>
-<aside><h2>Reconstruction v10.0</h2><div class="metrics"><div><small>MODEL HEIGHT</small><strong id="height">82.49 m</strong></div><div><small>PLATFORM</small><strong>51 m</strong></div><div><small>THRESHOLD</small><strong>5.14 m</strong></div><div><small>BHŪMIS</small><strong>7</strong></div></div><h2>Architectural layers</h2><div id="layers"></div><h2>Display</h2><label class="toggle"><input id="ortho" type="checkbox"> Orthographic camera</label><label class="toggle"><input id="spin" type="checkbox"> Auto-rotate</label><label class="toggle"><input id="clay" type="checkbox"> Uniform stone material</label><p id="stats" class="muted"></p><div class="note"><b>Interpretive model</b><p>The upper temple, four entrances, 5.20 m additional vedibandha and iconographic details are hypotheses, not surveyed original dimensions. The platform is estimated from surviving masonry and imagery.</p></div></aside></main><footer>Reconstruction based on surviving Bijamaṇḍal masonry, Hardy’s studies of Bhojpur and Udayeśvara, and the Samarāṅgaṇasūtradhāra. Local files stay on your device.</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2ede4">
+  <title>Bijamaṇḍal · Reconstruction explorer</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./viewer.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="location">VIDISHA, MADHYA PRADESH</p>
+      <h1>Bijamaṇḍal</h1>
+      <p class="subtitle">A comparative reconstruction of a Paramāra-period Bhūmija temple</p>
+    </div>
+    <label class="open-file">Open local GLB
+      <input id="file" type="file" accept=".glb,model/gltf-binary">
+    </label>
+  </header>
+  <main>
+    <section id="stage" aria-label="Interactive three-dimensional model">
+      <canvas id="canvas" tabindex="0" aria-label="3D model. Use arrow keys to orbit, plus and minus to zoom, and R to reset."></canvas>
+      <div class="stage-top">
+        <div class="toolbar" aria-label="Camera views" role="group">
+          <button type="button" data-view="orbit">Orbit</button>
+          <button type="button" data-view="front">Front</button>
+          <button type="button" data-view="side">Side</button>
+          <button type="button" data-view="top">Plan</button>
+          <button type="button" data-view="entrance">Entrance</button>
+        </div>
+        <div class="toolbar stage-actions">
+          <button type="button" id="reset">Reset</button>
+          <button type="button" id="full">Fullscreen</button>
+        </div>
+      </div>
+      <div id="markers" aria-label="Architectural markers"></div>
+      <p id="status" role="status">Preparing the viewer…</p>
+      <p id="stage-error" role="alert" hidden></p>
+      <p class="hint">Drag to orbit · Shift-drag to pan · Scroll or pinch to zoom</p>
+    </section>
+    <aside aria-label="Model controls">
+      <div class="model-heading">
+        <h2 id="model-title">Reconstruction</h2>
+        <div id="model-picker" hidden>
+          <label class="sr-only" for="version">Model version</label>
+          <select id="version">
+            <option value="v10.1">v10.1</option>
+            <option value="v10.0">v10.0 baseline</option>
+          </select>
+        </div>
+      </div>
+      <dl class="metrics" id="metrics" hidden>
+        <div><dt>Model height</dt><dd id="height"></dd></div>
+        <div data-canonical><dt>Platform</dt><dd>51 m</dd></div>
+        <div data-canonical><dt>Threshold</dt><dd>5.14 m</dd></div>
+        <div data-canonical><dt>Bhūmis</dt><dd>7</dd></div>
+      </dl>
+      <details id="section-panel" hidden open>
+        <summary>Cross-section</summary>
+        <div class="control-row">
+          <label for="section-axis">Cut plane</label>
+          <select id="section-axis">
+            <option value="">Off</option>
+            <option value="x">North–south</option>
+            <option value="z">East–west</option>
+            <option value="y">Horizontal</option>
+          </select>
+        </div>
+        <div id="section-options" hidden>
+          <div class="control-row">
+            <label for="section-offset">Position</label>
+            <output id="section-value" for="section-offset"></output>
+          </div>
+          <input id="section-offset" type="range" value="50" min="0" max="100" step="0.5">
+          <label class="toggle"><input id="section-flip" type="checkbox"> Reverse cut</label>
+        </div>
+      </details>
+      <details id="annotation-panel" hidden open>
+        <summary>Architectural annotations</summary>
+        <label class="toggle"><input id="labels" type="checkbox" checked> Show markers on model</label>
+        <div id="annotations" class="annotation-list"></div>
+        <div id="annotation-detail" class="annotation-detail" aria-live="polite" hidden>
+          <strong id="annotation-name"></strong>
+          <span id="annotation-kind"></span>
+          <p id="annotation-text"></p>
+        </div>
+      </details>
+      <details id="layer-panel" hidden open>
+        <summary>Architectural layers</summary>
+        <div id="layers"></div>
+      </details>
+      <details id="display-panel" hidden>
+        <summary>Display</summary>
+        <label class="toggle"><input id="ortho" type="checkbox"> Orthographic camera</label>
+        <label class="toggle"><input id="spin" type="checkbox"> Auto-rotate</label>
+        <label class="toggle"><input id="clay" type="checkbox"> Uniform stone</label>
+        <p id="stats"></p>
+      </details>
+      <p class="evidence" data-canonical hidden>The surviving masonry informs the platform estimate. The superstructure, entrances and details above the portals are reconstruction hypotheses.</p>
+    </aside>
+  </main>
+  <footer>Comparative studies by Adam Hardy and the Samarāṅgaṇasūtradhāra inform the model. Local files stay on your device.</footer>
+</body>
+</html>

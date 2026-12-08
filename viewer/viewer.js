@@ -1,36 +1,265 @@
-/* Dependency-free WebGL2 GLB explorer for this project's indexed, vertex-coloured models. */
-'use strict';
-const $=id=>document.getElementById(id), canvas=$('canvas'), status=$('status');
-const gl=canvas.getContext('webgl2',{antialias:true,alpha:false});
-const v=(x=0,y=0,z=0)=>[x,y,z], add=(a,b)=>a.map((n,i)=>n+b[i]), sub=(a,b)=>a.map((n,i)=>n-b[i]), scale=(a,s)=>a.map(n=>n*s), dot=(a,b)=>a.reduce((n,x,i)=>n+x*b[i],0), cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]], norm=a=>scale(a,1/(Math.hypot(...a)||1));
-const identity=()=>[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1];
-function mul(a,b){let c=[];for(let j=0;j<4;j++)for(let i=0;i<4;i++)c.push(a[i]*b[j*4]+a[4+i]*b[j*4+1]+a[8+i]*b[j*4+2]+a[12+i]*b[j*4+3]);return c;}
-function point(m,p){return [0,1,2].map(i=>m[i]*p[0]+m[4+i]*p[1]+m[8+i]*p[2]+m[12+i]);}
-function matrix(n){if(n.matrix)return n.matrix;const [x,y,z,w]=n.rotation||[0,0,0,1], [a,b,c]=n.scale||[1,1,1], [tx,ty,tz]=n.translation||[0,0,0];return [(1-2*y*y-2*z*z)*a,(2*x*y+2*z*w)*a,(2*x*z-2*y*w)*a,0,(2*x*y-2*z*w)*b,(1-2*x*x-2*z*z)*b,(2*y*z+2*x*w)*b,0,(2*x*z+2*y*w)*c,(2*y*z-2*x*w)*c,(1-2*x*x-2*y*y)*c,0,tx,ty,tz,1];}
-function look(eye,target){const z=norm(sub(eye,target)),x=norm(cross(v(0,1,0),z)),y=cross(z,x);return [x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dot(x,eye),-dot(y,eye),-dot(z,eye),1];}
-function projection(aspect,dist,orthographic){const n=.08,f=Math.max(2000,dist*5),t=Math.tan(Math.PI/8);if(orthographic){let h=dist*t,w=h*aspect;return [1/w,0,0,0,0,1/h,0,0,0,0,-2/(f-n),0,0,0,-(f+n)/(f-n),1];}return [1/(aspect*t),0,0,0,0,1/t,0,0,0,0,(f+n)/(n-f),-1,0,0,2*f*n/(n-f),0];}
-const labels={base:'Platform, stairs and base',wall:'Wall and entrance ornament',tower:'Miniature shrine chains',lata:'Cardinal spines and pediments',crown:'Crown and shoulder',other:'Other geometry'};
-function layer(name){name=name.toLowerCase();if(/crown|skandha|bijapuraka/.test(name))return 'crown';if(/lata|mahanasi|gavak|pediment/.test(name))return 'lata';if(/(?:^|\s)[sn][1-4]-[1-6](?:\s|$)|upper_chain|kuta|roof|bhumi|tower|backing|core|cornice/.test(name))return 'tower';if(/portal|wall|jangha|pilaster|facade/.test(name))return 'wall';if(/base|stair|cheek|jagati|pitha|vedibandha/.test(name))return 'base';return 'other';}
-const visible=Object.fromEntries(Object.keys(labels).map(k=>[k,true]));let groups=[],bounds=null,center=v(0,41,0),target=center.slice(),radius=50,dist=155,yaw=.62,pitch=.28,program,uniforms,dirty=true,loaded=false,loadingId=0;
-function compile(kind,source){const s=gl.createShader(kind);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s;}
-function init(){if(!gl)throw Error('WebGL2 is unavailable. Enable hardware acceleration or try another browser.');program=gl.createProgram();gl.attachShader(program,compile(gl.VERTEX_SHADER,`#version 300 es
-layout(location=0) in vec3 pos;layout(location=1) in vec4 col;layout(location=2) in mat4 model;uniform mat4 vp;out vec3 world;out vec3 color;void main(){vec4 p=model*vec4(pos,1.);world=p.xyz;color=col.rgb;gl_Position=vp*p;}`));gl.attachShader(program,compile(gl.FRAGMENT_SHADER,`#version 300 es
-precision highp float;in vec3 world;in vec3 color;uniform bool clay;out vec4 pixel;void main(){vec3 n=normalize(cross(dFdx(world),dFdy(world)));if(!gl_FrontFacing)n=-n;vec3 light=normalize(vec3(.6,.9,.65));float s=.60+.40*max(dot(n,light),0.);vec3 c=clay?vec3(.69,.52,.35):color;pixel=vec4(c*s,1.);}`));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));uniforms={vp:gl.getUniformLocation(program,'vp'),clay:gl.getUniformLocation(program,'clay')};gl.enable(gl.DEPTH_TEST);gl.clearColor(.925,.902,.855,1);}
-function parse(buffer){const dv=new DataView(buffer);if(buffer.byteLength<20||dv.getUint32(0,true)!==0x46546c67||dv.getUint32(4,true)!==2||dv.getUint32(8,true)!==buffer.byteLength)throw Error('Expected a valid GLB 2.0 file.');let j,bin=-1;for(let p=12;p<buffer.byteLength;){const len=dv.getUint32(p,true),type=dv.getUint32(p+4,true);if(p+8+len>buffer.byteLength)throw Error('Truncated GLB chunk.');if(type===0x4e4f534a)j=JSON.parse(new TextDecoder().decode(new Uint8Array(buffer,p+8,len)));if(type===0x004e4942)bin=p+8;p+=8+len;}if(!j||bin<0||j.extensionsRequired?.length)throw Error('Unsupported GLB format or required extension.');return {j,bin,buffer};}
-const sizes={SCALAR:1,VEC2:2,VEC3:3,VEC4:4}, types={5120:Int8Array,5121:Uint8Array,5122:Int16Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
-function accessor(g,i){const a=g.j.accessors[i], b=g.j.bufferViews[a.bufferView], Type=types[a.componentType], k=sizes[a.type];if(!Type||!k||a.sparse||b.buffer!==0)throw Error('Unsupported GLB accessor.');const step=b.byteStride||k*Type.BYTES_PER_ELEMENT;if(step!==k*Type.BYTES_PER_ELEMENT)throw Error('Interleaved geometry not supported by this project viewer.');return {a,arr:new Type(g.buffer,g.bin+(b.byteOffset||0)+(a.byteOffset||0),a.count*k),k};}
-function release(gs){for(const g of gs){gl.deleteVertexArray(g.vao);for(const b of g.buffers)gl.deleteBuffer(b);}}
-function build(g){let bins=new Map(),min=[Infinity,Infinity,Infinity],max=[-Infinity,-Infinity,-Infinity],tris=0,instances=0;const nodes=g.j.nodes,scene=g.j.scenes[g.j.scene||0];function visit(i,parent){const n=nodes[i],m=mul(parent,matrix(n));if(n.mesh!==undefined){const mesh=g.j.meshes[n.mesh],kind=layer((n.name||'')+' '+(mesh.name||''));for(let p=0;p<mesh.primitives.length;p++){const prim=mesh.primitives[p];if((prim.mode??4)!==4)throw Error('Only triangle meshes supported.');const a=g.j.accessors[prim.attributes.POSITION],lo=a.min,hi=a.max;if(!lo||!hi)throw Error('Position bounds are required.');for(let k=0;k<8;k++){const q=point(m,[0,1,2].map(t=>k&(1<<t)?hi[t]:lo[t]));q.forEach((x,t)=>{min[t]=Math.min(min[t],x);max[t]=Math.max(max[t],x);});}const key=`${n.mesh}:${p}:${kind}`;if(!bins.has(key))bins.set(key,{prim,kind,mats:[]});bins.get(key).mats.push(...m);instances++;tris+=(prim.indices===undefined?a.count:g.j.accessors[prim.indices].count)/3;}}for(const child of n.children||[])visit(child,m);}for(const i of scene.nodes)visit(i,identity());if(!instances)throw Error('No triangle meshes found.');const next=[];try{for(const {prim,kind,mats} of bins.values()){const vao=gl.createVertexArray(),buffers=[];gl.bindVertexArray(vao);function upload(target,arr){const b=gl.createBuffer();buffers.push(b);gl.bindBuffer(target,b);gl.bufferData(target,arr,gl.STATIC_DRAW);return b;}const p=accessor(g,prim.attributes.POSITION);upload(gl.ARRAY_BUFFER,p.arr);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,p.a.componentType,false,0,0);if(prim.attributes.COLOR_0!==undefined){const c=accessor(g,prim.attributes.COLOR_0);upload(gl.ARRAY_BUFFER,c.arr);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(1,c.k,c.a.componentType,!!c.a.normalized,0,0);}else{gl.disableVertexAttribArray(1);}upload(gl.ARRAY_BUFFER,new Float32Array(mats));for(let k=0;k<4;k++){gl.enableVertexAttribArray(2+k);gl.vertexAttribPointer(2+k,4,gl.FLOAT,false,64,k*16);gl.vertexAttribDivisor(2+k,1);}let count=p.a.count,indexType=null;if(prim.indices!==undefined){const ind=accessor(g,prim.indices);upload(gl.ELEMENT_ARRAY_BUFFER,ind.arr);count=ind.a.count;indexType=ind.a.componentType;}next.push({vao,buffers,count,indexType,instances:mats.length/16,kind});}gl.bindVertexArray(null);if(gl.getError()!==gl.NO_ERROR)throw Error('GPU buffer upload failed.');}catch(e){release(next);throw e;}release(groups);groups=next;bounds={min,max};center=scale(add(min,max),.5);radius=Math.hypot(...sub(max,min))/2;reset();$('height').textContent=(max[1]-min[1]).toFixed(2)+' m';$('stats').textContent=`${instances.toLocaleString()} mesh instances · ${Math.round(tris).toLocaleString()} rendered triangles · ${(g.buffer.byteLength/1e6).toFixed(1)} MB`;makeLayers();loaded=true;dirty=true;return {instances,tris,min,max};}
-function reset(){target=center.slice();yaw=.63;pitch=.28;dist=radius*2.65/Math.min(1,Math.max(.35,canvas.clientWidth/Math.max(1,canvas.clientHeight)));dirty=true;}
-function makeLayers(){const root=$('layers');root.replaceChildren();for(const [k,label] of Object.entries(labels)){if(!groups.some(g=>g.kind===k))continue;visible[k]=true;const l=document.createElement('label');l.className='toggle';const input=document.createElement('input');input.type='checkbox';input.checked=true;input.addEventListener('change',()=>{visible[k]=input.checked;dirty=true;});l.append(input,document.createTextNode(label));root.append(l);}}
-function eye(){return add(target,scale([Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),Math.cos(yaw)*Math.cos(pitch)],dist));}
-function render(){const size=canvas.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,1.5),w=Math.max(1,Math.round(size.width*dpr)),h=Math.max(1,Math.round(size.height*dpr));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;dirty=true;}if(!dirty||!gl)return;dirty=false;gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);if(!loaded)return;gl.useProgram(program);gl.uniformMatrix4fv(uniforms.vp,false,new Float32Array(mul(projection(w/h,dist,$('ortho').checked),look(eye(),target))));gl.uniform1i(uniforms.clay,$('clay').checked?1:0);gl.vertexAttrib4f(1,.69,.52,.35,1);for(const g of groups){if(!visible[g.kind])continue;gl.bindVertexArray(g.vao);if(g.indexType!==null)gl.drawElementsInstanced(gl.TRIANGLES,g.count,g.indexType,0,g.instances);else gl.drawArraysInstanced(gl.TRIANGLES,0,g.count,g.instances);}gl.bindVertexArray(null);window.viewerState={loaded:true,drawGroups:groups.length,bounds,eye:eye(),target:target.slice(),glError:gl.getError()};}
-function tick(){if($('spin').checked&&loaded){yaw+=.006;dirty=true;}render();requestAnimationFrame(tick);}
-async function load(promise,name){const token=++loadingId;status.textContent='Loading '+name+'…';try{const b=await promise;if(token!==loadingId)return;status.textContent='Preparing geometry…';await new Promise(r=>setTimeout(r,30));if(token!==loadingId)return;const info=build(parse(b));$('poster').hidden=true;status.textContent='';window.modelInfo=info;$('height').title='Bounding-box estimate for the loaded model';}catch(e){if(token!==loadingId)return;status.textContent=e.message+' Choose a local GLB with Open GLB.';console.error(e);}}
-function zoom(f){dist=Math.max(radius*.035,Math.min(radius*15,dist*f));dirty=true;}
-function pan(dx,dy){const e=eye(),z=norm(sub(e,target)),x=norm(cross(v(0,1,0),z)),y=cross(z,x),k=2*dist*Math.tan(Math.PI/8)/Math.max(1,canvas.clientHeight);target=add(target,add(scale(x,-dx*k),scale(y,dy*k)));dirty=true;}
-const pointers=new Map();let oldPinch=0;function pinch(){const a=[...pointers.values()];return Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y);}
-canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY,pan:e.button===2||e.button===1||e.shiftKey});if(pointers.size===2)oldPinch=pinch();});canvas.addEventListener('pointermove',e=>{const p=pointers.get(e.pointerId);if(!p)return;const dx=e.clientX-p.x,dy=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;if(pointers.size===2){const n=pinch();if(n>0&&oldPinch>0)zoom(oldPinch/n);oldPinch=n;return;}if(p.pan||e.shiftKey)pan(dx,dy);else{yaw-=dx*.006;pitch=Math.max(-1.54,Math.min(1.54,pitch+dy*.006));dirty=true;}});for(const event of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(event,e=>{pointers.delete(e.pointerId);oldPinch=0;});canvas.addEventListener('contextmenu',e=>e.preventDefault());canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(e.deltaY*.0012));},{passive:false});
-canvas.addEventListener('keydown',e=>{switch(e.key){case 'ArrowLeft':yaw+=.09;break;case 'ArrowRight':yaw-=.09;break;case 'ArrowUp':pitch=Math.min(1.54,pitch+.09);break;case 'ArrowDown':pitch=Math.max(-1.54,pitch-.09);break;case '+':case '=':zoom(.88);break;case '-':zoom(1.14);break;case 'r':case 'R':reset();break;default:return;}e.preventDefault();dirty=true;});
-for(const b of document.querySelectorAll('[data-view]'))b.addEventListener('click',()=>{reset();const kind=b.dataset.view;$('ortho').checked=['front','side','top'].includes(kind);if(kind==='front'){yaw=0;pitch=0;}if(kind==='side'){yaw=Math.PI/2;pitch=0;}if(kind==='top'){yaw=0;pitch=1.569;}if(kind==='entrance'){yaw=0;pitch=.07;target=[center[0],bounds?bounds.min[1]+10:10,center[2]+18];dist=30;}dirty=true;});$('reset').onclick=()=>{$('ortho').checked=false;$('spin').checked=false;reset();};$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await $('stage').requestFullscreen();}catch(e){status.textContent=e.message;}};for(const id of ['ortho','spin','clay'])$(id).addEventListener('change',()=>{dirty=true;});$('file').onchange=e=>{const f=e.target.files[0];if(f)load(f.arrayBuffer(),f.name);};window.addEventListener('resize',()=>{dirty=true;});canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();status.textContent='Graphics context lost. Reload the page to recover.';});
-try{init();requestAnimationFrame(tick);load(fetch('models/bijamandal_v10_0_access.glb').then(r=>{if(!r.ok)throw Error('Default model not found.');return r.arrayBuffer();}),'Bijamaṇḍal v10.0');}catch(e){status.textContent=e.message;}
+import { LoadingManager, Vector3 } from 'three';
+import { annotations, layers } from './architecture.js';
+import { createStage, disposeScene } from './scene.js';
+
+const $ = (id) => document.getElementById(id);
+const canvas = $('canvas');
+const status = $('status');
+const error = $('stage-error');
+const views = [...document.querySelectorAll('[data-view]')];
+const position = new Vector3();
+const projected = new Vector3();
+let stage;
+let bounds;
+let modelKind;
+let modelBytes;
+let activeLoad;
+let loader;
+let markers = [];
+let visible = new Set();
+
+const localManager = new LoadingManager();
+localManager.setURLModifier((url) => {
+  if (/^(blob:|data:)/i.test(url)) return url;
+  throw new Error('Choose a self-contained GLB with embedded resources.');
+});
+async function parseGLB(buffer) {
+  if (!loader) {
+    const [{ GLTFLoader }, { MeshoptDecoder }] = await Promise.all([
+      import('three/addons/loaders/GLTFLoader.js'),
+      import('three/addons/libs/meshopt_decoder.module.js'),
+    ]);
+    loader ??= new GLTFLoader(localManager).setMeshoptDecoder(MeshoptDecoder);
+  }
+  return loader.parseAsync(buffer, '');
+}
+
+function selectView(view, reverse = false) {
+  stage.setView(view, reverse);
+  for (const button of views) button.setAttribute('aria-pressed', button.dataset.view === view && !reverse);
+}
+
+function updateFrame(camera, renderInfo, plane) {
+  const { width, height } = canvas.getBoundingClientRect();
+  const showMarkers = $('labels').checked;
+  for (const { note, marker } of markers) {
+    position.fromArray(note.at);
+    projected.copy(position).project(camera);
+    const onSide = camera.position.z > 0 || Math.abs(position.z) < 9;
+    marker.hidden = !showMarkers || !onSide || !visible.has(note.layer) ||
+      (plane && plane.distanceToPoint(position) < 0) ||
+      Math.abs(projected.x) > 0.91 || Math.abs(projected.y) > 0.91 || Math.abs(projected.z) > 1;
+    if (!marker.hidden) {
+      marker.style.left = `${(projected.x + 1) * width / 2}px`;
+      marker.style.top = `${(1 - projected.y) * height / 2}px`;
+    }
+  }
+  const stats = `${renderInfo.calls.toLocaleString()} draw calls · ` +
+    `${renderInfo.triangles.toLocaleString()} submitted triangles · ${(modelBytes / 1e6).toFixed(1)} MB`;
+  if ($('stats').textContent !== stats) $('stats').textContent = stats;
+}
+
+function button(text, onClick) {
+  const element = document.createElement('button');
+  element.type = 'button';
+  element.textContent = text;
+  element.addEventListener('click', onClick);
+  return element;
+}
+
+function selectAnnotation(note) {
+  if (!visible.has(note.layer)) {
+    $('layer-' + note.layer).checked = true;
+    setLayer(note.layer, true);
+  }
+  $('annotation-panel').open = true;
+  $('annotation-detail').hidden = false;
+  $('annotation-name').textContent = note.label;
+  $('annotation-kind').textContent = note.kind;
+  $('annotation-text').textContent = note.description;
+  for (const choice of $('annotations').children) {
+    choice.setAttribute('aria-pressed', choice.dataset.annotation === note.id);
+  }
+  selectView(note.view);
+}
+
+function makeAnnotations(canonical) {
+  $('annotations').replaceChildren();
+  $('markers').replaceChildren();
+  $('annotation-detail').hidden = true;
+  markers = [];
+  if (!canonical) return;
+  for (const note of annotations) {
+    if (!visible.has(note.layer)) continue;
+    const choice = button(note.label, () => selectAnnotation(note));
+    choice.dataset.annotation = note.id;
+    choice.setAttribute('aria-pressed', 'false');
+    $('annotations').append(choice);
+
+    const marker = button(note.label, () => selectAnnotation(note));
+    marker.className = 'marker';
+    marker.hidden = true;
+    $('markers').append(marker);
+    markers.push({ note, marker });
+  }
+}
+
+function setLayer(key, enabled) {
+  if (enabled) visible.add(key);
+  else visible.delete(key);
+  stage.setLayer(key, enabled);
+}
+
+function makeLayers(keys) {
+  visible = new Set(keys);
+  $('layers').replaceChildren();
+  for (const [key, title] of Object.entries(layers)) {
+    if (!visible.has(key)) continue;
+    const label = document.createElement('label');
+    label.className = 'toggle';
+    const input = document.createElement('input');
+    input.id = 'layer-' + key;
+    input.type = 'checkbox';
+    input.checked = true;
+    input.addEventListener('change', () => setLayer(key, input.checked));
+    label.append(input, document.createTextNode(title));
+    $('layers').append(label);
+  }
+}
+
+function setSection(reframe = false) {
+  const axis = $('section-axis').value;
+  $('section-options').hidden = !axis;
+  if (!axis) {
+    stage.setSection('', 0, false);
+    return;
+  }
+  const fraction = $('section-offset').valueAsNumber / 100;
+  const offset = bounds.min[axis] + (bounds.max[axis] - bounds.min[axis]) * fraction;
+  const origin = axis === 'y' ? bounds.min.y : (bounds.min[axis] + bounds.max[axis]) / 2;
+  const reversed = $('section-flip').checked;
+  $('section-value').value = `${(offset - origin).toFixed(1)} m`;
+  stage.setSection(axis, offset, !reversed);
+  if (reframe) selectView({ x: 'side', y: 'top', z: 'front' }[axis], reversed);
+}
+
+async function loadModel(name, version, getBuffer) {
+  activeLoad?.abort();
+  const request = new AbortController();
+  activeLoad = request;
+  error.hidden = true;
+  status.textContent = `Loading ${name}…`;
+  try {
+    const buffer = await getBuffer(request.signal);
+    if (request.signal.aborted) return;
+    status.textContent = 'Preparing geometry…';
+    if (buffer.byteLength < 20 || new DataView(buffer).getUint32(0, true) !== 0x46546c67) {
+      throw new Error('Choose a valid GLB file.');
+    }
+    const gltf = await parseGLB(buffer);
+    if (request.signal.aborted) {
+      disposeScene(gltf.scene);
+      return;
+    }
+    const model = stage.setModel(gltf.scene, Boolean(version));
+    bounds = model.bounds;
+    modelKind = version;
+    modelBytes = buffer.byteLength;
+    makeLayers(model.keys);
+    makeAnnotations(Boolean(version));
+    $('model-title').textContent = version ? 'Reconstruction' : name;
+    $('height').textContent = `${(bounds.max.y - bounds.min.y).toFixed(2)} m`;
+    for (const id of ['metrics', 'section-panel', 'layer-panel', 'display-panel']) $(id).hidden = false;
+    for (const element of document.querySelectorAll('[data-canonical]')) element.hidden = !version;
+    $('annotation-panel').hidden = !version;
+    $('section-axis').value = '';
+    $('section-offset').value = 50;
+    $('section-flip').checked = false;
+    setSection();
+    $('version').value = version || '';
+    stage.setOrthographic($('ortho').checked);
+    selectView('orbit');
+    status.textContent = '';
+  } catch (issue) {
+    if (request.signal.aborted) return;
+    status.textContent = '';
+    error.textContent = `${issue.message} Use Open local GLB to choose a model.`;
+    error.hidden = false;
+    $('version').value = modelKind || '';
+  }
+}
+
+function loadVersion(version) {
+  if (!version) return;
+  loadModel(version, version, async (signal) => {
+    const response = await fetch(`./generated/${version}.glb`, { signal });
+    if (!response.ok || response.headers.get('content-type')?.includes('text/html')) {
+      throw new Error(`The ${version} web model is unavailable.`);
+    }
+    return response.arrayBuffer();
+  });
+}
+
+function initialize() {
+  stage = createStage(canvas, updateFrame);
+  $('model-picker').hidden = !__MODEL_BUNDLE__;
+  $('version').addEventListener('change', () => loadVersion($('version').value));
+  $('file').addEventListener('change', (event) => {
+    const [file] = event.target.files;
+    if (file) loadModel(file.name, undefined, () => file.arrayBuffer());
+    event.target.value = '';
+  });
+  $('ortho').addEventListener('change', () => stage.setOrthographic($('ortho').checked));
+  $('spin').addEventListener('change', () => {
+    stage.controls.autoRotate = $('spin').checked;
+    stage.invalidate();
+  });
+  $('clay').addEventListener('change', () => stage.setStone($('clay').checked));
+  $('labels').addEventListener('change', stage.invalidate);
+  $('section-axis').addEventListener('change', () => setSection(true));
+  $('section-offset').addEventListener('input', () => setSection());
+  $('section-flip').addEventListener('change', () => setSection(true));
+  for (const control of views) control.addEventListener('click', () => selectView(control.dataset.view));
+  $('reset').addEventListener('click', () => selectView('orbit'));
+  $('full').addEventListener('click', async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await $('stage').requestFullscreen();
+    } catch {
+      error.textContent = 'Fullscreen is unavailable in this browser.';
+      error.hidden = false;
+    }
+  });
+  document.addEventListener('fullscreenchange', () => {
+    $('full').textContent = document.fullscreenElement ? 'Exit fullscreen' : 'Fullscreen';
+  });
+  $('full').hidden = !document.fullscreenEnabled;
+  canvas.addEventListener('keydown', (event) => {
+    const keys = {
+      ArrowLeft: () => stage.controls.rotateLeft(0.12),
+      ArrowRight: () => stage.controls.rotateLeft(-0.12),
+      ArrowUp: () => stage.controls.rotateUp(-0.12),
+      ArrowDown: () => stage.controls.rotateUp(0.12),
+      '+': () => stage.controls.dollyIn(0.85),
+      '=': () => stage.controls.dollyIn(0.85),
+      '-': () => stage.controls.dollyOut(0.85),
+      r: () => selectView('orbit'),
+    };
+    const action = keys[event.key];
+    if (bounds && action) {
+      event.preventDefault();
+      action();
+    }
+  });
+  if (__MODEL_BUNDLE__) loadVersion('v10.1');
+  else status.textContent = 'Open a local GLB to explore the model.';
+}
+
+try {
+  initialize();
+} catch {
+  status.textContent = '';
+  error.textContent = 'This viewer needs a browser with WebGL 2 enabled.';
+  error.hidden = false;
+  $('file').disabled = true;
+}
