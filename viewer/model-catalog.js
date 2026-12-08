@@ -6,13 +6,13 @@ export const hypotheses = [
   })),
   ...study.hypotheses.map((model) => ({ ...model, group: 'v10.2 elevation hypotheses' })),
 ];
-export const defaultModel = 'v10.3-h1';
-export const modelCatalog = [
-  { id: 'v10.0', label: 'v10.0 archive', bhumis: 7, targetHeightM: 82.49 },
-  { id: 'v10.1', label: 'v10.1 baseline', bhumis: 7, targetHeightM: 82.49 },
-  ...hypotheses,
-];
-
-export const lataReviewModels = study.hypotheses.map((model) => ({
-  ...model, id: model.id.replace('v10.2', 'v10.4c'), group: 'v10.4c latā review',
+const lataModels = study.hypotheses.map((model) => ({
+  ...model, id: model.id.replace('v10.2', 'v10.4c'), group: 'v10.4c cardinal latās',
 }));
+export const defaultModel = lataModels[0].id;
+export const modelCatalog = [
+  ...lataModels,
+  ...hypotheses,
+  { id: 'v10.1', label: 'v10.1 baseline', bhumis: 7, targetHeightM: 82.49 },
+  { id: 'v10.0', label: 'v10.0 archive', bhumis: 7, targetHeightM: 82.49 },
+];

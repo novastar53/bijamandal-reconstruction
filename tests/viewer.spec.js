@@ -14,6 +14,7 @@ test('interface loads under the Pages project path and rejects an invalid file',
     await expect(page.getByLabel('Model version')).toBeHidden();
     expect((await page.request.get('./generated/v10.1.glb')).status()).toBe(404);
     expect((await page.request.get('./generated/v10.3-h3.glb')).status()).toBe(404);
+    expect((await page.request.get('./generated/v10.4c-h1.glb')).status()).toBe(404);
     expect((await page.request.get('./poster.png')).status()).toBe(404);
   }
   await page.getByLabel('Open local GLB').setInputFiles({
@@ -32,7 +33,9 @@ test('compares each refined hypothesis with its v10.2 baseline at the same ortho
   const compare = page.getByRole('button', { name: 'Compare at same scale' });
   const scale = page.locator('#scale-bar');
   await expect(page.locator('#height')).toHaveText('82.49 m');
-  await expect(choice).toHaveValue('v10.3-h1');
+  await expect(choice).toHaveValue('v10.4c-h1');
+  await choice.selectOption('v10.3-h1');
+  await expect(page.getByLabel('Gavākṣa jāla')).toHaveCount(0);
   await page.getByLabel('Show markers on model').uncheck();
   await compare.click();
   await expect(page.getByRole('button', { name: 'Front', exact: true })).toHaveAttribute('aria-pressed', 'true');
@@ -152,8 +155,8 @@ test('opens the original archival GLB locally without network upload', async ({ 
   expect(outbound).toEqual([]);
 });
 
-test('toggles the instanced gavākṣa jāla independently on the integrated review models', async ({ page }) => {
-  test.skip(!existsSync('dist/generated/v10.4c-h1.glb'), 'Run npm run build:review for the integrated review models.');
+test('defaults to v10.4c H1 and toggles the instanced gavākṣa jāla independently', async ({ page }) => {
+  test.skip(!hasModels, 'Run npm run build:models for the production viewer.');
   test.setTimeout(150_000);
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
@@ -162,12 +165,18 @@ test('toggles the instanced gavākṣa jāla independently on the integrated rev
   const stats = page.locator('#stats');
   const jala = page.getByLabel('Gavākṣa jāla', { exact: true });
   const spine = page.getByLabel('Mahānāsīs & latās', { exact: true });
-  await expect(choice).toHaveValue('v10.3-h1');
-  await expect(jala).toHaveCount(0);
+  await expect(choice).toHaveValue('v10.4c-h1');
+  await expect(jala).toBeChecked();
+  for (const release of ['v10.2', 'v10.3']) {
+    for (const hypothesis of ['h1', 'h2', 'h3']) {
+      await expect(choice.locator(`option[value="${release}-${hypothesis}"]`)).toHaveCount(1);
+    }
+  }
   await page.getByText('Display', { exact: true }).click();
   const drawCalls = async () => Number((await stats.textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
-    await choice.selectOption(`v10.4c-${id}`);
+    const version = `v10.4c-${id}`;
+    if (await choice.inputValue() !== version) await choice.selectOption(version);
     await expect(jala).toBeChecked();
     await expect(page.locator('#height')).toHaveText(height);
     await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));

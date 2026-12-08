@@ -23,6 +23,7 @@ GENERATED = ROOT / "viewer/generated"
 REVIEW = GENERATED / "v10.4c-density-review"
 CHECKS = ROOT / "geometry/verification/v10.4c-integration"
 TRIALS = {"h1": (30, 42, 54), "h2": (30, 44, 58), "h3": (39, 55, 74)}
+ACCEPTED_REPEATS = {"h1": 54, "h2": 58, "h3": 74}
 CARDINALS = ("east", "north", "west", "south")
 ORNAMENT = "gavaksha_jala"
 LEGACY = re.compile(r"^lata_\d+_\d+_")
@@ -44,14 +45,13 @@ def density_rows(elevation, suffix):
     return result
 
 
-def density_assets(rows, elevation, radius, planes, ornament, output):
-    for row in rows:
-        count, label = row["repeats"], row["hypothesis"].lower()
-        pitch = Pitch.for_elevation(elevation, "diminishing", repeats=count)
-        grid = strip(elevation, pitch, radius, ornament, planes)
-        scene = tm.Scene()
-        scene.add_geometry(grid.mesh(), geom_name=ORNAMENT, node_name=f"{ORNAMENT}_east", transform=T)
-        scene.export(output / f"{label}-{count}-east.glb")
+def export_east(grid, path, *, validate=None):
+    mesh = grid.mesh()
+    if validate is not None:
+        validate_mesh(mesh, grid, *validate)
+    scene = tm.Scene()
+    scene.add_geometry(mesh, geom_name=ORNAMENT, node_name=f"{ORNAMENT}_east", transform=T)
+    scene.export(path)
 
 
 def integrated_archive(archive, mesh, elevation, destination):
@@ -113,7 +113,7 @@ def face_checks(name, pitch, grid, web, high, web_ornament, archive, elevation, 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("density", "integrate"))
+    parser.add_argument("stage", choices=("density", "integrate", "web"))
     parser.add_argument("--archives", type=Path, default=GENERATED)
     parser.add_argument("--output", type=Path, default=GENERATED)
     parser.add_argument("--study", type=Path, default=REVIEW)
@@ -135,14 +135,23 @@ def main():
         rows = density_rows(elevation, suffix)
         densities.extend(rows)
         if args.stage == "density":
-            density_assets(rows, elevation, radius, planes, web_ornament, args.study)
+            for row in rows:
+                count = row["repeats"]
+                pitch = Pitch.for_elevation(elevation, "diminishing", repeats=count)
+                grid = strip(elevation, pitch, radius, web_ornament, planes)
+                export_east(grid, args.study / f"{suffix}-{count}-east.glb")
             print(f"{suffix}: exported all three east-face density trials", flush=True)
             continue
 
-        preferred = min(rows, key=lambda row: row["mean_absolute_error_from_flat_aspect"])
-        pitch = Pitch.for_elevation(elevation, "diminishing", repeats=preferred["repeats"])
-        grid = strip(elevation, pitch, radius, high, planes)
+        count = ACCEPTED_REPEATS[suffix]
+        preferred = next(row for row in rows if row["repeats"] == count)
+        pitch = Pitch.for_elevation(elevation, "diminishing", repeats=count)
         web = strip(elevation, pitch, radius, web_ornament, planes)
+        if args.stage == "web":
+            export_east(web, args.study / f"{suffix}-{count}-east.glb", validate=(radius, elevation))
+            print(f"{suffix}: prepared production ornament with {count} repeats", flush=True)
+            continue
+        grid = strip(elevation, pitch, radius, high, planes)
         detail_bounds = ((LATA_BOTTOM, pitch.height(REPEAT * 4)),
                          (pitch.height(REPEAT * (pitch.repeats - 4)), elevation.tower_top))
         archive = tm.load(args.archives / f"bijamandal_v10_3-{suffix}.glb", force="scene")
@@ -163,7 +172,8 @@ def main():
         locals_.extend(repeat_rows(suffix.upper(), pitch, grid))
         integrated[suffix] = {"selection": preferred, "export": exported, "cardinals": scenes}
         print(f"{suffix}: verified {pitch.repeats} repeats across all four cardinal faces", flush=True)
-    write_csv(args.checks / "density-trials.csv", densities)
+    if args.stage != "web":
+        write_csv(args.checks / "density-trials.csv", densities)
     if integrated:
         write_csv(args.checks / "selected-local-repeats.csv", locals_)
         save_json(args.checks / "integration-checks.json", integrated)

@@ -1,6 +1,6 @@
 # Bijamaṇḍal reconstruction
 
-A procedural, comparative reconstruction of the lost Paramāra-period shrine at Vidisha. v10.3 incorporates the revised kūṭastambhas and embedded nandīs into all three elevation hypotheses. The model draws on surviving platform masonry and comparative Bhūmija architecture. See [provenance and modelling assumptions](docs/provenance.md).
+A procedural, comparative reconstruction of the lost Paramāra-period shrine at Vidisha. v10.4c incorporates continuous gavākṣa jālas into all four cardinal faces of each elevation hypothesis. The model draws on surviving platform masonry and comparative Bhūmija architecture. See [provenance and modelling assumptions](docs/provenance.md).
 
 ![v10.0 archival preview](viewer/poster.png)
 
@@ -18,12 +18,14 @@ python geometry/bijamandal_v10_1_bhadras.py
 python geometry/bijamandal_v10_2_hypotheses.py
 python geometry/bijamandal_v10_3_integration.py
 npm run models
+python geometry/bijamandal_v10_4c_integration.py web
+node scripts/prepare-lata-integration.mjs
 npm run dev
 ```
 
-Open the local URL printed by Vite. The viewer starts on v10.3 H1 and loads other versions when selected. Drag to orbit, right-drag or Shift-drag to pan, and scroll or pinch to zoom. The model view also supports arrow keys, plus and minus, and R to reset. Choose **Entrance** or select an annotation for a closer look. Use **Cross-section** to cut along a cardinal axis or at a height, move the cut, and reverse the retained side. The clipping plane exposes the existing geometry and leaves intersected surfaces open.
+Open the local URL printed by Vite. The viewer starts on v10.4c H1 and loads other versions when selected. Drag to orbit, right-drag or Shift-drag to pan, and scroll or pinch to zoom. The model view also supports arrow keys, plus and minus, and R to reset. Choose **Entrance** or select an annotation for a closer look. Use **Cross-section** to cut along a cardinal axis or at a height, move the cut, and reverse the retained side. The clipping plane exposes the existing geometry and leaves intersected surfaces open.
 
-Choose H1, H2, or H3 under **v10.3 refined kūṭastambhas** or **v10.2 elevation hypotheses**. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use the **Refined kūṭastambhas** layer to isolate the effect of the new upper-tier components.
+Choose H1, H2, or H3 under **v10.4c cardinal latās**, **v10.3 refined kūṭastambhas**, or **v10.2 elevation hypotheses**. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use **Gavākṣa jāla** to turn the v10.4c carving on or off independently of the mahānāsīs, spine and rails.
 
 Use **Open local GLB** to open a self-contained model on your device. Bundled models include project-specific annotations and dimensions.
 
@@ -33,14 +35,15 @@ Use **Open local GLB** to open a self-contained model on your device. Bundled mo
 - `geometry/bijamandal_v10_1_bhadras.py` adds the four compositions to the archived baseline and writes the full-detail v10.1 GLB to `viewer/generated/`. It checks the exported bounds, original mesh-node roster, and location of new relief relative to the clear doorway height.
 - `geometry/bijamandal_v10_2_hypotheses.py` reads that full-detail v10.1 export and generates three independent elevations. It takes optional positional arguments `H1`, `H2`, or `H3` to generate just those hypotheses. See [v10.2 provenance](docs/provenance.md#v102-bhūmija-elevation-hypotheses) and [verification files](geometry/verification/v10.2/).
 - `geometry/bijamandal_v10_3_integration.py` builds three new GLBs from the archived v10.2 elevations and replaces the upper kūṭastambha chains with the reviewed v10.3b components. It accepts optional arguments `H1`, `H2` or `H3`. See the [integration checks](geometry/verification/v10.3/).
-- `npm run models` generates separate, simplified Meshopt GLBs in `viewer/generated/`. The viewer groups repeated geometry into GPU instances, caps device pixel ratio and redraws on demand, except during auto-rotation. Keep the full-detail models for archival inspection or editing.
+- `geometry/bijamandal_v10_4c_integration.py web` generates the three accepted ornament meshes. `node scripts/prepare-lata-integration.mjs` instances them in the v10.3 web scenes, verifies retained mesh data and writes the v10.4c web models. See the [four-face verification](geometry/verification/v10.4c-integration/).
+- `npm run models` generates the earlier, simplified Meshopt GLBs in `viewer/generated/`. The viewer groups repeated geometry into GPU instances, caps device pixel ratio and redraws on demand, except during auto-rotation. Keep the full-detail models for archival inspection or editing.
 - `geometry/build.py` retains the full plan-to-temple pipeline. It generates a fresh baseline and adds v10.1 in `viewer/generated/`. The pipeline also regenerates historical intermediate checks and previews in `geometry/`, so run it in a disposable copy when comparing results against the checked-in files. Satellite registration is a separate research step requiring the original private imagery.
 
 ## Static build and checks
 
 ```sh
 npm run build          # App and local-file picker
-npm run build:models   # App and the eight generated web GLBs
+npm run build:models   # App and the eleven generated web GLBs
 npm run preview
 ```
 
