@@ -51,6 +51,8 @@ Both builds write to `dist/` and work under a project subpath. To test either bu
 
 ## GitHub Pages
 
+See the [v10.4c production verification and live benchmark](docs/v10.4c-release-verification.md).
+
 The workflow is manually dispatched from the default branch. On a Pages-eligible GitHub plan, select **GitHub Actions** under **Settings → Pages**, then run **Deploy viewer to Pages**. The default publishes the app with a local-file picker. It does not include the archived model, generated models, poster, or research material.
 
 To publish the derived GLBs publicly, first approve them for public distribution. Set the repository Actions variable `PAGES_MODEL_PUBLIC_APPROVED=true` and dispatch the workflow with **Include the approved web models and elevation hypotheses** selected. The workflow builds the web derivatives on the runner and uploads only `dist/`. GitHub Pages visibility is separate from repository visibility. [GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [GitHub Pages site visibility](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)

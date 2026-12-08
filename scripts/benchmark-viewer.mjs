@@ -8,7 +8,9 @@ const output = process.argv[3];
 const trials = Number(process.env.BIJAMANDAL_BENCH_TRIALS ?? 2);
 if (!Number.isInteger(trials) || trials < 1) throw new Error('Choose a positive trial count.');
 const viewport = { width: 1280, height: 900 };
-const rendererArgs = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'];
+const rendererArgs = process.env.BIJAMANDAL_BENCH_SOFTWARE === '1'
+  ? ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']
+  : ['--enable-gpu'];
 const server = publicUrl ? null : await preview({ preview: { host: '127.0.0.1', port: 4195, strictPort: true } });
 const baseUrl = publicUrl ?? 'http://127.0.0.1:4195/';
 const browser = await chromium.launch({ executablePath: process.env.BIJAMANDAL_CHROMIUM, args: rendererArgs });
@@ -30,7 +32,8 @@ try {
             const data = [];
             const contexts = new WeakMap();
             const api = WebGL2RenderingContext.prototype;
-            const originalClear = api.clear;
+            const requestFrame = window.requestAnimationFrame;
+            let draws = 0;
             const originalBind = api.bindBuffer;
             const originalData = api.bufferData;
             const originalDelete = api.deleteBuffer;
@@ -38,11 +41,18 @@ try {
               if (!contexts.has(gl)) contexts.set(gl, { bindings: new Map(), sizes: new Map(), total: 0 });
               return contexts.get(gl);
             };
-            api.clear = function (...args) {
-              if (this.canvas.id === 'canvas' && (args[0] & this.COLOR_BUFFER_BIT) &&
-                  !document.querySelector('#metrics')?.hidden) frames.push(performance.now());
-              return originalClear.apply(this, args);
-            };
+            for (const command of ['drawElements', 'drawArrays', 'drawElementsInstanced', 'drawArraysInstanced']) {
+              const draw = api[command];
+              api[command] = function (...args) {
+                if (this.canvas.id === 'canvas') draws += 1;
+                return draw.apply(this, args);
+              };
+            }
+            window.requestAnimationFrame = (callback) => requestFrame.call(window, (time) => {
+              const before = draws;
+              callback(time);
+              if (draws > before && !document.querySelector('#metrics')?.hidden) frames.push(performance.now());
+            });
             api.bindBuffer = function (target, buffer) {
               if (this.canvas.id === 'canvas') bufferState(this).bindings.set(target, buffer);
               return originalBind.call(this, target, buffer);
@@ -69,7 +79,7 @@ try {
               }
               return originalDelete.call(this, buffer);
             };
-            window.viewerBench = { frames, data };
+            window.viewerBench = { frames, data, draws: () => draws };
           });
           await page.goto(baseUrl, { waitUntil: 'domcontentloaded' });
           const chooser = page.getByLabel('Model version');
@@ -94,15 +104,21 @@ try {
           }, model);
           await cdp.send('HeapProfiler.collectGarbage');
           const heap = await cdp.send('Runtime.getHeapUsage');
-          await page.getByText('Display', { exact: true }).click();
           await page.getByLabel('Show markers on model').uncheck();
-          await page.evaluate(() => { window.viewerBench.frames.length = 0; });
-          await page.getByLabel('Auto-rotate').check();
-          await page.waitForFunction(() => window.viewerBench.frames.length >= 14, null, { timeout: 45_000 });
-          await page.getByLabel('Auto-rotate').uncheck();
-          const frameIntervals = await page.evaluate(() => {
-            const times = window.viewerBench.frames.slice(2, 14);
-            return times.slice(1).map((t, i) => t - times[i]);
+          const frameIntervals = await page.evaluate(async () => {
+            const canvas = document.querySelector('#canvas');
+            const gl = canvas.getContext('webgl2');
+            const samples = [];
+            for (let index = 0; index < 6; index++) {
+              const start = performance.now();
+              const before = window.viewerBench.draws();
+              canvas.dispatchEvent(new KeyboardEvent('keydown', { key: index % 2 ? 'ArrowRight' : 'ArrowLeft', bubbles: true }));
+              await new Promise(resolve => requestAnimationFrame(resolve));
+              gl.finish();
+              if (window.viewerBench.draws() <= before) throw new Error('Orbit did not draw a frame.');
+              if (index > 0) samples.push(performance.now() - start);
+            }
+            return samples;
           });
           results.push({ model, trial, ...initial, heap, frameIntervalsMs: frameIntervals });
           const average = frameIntervals.reduce((sum, ms) => sum + ms, 0) / frameIntervals.length;
