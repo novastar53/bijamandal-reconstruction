@@ -28,3 +28,7 @@ Every architectural pull request should include the following.
 - **Deviations from the specification** with the reason and effect of each change. State when the implementation follows the linked issue in full.
 
 Once the revision is approved, update [`docs/provenance.md`](provenance.md) as part of landing it. Record the accepted interpretation, supporting sources, uncertainty, and any approved changes to dimensions or assumptions. Link the issue and pull request so both sessions can trace the decision to the version and its checks.
+
+## Deploy major revisions
+
+For major viewer or model revisions, commit and push the changes, then deploy the merged pull request to GitHub Pages in the same work session. Verify that the live viewer and affected models load before reporting completion. Include assets approved for public distribution. [Pages deployment instructions](../README.md#github-pages)
