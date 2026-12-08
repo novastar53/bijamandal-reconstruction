@@ -1,0 +1,30 @@
+{
+  "principal": {
+    "normalized_extents_m": [
+      0.49,
+      0.45768491,
+      1.0
+    ],
+    "vertical_shares": {
+      "roof": 0.5,
+      "shaft": 0.35,
+      "pillar_mouldings": 0.15
+    },
+    "closed_parts": 62,
+    "positive_overlap_connections": 121
+  },
+  "nandi": {
+    "normalized_extents_m": [
+      0.29,
+      0.33978676,
+      1.0
+    ],
+    "vertical_shares": {
+      "roof": 0.53,
+      "shaft": 0.3,
+      "pillar_mouldings": 0.17
+    },
+    "closed_parts": 26,
+    "positive_overlap_connections": 47
+  }
+}

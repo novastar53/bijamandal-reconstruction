@@ -85,13 +85,13 @@ def compass(row):
     return radial, tangential
 
 
-def place_shrine(row, tier, elevation, base):
+def place_shrine(row, tier, elevation, base, *, builder=build_shrine):
     shrine = kind(row)
     _, width, depth = test_widths(tier, elevation, shrine)
-    lower = .80 * np.asarray(legacy_size(shrine, tier, elevation, 0.))
-    upper = .80 * np.asarray(legacy_size(shrine, tier, elevation, 1.))
-    parts = build_shrine(shrine, height=tier.height, width=width, depth=depth,
-                         bottom_seat=lower, top_seat=upper)
+    lower = tuple(.80 * np.asarray(legacy_size(shrine, tier, elevation, 0.)))
+    upper = tuple(.80 * np.asarray(legacy_size(shrine, tier, elevation, 1.)))
+    parts = builder(shrine, height=tier.height, width=width, depth=depth,
+                    bottom_seat=lower, top_seat=upper)
     n, u = compass(row)
     base_radius = rad(base, n)
     for mesh in parts.values():

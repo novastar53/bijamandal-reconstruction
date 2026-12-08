@@ -52,8 +52,8 @@ def verify_component_attachment(parts):
     return sum(map(len, neighbors.values())) // 2
 
 
-def build_isolated(output_dir, figures_dir):
-    components = {kind: build_shrine(kind) for kind in ("principal", "nandi")}
+def build_isolated(output_dir, figures_dir, *, builder=build_shrine, version="v10.3", notes=None):
+    components = {kind: builder(kind) for kind in ("principal", "nandi")}
     summary = {}
     for kind, profile in (("principal", PRINCIPAL), ("nandi", NANDI)):
         parts = components[kind]
@@ -74,7 +74,7 @@ def build_isolated(output_dir, figures_dir):
             "closed_parts": len(parts),
             "positive_overlap_connections": verify_component_attachment(parts),
         }
-    isolated_plate(components, figures_dir / "v10.3-isolated-components.png")
+    isolated_plate(components, figures_dir / f"{version}-isolated-components.png", version=version, notes=notes)
     (output_dir / "isolated-checks.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(json.dumps(summary, indent=2), flush=True)
 

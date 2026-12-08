@@ -56,12 +56,12 @@ def title(draw, name, subtitle):
     draw.text((54, 87), subtitle, font=font(19), fill=MUTED)
 
 
-def isolated_plate(components, destination):
+def isolated_plate(components, destination, *, version="v10.3", notes=None):
     width, height, gap = 1340, 1130, 16
     photo_w, photo_h = 397, 408
     plate = Image.new("RGB", (width, height), PAPER)
     draw = ImageDraw.Draw(plate)
-    title(draw, "Kūṭastambha component study", "Bijamaṇḍal v10.3 · Isolated stone studies at equal height")
+    title(draw, "Kūṭastambha component study", f"Bijamaṇḍal {version} · Isolated stone studies at equal height")
     rows = [
         ("principal", "Principal kūṭastambha", "Three roof registers · paired pavilions · ribbed crest"),
         ("nandi", "Embedded nandī", "Two roof registers · shallow frontal pavilions · broad rear seat"),
@@ -70,7 +70,7 @@ def isolated_plate(components, destination):
         mesh = trimesh.util.concatenate(list(components[kind].values()))
         y = 183 + row * 468
         draw.text((53, y - 41), heading, font=font(23, serif=True), fill=INK)
-        draw.text((1282, y - 31), note, anchor="ra", font=font(16), fill=MUTED)
+        draw.text((1282, y - 31), notes[kind] if notes else note, anchor="ra", font=font(16), fill=MUTED)
         for i, (label, view) in enumerate([("Front", FRONT), ("Side", SIDE), ("Oblique", OBLIQUE)]):
             x = 52 + i * (photo_w + gap)
             panel = render(mesh, view, (photo_w, photo_h), 338)
@@ -89,12 +89,12 @@ def isolated_plate(components, destination):
     plate.save(destination, optimize=True)
 
 
-def quadrant_plate(models, destination):
+def quadrant_plate(models, destination, *, subtitle=None):
     panel_w, panel_h = (635 if len(models) == 2 else 419), 510
     plate = Image.new("RGB", (1370, 720), PAPER)
     draw = ImageDraw.Draw(plate)
-    title(draw, "Two bhūmis in the northeast quadrant",
-          "Bijamaṇḍal v10.3 · Bhūmis 6–7 · Oblique orthographic views at the same scale")
+    title(draw, "Northeast quadrant comparison" if subtitle else "Two bhūmis in the northeast quadrant",
+          subtitle or "Bijamaṇḍal v10.3 · Bhūmis 6–7 · Oblique orthographic views at the same scale")
     direction = QUADRANT_VIEW
     projections = [project(mesh, direction)[0][:, :2] for _, _, mesh in models]
     lo = np.min([vertices.min(axis=0) for vertices in projections], axis=0)

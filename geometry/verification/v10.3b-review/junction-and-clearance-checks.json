@@ -1,0 +1,206 @@
+{
+  "h1-first-junction": {
+    "hypothesis": "v10.2-h1",
+    "tower_height_m": 82.49,
+    "tier_boundaries_m": [
+      27.29,
+      34.55315789
+    ],
+    "tier_sampling": [
+      {
+        "bhumi": 2,
+        "planes": 500,
+        "decorative_parts_scheduled": 324
+      }
+    ],
+    "sampled_sections": 500,
+    "minimum_chain_clearance_m": 0.20888381,
+    "minimum_cardinal_clearance_m": 1.20229279,
+    "minimum_attachment_m2": 0.08854798,
+    "minimum_visible_nandi_share": 0.27577578,
+    "matched_bearings": [],
+    "retained_junction": {
+      "surface": "first",
+      "largest_unfitted_overhang_m2": 0.08943211,
+      "minimum_supported_share": 1.0,
+      "maximum_unsupported_m2": 0.0,
+      "maximum_plane_difference_m": 4.1e-07
+    }
+  },
+  "h1-bhumis-6-7": {
+    "hypothesis": "v10.2-h1",
+    "tower_height_m": 82.49,
+    "tier_boundaries_m": [
+      53.07421053,
+      58.15842105,
+      62.69789474
+    ],
+    "tier_sampling": [
+      {
+        "bhumi": 6,
+        "planes": 503,
+        "decorative_parts_scheduled": 324
+      },
+      {
+        "bhumi": 7,
+        "planes": 503,
+        "decorative_parts_scheduled": 324
+      }
+    ],
+    "sampled_sections": 1006,
+    "minimum_chain_clearance_m": 0.46915265,
+    "minimum_cardinal_clearance_m": 1.46856955,
+    "minimum_attachment_m2": 0.01077531,
+    "minimum_visible_nandi_share": 0.32692192,
+    "matched_bearings": [
+      {
+        "elevation_m": 58.15842105,
+        "minimum_contact_area_m2": 0.02989142,
+        "maximum_bearing_deviation_m": 0.0
+      }
+    ],
+    "retained_junction": {
+      "surface": "vedi",
+      "largest_unfitted_overhang_m2": 0.00051884,
+      "minimum_supported_share": 1.0,
+      "maximum_unsupported_m2": 0.0,
+      "maximum_plane_difference_m": 3.13e-07
+    }
+  },
+  "h2-first-junction": {
+    "hypothesis": "v10.2-h2",
+    "tower_height_m": 85.75842105,
+    "tier_boundaries_m": [
+      27.29,
+      34.55315789
+    ],
+    "tier_sampling": [
+      {
+        "bhumi": 2,
+        "planes": 500,
+        "decorative_parts_scheduled": 324
+      }
+    ],
+    "sampled_sections": 500,
+    "minimum_chain_clearance_m": 0.20915791,
+    "minimum_cardinal_clearance_m": 1.20031394,
+    "minimum_attachment_m2": 0.08929334,
+    "minimum_visible_nandi_share": 0.27577477,
+    "matched_bearings": [],
+    "retained_junction": {
+      "surface": "first",
+      "largest_unfitted_overhang_m2": 0.08943211,
+      "minimum_supported_share": 1.0,
+      "maximum_unsupported_m2": 0.0,
+      "maximum_plane_difference_m": 4.1e-07
+    }
+  },
+  "h2-bhumis-6-7": {
+    "hypothesis": "v10.2-h2",
+    "tower_height_m": 85.75842105,
+    "tier_boundaries_m": [
+      54.16368421,
+      59.97421053,
+      65.42157895
+    ],
+    "tier_sampling": [
+      {
+        "bhumi": 6,
+        "planes": 503,
+        "decorative_parts_scheduled": 324
+      },
+      {
+        "bhumi": 7,
+        "planes": 504,
+        "decorative_parts_scheduled": 324
+      }
+    ],
+    "sampled_sections": 1007,
+    "minimum_chain_clearance_m": 0.47681906,
+    "minimum_cardinal_clearance_m": 1.48147577,
+    "minimum_attachment_m2": 0.01076443,
+    "minimum_visible_nandi_share": 0.3274569,
+    "matched_bearings": [
+      {
+        "elevation_m": 59.97421053,
+        "minimum_contact_area_m2": 0.0309419,
+        "maximum_bearing_deviation_m": 0.0
+      }
+    ],
+    "retained_junction": {
+      "surface": "vedi",
+      "largest_unfitted_overhang_m2": 0.00051686,
+      "minimum_supported_share": 1.0,
+      "maximum_unsupported_m2": 0.0,
+      "maximum_plane_difference_m": 1.494e-06
+    }
+  },
+  "h3-first-junction": {
+    "hypothesis": "v10.2-h3",
+    "tower_height_m": 96.29,
+    "tier_boundaries_m": [
+      27.29,
+      34.55315789
+    ],
+    "tier_sampling": [
+      {
+        "bhumi": 2,
+        "planes": 501,
+        "decorative_parts_scheduled": 324
+      }
+    ],
+    "sampled_sections": 501,
+    "minimum_chain_clearance_m": 0.20981006,
+    "minimum_cardinal_clearance_m": 1.19560619,
+    "minimum_attachment_m2": 0.09107914,
+    "minimum_visible_nandi_share": 0.27577235,
+    "matched_bearings": [],
+    "retained_junction": {
+      "surface": "first",
+      "largest_unfitted_overhang_m2": 0.08943211,
+      "minimum_supported_share": 1.0,
+      "maximum_unsupported_m2": 0.0,
+      "maximum_plane_difference_m": 4.1e-07
+    }
+  },
+  "h3-bhumis-8-9": {
+    "hypothesis": "v10.2-h3",
+    "tower_height_m": 96.29,
+    "tier_boundaries_m": [
+      65.42157895,
+      70.50578947,
+      75.22684211
+    ],
+    "tier_sampling": [
+      {
+        "bhumi": 8,
+        "planes": 504,
+        "decorative_parts_scheduled": 324
+      },
+      {
+        "bhumi": 9,
+        "planes": 504,
+        "decorative_parts_scheduled": 324
+      }
+    ],
+    "sampled_sections": 1008,
+    "minimum_chain_clearance_m": 0.46336557,
+    "minimum_cardinal_clearance_m": 1.44189531,
+    "minimum_attachment_m2": 0.01073844,
+    "minimum_visible_nandi_share": 0.3242588,
+    "matched_bearings": [
+      {
+        "elevation_m": 70.50578947,
+        "minimum_contact_area_m2": 0.02622895,
+        "maximum_bearing_deviation_m": 0.0
+      }
+    ],
+    "retained_junction": {
+      "surface": "vedi",
+      "largest_unfitted_overhang_m2": 0.00051217,
+      "minimum_supported_share": 1.0,
+      "maximum_unsupported_m2": 0.0,
+      "maximum_plane_difference_m": 2.682e-06
+    }
+  }
+}

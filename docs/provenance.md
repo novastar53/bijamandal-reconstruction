@@ -84,3 +84,27 @@ The isolated principal and nandī have 26 and 17 closed stone parts respectively
 - [Two-bhūmi quadrants of H1, H2, and H3](figures/v10.3-quadrant-hypotheses.png)
 
 Run `python geometry/study_v10_3_kutastambhas.py isolated` for the component stage, or run it with `quadrants` for the two-bhūmi studies. Each stage writes the GLBs, plates and check data to `viewer/generated/v10.3-review/` by default. Use **Open local GLB** in the existing viewer to examine the meshes. Integration into the complete hypotheses follows review.
+
+## v10.3b review refinement
+
+The revised principal keeps the 50:35:15 division. A continuous curved roof carries domed miniature pavilions and a central row of gables with recessed fields and projecting archivolts. The independently proportioned nandī has a fuller exposed shoulder, a framed shaft, and two gabled pavilions. The trial width recovery remains 30% for the principal and 10% for the nandī. The refinements deepen the relief locally at the inherited ratha centerlines. The archived taper, base, tier elevations, and three reconstruction heights supply the fixed geometry for review. [Draft PR #5](https://github.com/novastar53/bijamandal-reconstruction/pull/5)
+
+Hardy's measured Udayeśvara division remains the source for the principal's vertical proportions. His photograph of domed kūṭas grouped within the miniature śikharas and Tichit's account of curvilinear miniature superstructures inform the new silhouette. Goṇḍeśvara remains the secondary comparison. The exact curve, number and placement of pavilions, gable profiles, relief depth and degree of nandī emergence are conjectural. [Hardy (2023), p. 282](https://doi.org/10.1515/9783110979855-009) · [Hardy (2009), Fig. 3](https://www.cardiff.ac.uk/__data/assets/pdf_file/0006/1344345/Dravida-Temples-in-the-Samaranganasutradhara-by-Adam-Hardy.pdf#page=3) · [Tichit (2012), p. 4](https://www.persee.fr/doc/arasi_0004-3958_2012_num_67_1_1770?pageId=T1_4) · [Krishna Deva (1975), pp. 103–104](https://doi.org/10.5281/zenodo.4287069)
+
+### Actual embedment
+
+The horizontal plates compare the same stone sections in v10.2, the initial v10.3 trial (v10.3a), and v10.3b. The plots cut the archived core and the actual shrine triangles and show the exposed and embedded areas. The four nandīs average about 51–52% exposed at the shaft cut in the revised studies, up from about 41% in v10.3a. At the roof cut their exposed share rises from about 29% to 41–42%. These percentages describe the two selected horizontal cuts in H1 bhūmi 6 and H3 bhūmi 9. [H1 horizontal sections](figures/v10.3b-h1-horizontal-embedment.png) · [H3 horizontal sections](figures/v10.3b-h3-horizontal-embedment.png)
+
+### Clearance and junctions
+
+The northeast-quadrant tests cover bhūmi 2 in all three hypotheses, bhūmis 6–7 in H1 and H2, and bhūmis 8–9 in H3. The 4,522 sampled planes include regularly spaced heights, structural profile breaks, and cuts at the limits, interiors, and projected extrema of decorative meshes. Each tested tier schedules 324 decorative placements. The smallest sampled chain clearance is 0.209 m, the smallest cardinal relief-envelope clearance is 1.196 m, and the smallest sampled core attachment is 0.0107 m². All three new-to-new tier joints retain matching bearings.
+
+The standard first-bhūmi bearing overhung the retained stone by up to 0.0894 m². The standard vedī bearing overhung by up to 0.00052 m². The trial now fits just the end faces at those retained interfaces, blending back into the existing collar. All 54 fitted or already supported seats have complete coverage within the 0.0000001 m² tolerance at the checked archived contact sections. The greatest archived plane difference is 2.7 µm. The bearing checks use cuts 20 µm inside the archived cap faces to avoid slicing directly on a triangulated plane. These are geometric checks on selected quadrants and planes. Unsampled interference and structural performance remain outside the review. [Verification records](../geometry/verification/v10.3b-review/)
+
+### Review renders
+
+- [Isolated orthographic front, side, and oblique views](figures/v10.3b-isolated-components.png)
+- [Retained bhūmi 1 and revised bhūmi 2](figures/v10.3b-first-bhumi-junction.png)
+- [H1 bhūmis 6–7](figures/v10.3b-h1-bhumis-6-7.png), [H2 bhūmis 6–7](figures/v10.3b-h2-bhumis-6-7.png), and [H3 bhūmis 8–9](figures/v10.3b-h3-bhumis-8-9.png), each with the retained vedī
+
+Run `python geometry/study_v10_3b_kutastambhas.py all` with the v10.2 full-detail GLBs in `viewer/generated/`. The script writes the review meshes, figures, and measurements to `viewer/generated/v10.3b-review/`. Integration into the complete models follows review. The Gaussian splat and archaeological wireframe overlay follow their separate track.
