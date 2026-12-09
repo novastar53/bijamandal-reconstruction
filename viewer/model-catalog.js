@@ -9,6 +9,9 @@ export const hypotheses = [
 const lataModels = study.hypotheses.map((model) => ({
   ...model, id: model.id.replace('v10.2', 'v10.4c'), group: 'v10.4c cardinal latās',
 }));
+export const reviewModels = study.hypotheses.map((model) => ({
+  ...model, id: model.id.replace('v10.2', 'v10.5d'), group: 'v10.5d mahānāsī review',
+}));
 export const defaultModel = lataModels[0].id;
 export const modelCatalog = [
   ...lataModels,

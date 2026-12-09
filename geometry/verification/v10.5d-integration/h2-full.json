@@ -1,0 +1,842 @@
+{
+  "height_m": 85.75842045031095,
+  "repeats_per_face": 58,
+  "extent_m": [
+    56.400001525878906,
+    85.75842045031095,
+    56.400001525878906
+  ],
+  "export": {
+    "removed_only_legacy_carving_nodes": 76,
+    "retained_nodes": 1078,
+    "shared_mahanasi_meshes": 1,
+    "unchanged_v10_4c_meshes_and_transforms": true,
+    "glb_bytes": 148535508
+  },
+  "cardinals": {
+    "east": {
+      "retained_seat": "mahanasi_seat_0",
+      "horizontal_plane_count": 261,
+      "transition_cap": {
+        "elevation": {
+          "cap_pixels_without_context": 6117,
+          "visible_cap_pixels": 0
+        },
+        "oblique north": {
+          "cap_pixels_without_context": 9358,
+          "visible_cap_pixels": 0
+        },
+        "oblique south": {
+          "cap_pixels_without_context": 9356,
+          "visible_cap_pixels": 0
+        }
+      },
+      "retained_nodes_considered": 1078,
+      "broad_phase_candidates": 21,
+      "minimum_xy_separation_for_horizontally_culled_nodes_m": 3.0,
+      "unexpected_retained_contacts": {},
+      "minimum_sampled_kutastambha_clearance_m": 1.8725247671471725,
+      "min_sampled_seat_bearing_m2": 0.5936932363648911,
+      "lata_bearing_planes": 19,
+      "max_retained_stone_in_air_m2": 0.0,
+      "max_retained_edges_in_air_m": 0.0,
+      "accepted_envelope_bounds_m": [
+        [
+          15.6423669870328,
+          -2.496774188976465,
+          23.538421052631577
+        ],
+        [
+          18.218476204424103,
+          2.496774188976465,
+          28.438421052631575
+        ]
+      ],
+      "trial_bounds_m": [
+        [
+          15.6423669870328,
+          -2.496774188976465,
+          23.538421052631577
+        ],
+        [
+          18.218476204424103,
+          2.496774188976465,
+          28.438421052631575
+        ]
+      ],
+      "aperture_depth_u": 0.132,
+      "aperture_depth_in_model_m": 0.6666,
+      "envelope_height_m": 4.9,
+      "envelope_nominal_width_m": 5.05,
+      "open_air_at_test_planes": 122,
+      "trial_bore_intrusions_m2": {},
+      "retained_contacts": {
+        "bhadra_transition_course_3_1": {
+          "group": "other retained architecture",
+          "max_shared_section_m2": 5.973343744145916,
+          "max_boundary_in_trial_m": 4.897389122,
+          "contact_height_range_m": [
+            23.538531052631576,
+            23.620194052631575
+          ]
+        },
+        "cornice": {
+          "group": "other retained architecture",
+          "max_shared_section_m2": 5.890208561070843,
+          "max_boundary_in_trial_m": 7.560544528000001,
+          "contact_height_range_m": [
+            23.538531052631576,
+            23.647415052631576
+          ]
+        },
+        "mahanasi_seat_0": {
+          "group": "retained seat",
+          "max_shared_section_m2": 5.411688988390381,
+          "max_boundary_in_trial_m": 5.497387595999996,
+          "contact_height_range_m": [
+            23.538531052631576,
+            28.438311052631576
+          ]
+        },
+        "N1-1": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "N4-4": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "S1-2": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "S4-6": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "tier_backing": {
+          "group": "tower backing",
+          "max_shared_section_m2": 1.868243443715669,
+          "max_boundary_in_trial_m": 6.093071835667161,
+          "contact_height_range_m": [
+            23.674636052631577,
+            27.267808052631576
+          ]
+        },
+        "kutastambha_b2_N1-1": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_N4-4": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_S1-2": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_S4-6": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "upper_backing": {
+          "group": "tower backing",
+          "max_shared_section_m2": 0.9137474482464326,
+          "max_boundary_in_trial_m": 2.3824645312946373,
+          "contact_height_range_m": [
+            27.295029052631577,
+            28.438311052631576
+          ]
+        },
+        "gavaksha_jala_east": {
+          "group": "latā",
+          "max_shared_section_m2": 0.14044516985600566,
+          "max_boundary_in_trial_m": 2.7874656400000015,
+          "contact_height_range_m": [
+            28.111659052631577,
+            28.438311052631576
+          ]
+        },
+        "lata_rail_-1_0_0": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_-1_1_0": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_-1_2_0": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_0_0": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_1_0": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_2_0": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_spine_0": {
+          "group": "latā",
+          "max_shared_section_m2": 0.9429565067060179,
+          "max_boundary_in_trial_m": 1.39373282,
+          "contact_height_range_m": [
+            28.111659052631577,
+            28.438311052631576
+          ]
+        }
+      }
+    },
+    "north": {
+      "retained_seat": "mahanasi_seat_1",
+      "horizontal_plane_count": 261,
+      "transition_cap": {
+        "elevation": {
+          "cap_pixels_without_context": 6117,
+          "visible_cap_pixels": 0
+        },
+        "oblique north": {
+          "cap_pixels_without_context": 9358,
+          "visible_cap_pixels": 0
+        },
+        "oblique south": {
+          "cap_pixels_without_context": 9356,
+          "visible_cap_pixels": 0
+        }
+      },
+      "retained_nodes_considered": 1078,
+      "broad_phase_candidates": 21,
+      "minimum_xy_separation_for_horizontally_culled_nodes_m": 3.0,
+      "unexpected_retained_contacts": {},
+      "minimum_sampled_kutastambha_clearance_m": 1.8725247671471725,
+      "min_sampled_seat_bearing_m2": 0.5936932363648911,
+      "lata_bearing_planes": 19,
+      "max_retained_stone_in_air_m2": 0.0,
+      "max_retained_edges_in_air_m": 0.0,
+      "accepted_envelope_bounds_m": [
+        [
+          15.6423669870328,
+          -2.496774188976465,
+          23.538421052631577
+        ],
+        [
+          18.218476204424103,
+          2.496774188976465,
+          28.438421052631575
+        ]
+      ],
+      "trial_bounds_m": [
+        [
+          15.6423669870328,
+          -2.496774188976465,
+          23.538421052631577
+        ],
+        [
+          18.218476204424103,
+          2.496774188976465,
+          28.438421052631575
+        ]
+      ],
+      "aperture_depth_u": 0.132,
+      "aperture_depth_in_model_m": 0.6666,
+      "envelope_height_m": 4.9,
+      "envelope_nominal_width_m": 5.05,
+      "open_air_at_test_planes": 122,
+      "trial_bore_intrusions_m2": {},
+      "retained_contacts": {
+        "bhadra_transition_course_3_2": {
+          "group": "other retained architecture",
+          "max_shared_section_m2": 5.973343744145916,
+          "max_boundary_in_trial_m": 4.897389122,
+          "contact_height_range_m": [
+            23.538531052631576,
+            23.620194052631575
+          ]
+        },
+        "cornice": {
+          "group": "other retained architecture",
+          "max_shared_section_m2": 5.890208561070847,
+          "max_boundary_in_trial_m": 7.560544527999996,
+          "contact_height_range_m": [
+            23.538531052631576,
+            23.647415052631576
+          ]
+        },
+        "mahanasi_seat_1": {
+          "group": "retained seat",
+          "max_shared_section_m2": 5.411688988390381,
+          "max_boundary_in_trial_m": 5.497387595999996,
+          "contact_height_range_m": [
+            23.538531052631576,
+            28.438311052631576
+          ]
+        },
+        "N1-4": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "N2-1": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "S1-6": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "S2-2": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "tier_backing": {
+          "group": "tower backing",
+          "max_shared_section_m2": 1.8682434437156654,
+          "max_boundary_in_trial_m": 6.093071835667163,
+          "contact_height_range_m": [
+            23.674636052631577,
+            27.267808052631576
+          ]
+        },
+        "kutastambha_b2_N1-4": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_N2-1": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_S1-6": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_S2-2": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "upper_backing": {
+          "group": "tower backing",
+          "max_shared_section_m2": 0.9137474482464323,
+          "max_boundary_in_trial_m": 2.3824645312946373,
+          "contact_height_range_m": [
+            27.295029052631577,
+            28.438311052631576
+          ]
+        },
+        "gavaksha_jala_north": {
+          "group": "latā",
+          "max_shared_section_m2": 0.14044516985600566,
+          "max_boundary_in_trial_m": 2.7874656400000015,
+          "contact_height_range_m": [
+            28.111659052631577,
+            28.438311052631576
+          ]
+        },
+        "lata_rail_-1_0_1": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_-1_1_1": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_-1_2_1": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_0_1": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_1_1": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_2_1": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_spine_1": {
+          "group": "latā",
+          "max_shared_section_m2": 0.9429565067060179,
+          "max_boundary_in_trial_m": 1.39373282,
+          "contact_height_range_m": [
+            28.111659052631577,
+            28.438311052631576
+          ]
+        }
+      }
+    },
+    "west": {
+      "retained_seat": "mahanasi_seat_2",
+      "horizontal_plane_count": 261,
+      "transition_cap": {
+        "elevation": {
+          "cap_pixels_without_context": 6117,
+          "visible_cap_pixels": 0
+        },
+        "oblique north": {
+          "cap_pixels_without_context": 9358,
+          "visible_cap_pixels": 0
+        },
+        "oblique south": {
+          "cap_pixels_without_context": 9356,
+          "visible_cap_pixels": 0
+        }
+      },
+      "retained_nodes_considered": 1078,
+      "broad_phase_candidates": 21,
+      "minimum_xy_separation_for_horizontally_culled_nodes_m": 3.0,
+      "unexpected_retained_contacts": {},
+      "minimum_sampled_kutastambha_clearance_m": 1.8725247671471725,
+      "min_sampled_seat_bearing_m2": 0.5936932363648911,
+      "lata_bearing_planes": 19,
+      "max_retained_stone_in_air_m2": 0.0,
+      "max_retained_edges_in_air_m": 0.0,
+      "accepted_envelope_bounds_m": [
+        [
+          15.6423669870328,
+          -2.496774188976465,
+          23.538421052631577
+        ],
+        [
+          18.218476204424103,
+          2.496774188976465,
+          28.438421052631575
+        ]
+      ],
+      "trial_bounds_m": [
+        [
+          15.6423669870328,
+          -2.496774188976465,
+          23.538421052631577
+        ],
+        [
+          18.218476204424103,
+          2.496774188976465,
+          28.438421052631575
+        ]
+      ],
+      "aperture_depth_u": 0.132,
+      "aperture_depth_in_model_m": 0.6666,
+      "envelope_height_m": 4.9,
+      "envelope_nominal_width_m": 5.05,
+      "open_air_at_test_planes": 122,
+      "trial_bore_intrusions_m2": {},
+      "retained_contacts": {
+        "bhadra_transition_course_3_3": {
+          "group": "other retained architecture",
+          "max_shared_section_m2": 5.973343744145916,
+          "max_boundary_in_trial_m": 4.897389122,
+          "contact_height_range_m": [
+            23.538531052631576,
+            23.620194052631575
+          ]
+        },
+        "cornice": {
+          "group": "other retained architecture",
+          "max_shared_section_m2": 5.890208561070847,
+          "max_boundary_in_trial_m": 7.560544527999996,
+          "contact_height_range_m": [
+            23.538531052631576,
+            23.647415052631576
+          ]
+        },
+        "mahanasi_seat_2": {
+          "group": "retained seat",
+          "max_shared_section_m2": 5.411688988390381,
+          "max_boundary_in_trial_m": 5.497387595999996,
+          "contact_height_range_m": [
+            23.538531052631576,
+            28.438311052631576
+          ]
+        },
+        "N2-4": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "N3-1": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "S2-6": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "S3-2": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "tier_backing": {
+          "group": "tower backing",
+          "max_shared_section_m2": 1.8682434437156654,
+          "max_boundary_in_trial_m": 6.093071835667163,
+          "contact_height_range_m": [
+            23.674636052631577,
+            27.267808052631576
+          ]
+        },
+        "kutastambha_b2_N2-4": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_N3-1": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_S2-6": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_S3-2": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "upper_backing": {
+          "group": "tower backing",
+          "max_shared_section_m2": 0.9137474482464323,
+          "max_boundary_in_trial_m": 2.3824645312946373,
+          "contact_height_range_m": [
+            27.295029052631577,
+            28.438311052631576
+          ]
+        },
+        "gavaksha_jala_west": {
+          "group": "latā",
+          "max_shared_section_m2": 0.14044516985600566,
+          "max_boundary_in_trial_m": 2.7874656400000015,
+          "contact_height_range_m": [
+            28.111659052631577,
+            28.438311052631576
+          ]
+        },
+        "lata_rail_-1_0_2": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_-1_1_2": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_-1_2_2": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_0_2": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_1_2": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_2_2": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_spine_2": {
+          "group": "latā",
+          "max_shared_section_m2": 0.9429565067060179,
+          "max_boundary_in_trial_m": 1.39373282,
+          "contact_height_range_m": [
+            28.111659052631577,
+            28.438311052631576
+          ]
+        }
+      }
+    },
+    "south": {
+      "retained_seat": "mahanasi_seat_3",
+      "horizontal_plane_count": 261,
+      "transition_cap": {
+        "elevation": {
+          "cap_pixels_without_context": 6117,
+          "visible_cap_pixels": 0
+        },
+        "oblique north": {
+          "cap_pixels_without_context": 9358,
+          "visible_cap_pixels": 0
+        },
+        "oblique south": {
+          "cap_pixels_without_context": 9356,
+          "visible_cap_pixels": 0
+        }
+      },
+      "retained_nodes_considered": 1078,
+      "broad_phase_candidates": 21,
+      "minimum_xy_separation_for_horizontally_culled_nodes_m": 3.0,
+      "unexpected_retained_contacts": {},
+      "minimum_sampled_kutastambha_clearance_m": 1.8725247671471725,
+      "min_sampled_seat_bearing_m2": 0.5936932363648911,
+      "lata_bearing_planes": 19,
+      "max_retained_stone_in_air_m2": 0.0,
+      "max_retained_edges_in_air_m": 0.0,
+      "accepted_envelope_bounds_m": [
+        [
+          15.6423669870328,
+          -2.496774188976465,
+          23.538421052631577
+        ],
+        [
+          18.218476204424103,
+          2.496774188976465,
+          28.438421052631575
+        ]
+      ],
+      "trial_bounds_m": [
+        [
+          15.6423669870328,
+          -2.496774188976465,
+          23.538421052631577
+        ],
+        [
+          18.218476204424103,
+          2.496774188976465,
+          28.438421052631575
+        ]
+      ],
+      "aperture_depth_u": 0.132,
+      "aperture_depth_in_model_m": 0.6666,
+      "envelope_height_m": 4.9,
+      "envelope_nominal_width_m": 5.05,
+      "open_air_at_test_planes": 122,
+      "trial_bore_intrusions_m2": {},
+      "retained_contacts": {
+        "bhadra_transition_course_3_0": {
+          "group": "other retained architecture",
+          "max_shared_section_m2": 5.973343744145916,
+          "max_boundary_in_trial_m": 4.897389122,
+          "contact_height_range_m": [
+            23.538531052631576,
+            23.620194052631575
+          ]
+        },
+        "cornice": {
+          "group": "other retained architecture",
+          "max_shared_section_m2": 5.890208561070847,
+          "max_boundary_in_trial_m": 7.560544527999996,
+          "contact_height_range_m": [
+            23.538531052631576,
+            23.647415052631576
+          ]
+        },
+        "mahanasi_seat_3": {
+          "group": "retained seat",
+          "max_shared_section_m2": 5.411688988390381,
+          "max_boundary_in_trial_m": 5.497387595999996,
+          "contact_height_range_m": [
+            23.538531052631576,
+            28.438311052631576
+          ]
+        },
+        "N3-4": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "N4-1": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "S3-6": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "S4-2": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "tier_backing": {
+          "group": "tower backing",
+          "max_shared_section_m2": 1.8682434437156654,
+          "max_boundary_in_trial_m": 6.093071835667163,
+          "contact_height_range_m": [
+            23.674636052631577,
+            27.267808052631576
+          ]
+        },
+        "kutastambha_b2_N3-4": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_N4-1": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_S3-6": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "kutastambha_b2_S4-2": {
+          "group": "kūṭastambhas",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "upper_backing": {
+          "group": "tower backing",
+          "max_shared_section_m2": 0.9137474482464323,
+          "max_boundary_in_trial_m": 2.3824645312946373,
+          "contact_height_range_m": [
+            27.295029052631577,
+            28.438311052631576
+          ]
+        },
+        "gavaksha_jala_south": {
+          "group": "latā",
+          "max_shared_section_m2": 0.14044516985600566,
+          "max_boundary_in_trial_m": 2.7874656400000015,
+          "contact_height_range_m": [
+            28.111659052631577,
+            28.438311052631576
+          ]
+        },
+        "lata_rail_-1_0_3": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_-1_1_3": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_-1_2_3": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_0_3": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_1_3": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_rail_1_2_3": {
+          "group": "latā",
+          "max_shared_section_m2": 0.0,
+          "max_boundary_in_trial_m": 0.0,
+          "contact_height_range_m": null
+        },
+        "lata_spine_3": {
+          "group": "latā",
+          "max_shared_section_m2": 0.9429565067060179,
+          "max_boundary_in_trial_m": 1.39373282,
+          "contact_height_range_m": [
+            28.111659052631577,
+            28.438311052631576
+          ]
+        }
+      }
+    }
+  }
+}

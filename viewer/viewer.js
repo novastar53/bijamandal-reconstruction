@@ -1,6 +1,6 @@
 import { LoadingManager, Vector3 } from 'three';
 import { annotations, layers } from './architecture.js';
-import { defaultModel, modelCatalog } from './model-catalog.js';
+import { defaultModel, modelCatalog, reviewModels } from './model-catalog.js';
 import { createStage, disposeScene } from './scene.js';
 
 const $ = (id) => document.getElementById(id);
@@ -10,7 +10,8 @@ const error = $('stage-error');
 const views = [...document.querySelectorAll('[data-view]')];
 const position = new Vector3();
 const projected = new Vector3();
-const comparisonHeight = Math.max(...modelCatalog.map((model) => model.targetHeightM));
+const models = __MAHANASI_REVIEW__ ? [...reviewModels, ...modelCatalog] : modelCatalog;
+const comparisonHeight = Math.max(...models.map((model) => model.targetHeightM));
 const fractions = new Map([[0.25, '¼'], [0.375, '⅜'], [1.125, '1⅛'], [1.5, '1½'], [2, '2']]);
 let stage;
 let bounds;
@@ -112,7 +113,9 @@ function makeAnnotations(canonical) {
   $('annotation-detail').hidden = true;
   markers = [];
   if (!canonical) return;
-  for (const note of annotations) {
+  for (const annotation of annotations) {
+    const note = annotation.id === 'mahanasi' && visible.has('mahanasi')
+      ? { ...annotation, layer: 'mahanasi' } : annotation;
     if (!visible.has(note.layer)) continue;
     const choice = button(note.label, () => selectAnnotation(note));
     choice.dataset.annotation = note.id;
@@ -145,7 +148,8 @@ function makeLayers(keys) {
     input.type = 'checkbox';
     input.checked = true;
     input.addEventListener('change', () => setLayer(key, input.checked));
-    label.append(input, document.createTextNode(title));
+    const labelText = key === 'relief' && visible.has('mahanasi') ? 'Latā spine, rails & seats' : title;
+    label.append(input, document.createTextNode(labelText));
     $('layers').append(label);
   }
 }
@@ -188,7 +192,7 @@ async function loadModel(name, version, getBuffer) {
     bounds = model.bounds;
     modelKind = version;
     modelBytes = buffer.byteLength;
-    const record = modelCatalog.find(({ id }) => id === version);
+    const record = models.find(({ id }) => id === version);
     makeLayers(model.keys);
     makeAnnotations(Boolean(version));
     $('model-title').textContent = version ? 'Reconstruction' : name;
@@ -221,7 +225,7 @@ async function loadModel(name, version, getBuffer) {
 }
 
 function loadVersion(version) {
-  if (!modelCatalog.some(({ id }) => id === version)) return;
+  if (!models.some(({ id }) => id === version)) return;
   loadModel(version, version, async (signal) => {
     const response = await fetch(`./generated/${version}.glb`, { signal });
     if (!response.ok || response.headers.get('content-type')?.includes('text/html')) {
@@ -235,7 +239,7 @@ function initialize() {
   stage = createStage(canvas, updateFrame);
   $('model-picker').hidden = !__MODEL_BUNDLE__;
   const groups = new Map();
-  for (const model of modelCatalog) {
+  for (const model of models) {
     const option = new Option(model.label, model.id);
     if (!model.group) {
       $('version').append(option);

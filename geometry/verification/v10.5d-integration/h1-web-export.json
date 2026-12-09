@@ -1,0 +1,10 @@
+{
+  "compressed_glb_bytes": 26359120,
+  "approved_oriented_triangle_sha256": "21dc7db546e71ab8942a9a601a1a57fccc89ab980cd8627dfd186d652850d140",
+  "removed_legacy_nodes": 76,
+  "retained_mesh_nodes": 1078,
+  "instances": 4,
+  "shared_mahanasi_meshes": 1,
+  "retained_accessors_and_transforms_identical": true,
+  "repeats_per_face": 54
+}
