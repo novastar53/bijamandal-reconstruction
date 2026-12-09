@@ -377,6 +377,14 @@ test('stone release shares lazy maps across rapid surface changes and repeated m
 
 test('stone release recovers from texture errors and supports unavailable floating-point targets', async ({ page }) => {
   test.skip(!hasModels, 'Run against the model-inclusive build.');
+  const hdrRequests = [];
+  const graphicsErrors = [];
+  page.on('request', request => {
+    if (request.url().endsWith('.hdr')) hdrRequests.push(request.url());
+  });
+  page.on('console', message => {
+    if (/GL_INVALID|Framebuffer is incomplete/.test(message.text())) graphicsErrors.push(message.text());
+  });
   // Keep compressed texture detection real and remove only floating-point target support.
   await page.addInitScript(() => {
     const gl = WebGL2RenderingContext.prototype;
@@ -407,6 +415,10 @@ test('stone release recovers from texture errors and supports unavailable floati
   await expect(page.getByRole('checkbox', { name: 'Ambient occlusion' })).toBeDisabled();
   await expect(page.getByRole('checkbox', { name: 'Soft directional shadows' })).toBeChecked();
   expect((await canvas.screenshot()).equals(clay)).toBe(false);
+  const glError = await canvas.evaluate(element => element.getContext('webgl2').getError());
+  expect(glError).toBe(0);
+  expect(graphicsErrors).toEqual([]);
+  expect(hdrRequests).toEqual([]);
 });
 
 test('stone release draws AO in both projections and regenerates shadows once on slider release', async ({ page }) => {
