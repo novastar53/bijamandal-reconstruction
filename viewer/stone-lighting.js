@@ -23,7 +23,6 @@ export function placeSun(light, bounds, azimuth, elevation) {
   camera.far = 3 * halfSpan;
   camera.updateProjectionMatrix();
   light.shadow.normalBias = halfSpan * .00022;
-  light.shadow.needsUpdate = true;
 }
 
 const occlusionFragment = /* glsl */`
@@ -90,6 +89,10 @@ export function createStoneOcclusion(renderer) {
   if (!renderer.extensions.has('EXT_color_buffer_float')
       && !renderer.extensions.has('EXT_color_buffer_half_float')) return null;
 
+  const gl = renderer.getContext();
+  const colourSamples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.RGBA16F, gl.SAMPLES);
+  const depthSamples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.DEPTH_COMPONENT24, gl.SAMPLES);
+  const samples = colourSamples.find(count => count <= 4 && depthSamples.includes(count)) ?? 0;
   let target;
   let quad;
   const size = new THREE.Vector2();
@@ -105,7 +108,7 @@ export function createStoneOcclusion(renderer) {
       target = new THREE.WebGLRenderTarget(size.x, size.y, {
         type: THREE.HalfFloatType, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter,
         depthTexture: new THREE.DepthTexture(size.x, size.y, THREE.UnsignedIntType),
-        samples: Math.min(4, renderer.capabilities.maxSamples),
+        samples,
       });
       quad = new FullScreenQuad(new THREE.ShaderMaterial({
         uniforms, depthTest: false, depthWrite: false, blending: THREE.NoBlending,

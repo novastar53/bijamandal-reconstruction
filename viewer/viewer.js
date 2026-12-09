@@ -29,6 +29,7 @@ function bindDaylight() {
   const quality = $('stone-quality');
   const shadows = $('stone-shadows');
   const ambient = $('stone-occlusion');
+  let sunPointer;
   ambient.disabled = !stage.supportsStoneOcclusion;
   $('stone-occlusion-note').hidden = !ambient.disabled;
 
@@ -36,7 +37,7 @@ function bindDaylight() {
     $('sun-azimuth-value').value = `${azimuth.value.replace('-', '−')}°`;
     $('sun-elevation-value').value = `${elevation.value}°`;
     stage.setLighting(profile.value, azimuth.valueAsNumber, elevation.valueAsNumber, {
-      shadows: shadows.checked, ambientOcclusion: ambient.checked,
+      shadows: shadows.checked, ambientOcclusion: ambient.checked, preview: sunPointer !== undefined,
     });
   }
   profile.addEventListener('change', () => {
@@ -44,8 +45,18 @@ function bindDaylight() {
     elevation.value = daylight[profile.value].elevation;
     update();
   });
-  azimuth.addEventListener('input', update);
-  elevation.addEventListener('input', update);
+  for (const slider of [azimuth, elevation]) {
+    slider.addEventListener('pointerdown', event => {
+      if (event.isPrimary && event.button === 0) sunPointer = event.pointerId;
+    });
+    slider.addEventListener('input', update);
+  }
+  function finishDrag(event) {
+    if (sunPointer === undefined || (event.type !== 'blur' && event.pointerId !== sunPointer)) return;
+    sunPointer = undefined;
+    update();
+  }
+  for (const type of ['pointerup', 'pointercancel', 'blur']) window.addEventListener(type, finishDrag);
   quality.addEventListener('change', () => {
     shadows.checked = quality.value === 'high';
     ambient.checked = shadows.checked && !ambient.disabled;

@@ -93,3 +93,11 @@ Relative to Standard fresh sandstone, the isolated median overheads were 5.42 ms
 The active texture pair still occupies 1.05 MB on the tested KTX2 route. The WebP upload remains about 6.99 MB in RGBA8. The first local basalt selection took 184 ms with KTX2 and 105 ms with WebP, including the daylight texture. A matched sandstone close-up differed by 0.56% RGB RMS across texture formats.
 
 Both build profiles passed. Six model-inclusive browser tests and two asset-free browser tests passed, including archive selection, stable dimensions, independent ornament layers, sectioning under High quality, daylight controls, and opening a local GLB without uploading it. The existing 14 archive checksums matched. The deployed catalogue and publication workflow remain on the released baseline.
+
+### Release checks
+
+Architectural clay is the opening material, and Standard is the default stone rendering quality. While a pointer drags either sunlight slider, the viewer previews the new direction with direct light and suspends shadow-map regeneration. It restores the selected shadows on release or cancellation, with a single refreshed map. Keyboard adjustments update the shadows with the angle. The AO render target uses a sample count supported by both the colour and depth buffers. Devices without the required floating-point target support retain the material and directional-shadow controls.
+
+Browser checks cover delayed and rapid preset changes, repeated model changes, cache reuse for the shared normal and roughness map and HDR environment, failed map requests, retry, and WebP fallback. Orthographic and perspective AO were exercised with zoom, clipping and layer changes. All fourteen production model IDs, their dimensions, the existing archaeological provenance and the publication approval gate were preserved. Physical mobile hardware was unavailable and mobile performance remains unverified.
+
+The distributed Rock 01 and Rock Surface derivatives and the Kloofendal 48d Partly Cloudy (Pure Sky) HDR environment use Poly Haven's CC0 1.0 dedication. The HDR credits are Greg Zaal (original) and Jarod Guest (sky edit). The archaeological photographs served as visual references. [Poly Haven CC0 documentation](https://polyhaven.com/license) · [HDR credits](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky)

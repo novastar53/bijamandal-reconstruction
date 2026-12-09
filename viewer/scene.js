@@ -226,12 +226,15 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   }
 
   function updateShadow() {
-    if (stoneSun.castShadow) renderer.shadowMap.needsUpdate = true;
+    if (stoneSun.castShadow && !lighting.preview) renderer.shadowMap.needsUpdate = true;
   }
 
   function applyLighting() {
     const shadows = Boolean(surface && lighting.shadows);
     stoneSun.castShadow = renderer.shadowMap.enabled = shadows;
+    // Keep the shadow program and map ready while the slider previews direct light.
+    if (lighting.preview) renderer.shadowMap.needsUpdate = false;
+    stoneSun.shadow.intensity = lighting.preview ? 0 : 1;
     for (const mesh of originalMeshes.keys()) mesh.castShadow = mesh.receiveShadow = shadows;
     if (bounds && surface) placeSun(stoneSun, bounds, lighting.azimuth, lighting.elevation);
     stoneSun.intensity = lighting.intensity;
@@ -341,8 +344,8 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
       applySurface();
       return true;
     },
-    setLighting(profile, azimuth, elevation, { shadows, ambientOcclusion }) {
-      lighting = { ...daylight[profile], azimuth, elevation, shadows, ambientOcclusion };
+    setLighting(profile, azimuth, elevation, { shadows, ambientOcclusion, preview = false }) {
+      lighting = { ...daylight[profile], azimuth, elevation, shadows, ambientOcclusion, preview };
       applyLighting();
     },
     supportsStoneOcclusion: Boolean(occlusion),
