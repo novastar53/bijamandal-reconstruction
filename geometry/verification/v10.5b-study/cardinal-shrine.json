@@ -1,0 +1,3348 @@
+{
+  "baseline": "v10.4c H1",
+  "height_m": 82.48999939767938,
+  "archive_sha256": "af934a3a32e03f6cc10c1049ffa44ce9f0a37edf38f48d60304c1f42ada1b7b1",
+  "silhouettes": {
+    "v10.4c_gable_bounds_u": [
+      -0.3872273,
+      0.0591109,
+      0.3872273,
+      0.7847535
+    ],
+    "v10.5_surround_bounds_u": [
+      -0.39115258789062496,
+      0.1558255615234375,
+      0.391152587890625,
+      0.846
+    ],
+    "v10.5b_surround_bounds_u": [
+      -0.40822659301757813,
+      0.15337963867187498,
+      0.40822659301757813,
+      0.893
+    ],
+    "figure_24g_landmarks_normalized": {
+      "Crest top": [
+        0.0,
+        0.9650000000000001
+      ],
+      "Right crest lobe": [
+        0.13707692307692307,
+        0.787423076923077
+      ],
+      "Axial neck": [
+        0.037384615384615384,
+        0.7251153846153847
+      ],
+      "Shoulder": [
+        0.1993846153846154,
+        0.6347692307692308
+      ],
+      "Rim at widest": [
+        0.2959615384615385,
+        0.43226923076923074
+      ],
+      "Right lateral fold": [
+        0.44238461538461543,
+        0.44161538461538463
+      ],
+      "Aperture crown": [
+        0.0,
+        0.5101538461538462
+      ],
+      "Aperture spring": [
+        0.13707692307692307,
+        0.3543846153846154
+      ],
+      "Sill": [
+        0.3800769230769231,
+        0.155
+      ]
+    }
+  },
+  "identical_accepted_bowl_and_throat_triangles": true,
+  "retained_nodes_considered": 1135,
+  "broad_phase_candidates": 21,
+  "excluded_east_carving_for_local_substitution": [
+    "mahanasi_01_onion_gable_0",
+    "mahanasi_02_outer_raised_fillet_0",
+    "mahanasi_03_aperture_moulding_0",
+    "mahanasi_04_secondary_aperture_fillet_0",
+    "mahanasi_05_recessed_bowl_0",
+    "mahanasi_06_streaming_ears_0",
+    "mahanasi_07_ear_foliage_0",
+    "mahanasi_08_foliate_arch_band_0",
+    "mahanasi_09_inner_beaded_rim_0",
+    "mahanasi_10_finial_mask_and_scrolls_0",
+    "mahanasi_11_finial_modelled_features_0",
+    "mahanasi_12_finial_brows_fangs_0",
+    "mahanasi_12b_finial_mane_0",
+    "mahanasi_13_sill_0_0",
+    "mahanasi_13_sill_1_0",
+    "mahanasi_13_sill_2_0",
+    "mahanasi_13_sill_3_0",
+    "mahanasi_13b_sill_diamond_band_0",
+    "mahanasi_14_lata_junction_0"
+  ],
+  "minimum_xy_separation_for_horizontally_culled_nodes_m": 3.0,
+  "unexpected_retained_contacts": {},
+  "minimum_sampled_kutastambha_clearance_m": 1.8725247671471725,
+  "min_sampled_seat_bearing_m2": 0.5897352880856159,
+  "lata_bearing_planes": 19,
+  "max_retained_stone_in_air_m2": 0.0,
+  "max_retained_edges_in_air_m": 0.0,
+  "accepted_envelope_bounds_m": [
+    [
+      15.606192309931352,
+      -2.511221304321289,
+      23.538421052631577
+    ],
+    [
+      18.24329443630816,
+      2.511221304321289,
+      28.438421052631575
+    ]
+  ],
+  "trial_bounds_m": [
+    [
+      15.6423669870328,
+      -2.496774188976465,
+      23.538421052631577
+    ],
+    [
+      18.218476204424103,
+      2.496774188976465,
+      28.438421052631575
+    ]
+  ],
+  "aperture_depth_u": 0.132,
+  "aperture_depth_in_model_m": 0.6666,
+  "envelope_height_m": 4.9,
+  "envelope_nominal_width_m": 5.05,
+  "open_air_at_test_planes": 135,
+  "trial_bore_intrusions_m2": {},
+  "retained_contacts": {
+    "bhadra_transition_course_3_1": {
+      "group": "other retained architecture",
+      "max_shared_section_m2": 5.973343744145916,
+      "max_boundary_in_trial_m": 4.897389122,
+      "contact_height_range_m": [
+        23.538531052631576,
+        23.620194052631575
+      ]
+    },
+    "cornice": {
+      "group": "other retained architecture",
+      "max_shared_section_m2": 5.890208561070843,
+      "max_boundary_in_trial_m": 7.560544528000001,
+      "contact_height_range_m": [
+        23.538531052631576,
+        23.647415052631576
+      ]
+    },
+    "mahanasi_seat_0": {
+      "group": "retained seat",
+      "max_shared_section_m2": 5.411688988390381,
+      "max_boundary_in_trial_m": 5.497387595999996,
+      "contact_height_range_m": [
+        23.538531052631576,
+        28.438311052631576
+      ]
+    },
+    "N1-1": {
+      "group": "kūṭastambhas",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "N4-4": {
+      "group": "kūṭastambhas",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "S1-2": {
+      "group": "kūṭastambhas",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "S4-6": {
+      "group": "kūṭastambhas",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "tier_backing": {
+      "group": "tower backing",
+      "max_shared_section_m2": 1.868243443715669,
+      "max_boundary_in_trial_m": 6.093071842995183,
+      "contact_height_range_m": [
+        23.674636052631577,
+        27.267808052631576
+      ]
+    },
+    "kutastambha_b2_N1-1": {
+      "group": "kūṭastambhas",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "kutastambha_b2_N4-4": {
+      "group": "kūṭastambhas",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "kutastambha_b2_S1-2": {
+      "group": "kūṭastambhas",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "kutastambha_b2_S4-6": {
+      "group": "kūṭastambhas",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "upper_backing": {
+      "group": "tower backing",
+      "max_shared_section_m2": 0.9283762734506489,
+      "max_boundary_in_trial_m": 2.4561296263717254,
+      "contact_height_range_m": [
+        27.291711052631577,
+        28.438311052631576
+      ]
+    },
+    "gavaksha_jala_east": {
+      "group": "latā",
+      "max_shared_section_m2": 0.140392003130124,
+      "max_boundary_in_trial_m": 2.7874656400000015,
+      "contact_height_range_m": [
+        28.111659052631577,
+        28.438311052631576
+      ]
+    },
+    "lata_rail_-1_0_0": {
+      "group": "latā",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "lata_rail_-1_1_0": {
+      "group": "latā",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "lata_rail_-1_2_0": {
+      "group": "latā",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "lata_rail_1_0_0": {
+      "group": "latā",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "lata_rail_1_1_0": {
+      "group": "latā",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "lata_rail_1_2_0": {
+      "group": "latā",
+      "max_shared_section_m2": 0.0,
+      "max_boundary_in_trial_m": 0.0,
+      "contact_height_range_m": null
+    },
+    "lata_spine_0": {
+      "group": "latā",
+      "max_shared_section_m2": 0.9342626647903584,
+      "max_boundary_in_trial_m": 1.39373282,
+      "contact_height_range_m": [
+        28.111659052631577,
+        28.438311052631576
+      ]
+    }
+  },
+  "assembly": {
+    "components": {
+      "profiled sill and plinth": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 80
+      },
+      "paired supporting flights": {
+        "closed_outward_volume": true,
+        "shell_count": 2,
+        "triangles": 24
+      },
+      "supporting roll": {
+        "closed_outward_volume": true,
+        "shell_count": 2,
+        "triangles": 24
+      },
+      "embedded barrel": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 760
+      },
+      "longitudinal springing 1": {
+        "closed_outward_volume": true,
+        "shell_count": 2,
+        "triangles": 24
+      },
+      "longitudinal springing 2": {
+        "closed_outward_volume": true,
+        "shell_count": 2,
+        "triangles": 24
+      },
+      "longitudinal springing 3": {
+        "closed_outward_volume": true,
+        "shell_count": 2,
+        "triangles": 24
+      },
+      "bowl bedding": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 380
+      },
+      "crest-to-lata neck": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 48
+      },
+      "lata collar": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 508
+      },
+      "onion gable": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 1340
+      },
+      "outer onion roll": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 2260
+      },
+      "concentric archivolts": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 7094
+      },
+      "annulus vine": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 10152
+      },
+      "recessed bowl": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 5568
+      },
+      "inset throat": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 12
+      },
+      "flowing lateral stone": {
+        "closed_outward_volume": true,
+        "shell_count": 2,
+        "triangles": 2600
+      },
+      "returning lateral veins": {
+        "closed_outward_volume": true,
+        "shell_count": 2,
+        "triangles": 3520
+      },
+      "sculpted monster face": {
+        "closed_outward_volume": true,
+        "shell_count": 1,
+        "triangles": 32256
+      },
+      "finial mane": {
+        "closed_outward_volume": true,
+        "shell_count": 2,
+        "triangles": 1080
+      },
+      "finial mane fluting": {
+        "closed_outward_volume": true,
+        "shell_count": 2,
+        "triangles": 664
+      }
+    },
+    "shells": 30,
+    "contacts": [
+      {
+        "a": "profiled sill and plinth #1",
+        "b": "paired supporting flights #1",
+        "max_shared_section_u2": 0.09537
+      },
+      {
+        "a": "profiled sill and plinth #1",
+        "b": "paired supporting flights #2",
+        "max_shared_section_u2": 0.09537
+      },
+      {
+        "a": "profiled sill and plinth #1",
+        "b": "embedded barrel #1",
+        "max_shared_section_u2": 0.09979562070128832
+      },
+      {
+        "a": "paired supporting flights #1",
+        "b": "supporting roll #1",
+        "max_shared_section_u2": 0.020789999999999996
+      },
+      {
+        "a": "paired supporting flights #1",
+        "b": "embedded barrel #1",
+        "max_shared_section_u2": 0.02432631466444661
+      },
+      {
+        "a": "paired supporting flights #1",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0235104583
+      },
+      {
+        "a": "paired supporting flights #1",
+        "b": "outer onion roll #1",
+        "max_shared_section_u2": 0.0022930276500000013
+      },
+      {
+        "a": "paired supporting flights #1",
+        "b": "concentric archivolts #1",
+        "max_shared_section_u2": 0.0034358333477882267
+      },
+      {
+        "a": "paired supporting flights #1",
+        "b": "flowing lateral stone #2",
+        "max_shared_section_u2": 0.041790421451999994
+      },
+      {
+        "a": "paired supporting flights #1",
+        "b": "returning lateral veins #2",
+        "max_shared_section_u2": 0.0042652415880000015
+      },
+      {
+        "a": "paired supporting flights #2",
+        "b": "supporting roll #2",
+        "max_shared_section_u2": 0.020789999999999996
+      },
+      {
+        "a": "paired supporting flights #2",
+        "b": "embedded barrel #1",
+        "max_shared_section_u2": 0.02432631466848379
+      },
+      {
+        "a": "paired supporting flights #2",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0235104583
+      },
+      {
+        "a": "paired supporting flights #2",
+        "b": "outer onion roll #1",
+        "max_shared_section_u2": 0.0022930276500000013
+      },
+      {
+        "a": "paired supporting flights #2",
+        "b": "concentric archivolts #1",
+        "max_shared_section_u2": 0.0034353850391517105
+      },
+      {
+        "a": "paired supporting flights #2",
+        "b": "flowing lateral stone #1",
+        "max_shared_section_u2": 0.041790421451999994
+      },
+      {
+        "a": "paired supporting flights #2",
+        "b": "returning lateral veins #1",
+        "max_shared_section_u2": 0.004265241588000001
+      },
+      {
+        "a": "supporting roll #1",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0030005888249999995
+      },
+      {
+        "a": "supporting roll #1",
+        "b": "outer onion roll #1",
+        "max_shared_section_u2": 0.002308145250000001
+      },
+      {
+        "a": "supporting roll #1",
+        "b": "flowing lateral stone #2",
+        "max_shared_section_u2": 0.007505943821999999
+      },
+      {
+        "a": "supporting roll #2",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0030005888249999995
+      },
+      {
+        "a": "supporting roll #2",
+        "b": "outer onion roll #1",
+        "max_shared_section_u2": 0.002308145250000001
+      },
+      {
+        "a": "supporting roll #2",
+        "b": "flowing lateral stone #1",
+        "max_shared_section_u2": 0.007505943821999999
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "longitudinal springing 1 #1",
+        "max_shared_section_u2": 0.008851604857262113
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "longitudinal springing 1 #2",
+        "max_shared_section_u2": 0.00885160486874513
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "longitudinal springing 2 #1",
+        "max_shared_section_u2": 0.00885160487144821
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "longitudinal springing 2 #2",
+        "max_shared_section_u2": 0.008851604852855579
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "longitudinal springing 3 #1",
+        "max_shared_section_u2": 0.008851604864811615
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "longitudinal springing 3 #2",
+        "max_shared_section_u2": 0.008851604846323465
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "bowl bedding #1",
+        "max_shared_section_u2": 0.022172000000000008
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "crest-to-lata neck #1",
+        "max_shared_section_u2": 0.019594702836000004
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.001009931792631567
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "flowing lateral stone #1",
+        "max_shared_section_u2": 0.0007591034188091767
+      },
+      {
+        "a": "embedded barrel #1",
+        "b": "flowing lateral stone #2",
+        "max_shared_section_u2": 0.0007591034189228761
+      },
+      {
+        "a": "longitudinal springing 1 #1",
+        "b": "longitudinal springing 2 #1",
+        "max_shared_section_u2": 0.023030000000000002
+      },
+      {
+        "a": "longitudinal springing 1 #1",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0023888635960000004
+      },
+      {
+        "a": "longitudinal springing 1 #1",
+        "b": "flowing lateral stone #2",
+        "max_shared_section_u2": 0.004896476144999997
+      },
+      {
+        "a": "longitudinal springing 1 #2",
+        "b": "longitudinal springing 2 #2",
+        "max_shared_section_u2": 0.023030000000000002
+      },
+      {
+        "a": "longitudinal springing 1 #2",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0023888635960000004
+      },
+      {
+        "a": "longitudinal springing 1 #2",
+        "b": "flowing lateral stone #1",
+        "max_shared_section_u2": 0.004896476144999997
+      },
+      {
+        "a": "longitudinal springing 2 #1",
+        "b": "longitudinal springing 3 #1",
+        "max_shared_section_u2": 0.018255999999999998
+      },
+      {
+        "a": "longitudinal springing 2 #1",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0035197557760000033
+      },
+      {
+        "a": "longitudinal springing 2 #1",
+        "b": "flowing lateral stone #2",
+        "max_shared_section_u2": 0.007172236143000002
+      },
+      {
+        "a": "longitudinal springing 2 #2",
+        "b": "longitudinal springing 3 #2",
+        "max_shared_section_u2": 0.018255999999999998
+      },
+      {
+        "a": "longitudinal springing 2 #2",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0035197557760000033
+      },
+      {
+        "a": "longitudinal springing 2 #2",
+        "b": "flowing lateral stone #1",
+        "max_shared_section_u2": 0.007172236143000002
+      },
+      {
+        "a": "longitudinal springing 3 #1",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0034988932680000036
+      },
+      {
+        "a": "longitudinal springing 3 #1",
+        "b": "flowing lateral stone #2",
+        "max_shared_section_u2": 0.0025521121419999964
+      },
+      {
+        "a": "longitudinal springing 3 #2",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0034988932680000036
+      },
+      {
+        "a": "longitudinal springing 3 #2",
+        "b": "flowing lateral stone #1",
+        "max_shared_section_u2": 0.0025521121419999964
+      },
+      {
+        "a": "bowl bedding #1",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.0011852087199999998
+      },
+      {
+        "a": "bowl bedding #1",
+        "b": "recessed bowl #1",
+        "max_shared_section_u2": 0.007126977216000004
+      },
+      {
+        "a": "bowl bedding #1",
+        "b": "inset throat #1",
+        "max_shared_section_u2": 0.0027520000000000014
+      },
+      {
+        "a": "crest-to-lata neck #1",
+        "b": "lata collar #1",
+        "max_shared_section_u2": 0.029550857036585675
+      },
+      {
+        "a": "crest-to-lata neck #1",
+        "b": "onion gable #1",
+        "max_shared_section_u2": 0.011100509843574096
+      },
+      {
+        "a": "crest-to-lata neck #1",
+        "b": "sculpted monster face #1",
+        "max_shared_section_u2": 0.013932538370255423
+      },
+      {
+        "a": "crest-to-lata neck #1",
+        "b": "finial mane #1",
+        "max_shared_section_u2": 0.0018364398703215716
+      },
+      {
+        "a": "crest-to-lata neck #1",
+        "b": "finial mane #2",
+        "max_shared_section_u2": 0.0018364398703215716
+      },
+      {
+        "a": "onion gable #1",
+        "b": "outer onion roll #1",
+        "max_shared_section_u2": 0.0009153694200000004
+      },
+      {
+        "a": "onion gable #1",
+        "b": "concentric archivolts #1",
+        "max_shared_section_u2": 0.014283332067999999
+      },
+      {
+        "a": "onion gable #1",
+        "b": "annulus vine #1",
+        "max_shared_section_u2": 7.938618699999898e-05
+      },
+      {
+        "a": "onion gable #1",
+        "b": "flowing lateral stone #1",
+        "max_shared_section_u2": 0.016658706049999996
+      },
+      {
+        "a": "onion gable #1",
+        "b": "flowing lateral stone #2",
+        "max_shared_section_u2": 0.016658706049999996
+      },
+      {
+        "a": "onion gable #1",
+        "b": "sculpted monster face #1",
+        "max_shared_section_u2": 0.009673467537179436
+      },
+      {
+        "a": "outer onion roll #1",
+        "b": "concentric archivolts #1",
+        "max_shared_section_u2": 0.0020664051
+      },
+      {
+        "a": "outer onion roll #1",
+        "b": "flowing lateral stone #1",
+        "max_shared_section_u2": 0.0005936237099999998
+      },
+      {
+        "a": "outer onion roll #1",
+        "b": "flowing lateral stone #2",
+        "max_shared_section_u2": 0.0005936237099999998
+      },
+      {
+        "a": "outer onion roll #1",
+        "b": "sculpted monster face #1",
+        "max_shared_section_u2": 0.000558204800900483
+      },
+      {
+        "a": "concentric archivolts #1",
+        "b": "annulus vine #1",
+        "max_shared_section_u2": 0.0006858050791476497
+      },
+      {
+        "a": "concentric archivolts #1",
+        "b": "flowing lateral stone #1",
+        "max_shared_section_u2": 0.0007786919919999999
+      },
+      {
+        "a": "concentric archivolts #1",
+        "b": "flowing lateral stone #2",
+        "max_shared_section_u2": 0.0007786919919999999
+      },
+      {
+        "a": "recessed bowl #1",
+        "b": "inset throat #1",
+        "max_shared_section_u2": 0.01079472
+      },
+      {
+        "a": "flowing lateral stone #1",
+        "b": "returning lateral veins #1",
+        "max_shared_section_u2": 0.0003869426600000001
+      },
+      {
+        "a": "flowing lateral stone #2",
+        "b": "returning lateral veins #2",
+        "max_shared_section_u2": 0.0003869426600000001
+      },
+      {
+        "a": "sculpted monster face #1",
+        "b": "finial mane #1",
+        "max_shared_section_u2": 0.004352085501527377
+      },
+      {
+        "a": "sculpted monster face #1",
+        "b": "finial mane #2",
+        "max_shared_section_u2": 0.004351547133654795
+      },
+      {
+        "a": "finial mane #1",
+        "b": "finial mane fluting #1",
+        "max_shared_section_u2": 0.0006223775139999999
+      },
+      {
+        "a": "finial mane #2",
+        "b": "finial mane fluting #2",
+        "max_shared_section_u2": 0.000622377514
+      }
+    ],
+    "shells_unconnected_to_sill": []
+  },
+  "horizontal_planes": [
+    {
+      "elevation_m": 23.538531052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.290879921758348,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": null
+    },
+    {
+      "elevation_m": 23.565752052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.29937615353789,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": null
+    },
+    {
+      "elevation_m": 23.592973052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.3078515581704027,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": null
+    },
+    {
+      "elevation_m": 23.620194052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.3163062391150255,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": null
+    },
+    {
+      "elevation_m": 23.647415052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.3132968273442556,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": null
+    },
+    {
+      "elevation_m": 23.674636052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.305804753627928,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.212223481960038
+    },
+    {
+      "elevation_m": 23.701857052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.2920413952987184,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.2199263861957848
+    },
+    {
+      "elevation_m": 23.729078052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.240593266061986,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.263362791688131
+    },
+    {
+      "elevation_m": 23.756299052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.19567728524492,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.3021183172405038
+    },
+    {
+      "elevation_m": 23.783520052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.182864951198682,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.312907802109031
+    },
+    {
+      "elevation_m": 23.810741052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.170029953877726,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1018176017159833
+    },
+    {
+      "elevation_m": 23.837962052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.157171312914892,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1124852353722905
+    },
+    {
+      "elevation_m": 23.865183052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.154515681224483,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.114276089688668
+    },
+    {
+      "elevation_m": 23.892404052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.162753955832553,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.106580074335774
+    },
+    {
+      "elevation_m": 23.919625052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.170970895094328,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0989140818172323
+    },
+    {
+      "elevation_m": 23.946846052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.1851683203281618,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0861107207975325
+    },
+    {
+      "elevation_m": 23.974067052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.207521783579062,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.066403934867892
+    },
+    {
+      "elevation_m": 24.001288052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.229859245184293,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0993479393237253
+    },
+    {
+      "elevation_m": 24.028509052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.256668018122584,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1651645581763574
+    },
+    {
+      "elevation_m": 24.055730052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.291335184545817,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1719572415850377
+    },
+    {
+      "elevation_m": 24.082951052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.309461601836238,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1561193619084826
+    },
+    {
+      "elevation_m": 24.110172052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.300979182409145,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.162603997599919
+    },
+    {
+      "elevation_m": 24.131211052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.294414052280781,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1676242742898233
+    },
+    {
+      "elevation_m": 24.131431052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.372375066994719,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1676768076978687
+    },
+    {
+      "elevation_m": 24.137393052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.370508745881903,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1691007795003525
+    },
+    {
+      "elevation_m": 24.141011052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.369376180886875,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1699651900344605
+    },
+    {
+      "elevation_m": 24.141231052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.369307314877149,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.17001775847844
+    },
+    {
+      "elevation_m": 24.164614052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.360426252498646,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.176924567982926
+    },
+    {
+      "elevation_m": 24.191835052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.3409675411155115,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1122773368589733
+    },
+    {
+      "elevation_m": 24.219056052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.325227665129944,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0405050306340247
+    },
+    {
+      "elevation_m": 24.229211052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.322453219531195,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.013741146656617
+    },
+    {
+      "elevation_m": 24.229431052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.070492041586624,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.059682707078095
+    },
+    {
+      "elevation_m": 24.246277052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.070143968152789,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0259513538305987
+    },
+    {
+      "elevation_m": 24.25861105263158,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.069889121800437,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0256495435475985
+    },
+    {
+      "elevation_m": 24.258831052631578,
+      "protected_air_m2": 0.841541696284126,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.1553982078372265,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0256441612275133
+    },
+    {
+      "elevation_m": 24.26351105263158,
+      "protected_air_m2": 0.8415416957922988,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.155299984652475,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.02552968316911
+    },
+    {
+      "elevation_m": 24.263731052631577,
+      "protected_air_m2": 0.8415416961904443,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.155295225988751,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.025524301895274
+    },
+    {
+      "elevation_m": 24.265404191804368,
+      "protected_air_m2": 0.8415416960010856,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.1552590287168965,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0254833712167635
+    },
+    {
+      "elevation_m": 24.265624191804367,
+      "protected_air_m2": 0.8415416963992282,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.155254273511335,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.025477988541742
+    },
+    {
+      "elevation_m": 24.273498052631577,
+      "protected_air_m2": 0.8415416958625594,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.155083932881161,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0252854055336416
+    },
+    {
+      "elevation_m": 24.292604385119553,
+      "protected_air_m2": 0.8415416962779572,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.154670595583004,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.024818339236592
+    },
+    {
+      "elevation_m": 24.292824385119552,
+      "protected_air_m2": 0.8415416958680997,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.155337809106571,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0248129637069487
+    },
+    {
+      "elevation_m": 24.300719052631575,
+      "protected_air_m2": 0.84154169581572,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.193029561763872,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0246200795332485
+    },
+    {
+      "elevation_m": 24.327940052631575,
+      "protected_air_m2": 0.8415416957688776,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.214167835454873,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.023955472693175
+    },
+    {
+      "elevation_m": 24.355161052631576,
+      "protected_air_m2": 0.8415416957220382,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.2135279320285415,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.023291575847109
+    },
+    {
+      "elevation_m": 24.361511052631577,
+      "protected_air_m2": 0.8415416963426775,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.213377688895641,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0231368092772497
+    },
+    {
+      "elevation_m": 24.361731052631576,
+      "protected_air_m2": 0.8415416959328229,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.2133722915080245,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.023131448065178
+    },
+    {
+      "elevation_m": 24.381111052631578,
+      "protected_air_m2": 0.8415416959679533,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.212896735144292,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0226593500446226
+    },
+    {
+      "elevation_m": 24.381331052631577,
+      "protected_air_m2": 0.8415416963660958,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.212891338406668,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.022653992601655
+    },
+    {
+      "elevation_m": 24.382382052631577,
+      "protected_air_m2": 0.8415416956751958,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.212865545545555,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0226284018862963
+    },
+    {
+      "elevation_m": 24.409603052631578,
+      "protected_air_m2": 0.8415416956283563,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.212183106079838,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.057443450530683
+    },
+    {
+      "elevation_m": 24.42942107872048,
+      "protected_air_m2": 0.8415416955976727,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.21167536954526,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0852386207904656
+    },
+    {
+      "elevation_m": 24.42964107872048,
+      "protected_air_m2": 0.8415416959958152,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.211669511753389,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0855471819238063
+    },
+    {
+      "elevation_m": 24.436824052631575,
+      "protected_air_m2": 0.8415416963895141,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.211478261471607,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0956217665863144
+    },
+    {
+      "elevation_m": 24.464045052631576,
+      "protected_air_m2": 0.8415416963426776,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.210749819601477,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.133802977535697
+    },
+    {
+      "elevation_m": 24.48891105263158,
+      "protected_air_m2": 0.8415416963309684,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.210068851793348,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1686831596523155
+    },
+    {
+      "elevation_m": 24.489131052631578,
+      "protected_air_m2": 0.8415416959211109,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.034518136505899,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1689917675463337
+    },
+    {
+      "elevation_m": 24.491266052631577,
+      "protected_air_m2": 0.8415416962958353,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.034459653943439,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1719866734297173
+    },
+    {
+      "elevation_m": 24.518487052631578,
+      "protected_air_m2": 0.8415416962489958,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.033689051242241,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1651747757215576
+    },
+    {
+      "elevation_m": 24.545708052631575,
+      "protected_air_m2": 0.8415416962021562,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.0328978261420945,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.153978054405007
+    },
+    {
+      "elevation_m": 24.567311052631577,
+      "protected_air_m2": 0.8415416956400684,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.032253471264003,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.145313778582792
+    },
+    {
+      "elevation_m": 24.567531052631576,
+      "protected_air_m2": 0.841541696038211,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.032316422880922,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1452721106558483
+    },
+    {
+      "elevation_m": 24.572929052631576,
+      "protected_air_m2": 0.841541696155314,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.03431494272586,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1442497325071583
+    },
+    {
+      "elevation_m": 24.573711246939002,
+      "protected_air_m2": 0.8415416963264098,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.03445572617454,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.144101588228721
+    },
+    {
+      "elevation_m": 24.573931246939,
+      "protected_air_m2": 0.8415416959165524,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.034495323760827,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1440599212673126
+    },
+    {
+      "elevation_m": 24.600150052631577,
+      "protected_air_m2": 0.8415416961084745,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.0042611874758665,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.139094681982696
+    },
+    {
+      "elevation_m": 24.627371052631577,
+      "protected_air_m2": 0.8415416960616322,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.98539625625448,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.133940619108092
+    },
+    {
+      "elevation_m": 24.640811052631577,
+      "protected_air_m2": 0.8415416958508501,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.980933823398841,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.131396207856452
+    },
+    {
+      "elevation_m": 24.641031052631575,
+      "protected_air_m2": 0.8377741882382884,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.980866440457406,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.131354560231196
+    },
+    {
+      "elevation_m": 24.654592052631575,
+      "protected_air_m2": 0.6641153496193974,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.980660836969645,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.128787493211998
+    },
+    {
+      "elevation_m": 24.681813052631576,
+      "protected_air_m2": 0.5796447751217607,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.98659000150713,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1236353708708706
+    },
+    {
+      "elevation_m": 24.709034052631576,
+      "protected_air_m2": 0.5446944385840389,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.994886770395426,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1184843063735754
+    },
+    {
+      "elevation_m": 24.736255052631577,
+      "protected_air_m2": 0.6134968747521459,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.005575394073036,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1133342721392507
+    },
+    {
+      "elevation_m": 24.763476052631574,
+      "protected_air_m2": 0.7249387881385071,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.012485874601454,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.108185262518735
+    },
+    {
+      "elevation_m": 24.790697052631575,
+      "protected_air_m2": 0.8273191497032123,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.017013494132129,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1030372872814858
+    },
+    {
+      "elevation_m": 24.817918052631576,
+      "protected_air_m2": 0.9229454775842041,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.019767837949995,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.097890275284815
+    },
+    {
+      "elevation_m": 24.841711052631577,
+      "protected_air_m2": 1.0015709878260552,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.020389468704797,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0985337498212497
+    },
+    {
+      "elevation_m": 24.841931052631576,
+      "protected_air_m2": 1.002283936011742,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.020387722222988,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.098545557395706
+    },
+    {
+      "elevation_m": 24.845139052631577,
+      "protected_air_m2": 1.0126447604465694,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.020362289836076,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0987177224030424
+    },
+    {
+      "elevation_m": 24.872360052631578,
+      "protected_air_m2": 1.0971531897943088,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.019625460137519,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1001789303444958
+    },
+    {
+      "elevation_m": 24.899581052631575,
+      "protected_air_m2": 1.1774681672169471,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.018131326818292,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.101640546164083
+    },
+    {
+      "elevation_m": 24.926802052631576,
+      "protected_air_m2": 1.2535993540793648,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.016000647732308,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.103102800481603
+    },
+    {
+      "elevation_m": 24.954023052631577,
+      "protected_air_m2": 1.3259930378446128,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.013183626342173,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.104565588954752
+    },
+    {
+      "elevation_m": 24.981244052631578,
+      "protected_air_m2": 1.395014357320942,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.009761847792156,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1060290018316783
+    },
+    {
+      "elevation_m": 24.998511052631578,
+      "protected_air_m2": 1.437052799144586,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.007374091446879,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1069577006941365
+    },
+    {
+      "elevation_m": 24.998731052631577,
+      "protected_air_m2": 1.4375796182570635,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.2739501638979664,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.9353527164095201
+    },
+    {
+      "elevation_m": 25.008465052631575,
+      "protected_air_m2": 1.4607117830384724,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.273533366760811,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.9359092371211504
+    },
+    {
+      "elevation_m": 25.035686052631576,
+      "protected_air_m2": 1.5233405911160434,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.272351856007384,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.9374659105238536
+    },
+    {
+      "elevation_m": 25.062907052631576,
+      "protected_air_m2": 1.5829692943069258,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.271147393458402,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.9390230850404142
+    },
+    {
+      "elevation_m": 25.090128052631577,
+      "protected_air_m2": 1.6398396152017942,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.2699199216447505,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.9405807513947795
+    },
+    {
+      "elevation_m": 25.096511052631577,
+      "protected_air_m2": 1.65278407603567,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.2696283288043055,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.9409460846782638
+    },
+    {
+      "elevation_m": 25.096731052631576,
+      "protected_air_m2": 1.6532265835798203,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.411688988390381,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.8725247671471725
+    },
+    {
+      "elevation_m": 25.117349052631575,
+      "protected_air_m2": 1.693848104779885,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.410746763154727,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.873722226889985
+    },
+    {
+      "elevation_m": 25.121011052631577,
+      "protected_air_m2": 1.7009116942832683,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.410575912724728,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.873934940860882
+    },
+    {
+      "elevation_m": 25.121231052631575,
+      "protected_air_m2": 1.7013346604547903,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.410565644663442,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.8739477201815857
+    },
+    {
+      "elevation_m": 25.144570052631575,
+      "protected_air_m2": 1.745277583027218,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.409476747249096,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.875303635124353
+    },
+    {
+      "elevation_m": 25.160211052631578,
+      "protected_air_m2": 1.773668189793507,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.408735036992868,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.8762125369654064
+    },
+    {
+      "elevation_m": 25.160431052631576,
+      "protected_air_m2": 1.7740606636618446,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.408724519202196,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.8762253226384265
+    },
+    {
+      "elevation_m": 25.171791052631576,
+      "protected_air_m2": 1.7941120923389657,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.408181413123143,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.8768855614703988
+    },
+    {
+      "elevation_m": 25.199012052631577,
+      "protected_air_m2": 1.8403535348766822,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.4068676324423475,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.8814732095803168
+    },
+    {
+      "elevation_m": 25.19941105263158,
+      "protected_air_m2": 1.8410146524325322,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.406848254121103,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 1.8815746384866578
+    },
+    {
+      "elevation_m": 25.199631052631577,
+      "protected_air_m2": 1.841378983340053,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.140455086965154,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.010546090692982
+    },
+    {
+      "elevation_m": 25.226233052631578,
+      "protected_air_m2": 1.884226660434046,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.139152953824368,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0172737791208855
+    },
+    {
+      "elevation_m": 25.253454052631575,
+      "protected_air_m2": 1.9255718945917253,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.13776869760246,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0241586199049943
+    },
+    {
+      "elevation_m": 25.280675052631576,
+      "protected_air_m2": 1.9646405295251654,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.136335411447534,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.031043992491439
+    },
+    {
+      "elevation_m": 25.28761105263158,
+      "protected_air_m2": 1.9741977786756704,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.1359627658655445,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.0327984876896936
+    },
+    {
+      "elevation_m": 25.287831052631578,
+      "protected_air_m2": 1.9744984577019093,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.010241203689638,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.143686493412942
+    },
+    {
+      "elevation_m": 25.307896052631577,
+      "protected_air_m2": 2.001243384070366,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.008599152023414,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.149000229619328
+    },
+    {
+      "elevation_m": 25.335117052631578,
+      "protected_air_m2": 2.0356406173908463,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.005023368066504,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.157005474884138
+    },
+    {
+      "elevation_m": 25.362338052631575,
+      "protected_air_m2": 2.067688804478527,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 5.001117823040075,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1650110446310777
+    },
+    {
+      "elevation_m": 25.389559052631576,
+      "protected_air_m2": 2.0974666022443387,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.997029560110245,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1733919979920517
+    },
+    {
+      "elevation_m": 25.416780052631577,
+      "protected_air_m2": 2.1251305197044257,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.991454582307073,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1821996475367835
+    },
+    {
+      "elevation_m": 25.444001052631577,
+      "protected_air_m2": 2.1504024406139948,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.985831330479044,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.1910071586611597
+    },
+    {
+      "elevation_m": 25.471222052631575,
+      "protected_air_m2": 2.1736359481522656,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.97958543832721,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.200571396404998
+    },
+    {
+      "elevation_m": 25.498443052631576,
+      "protected_air_m2": 2.194610720065367,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.972260214875151,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.210185287795475
+    },
+    {
+      "elevation_m": 25.525664052631576,
+      "protected_air_m2": 2.213376792392794,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.964858901865967,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.220139093764935
+    },
+    {
+      "elevation_m": 25.552885052631577,
+      "protected_air_m2": 2.2301564683204966,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.956459075118804,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.2314958119718127
+    },
+    {
+      "elevation_m": 25.580106052631578,
+      "protected_air_m2": 2.244581088574452,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.947397153443831,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.246109177471216
+    },
+    {
+      "elevation_m": 25.607327052631575,
+      "protected_air_m2": 2.2570284149334303,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.938084251178865,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.2614705929075094
+    },
+    {
+      "elevation_m": 25.634548052631576,
+      "protected_air_m2": 2.267303198968479,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.927595330712272,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.2769072394339784
+    },
+    {
+      "elevation_m": 25.661769052631577,
+      "protected_air_m2": 2.2753585577261872,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.916740666056664,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.2926907490311486
+    },
+    {
+      "elevation_m": 25.688990052631574,
+      "protected_air_m2": 2.2815964948627308,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.9054122468124035,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.308961985042149
+    },
+    {
+      "elevation_m": 25.716211052631575,
+      "protected_air_m2": 2.2852917035381406,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.892903289180815,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.3252342836021533
+    },
+    {
+      "elevation_m": 25.743432052631576,
+      "protected_air_m2": 2.287247414495047,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.88013368914723,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.3423030098953554
+    },
+    {
+      "elevation_m": 25.770653052631577,
+      "protected_air_m2": 2.2868296291806516,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.866638862638474,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.3594247187694224
+    },
+    {
+      "elevation_m": 25.797874052631578,
+      "protected_air_m2": 2.284469522557755,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.85222099657494,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.3769656910519594
+    },
+    {
+      "elevation_m": 25.825095052631575,
+      "protected_air_m2": 2.2800686325200417,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.837450136936328,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.394954549769337
+    },
+    {
+      "elevation_m": 25.852316052631576,
+      "protected_air_m2": 2.273282308898822,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.821731230390927,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.4129909527021804
+    },
+    {
+      "elevation_m": 25.879537052631576,
+      "protected_air_m2": 2.2646817123702445,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.805340187799622,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.431866645276868
+    },
+    {
+      "elevation_m": 25.906758052631577,
+      "protected_air_m2": 2.253712208259581,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.788521812927895,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.450745213028796
+    },
+    {
+      "elevation_m": 25.933979052631578,
+      "protected_air_m2": 2.2407406335267015,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.770532859450468,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.4714217044089923
+    },
+    {
+      "elevation_m": 25.957813433462807,
+      "protected_air_m2": 2.227698553910258,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.754395528677379,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.4899521105588116
+    },
+    {
+      "elevation_m": 25.958033433462806,
+      "protected_air_m2": 2.227569775703549,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.754245347056234,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.490123161921859
+    },
+    {
+      "elevation_m": 25.961200052631575,
+      "protected_air_m2": 2.2256968878507957,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.7520812967977735,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.4925851502332113
+    },
+    {
+      "elevation_m": 25.988421052631576,
+      "protected_air_m2": 2.208304717890319,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.732989967211896,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.5139990209267853
+    },
+    {
+      "elevation_m": 26.015642052631577,
+      "protected_air_m2": 2.1889586455095773,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.7127887410606535,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.5360951984677986
+    },
+    {
+      "elevation_m": 26.042863052631574,
+      "protected_air_m2": 2.167312778537301,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.692249843074038,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.558195033233914
+    },
+    {
+      "elevation_m": 26.070084052631575,
+      "protected_air_m2": 2.1435226527320252,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.670608346816185,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.581180628091627
+    },
+    {
+      "elevation_m": 26.074702557859162,
+      "protected_air_m2": 2.1392871156258177,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.666837055794832,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.58509347194578
+    },
+    {
+      "elevation_m": 26.07492255785916,
+      "protected_air_m2": 2.139083818378193,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.666657179412358,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.5852798610436234
+    },
+    {
+      "elevation_m": 26.097305052631576,
+      "protected_air_m2": 2.1176069016652668,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.6482232265711785,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.6042443881276083
+    },
+    {
+      "elevation_m": 26.124526052631577,
+      "protected_air_m2": 2.0893247353674016,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.62492177789384,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.62791687966927
+    },
+    {
+      "elevation_m": 26.151747052631578,
+      "protected_air_m2": 2.0589383678320647,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.599656333268822,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.6519775783387916
+    },
+    {
+      "elevation_m": 26.178968052631575,
+      "protected_air_m2": 2.026182933324266,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.573419348975816,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.6763896600773394
+    },
+    {
+      "elevation_m": 26.206189052631576,
+      "protected_air_m2": 1.9912103224620894,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.545257050224627,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.7014846548913445
+    },
+    {
+      "elevation_m": 26.233410052631577,
+      "protected_air_m2": 1.9539113990760983,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.515572366999088,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.7266973264878236
+    },
+    {
+      "elevation_m": 26.260631052631577,
+      "protected_air_m2": 1.9141848389817824,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.48526351806594,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.7573619024316103
+    },
+    {
+      "elevation_m": 26.287852052631575,
+      "protected_air_m2": 1.8721979291209023,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.453226434399851,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.788682867810568
+    },
+    {
+      "elevation_m": 26.315073052631575,
+      "protected_air_m2": 1.827600755413478,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.420754869564118,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.8210264439195334
+    },
+    {
+      "elevation_m": 26.342294052631576,
+      "protected_air_m2": 1.780667750458778,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.386762045912252,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.8534766497501507
+    },
+    {
+      "elevation_m": 26.369515052631577,
+      "protected_air_m2": 1.731093272448674,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.3517874290190575,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.8868279111326998
+    },
+    {
+      "elevation_m": 26.396736052631574,
+      "protected_air_m2": 1.6789639121002797,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.315902900413369,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.9204604120244744
+    },
+    {
+      "elevation_m": 26.423957052631575,
+      "protected_air_m2": 1.6241057872968416,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.278310308135735,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.9549122429183656
+    },
+    {
+      "elevation_m": 26.451178052631576,
+      "protected_air_m2": 1.5665474180852028,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.240127506989907,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 2.9897670199200403
+    },
+    {
+      "elevation_m": 26.478399052631577,
+      "protected_air_m2": 1.506025718401727,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.200075684475748,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.0248458670350327
+    },
+    {
+      "elevation_m": 26.505620052631578,
+      "protected_air_m2": 1.4425778612482196,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.15923335436039,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.055241142357198
+    },
+    {
+      "elevation_m": 26.532841052631575,
+      "protected_air_m2": 1.3759656937913445,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.116758224150101,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.0810547082804076
+    },
+    {
+      "elevation_m": 26.560062052631576,
+      "protected_air_m2": 1.306060266071448,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.072984306071042,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.1072473903645093
+    },
+    {
+      "elevation_m": 26.587283052631577,
+      "protected_air_m2": 1.2325344785454495,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 4.027933867186526,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.1339111053159345
+    },
+    {
+      "elevation_m": 26.614504052631577,
+      "protected_air_m2": 1.155419658316423,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.980908885265397,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.1609136624537095
+    },
+    {
+      "elevation_m": 26.641725052631575,
+      "protected_air_m2": 1.0738992148182376,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.9285027335186506,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.1699489586965566
+    },
+    {
+      "elevation_m": 26.668946052631576,
+      "protected_air_m2": 0.9878692389394264,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.873874301712584,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.104924583907161
+    },
+    {
+      "elevation_m": 26.696167052631576,
+      "protected_air_m2": 0.8968123867111943,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.8176558883087273,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.0570434073058754
+    },
+    {
+      "elevation_m": 26.723388052631577,
+      "protected_air_m2": 0.7993716393757869,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.758937191379695,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.077835375385838
+    },
+    {
+      "elevation_m": 26.750609052631575,
+      "protected_air_m2": 0.6945231662239424,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.698527098350707,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.098871822737706
+    },
+    {
+      "elevation_m": 26.777830052631575,
+      "protected_air_m2": 0.5802697694531125,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.6352941691270804,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.120010744850586
+    },
+    {
+      "elevation_m": 26.805051052631576,
+      "protected_air_m2": 0.4515192582019123,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.5702841535178367,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.1422470696206206
+    },
+    {
+      "elevation_m": 26.832272052631577,
+      "protected_air_m2": 0.2961406828284205,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.5020120314521814,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.164733909650813
+    },
+    {
+      "elevation_m": 26.859493052631578,
+      "protected_air_m2": 0.09098629200797313,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.4316776016745223,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.2670136127736256
+    },
+    {
+      "elevation_m": 26.86541105263158,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.415889473303014,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.2920471305374073
+    },
+    {
+      "elevation_m": 26.865631052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.4152993914273377,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.2929777649378327
+    },
+    {
+      "elevation_m": 26.886714052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.357978273581202,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.382225604424963
+    },
+    {
+      "elevation_m": 26.913935052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.281467330719831,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.4816613988829825
+    },
+    {
+      "elevation_m": 26.93891105263158,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.2080980588326162,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.5060218173715034
+    },
+    {
+      "elevation_m": 26.939131052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.207440363623167,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.506249052926266
+    },
+    {
+      "elevation_m": 26.941156052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.201377625622161,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.5083408024751805
+    },
+    {
+      "elevation_m": 26.968377052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.1179633720847537,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.5364857296792964
+    },
+    {
+      "elevation_m": 26.995598052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 3.030459008225162,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.565884467422973
+    },
+    {
+      "elevation_m": 27.022819052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 2.938535397726299,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.601836364396671
+    },
+    {
+      "elevation_m": 27.050040052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 2.8420562789703827,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.640993344687153
+    },
+    {
+      "elevation_m": 27.077261052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 2.7400575855565528,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.681386675909413
+    },
+    {
+      "elevation_m": 27.104482052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 2.632222850858506,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.7233778854542865
+    },
+    {
+      "elevation_m": 27.131703052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 2.517428565532703,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.7681753313803044
+    },
+    {
+      "elevation_m": 27.158924052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 2.3953738435452223,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.8150425512336774
+    },
+    {
+      "elevation_m": 27.186145052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 2.266785164109201,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.8643903855155117
+    },
+    {
+      "elevation_m": 27.213366052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 2.128761743532711,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.916756890227792
+    },
+    {
+      "elevation_m": 27.240587052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 1.9781311086647948,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.9733386453293984
+    },
+    {
+      "elevation_m": 27.267808052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 1.804849700132307,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.034549958139095
+    },
+    {
+      "elevation_m": 27.291711052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 1.638051018394052,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.186639027746066
+    },
+    {
+      "elevation_m": 27.291931052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 1.6365182105161609,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.18713864562567
+    },
+    {
+      "elevation_m": 27.295029052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 1.6149169673065176,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.19417660956987
+    },
+    {
+      "elevation_m": 27.322250052631574,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 1.423814613392255,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.263163969294145
+    },
+    {
+      "elevation_m": 27.349471052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 1.228002564523882,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.344706665728338
+    },
+    {
+      "elevation_m": 27.376692052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 1.023149706025587,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.442996072906322
+    },
+    {
+      "elevation_m": 27.384811052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9592980414210591,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.47421068365839
+    },
+    {
+      "elevation_m": 27.385031052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9575403635903122,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.475063329931777
+    },
+    {
+      "elevation_m": 27.403913052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7999455646173076,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.54644757507167
+    },
+    {
+      "elevation_m": 27.431134052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6062332790678654,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.454701154744005
+    },
+    {
+      "elevation_m": 27.443611052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.5897352880856159,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.350983590217931
+    },
+    {
+      "elevation_m": 27.443831052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.5897943695814553,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.349156157628073
+    },
+    {
+      "elevation_m": 27.458355052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.5936932363648911,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.1050502103887565
+    },
+    {
+      "elevation_m": 27.477911052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.5989403652397172,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.94527305431948
+    },
+    {
+      "elevation_m": 27.478131052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.5989993935981774,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.943475604377084
+    },
+    {
+      "elevation_m": 27.485576052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6009968293703006,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.9365178417906015
+    },
+    {
+      "elevation_m": 27.50731105263158,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.606823244601759,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.932803154660358
+    },
+    {
+      "elevation_m": 27.507531052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6068822206389343,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.9327655549738645
+    },
+    {
+      "elevation_m": 27.512797052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.60829388728448,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.931865553027234
+    },
+    {
+      "elevation_m": 27.540018052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6155863056905991,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.9272132958744663
+    },
+    {
+      "elevation_m": 27.54697598335788,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6174500722310403,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.931858652175287
+    },
+    {
+      "elevation_m": 27.547195983357877,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6175090011878513,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.9322851886996224
+    },
+    {
+      "elevation_m": 27.567239052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6228733142604718,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 3.971144723693665
+    },
+    {
+      "elevation_m": 27.594460052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6301544657709376,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.023920855837277
+    },
+    {
+      "elevation_m": 27.621681052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6374295563928972,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.040180915688283
+    },
+    {
+      "elevation_m": 27.633168386427243,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6404970564589936,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.045703091410212
+    },
+    {
+      "elevation_m": 27.633388386427242,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6405558036356747,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.045706102747247
+    },
+    {
+      "elevation_m": 27.648902052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6446983694214183,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.04591852338478
+    },
+    {
+      "elevation_m": 27.676123052631574,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6519591996413855,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.04629130322925
+    },
+    {
+      "elevation_m": 27.703344052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6596596441193687,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.046664084313719
+    },
+    {
+      "elevation_m": 27.730565052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6673434732543354,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.047036865238
+    },
+    {
+      "elevation_m": 27.757786052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6766638781777932,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.0512176709244025
+    },
+    {
+      "elevation_m": 27.785007052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.6887513802679115,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.056398523675012
+    },
+    {
+      "elevation_m": 27.812228052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7007497338993894,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.061579387808113
+    },
+    {
+      "elevation_m": 27.839449052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7126567650156225,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.102957975329408
+    },
+    {
+      "elevation_m": 27.866670052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7245827897512814,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.09959644932256
+    },
+    {
+      "elevation_m": 27.893891052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7367310147848143,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.0962349242188925
+    },
+    {
+      "elevation_m": 27.91401105263158,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7456162348613838,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.09375030118962
+    },
+    {
+      "elevation_m": 27.914231052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7457129334305878,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.093723133227568
+    },
+    {
+      "elevation_m": 27.921112052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7487374189723316,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.092873398001177
+    },
+    {
+      "elevation_m": 27.948333052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7606293180970076,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.089511871284944
+    },
+    {
+      "elevation_m": 27.975554052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7724260479144943,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.084970584454324
+    },
+    {
+      "elevation_m": 27.97917174664943,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7739863011540482,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.084100448551337
+    },
+    {
+      "elevation_m": 27.97939174664943,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7740811359167519,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.084047533609938
+    },
+    {
+      "elevation_m": 28.002775052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.7841429606272654,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.0784233286951865
+    },
+    {
+      "elevation_m": 28.029996052631574,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.8034041173133769,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.067327202495466
+    },
+    {
+      "elevation_m": 28.03934900302918,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.810517746096264,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.06320953789379
+    },
+    {
+      "elevation_m": 28.03956900302918,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.8106850761964316,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.063112681960487
+    },
+    {
+      "elevation_m": 28.057217052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.8240900030518277,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.055343072384239
+    },
+    {
+      "elevation_m": 28.084438052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.8447195513551962,
+      "lata_bearing_m2": 0.0,
+      "minimum_sampled_kutastambha_clearance_m": 4.043358947356461
+    },
+    {
+      "elevation_m": 28.111659052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.8652962234916737,
+      "lata_bearing_m2": 0.833394724639258,
+      "minimum_sampled_kutastambha_clearance_m": 4.03137482806827
+    },
+    {
+      "elevation_m": 28.138880052631578,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.885988483951027,
+      "lata_bearing_m2": 0.8536355855283088,
+      "minimum_sampled_kutastambha_clearance_m": 4.019390712446075
+    },
+    {
+      "elevation_m": 28.166101052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.8775508392844135,
+      "lata_bearing_m2": 0.874376811699438,
+      "minimum_sampled_kutastambha_clearance_m": 4.007098115229436
+    },
+    {
+      "elevation_m": 28.18068481972142,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.8868599962145287,
+      "lata_bearing_m2": 0.8887660457554619,
+      "minimum_sampled_kutastambha_clearance_m": 3.9985146999125116
+    },
+    {
+      "elevation_m": 28.18090481972142,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.8894287967469576,
+      "lata_bearing_m2": 0.8889831280366435,
+      "minimum_sampled_kutastambha_clearance_m": 3.998385216933523
+    },
+    {
+      "elevation_m": 28.193322052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9171207442761368,
+      "lata_bearing_m2": 0.90123541608362,
+      "minimum_sampled_kutastambha_clearance_m": 3.9910769363338248
+    },
+    {
+      "elevation_m": 28.220543052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9958754550915436,
+      "lata_bearing_m2": 0.9744500121719354,
+      "minimum_sampled_kutastambha_clearance_m": 3.975055756508894
+    },
+    {
+      "elevation_m": 28.247764052631574,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 1.0613608337866043,
+      "lata_bearing_m2": 1.0407495119735448,
+      "minimum_sampled_kutastambha_clearance_m": 3.9428147746124864
+    },
+    {
+      "elevation_m": 28.27498505263158,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9984664164139804,
+      "lata_bearing_m2": 0.9818048658240837,
+      "minimum_sampled_kutastambha_clearance_m": 3.943013397126635
+    },
+    {
+      "elevation_m": 28.29476234657689,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.958216807392739,
+      "lata_bearing_m2": 1.0013179073888372,
+      "minimum_sampled_kutastambha_clearance_m": 3.9313734015976474
+    },
+    {
+      "elevation_m": 28.294982346576887,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9508078742815657,
+      "lata_bearing_m2": 1.0015349670974127,
+      "minimum_sampled_kutastambha_clearance_m": 3.931243931182665
+    },
+    {
+      "elevation_m": 28.302206052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9543149956620568,
+      "lata_bearing_m2": 1.008662163391861,
+      "minimum_sampled_kutastambha_clearance_m": 3.9269931318000295
+    },
+    {
+      "elevation_m": 28.329427052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9584700775802368,
+      "lata_bearing_m2": 1.0235181178568502,
+      "minimum_sampled_kutastambha_clearance_m": 3.9183198770992433
+    },
+    {
+      "elevation_m": 28.356648052631577,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.959407527507123,
+      "lata_bearing_m2": 1.0363043945113264,
+      "minimum_sampled_kutastambha_clearance_m": 3.910882567699559
+    },
+    {
+      "elevation_m": 28.361075789570055,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9584420577487034,
+      "lata_bearing_m2": 1.0383841143509636,
+      "minimum_sampled_kutastambha_clearance_m": 3.909673074591748
+    },
+    {
+      "elevation_m": 28.361295789570054,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9583361100048015,
+      "lata_bearing_m2": 1.038487448226187,
+      "minimum_sampled_kutastambha_clearance_m": 3.9096129815210894
+    },
+    {
+      "elevation_m": 28.383869052631574,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9622854369584017,
+      "lata_bearing_m2": 1.0490891410077563,
+      "minimum_sampled_kutastambha_clearance_m": 3.903447922215196
+    },
+    {
+      "elevation_m": 28.411090052631575,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.9668899192813136,
+      "lata_bearing_m2": 1.0618717814161567,
+      "minimum_sampled_kutastambha_clearance_m": 3.89601595496114
+    },
+    {
+      "elevation_m": 28.438311052631576,
+      "protected_air_m2": 0.0,
+      "trial_stone_in_air_m2": 0.0,
+      "retained_stone_in_air_m2": 0.0,
+      "retained_edges_in_air_m": 0.0,
+      "seat_bearing_m2": 0.971321662284822,
+      "lata_bearing_m2": 1.0746546679204823,
+      "minimum_sampled_kutastambha_clearance_m": 3.88858668832227
+    }
+  ]
+}
