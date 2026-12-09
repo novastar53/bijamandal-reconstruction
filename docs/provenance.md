@@ -162,3 +162,7 @@ The accepted v10.5b component library supports three aperture trials at the same
 ### v10.5c aperture acceptance and v10.5d integrated review
 
 Architectural review selected B at 0.360 u width, a 0.595 u crown and a 2.010 m oval with an unfigured 0.132 u recess. The accepted carving remains a comparative interpretation of the monumental gavākṣa and embedded shrine, informed by Hardy's Figures 24g and 33. The documented Bijamaṇḍal fragments support the surviving relief vocabulary and leave the monumental opening and contents unresolved. A and C remain archived as component studies. The integrated review applies B to all twelve cardinal faces while preserving the v10.4c seats, base, taper, tiers and jāla. Fourfold repetition and the exact carving and aperture dimensions remain modelling choices. [Aperture review](v10.5c-mahanasi-apertures.md) · [Integrated review and verification](v10.5d-mahanasi-integration.md)
+
+### v10.5d architectural acceptance
+
+The twelve B assemblies passed final architectural review. The production catalogue uses v10.5d H1 as its default and preserves the eleven earlier web models. The accepted mahānāsī uses the 0.360 u aperture, 0.595 u crown, 2.010 m oval and unfigured 0.132 u recess on all four cardinal faces of each hypothesis. The comparative interpretation and unresolved dating and attribution of site fragments carry through from the aperture study. [Final architectural review](https://github.com/novastar53/bijamandal-reconstruction/pull/20)
