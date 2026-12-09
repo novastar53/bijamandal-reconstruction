@@ -130,13 +130,13 @@ def draw_shape(ax, shape, color, edge, alpha=1.):
             ax.fill(*ring.xy, color=PAPER, ec=edge, lw=.65)
 
 
-def sections(path, placed, retained):
+def sections(path, placed, retained, *, revision="v10.5b", opening_air=protected_air, cut_u=.4521):
     fig, axes = plt.subplots(2, 2, figsize=(13.5, 10), layout="constrained", facecolor=PAPER)
     fig.suptitle("East cardinal shrine · assembled H1 sections", fontsize=21, color=INK)
     for index, (ax, label, plane, value) in enumerate((
         (axes[0, 0], "Vertical · cardinal centreline", "vertical", .000137),
         (axes[0, 1], "Vertical · through barrel springing", "vertical", 1.93),
-        (axes[1, 0], "Horizontal · through the unfigured recess", "horizontal", BOTTOM + .4521*MAH),
+        (axes[1, 0], "Horizontal · through the unfigured recess", "horizontal", BOTTOM + cut_u*MAH),
         (axes[1, 1], "Horizontal · latā transition", "horizontal", BOTTOM + .9517*MAH),
     )):
         vertical = plane == "vertical"
@@ -159,14 +159,14 @@ def sections(path, placed, retained):
                         ax.plot(*segment.xy, color=colors[1], lw=.24)
         if index == 2:
             floor = union_all([stone_cut(Slice(placed[name]), value)[0] for name in (BOWL, THROAT)])
-            draw_shape(ax, protected_air(value, floor), "#9ec9cf", "#346774", alpha=.48)
+            draw_shape(ax, opening_air(value, floor), "#9ec9cf", "#346774", alpha=.48)
         ax.set_aspect("equal")
         ax.set_facecolor(PAPER)
         ax.grid(alpha=.17)
         ax.set_title(label, fontsize=12, color=INK)
         ax.set(xlabel="Radial distance east (m)", ylabel="Elevation (m)" if vertical else "Across the face (m)",
                xlim=(14.65, 18.6), ylim=(BOTTOM - .12, TOP + .6) if vertical else (-2.95, 2.95))
-    fig.supxlabel("Light stone  ·  retained H1      |      Dark stone  ·  v10.5b trial      |      Blue  ·  protected open recess",
+    fig.supxlabel(f"Light stone  ·  retained H1      |      Dark stone  ·  {revision} trial      |      Blue  ·  protected open recess",
                   fontsize=10, color=INK)
     fig.savefig(path, dpi=142)
     plt.close(fig)

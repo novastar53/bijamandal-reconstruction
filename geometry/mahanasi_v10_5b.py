@@ -35,18 +35,19 @@ def onion_frame():
                   ((.350, .183), (.24, .148), (0, .154)))
 
 
-def _arch_point(offset, angle):
-    return np.array([(APERTURE_RX + offset)*np.sin(angle), APERTURE_CENTRE[1] + (APERTURE_RZ + offset)*np.cos(angle)])
+def _arch_point(offset, angle, centre=APERTURE_CENTRE, rx=APERTURE_RX, rz=APERTURE_RZ):
+    return np.array([centre[0] + (rx + offset)*np.sin(angle), centre[1] + (rz + offset)*np.cos(angle)])
 
 
-def archivolt():
+def archivolt(*, centre=APERTURE_CENTRE, rx=APERTURE_RX, rz=APERTURE_RZ, offset_scale=1.):
     """Sweep a closed compound moulding and triangulate its two open-foot returns."""
     profile = np.asarray(ARCHIVOLT_PROFILE)
+    profile[:, 0] *= offset_scale
     count = 169
     # Terminate the moulding just above the sill, leaving the accepted throat open.
-    finish = np.minimum(2.70, np.arccos(np.clip((.172 - APERTURE_CENTRE[1])/(APERTURE_RZ + profile[:, 0]), -1, 1)))
+    finish = np.minimum(2.70, np.arccos(np.clip((.172 - centre[1])/(rz + profile[:, 0]), -1, 1)))
     angle = np.linspace(-1, 1, count)[:, None] * finish
-    x, z = _arch_point(profile[:, 0], angle)
+    x, z = _arch_point(profile[:, 0], angle, centre, rx, rz)
     vertices = np.stack((x, np.broadcast_to(profile[:, 1], x.shape), z), axis=2).reshape(-1, 3)
     rings = np.arange(len(vertices)).reshape(count, -1)
     a, b = rings[:-1], np.roll(rings[:-1], -1, axis=1)

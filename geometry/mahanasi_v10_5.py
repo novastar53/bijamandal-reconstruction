@@ -49,10 +49,10 @@ def surround(shape, offset, width):
     return shape.buffer(offset + width).difference(shape.buffer(offset))
 
 
-def cup(shape, depth):
+def cup(shape, depth, *, centre=APERTURE_CENTRE):
     """A closed cup with a real returning bowl and a flat rear bed."""
     edge = np.asarray(orient(shape, 1.0).exterior.coords)[:-1]
-    centre = np.asarray(APERTURE_CENTRE)
+    centre = np.asarray(centre)
     # Caploft works in the x/z drawing plane before the depth axis is exchanged.
     factors = np.linspace(1., .012, 28)
     rings = [edge, *(centre + f * (edge - centre) for f in factors)]
