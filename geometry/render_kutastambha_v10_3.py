@@ -33,7 +33,7 @@ def project(mesh, direction):
     return mesh.vertices @ np.array([right, up, view]).T, view
 
 
-def render(mesh, direction, size, scale, origin=None):
+def render(mesh, direction, size, scale, origin=None, *, light_direction=None, ambient=.51):
     width, height = size
     projected, view = project(mesh, direction)
     lo, hi = projected[:, :2].min(axis=0), projected[:, :2].max(axis=0)
@@ -43,9 +43,9 @@ def render(mesh, direction, size, scale, origin=None):
     pixels[:, 1] = -(pixels[:, 1] - xy[1]) * scale + height / 2
     normals = mesh.face_normals
     visible = np.flatnonzero(normals @ view > 1e-8)
-    key = view * .42 + np.array([-.48, .22, .89])
+    key = view * .42 + np.array([-.48, .22, .89]) if light_direction is None else np.array(light_direction, dtype=float)
     key /= np.linalg.norm(key)
-    light = .51 + .49 * np.clip(normals @ key, 0, 1)
+    light = ambient + (1 - ambient) * np.clip(normals @ key, 0, 1)
     colors = np.clip(mesh.visual.face_colors[:, :3] * light[:, None], 0, 255).astype(np.uint8)
     canvas = np.full((height, width, 3), BACK, dtype=np.uint8)
     return Image.fromarray(raster(pixels, projected[:, 2].copy(), mesh.faces, colors, visible, canvas))

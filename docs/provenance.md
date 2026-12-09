@@ -142,3 +142,15 @@ The width-proportional phase, curved backing, rails, and terminal interfaces wer
 ### v10.4c architectural acceptance
 
 The accepted reconstruction retains 54, 58 and 74 repeats for H1, H2 and H3, respectively, with width-proportional pitch and provisional 0.34 u relief. All three heights, the physical base, taper, cardinal rails and terminal interfaces carry through from the reviewed models. The production viewer opens on v10.4c H1 and retains the v10.3 and v10.2 hypotheses as archives. The repeat counts remain comparative design choices. [Final architectural review](https://github.com/novastar53/bijamandal-reconstruction/pull/12)
+
+### v10.5 mahānāsī and cardinal shrine study under review
+
+The first study compares an onion-framed monumental gavākṣa and embedded barrel-roofed śālā against the accepted v10.4c cardinal face. Hardy's Un and Udayeśvara figures supply comparative morphology and relationships. The Bijamaṇḍal latā fragment and catalogue entries provide evidence of the site's carved fabric while leaving the monumental aperture and its iconography unresolved. The first shallow and deep bowl trials are independent of the production models. [Evidence, component drawings and contextual studies](v10.5-mahanasi-study.md)
+
+### v10.5b monumental mahānāsī refinement under review
+
+**Direct evidence.** The surviving Bijamaṇḍal latā carving and published pipal-leaf ornament establish local relief vocabulary. The associated evidence for the shape of the monumental aperture, the identity of the finial and the contents of the recess remains unresolved. [Bijamaṇḍal catalogue and published fragments](v10.5-mahanasi-study.md#direct-evidence-from-bijamaṇḍal)
+
+**Comparative evidence.** Hardy's Figure 24g informs the recurving onion apex, sculptural mask, paired lateral extensions, profiled archivolts and continuous foliage. The Un and Udayeśvara comparisons inform the barrel-body placement, projecting supports and relationship to the latā and the first-bhūmi shrines. The silhouette plate registers approximate landmarks from Figure 24g and shows the differences from both earlier model stages. [Comparative sources and silhouette](v10.5b-mahanasi-review.md#evidence-and-interpretation)
+
+**Conjecture.** The exact carving, bed joints, profile dimensions and latā collar remain review choices. The unfigured bowl and its 0.132 u depth retain the accepted v10.5 geometry for this trial. The east-face H1 fit is documented against the complete v10.4c archive, including the retained seat, backing and neighbouring kūṭastambhas. [v10.5b review, sections and numerical verification](v10.5b-mahanasi-review.md)
