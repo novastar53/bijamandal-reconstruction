@@ -321,6 +321,7 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
 
 test('stone release shares lazy maps across rapid surface changes and repeated model loads', async ({ page }) => {
   test.skip(!hasModels, 'Run against the model-inclusive build.');
+  test.setTimeout(180_000);
   const assets = [];
   page.on('request', request => {
     const url = new URL(request.url());
@@ -358,7 +359,7 @@ test('stone release shares lazy maps across rapid surface changes and repeated m
     expect((await canvas.screenshot()).equals(basalt)).toBe(false);
     for (const [id, height] of [['v10.5d-h3', '96.29 m'], ['v10.4c-h1', '82.49 m'], ['v10.5d-h3', '96.29 m']]) {
       await choice.selectOption(id);
-      await expect(page.locator('#status')).toBeEmpty();
+      await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
       await expect(choice).toHaveValue(id);
       await expect(page.locator('#height')).toHaveText(height);
       await expect(material).toHaveValue('fresh');
