@@ -7,6 +7,10 @@ on:
         description: Include the approved web models and elevation hypotheses
         type: boolean
         default: false
+      approved_model_archive_run:
+        description: Reuse the checksum-pinned v10.5d GLBs from this Pages run ID
+        type: string
+        default: ''
 
 concurrency:
   group: github-pages
@@ -17,6 +21,7 @@ jobs:
     if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
     permissions:
+      actions: read
       contents: read
       pages: read
     steps:
@@ -27,7 +32,7 @@ jobs:
           exit 1
       - uses: actions/checkout@v6
         with:
-          lfs: ${{ inputs.include_models }}
+          lfs: ${{ inputs.include_models && inputs.approved_model_archive_run == '' }}
           persist-credentials: false
       - uses: actions/setup-node@v6
         with:
@@ -35,12 +40,12 @@ jobs:
           cache: npm
       - run: npm ci
       - uses: actions/setup-python@v6
-        if: inputs.include_models
+        if: inputs.include_models && inputs.approved_model_archive_run == ''
         with:
           python-version: '3.13'
           cache: pip
       - name: Prepare the authorized web models
-        if: inputs.include_models
+        if: inputs.include_models && inputs.approved_model_archive_run == ''
         env:
           MPLBACKEND: Agg
         run: |
@@ -59,6 +64,24 @@ jobs:
           node scripts/prepare-lata-integration.mjs
           python geometry/bijamandal_v10_5d_integration.py components --checks viewer/generated/v10.5d-release-checks
           node scripts/prepare-mahanasi-integration.mjs --no-audit-copy
+          npm run build:models
+      - name: Reuse the authorized v10.5d model bytes
+        if: inputs.include_models && inputs.approved_model_archive_run != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          APPROVED_MODEL_ARCHIVE_RUN: ${{ inputs.approved_model_archive_run }}
+        run: |
+          [[ "$APPROVED_MODEL_ARCHIVE_RUN" =~ ^[0-9]+$ ]]
+          archive="$RUNNER_TEMP/approved-model-archive"
+          gh run download "$APPROVED_MODEL_ARCHIVE_RUN" --name github-pages --dir "$archive"
+          checksums=docs/v10.5d-production-models.sha256
+          members=()
+          while read -r digest path; do
+            members+=("./$path")
+          done < "$checksums"
+          tar -xf "$archive/artifact.tar" -C viewer -- "${members[@]}"
+          (cd viewer && sha256sum --check "../$checksums")
           npm run build:models
       - name: Build the local-file viewer
         if: '!inputs.include_models'
