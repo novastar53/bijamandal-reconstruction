@@ -88,8 +88,9 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   });
   renderer.localClippingEnabled = true;
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
-  const stoneLibrary = createStoneLibrary(renderer, { preferCompressed });
   const occlusion = createStoneOcclusion(renderer);
+  // Filtering the HDR sky requires the same float colour target as occlusion.
+  const stoneLibrary = createStoneLibrary(renderer, { preferCompressed, useEnvironment: Boolean(occlusion) });
   const scene = new THREE.Scene();
   const perspective = new THREE.PerspectiveCamera(fov, 1, 0.05, 1000);
   const orthographic = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.05, 1000);

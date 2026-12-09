@@ -114,7 +114,7 @@ function remember(cache, key, load) {
   return cache.get(key);
 }
 
-export function createStoneLibrary(renderer, { preferCompressed = true } = {}) {
+export function createStoneLibrary(renderer, { preferCompressed, useEnvironment }) {
   const textures = new Map();
   const materials = new Map();
   const environment = new Map();
@@ -182,12 +182,12 @@ export function createStoneLibrary(renderer, { preferCompressed = true } = {}) {
         const [albedo, surface, sky] = await Promise.all([
           loadTexture(`${id}-albedo`, THREE.SRGBColorSpace),
           loadTexture(`${preset.surface}-surface`, THREE.NoColorSpace),
-          daylight(),
+          useEnvironment ? daylight() : null,
         ]);
         return {
           smooth: materialFor(preset, albedo, surface, false),
           flat: materialFor(preset, albedo, surface, true),
-          environment: sky.texture,
+          environment: sky?.texture,
           sky: preset.sky,
           maps: [albedo, surface],
         };
