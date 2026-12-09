@@ -2,6 +2,7 @@ import { existsSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
 const hasModels = existsSync('dist/generated/v10.1.glb');
+const hasMahanasiReview = existsSync('dist/generated/v10.5d-h1.glb');
 const archive = 'viewer/models/bijamandal_v10_0_access.glb';
 
 test('interface loads under the Pages project path and rejects an invalid file', async ({ page }) => {
@@ -187,6 +188,53 @@ test('defaults to v10.4c H1 and toggles the instanced gavākṣa jāla independe
     await expect.poll(drawCalls).toBe(withOrnament - 1);
     await jala.check();
     await expect.poll(drawCalls).toBe(withOrnament);
+  }
+  await expect(page.getByRole('alert')).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test('v10.5d review loads three heights and sections the independently toggled mahānāsī', async ({ page }) => {
+  test.skip(!hasMahanasiReview, 'Run npm run build:review for the integration models.');
+  test.setTimeout(300_000);
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  await page.setViewportSize({ width: 960, height: 700 });
+  await page.goto('./');
+  const choice = page.getByLabel('Model version');
+  const mahanasi = page.getByRole('checkbox', { name: 'Mahānāsī', exact: true });
+  const jala = page.getByRole('checkbox', { name: 'Gavākṣa jāla', exact: true });
+  const supports = page.getByRole('checkbox', { name: 'Latā spine, rails & seats', exact: true });
+  const section = page.getByLabel('Cut plane');
+  const calls = async () => Number((await page.locator('#stats').textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
+  await expect(choice).toHaveValue('v10.4c-h1');
+  for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
+    await choice.selectOption(`v10.5d-${id}`);
+    await expect(mahanasi).toBeChecked();
+    await expect(page.locator('#height')).toHaveText(height);
+    await page.getByRole('button', { name: 'Side', exact: true }).click();
+    await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    const all = await calls();
+    expect(all).toBeGreaterThan(2);
+    await mahanasi.uncheck({ force: true });
+    await expect.poll(calls).toBe(all - 1);
+    await expect(jala).toBeChecked();
+    await expect(supports).toBeChecked();
+    await jala.uncheck({ force: true });
+    await expect.poll(calls).toBe(all - 2);
+    await mahanasi.check({ force: true });
+    await expect.poll(calls).toBe(all - 1);
+    await jala.check({ force: true });
+    await expect.poll(calls).toBe(all);
+    await section.selectOption('x');
+    await expect(page.locator('#section-options')).toBeVisible();
+    await page.getByLabel('Reverse cut').check({ force: true });
+    await expect(page.locator('#section-value')).toHaveText('0.0 m');
+    await section.selectOption('');
+  }
+  for (const release of ['v10.2', 'v10.3', 'v10.4c']) {
+    for (const id of ['h1', 'h2', 'h3']) {
+      await expect(choice.locator(`option[value="${release}-${id}"]`)).toHaveCount(1);
+    }
   }
   await expect(page.getByRole('alert')).toBeHidden();
   expect(errors).toEqual([]);

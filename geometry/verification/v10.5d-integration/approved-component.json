@@ -1,0 +1,622 @@
+{
+  "aperture": {
+    "width_u": 0.36,
+    "width_m": 1.8179999999999998,
+    "oval_height_u": 0.410204081632653,
+    "oval_height_m": 2.01,
+    "centre_u": 0.3898979591836735,
+    "crown_u": 0.595,
+    "bottom_of_oval_u": 0.184795918367347,
+    "aperture_and_throat_area_u2": 0.12178137748942358,
+    "available_gable_stone_u2": 0.3097247754913002,
+    "foliate_plan_area_u2": 0.0437636462148125,
+    "depth_to_width": 0.3666666666666667
+  },
+  "unfigured_depth_u": 0.132,
+  "archived_studies": {
+    "A": {
+      "file": "archived-shrine-a.glb",
+      "sha256": "3f847d0f7f086e684f9e6601a7dad965ca9e56c08be730e70e3b8ac109da3501"
+    },
+    "C": {
+      "file": "archived-shrine-c.glb",
+      "sha256": "d06738f2d508227f8eba5aa2256f8873d544f2c0f4a8d48eff84a9bf87f32502"
+    }
+  },
+  "components": {
+    "profiled sill and plinth": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 80
+    },
+    "paired supporting flights": {
+      "closed_outward_volume": true,
+      "shell_count": 2,
+      "triangles": 24
+    },
+    "supporting roll": {
+      "closed_outward_volume": true,
+      "shell_count": 2,
+      "triangles": 24
+    },
+    "embedded barrel": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 760
+    },
+    "longitudinal springing 1": {
+      "closed_outward_volume": true,
+      "shell_count": 2,
+      "triangles": 24
+    },
+    "longitudinal springing 2": {
+      "closed_outward_volume": true,
+      "shell_count": 2,
+      "triangles": 24
+    },
+    "longitudinal springing 3": {
+      "closed_outward_volume": true,
+      "shell_count": 2,
+      "triangles": 24
+    },
+    "bowl bedding": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 380
+    },
+    "crest-to-lata neck": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 48
+    },
+    "lata collar": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 508
+    },
+    "onion gable": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 1348
+    },
+    "outer onion roll": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 2276
+    },
+    "concentric archivolts": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 7094
+    },
+    "annulus vine": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 8412
+    },
+    "recessed bowl": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 5568
+    },
+    "inset throat": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 12
+    },
+    "flowing lateral stone": {
+      "closed_outward_volume": true,
+      "shell_count": 2,
+      "triangles": 2600
+    },
+    "returning lateral veins": {
+      "closed_outward_volume": true,
+      "shell_count": 2,
+      "triangles": 3520
+    },
+    "sculpted monster face": {
+      "closed_outward_volume": true,
+      "shell_count": 1,
+      "triangles": 32256
+    },
+    "finial mane": {
+      "closed_outward_volume": true,
+      "shell_count": 2,
+      "triangles": 1080
+    },
+    "finial mane fluting": {
+      "closed_outward_volume": true,
+      "shell_count": 2,
+      "triangles": 664
+    },
+    "leaf ribs": {
+      "closed_outward_volume": true,
+      "shell_count": 17,
+      "triangles": 1152
+    }
+  },
+  "shells": 47,
+  "contacts": [
+    {
+      "a": "profiled sill and plinth #1",
+      "b": "paired supporting flights #1",
+      "max_shared_section_u2": 0.09537
+    },
+    {
+      "a": "profiled sill and plinth #1",
+      "b": "paired supporting flights #2",
+      "max_shared_section_u2": 0.09537
+    },
+    {
+      "a": "profiled sill and plinth #1",
+      "b": "embedded barrel #1",
+      "max_shared_section_u2": 0.09979562070128832
+    },
+    {
+      "a": "paired supporting flights #1",
+      "b": "supporting roll #1",
+      "max_shared_section_u2": 0.020789999999999996
+    },
+    {
+      "a": "paired supporting flights #1",
+      "b": "embedded barrel #1",
+      "max_shared_section_u2": 0.02432631466444661
+    },
+    {
+      "a": "paired supporting flights #1",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.02349969545
+    },
+    {
+      "a": "paired supporting flights #1",
+      "b": "outer onion roll #1",
+      "max_shared_section_u2": 0.0023337639000000016
+    },
+    {
+      "a": "paired supporting flights #1",
+      "b": "concentric archivolts #1",
+      "max_shared_section_u2": 0.0026259498542386007
+    },
+    {
+      "a": "paired supporting flights #1",
+      "b": "annulus vine #1",
+      "max_shared_section_u2": 0.000494383824
+    },
+    {
+      "a": "paired supporting flights #1",
+      "b": "flowing lateral stone #2",
+      "max_shared_section_u2": 0.041790421451999994
+    },
+    {
+      "a": "paired supporting flights #1",
+      "b": "returning lateral veins #2",
+      "max_shared_section_u2": 0.0042652415880000015
+    },
+    {
+      "a": "paired supporting flights #2",
+      "b": "supporting roll #2",
+      "max_shared_section_u2": 0.020789999999999996
+    },
+    {
+      "a": "paired supporting flights #2",
+      "b": "embedded barrel #1",
+      "max_shared_section_u2": 0.02432631466848379
+    },
+    {
+      "a": "paired supporting flights #2",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.02349969545
+    },
+    {
+      "a": "paired supporting flights #2",
+      "b": "outer onion roll #1",
+      "max_shared_section_u2": 0.0023337639000000016
+    },
+    {
+      "a": "paired supporting flights #2",
+      "b": "concentric archivolts #1",
+      "max_shared_section_u2": 0.0026255646292466742
+    },
+    {
+      "a": "paired supporting flights #2",
+      "b": "annulus vine #1",
+      "max_shared_section_u2": 0.0004946778269999996
+    },
+    {
+      "a": "paired supporting flights #2",
+      "b": "flowing lateral stone #1",
+      "max_shared_section_u2": 0.041790421451999994
+    },
+    {
+      "a": "paired supporting flights #2",
+      "b": "returning lateral veins #1",
+      "max_shared_section_u2": 0.004265241588000001
+    },
+    {
+      "a": "supporting roll #1",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.0029953669979999997
+    },
+    {
+      "a": "supporting roll #1",
+      "b": "outer onion roll #1",
+      "max_shared_section_u2": 0.002304128460000001
+    },
+    {
+      "a": "supporting roll #1",
+      "b": "flowing lateral stone #2",
+      "max_shared_section_u2": 0.007505943821999999
+    },
+    {
+      "a": "supporting roll #2",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.0029953669979999997
+    },
+    {
+      "a": "supporting roll #2",
+      "b": "outer onion roll #1",
+      "max_shared_section_u2": 0.002304128460000001
+    },
+    {
+      "a": "supporting roll #2",
+      "b": "flowing lateral stone #1",
+      "max_shared_section_u2": 0.007505943821999999
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "longitudinal springing 1 #1",
+      "max_shared_section_u2": 0.008851604857262113
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "longitudinal springing 1 #2",
+      "max_shared_section_u2": 0.00885160486874513
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "longitudinal springing 2 #1",
+      "max_shared_section_u2": 0.00885160487144821
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "longitudinal springing 2 #2",
+      "max_shared_section_u2": 0.008851604852855579
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "longitudinal springing 3 #1",
+      "max_shared_section_u2": 0.008851604864811615
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "longitudinal springing 3 #2",
+      "max_shared_section_u2": 0.008851604846323465
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "bowl bedding #1",
+      "max_shared_section_u2": 0.017940000000000005
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "crest-to-lata neck #1",
+      "max_shared_section_u2": 0.019594702836000004
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.001207835794847212
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "flowing lateral stone #1",
+      "max_shared_section_u2": 0.0007591034188091767
+    },
+    {
+      "a": "embedded barrel #1",
+      "b": "flowing lateral stone #2",
+      "max_shared_section_u2": 0.0007591034189228761
+    },
+    {
+      "a": "longitudinal springing 1 #1",
+      "b": "longitudinal springing 2 #1",
+      "max_shared_section_u2": 0.023030000000000002
+    },
+    {
+      "a": "longitudinal springing 1 #1",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.0023888635960000004
+    },
+    {
+      "a": "longitudinal springing 1 #1",
+      "b": "flowing lateral stone #2",
+      "max_shared_section_u2": 0.004896476144999997
+    },
+    {
+      "a": "longitudinal springing 1 #2",
+      "b": "longitudinal springing 2 #2",
+      "max_shared_section_u2": 0.023030000000000002
+    },
+    {
+      "a": "longitudinal springing 1 #2",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.0023888635960000004
+    },
+    {
+      "a": "longitudinal springing 1 #2",
+      "b": "flowing lateral stone #1",
+      "max_shared_section_u2": 0.004896476144999997
+    },
+    {
+      "a": "longitudinal springing 2 #1",
+      "b": "longitudinal springing 3 #1",
+      "max_shared_section_u2": 0.018255999999999998
+    },
+    {
+      "a": "longitudinal springing 2 #1",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.0035197557760000033
+    },
+    {
+      "a": "longitudinal springing 2 #1",
+      "b": "flowing lateral stone #2",
+      "max_shared_section_u2": 0.007172236143000002
+    },
+    {
+      "a": "longitudinal springing 2 #2",
+      "b": "longitudinal springing 3 #2",
+      "max_shared_section_u2": 0.018255999999999998
+    },
+    {
+      "a": "longitudinal springing 2 #2",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.0035197557760000033
+    },
+    {
+      "a": "longitudinal springing 2 #2",
+      "b": "flowing lateral stone #1",
+      "max_shared_section_u2": 0.007172236143000002
+    },
+    {
+      "a": "longitudinal springing 3 #1",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.0034988932680000036
+    },
+    {
+      "a": "longitudinal springing 3 #1",
+      "b": "flowing lateral stone #2",
+      "max_shared_section_u2": 0.0025521121419999964
+    },
+    {
+      "a": "longitudinal springing 3 #2",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.0034988932680000036
+    },
+    {
+      "a": "longitudinal springing 3 #2",
+      "b": "flowing lateral stone #1",
+      "max_shared_section_u2": 0.0025521121419999964
+    },
+    {
+      "a": "bowl bedding #1",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.0010906482
+    },
+    {
+      "a": "bowl bedding #1",
+      "b": "recessed bowl #1",
+      "max_shared_section_u2": 0.0056763535360000025
+    },
+    {
+      "a": "bowl bedding #1",
+      "b": "inset throat #1",
+      "max_shared_section_u2": 0.0021918584000000015
+    },
+    {
+      "a": "crest-to-lata neck #1",
+      "b": "lata collar #1",
+      "max_shared_section_u2": 0.029550857036585675
+    },
+    {
+      "a": "crest-to-lata neck #1",
+      "b": "onion gable #1",
+      "max_shared_section_u2": 0.011100509843574096
+    },
+    {
+      "a": "crest-to-lata neck #1",
+      "b": "sculpted monster face #1",
+      "max_shared_section_u2": 0.013932538370255423
+    },
+    {
+      "a": "crest-to-lata neck #1",
+      "b": "finial mane #1",
+      "max_shared_section_u2": 0.0018364398703215716
+    },
+    {
+      "a": "crest-to-lata neck #1",
+      "b": "finial mane #2",
+      "max_shared_section_u2": 0.0018364398703215716
+    },
+    {
+      "a": "onion gable #1",
+      "b": "outer onion roll #1",
+      "max_shared_section_u2": 0.0009157865400000003
+    },
+    {
+      "a": "onion gable #1",
+      "b": "concentric archivolts #1",
+      "max_shared_section_u2": 0.011050964981999999
+    },
+    {
+      "a": "onion gable #1",
+      "b": "annulus vine #1",
+      "max_shared_section_u2": 0.0003269203739999989
+    },
+    {
+      "a": "onion gable #1",
+      "b": "flowing lateral stone #1",
+      "max_shared_section_u2": 0.0166464494
+    },
+    {
+      "a": "onion gable #1",
+      "b": "flowing lateral stone #2",
+      "max_shared_section_u2": 0.016646449399999996
+    },
+    {
+      "a": "onion gable #1",
+      "b": "sculpted monster face #1",
+      "max_shared_section_u2": 0.009673467537179436
+    },
+    {
+      "a": "outer onion roll #1",
+      "b": "flowing lateral stone #1",
+      "max_shared_section_u2": 0.0006005422199999999
+    },
+    {
+      "a": "outer onion roll #1",
+      "b": "flowing lateral stone #2",
+      "max_shared_section_u2": 0.0006005422199999999
+    },
+    {
+      "a": "outer onion roll #1",
+      "b": "sculpted monster face #1",
+      "max_shared_section_u2": 0.000558204800900483
+    },
+    {
+      "a": "concentric archivolts #1",
+      "b": "annulus vine #1",
+      "max_shared_section_u2": 8.769818776110212e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "flowing lateral stone #1",
+      "max_shared_section_u2": 5.824203299999981e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "flowing lateral stone #2",
+      "max_shared_section_u2": 0.00012182238299999958
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #1",
+      "max_shared_section_u2": 8.223703599999978e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #2",
+      "max_shared_section_u2": 3.7946180999999946e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #3",
+      "max_shared_section_u2": 0.00011823170100000032
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #4",
+      "max_shared_section_u2": 4.2006209000000104e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #5",
+      "max_shared_section_u2": 0.00017672992400000003
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #6",
+      "max_shared_section_u2": 0.00018560980200000023
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #7",
+      "max_shared_section_u2": 3.070328800000013e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #8",
+      "max_shared_section_u2": 5.144797700000001e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #9",
+      "max_shared_section_u2": 3.875027100000004e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #10",
+      "max_shared_section_u2": 3.283387800000003e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #11",
+      "max_shared_section_u2": 8.432053000000007e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #12",
+      "max_shared_section_u2": 3.2641721000000034e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #13",
+      "max_shared_section_u2": 3.429196400000009e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #14",
+      "max_shared_section_u2": 0.00021001557500000012
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #15",
+      "max_shared_section_u2": 5.0169308000000125e-05
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #16",
+      "max_shared_section_u2": 0.00042080937500000004
+    },
+    {
+      "a": "annulus vine #1",
+      "b": "leaf ribs #17",
+      "max_shared_section_u2": 5.941533500000018e-05
+    },
+    {
+      "a": "recessed bowl #1",
+      "b": "inset throat #1",
+      "max_shared_section_u2": 0.008597564574000004
+    },
+    {
+      "a": "flowing lateral stone #1",
+      "b": "returning lateral veins #1",
+      "max_shared_section_u2": 0.0003869426600000001
+    },
+    {
+      "a": "flowing lateral stone #2",
+      "b": "returning lateral veins #2",
+      "max_shared_section_u2": 0.0003869426600000001
+    },
+    {
+      "a": "sculpted monster face #1",
+      "b": "finial mane #1",
+      "max_shared_section_u2": 0.004352085501527377
+    },
+    {
+      "a": "sculpted monster face #1",
+      "b": "finial mane #2",
+      "max_shared_section_u2": 0.004351547133654795
+    },
+    {
+      "a": "finial mane #1",
+      "b": "finial mane fluting #1",
+      "max_shared_section_u2": 0.0006223775139999999
+    },
+    {
+      "a": "finial mane #2",
+      "b": "finial mane fluting #2",
+      "max_shared_section_u2": 0.000622377514
+    }
+  ],
+  "shells_unconnected_to_sill": []
+}

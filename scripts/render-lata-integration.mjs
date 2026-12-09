@@ -6,11 +6,12 @@ import { chromium } from '@playwright/test';
 import { createServer } from 'vite';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const review = join(root, 'viewer/generated/v10.4c-density-review');
+const stage = process.argv[2];
+const study = stage === 'mahanasi' ? 'v10.5d-study' : 'v10.4c-density-review';
+const review = join(root, 'viewer/generated', study);
 const checks = join(root, 'geometry/verification/v10.4c-integration');
 const directory = resolve(process.argv[3] ?? join(review, 'captures'));
-const stage = process.argv[2];
-if (!['density', 'full'].includes(stage)) throw new Error('Choose density or full.');
+if (!['density', 'full', 'mahanasi'].includes(stage)) throw new Error('Choose density, full or mahanasi.');
 await mkdir(directory, { recursive: true });
 await writeFile(join(review, 'render.html'), `<!doctype html><meta charset="utf-8"><title>Latā renders</title>
 <style>html,body{margin:0;background:#f4efe5}canvas{display:block}</style><script type="module" src="./render-runtime.js"></script>`);
@@ -74,7 +75,7 @@ try {
   browser = await chromium.launch({ executablePath: process.env.BIJAMANDAL_CHROMIUM,
     args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'], });
   const page = await browser.newPage({ viewport: { width: 690, height: 770 } });
-  await page.goto('http://127.0.0.1:4196/generated/v10.4c-density-review/render.html');
+  await page.goto(`http://127.0.0.1:4196/generated/${study}/render.html`);
   await page.waitForFunction(() => typeof window.frame === 'function');
   const fullElevation = { center: [0, 48.25, 0], direction: [1, 0, 0], span: 102, width: 467, height: 572 };
   const fullOblique = { ...fullElevation, direction: [1, .24, .73], span: 108 };
@@ -99,12 +100,22 @@ try {
         console.log(`Rendered actual ${label} context`);
       }
     }
-  } else {
+  } else if (stage === 'full') {
     for (const id of ['h1','h2','h3']) {
       for (const version of ['v10.3','v10.4c']) {
         const label = `${version}-${id}`;
         await page.evaluate(url => window.contextModel(url, false), `/generated/${label}.glb`);
         await shot(`${label}-elevation`, { ...fullElevation, width: 627 });
+        await shot(`${label}-oblique`, fullOblique);
+        console.log(`Rendered ${label} elevation and oblique`);
+      }
+    }
+  } else {
+    for (const id of ['h1', 'h2', 'h3']) {
+      for (const version of ['v10.4c', 'v10.5d']) {
+        const label = `${version}-${id}`;
+        await page.evaluate(url => window.contextModel(url, false), `/generated/${label}.glb`);
+        await shot(`${label}-elevation`, fullElevation);
         await shot(`${label}-oblique`, fullOblique);
         console.log(`Rendered ${label} elevation and oblique`);
       }

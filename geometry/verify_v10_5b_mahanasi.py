@@ -38,37 +38,43 @@ def stone_cut(section, z):
 
 
 def interface(name):
-    if name == SEAT:
+    if name.startswith("mahanasi_seat_"):
         return "retained seat"
     if name.startswith(("tier_backing", "upper_backing")):
         return "tower backing"
-    if name == "gavaksha_jala_east" or (name.startswith(("lata_rail_", "lata_spine")) and name.endswith("_0")):
+    if name.startswith(("gavaksha_jala_", "lata_rail_", "lata_spine_")):
         return "latā"
     if FIRST_CHAIN.fullmatch(name) or name.startswith("kutastambha_"):
         return "kūṭastambhas"
     return "other retained architecture"
 
 
-def archive_sections(archive, bounds):
+def archive_sections(archive, bounds, *, excluded=None, to_cardinal=None):
     """Broad phase over every retained node, then uncropped world-space triangles."""
-    sections, substituted = {}, []
+    if excluded is None:
+        excluded = {name for name in archive.graph.nodes_geometry
+                    if name.startswith("mahanasi_") and name.endswith("_0") and name != SEAT}
+    if to_cardinal is None:
+        to_cardinal = np.eye(4)
+    sections = {}
     margin = 3.
     tested = 0
     for name in sorted(archive.graph.nodes_geometry):
-        if name.startswith("mahanasi_") and name.endswith("_0") and name != SEAT:
-            substituted.append(name)
+        if name in excluded:
             continue
         tested += 1
         transform, geometry = archive.graph[name]
-        corners = tm.transform_points(tm.bounds.corners(archive.geometry[geometry].bounds), Ti @ transform)
+        corners = tm.transform_points(tm.bounds.corners(archive.geometry[geometry].bounds), to_cardinal @ Ti @ transform)
         low, high = corners.min(axis=0), corners.max(axis=0)
         if high[2] <= bounds[0, 2] or low[2] >= bounds[1, 2]:
             continue
         if np.any(high[:2] < bounds[0, :2] - margin) or np.any(low[:2] > bounds[1, :2] + margin):
             continue
-        sections[name] = native_mesh(archive, name)
+        mesh = native_mesh(archive, name)
+        mesh.apply_transform(to_cardinal)
+        sections[name] = mesh
     return sections, {"retained_nodes_considered": tested, "broad_phase_candidates": len(sections),
-                      "excluded_east_carving_for_local_substitution": substituted,
+                      "excluded_east_carving_for_local_substitution": sorted(excluded),
                       "minimum_xy_separation_for_horizontally_culled_nodes_m": margin}
 
 
@@ -124,13 +130,13 @@ def attachment(components):
             "shells_unconnected_to_sill": sorted(shells.keys() - reached)}
 
 
-def check_interfaces(reports, rows):
+def check_interfaces(reports, rows, lower_bearings=LOWER_BEARINGS):
     unexpected = {}
     for name, record in reports.items():
         span = record["contact_height_range_m"]
         if span is None or record["group"] in ("retained seat", "tower backing"):
             continue
-        if name in LOWER_BEARINGS and span[1] <= BOTTOM + .12:
+        if name in lower_bearings and span[1] <= BOTTOM + .12:
             continue
         if record["group"] == "latā" and span[0] >= TOP - .35:
             continue
@@ -145,11 +151,12 @@ def check_interfaces(reports, rows):
             "max_retained_edges_in_air_m": max(row["retained_edges_in_air_m"] for row in rows)}
 
 
-def measure(archive, components, placed, previous, *, opening_air=protected_air):
+def measure(archive, components, placed, previous, *, opening_air=protected_air, retained=None,
+            seat_name=SEAT, lower_bearings=LOWER_BEARINGS, connections=None):
     old = tm.util.concatenate(list(previous.values())).bounds
     bounds = tm.util.concatenate(list(placed.values())).bounds
     assert np.all(bounds[0] >= old[0] - 2e-5) and np.all(bounds[1] <= old[1] + 2e-5), (bounds, old)
-    native, audit = archive_sections(archive, bounds)
+    native, audit = retained if retained is not None else archive_sections(archive, bounds)
     trial_sections = {name: Slice(mesh) for name, mesh in placed.items()}
     kept_sections = {name: Slice(mesh) for name, mesh in native.items()}
     adjusted = np.concatenate([mesh.bounds[:, 2] for mesh in placed.values()])
@@ -186,7 +193,7 @@ def measure(archive, components, placed, previous, *, opening_air=protected_air)
                 report["max_boundary_in_trial_m"] = max(report["max_boundary_in_trial_m"], edge_inside)
                 prior = report["contact_height_range_m"]
                 report["contact_height_range_m"] = [prior[0] if prior else float(z), float(z)]
-            if label == "retained seat":
+            if name == seat_name:
                 row["seat_bearing_m2"] = shared
             if label == "latā":
                 row["lata_bearing_m2"] += shared
@@ -203,8 +210,8 @@ def measure(archive, components, placed, previous, *, opening_air=protected_air)
                     report["max_area_in_protected_air_m2"] = max(report.get("max_area_in_protected_air_m2", 0.), area)
                     report["max_boundary_in_protected_air_m"] = max(report.get("max_boundary_in_protected_air_m", 0.), length)
         rows.append(row)
-    summary = check_interfaces(interfaces, rows)
-    connected = attachment(components)
+    summary = check_interfaces(interfaces, rows, lower_bearings)
+    connected = connections if connections is not None else attachment(components)
     assert all(part["closed_outward_volume"] for part in connected["components"].values()), connected
     assert not connected["shells_unconnected_to_sill"], connected["shells_unconnected_to_sill"]
     assert not bore_intrusions, bore_intrusions
