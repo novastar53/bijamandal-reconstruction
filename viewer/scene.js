@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { layerOf } from './architecture.js';
+import { createStoneLibrary } from './stone-materials.js';
 
 const fov = 36;
 const perspectiveSlope = Math.tan(THREE.MathUtils.degToRad(fov / 2));
@@ -80,12 +81,13 @@ function architectureGroups(source) {
   return { root, groups };
 }
 
-export function createStage(canvas, onFrame) {
+export function createStage(canvas, onFrame, { preferCompressed = true, profileFrame } = {}) {
   const renderer = new THREE.WebGLRenderer({
     canvas, alpha: true, antialias: true, logarithmicDepthBuffer: true,
   });
   renderer.localClippingEnabled = true;
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
+  const stoneLibrary = createStoneLibrary(renderer, { preferCompressed });
   const scene = new THREE.Scene();
   const perspective = new THREE.PerspectiveCamera(fov, 1, 0.05, 1000);
   const orthographic = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.05, 1000);
@@ -99,8 +101,15 @@ export function createStage(canvas, onFrame) {
   sunlight.position.set(-1, 2, 1.2);
   const fill = new THREE.DirectionalLight('#daebff', 0.65);
   fill.position.set(2, 1, -1.3);
-  scene.add(sunlight, fill, new THREE.HemisphereLight('#fff5e7', '#8c7764', 2.1),
-    new THREE.AmbientLight('#fff1e4', 0.7));
+  const ambient = new THREE.AmbientLight('#fff1e4', 0.7);
+  const hemisphere = new THREE.HemisphereLight('#fff5e7', '#8c7764', 2.1);
+  const stoneSun = new THREE.DirectionalLight('#fff4e4', 2.35);
+  stoneSun.position.set(-2.1, 3.2, 2.7);
+  const stoneBounce = new THREE.HemisphereLight('#e9f3ff', '#92785e', .86);
+  const clayLights = [sunlight, fill, hemisphere, ambient];
+  const daylightLights = [stoneSun, stoneBounce];
+  scene.add(...clayLights, ...daylightLights);
+  daylightLights.forEach(light => light.visible = false);
 
   let model;
   let bounds;
@@ -110,9 +119,13 @@ export function createStage(canvas, onFrame) {
   let orthoHalfHeight = 1;
   let comparisonHeight = 0;
   let originalMaterials = new Map();
+  let originalMeshes = new Map();
   const clippingPlane = new THREE.Plane();
   let clipping = false;
   let useStone = false;
+  let surface;
+  let surfaceRequest = 0;
+  const draw = () => renderer.render(scene, camera);
 
   function resize() {
     const { clientWidth, clientHeight } = canvas;
@@ -138,7 +151,8 @@ export function createStage(canvas, onFrame) {
     if (frame !== null) return;
     frame = requestAnimationFrame(() => {
       if (model && controls.autoRotate) controls.update();
-      renderer.render(scene, camera);
+      if (profileFrame) profileFrame(draw);
+      else draw();
       if (model) onFrame(camera, renderer.info.render, clipping ? clippingPlane : null);
       frame = null;
       if (model && controls.autoRotate) invalidate();
@@ -175,7 +189,31 @@ export function createStage(canvas, onFrame) {
       material.vertexColors = !useStone && original.vertexColors;
       material.needsUpdate = true;
     }
+    if (surface) {
+      for (const material of [surface.flat, surface.smooth]) {
+        material.clippingPlanes = clipping ? [clippingPlane] : [];
+        material.needsUpdate = true;
+      }
+    }
     invalidate();
+  }
+
+  function applySurface() {
+    for (const [mesh, original] of originalMeshes) {
+      if (!surface) mesh.material = original;
+      else {
+        const forOriginal = material => !mesh.geometry.hasAttribute('normal') || material.flatShading
+          ? surface.flat : surface.smooth;
+        mesh.material = Array.isArray(original) ? original.map(forOriginal) : forOriginal(original);
+      }
+    }
+    scene.environment = surface?.environment ?? null;
+    scene.environmentIntensity = .72;
+    scene.environmentRotation.y = .56;
+    clayLights.forEach(light => light.visible = !surface);
+    daylightLights.forEach(light => light.visible = Boolean(surface));
+    renderer.toneMapping = surface ? THREE.ACESFilmicToneMapping : THREE.NoToneMapping;
+    updateMaterials();
   }
 
   function setModel(source, canonical) {
@@ -187,6 +225,7 @@ export function createStage(canvas, onFrame) {
     }
     if (model) {
       scene.remove(model.root);
+      for (const [mesh, original] of originalMeshes) mesh.material = original;
       disposeScene(model.root);
     }
     model = next;
@@ -200,7 +239,9 @@ export function createStage(canvas, onFrame) {
     controls.minZoom = 0.08;
     controls.maxZoom = 24;
     originalMaterials = new Map();
+    originalMeshes = new Map();
     model.root.traverse((mesh) => {
+      if (mesh.isMesh && mesh.material) originalMeshes.set(mesh, mesh.material);
       for (const material of [mesh.material].flat().filter(Boolean)) {
         if (!originalMaterials.has(material)) {
           originalMaterials.set(material, {
@@ -211,7 +252,7 @@ export function createStage(canvas, onFrame) {
         }
       }
     });
-    updateMaterials();
+    applySurface();
     setView('orbit');
     return { bounds, keys: [...model.groups.keys()] };
   }
@@ -260,6 +301,25 @@ export function createStage(canvas, onFrame) {
     setStone(enabled) {
       useStone = enabled;
       updateMaterials();
+    },
+    async setSurface(id) {
+      const request = ++surfaceRequest;
+      const next = id === 'clay' ? undefined : await stoneLibrary.get(id);
+      if (request !== surfaceRequest) return false;
+      surface = next;
+      applySurface();
+      return true;
+    },
+    getSurfaceInfo() {
+      return {
+        rendererTextures: renderer.info.memory.textures,
+        maps: surface?.maps.map(texture => ({
+          compressed: Boolean(texture.isCompressedTexture),
+          width: texture.image.width,
+          height: texture.image.height,
+          mipBytes: texture.mipmaps.reduce((total, level) => total + (level.data?.byteLength ?? 0), 0),
+        })) ?? [],
+      };
     },
     setSection(axis, offset, flip) {
       const wasClipping = clipping;

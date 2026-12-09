@@ -248,3 +248,50 @@ test('production v10.5d loads three heights, independently toggles ornament and 
   await expect(page.getByRole('alert')).toBeHidden();
   expect(errors).toEqual([]);
 });
+
+test('PBR presets change the surface while keeping model dimensions, layers and sections', async ({ page }) => {
+  test.skip(!hasModels, 'Run npm run build:models for the material-study viewer.');
+  test.setTimeout(180_000);
+  await page.setViewportSize({ width: 1000, height: 740 });
+  const errors = [];
+  const glbs = [];
+  page.on('pageerror', error => errors.push(error.message));
+  page.on('console', message => {
+    if (message.type() === 'error' && message.text().includes('THREE.WebGLProgram')) errors.push(message.text());
+  });
+  page.on('request', request => {
+    if (request.url().endsWith('.glb')) glbs.push(request.url());
+  });
+  await page.goto('./');
+  const material = page.getByLabel('Surface material');
+  await expect(page.locator('#height')).toHaveText('82.49 m');
+  await expect(material).toHaveValue('clay');
+  await expect(material.getByRole('option')).toHaveCount(4);
+  const canvas = page.locator('canvas');
+  const clay = await canvas.screenshot();
+  await material.selectOption('basalt');
+  await expect(page.locator('#surface-note')).toHaveText('Alternative visualisation. Basalt is not established for this reconstruction.', { timeout: 30_000 });
+  expect((await canvas.screenshot()).equals(clay)).toBe(false);
+  await material.selectOption('weathered');
+  await expect(page.locator('#surface-note')).toHaveText('Colour and patina informed by photographs of the Bijamaṇḍal remains.', { timeout: 30_000 });
+  await material.selectOption('fresh');
+  await expect(page.locator('#surface-note')).toBeHidden({ timeout: 30_000 });
+  await expect(page.locator('#height')).toHaveText('82.49 m');
+  await page.getByRole('checkbox', { name: 'Mahānāsī', exact: true }).uncheck();
+  await expect(page.getByRole('checkbox', { name: 'Gavākṣa jāla', exact: true })).toBeChecked();
+  await page.getByLabel('Cut plane').selectOption('x');
+  await page.getByLabel('Position').press('ArrowRight');
+  await expect(page.locator('#section-value')).toHaveText('0.3 m');
+  await material.selectOption('clay');
+  await expect(page.getByLabel('Cut plane')).toHaveValue('x');
+  await expect(page.getByRole('checkbox', { name: 'Mahānāsī', exact: true })).not.toBeChecked();
+  expect(glbs).toHaveLength(1);
+  await material.selectOption('basalt');
+  await expect(page.locator('#surface-note')).toHaveText('Alternative visualisation. Basalt is not established for this reconstruction.');
+  await page.getByLabel('Model version').selectOption('v10.4c-h1');
+  await expect(page.locator('#status')).toBeEmpty();
+  await expect(material).toHaveValue('basalt');
+  await expect(page.getByRole('checkbox', { name: 'Mahānāsīs & latās', exact: true })).toBeChecked();
+  await expect(page.getByRole('alert')).toBeHidden();
+  expect(errors).toEqual([]);
+});
