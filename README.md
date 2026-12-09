@@ -52,7 +52,7 @@ Both builds write to `dist/` and work under a project subpath. To test either bu
 
 ## GitHub Pages
 
-See the [v10.5d integration and verification](docs/v10.5d-mahanasi-integration.md) and the [previous live benchmark](docs/v10.4c-release-verification.md).
+See the [v10.5d production verification and live benchmark](docs/v10.5d-release-verification.md) and the [integrated assembly checks](docs/v10.5d-mahanasi-integration.md).
 
 The workflow is manually dispatched from the default branch. On a Pages-eligible GitHub plan, select **GitHub Actions** under **Settings → Pages**, then run **Deploy viewer to Pages**. The default publishes the app with a local-file picker. It does not include the archived model, generated models, poster, or research material.
 

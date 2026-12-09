@@ -239,7 +239,8 @@ test('production v10.5d loads three heights, independently toggles ornament and 
       [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']].map(([id, height]) => [`${release}-${id}`, height])),
   ]) {
     await choice.selectOption(version);
-    await expect(page.getByRole('status')).toHaveText('');
+    await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
+    await expect(choice).toHaveValue(version);
     await expect(page.locator('#height')).toHaveText(height);
     await expect(mahanasi).toHaveCount(0);
     await expect(page.getByRole('alert')).toBeHidden();
