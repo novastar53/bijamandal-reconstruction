@@ -96,6 +96,33 @@
         <summary>Architectural layers</summary>
         <div id="layers"></div>
       </details>
+      <details id="material-panel" hidden open>
+        <summary>Stone material study</summary>
+        <label class="control-row" for="surface-material">Surface material</label>
+        <select id="surface-material" aria-describedby="surface-note"></select>
+        <p id="surface-note" class="evidence" aria-live="polite" hidden></p>
+        <fieldset id="stone-daylight" hidden>
+          <legend>Stone daylight</legend>
+          <label class="control-row" for="daylight-profile">Daylight</label>
+          <select id="daylight-profile">
+            <option value="diffuse">Diffuse daylight</option>
+            <option value="oblique">Oblique sunlight</option>
+          </select>
+          <label class="control-row" for="sun-azimuth">Sun direction <output id="sun-azimuth-value" for="sun-azimuth">−38°</output></label>
+          <input id="sun-azimuth" type="range" min="-180" max="180" step="1" value="-38">
+          <label class="control-row" for="sun-elevation">Sun elevation <output id="sun-elevation-value" for="sun-elevation">43°</output></label>
+          <input id="sun-elevation" type="range" min="8" max="85" step="1" value="43">
+          <label class="control-row" for="stone-quality">Rendering quality</label>
+          <select id="stone-quality">
+            <option value="standard">Standard</option>
+            <option value="high">High quality</option>
+            <option value="custom" disabled>Custom</option>
+          </select>
+          <label class="control-row"><input type="checkbox" id="stone-shadows"> Soft directional shadows</label>
+          <label class="control-row"><input type="checkbox" id="stone-occlusion"> Ambient occlusion</label>
+          <p id="stone-occlusion-note" class="evidence" hidden>Ambient occlusion is unavailable on this device.</p>
+        </fieldset>
+      </details>
       <details id="display-panel" hidden>
         <summary>Display</summary>
         <label class="toggle"><input id="ortho" type="checkbox"> Orthographic camera</label>

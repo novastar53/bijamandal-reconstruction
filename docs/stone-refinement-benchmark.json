@@ -1,0 +1,3897 @@
+{
+  "browser": "158.0.8127.108",
+  "viewport": {
+    "width": 940,
+    "height": 732
+  },
+  "emulatedDevice": {
+    "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Mobile Safari/537.36",
+    "viewport": {
+      "width": 412,
+      "height": 839
+    },
+    "screen": {
+      "width": 412,
+      "height": 915
+    },
+    "deviceScaleFactor": 2.625,
+    "isMobile": true,
+    "hasTouch": true,
+    "defaultBrowserType": "chromium"
+  },
+  "samplingSeed": 5121,
+  "model": "v10.5d-h3",
+  "report": [
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "weathered",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 7.399999976158142,
+      "rendererTextures": 11,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17,
+        15.5,
+        16.399999976158142,
+        17.69999998807907,
+        16.600000023841858,
+        17.30000001192093,
+        15.800000011920929,
+        16.5,
+        18.599999964237213
+      ],
+      "gpuTimes": [
+        7.347,
+        7.853541,
+        7.259375,
+        7.604625,
+        7.64125,
+        7.923999,
+        8.272791,
+        8.760666,
+        9.13
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "basalt",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 30.100000023841858,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.100000023841858,
+        15.899999976158142,
+        14.800000011920929,
+        18,
+        16.5,
+        17.399999976158142,
+        16,
+        17.30000001192093,
+        16.600000023841858
+      ],
+      "gpuTimes": [
+        7.888416,
+        7.648875,
+        7.580999,
+        7.484499,
+        7.753374,
+        7.706291,
+        8.711249,
+        8.299791,
+        9.082291
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "sun",
+      "selectionMs": 32.700000047683716,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.30000001192093,
+        15.800000011920929,
+        17.5,
+        15,
+        16.399999976158142,
+        18,
+        15.700000047683716,
+        16.099999964237213,
+        18.19999998807907
+      ],
+      "gpuTimes": [
+        13.147999,
+        17.197499,
+        14.76525,
+        17.445999,
+        15.452041,
+        18.405499,
+        13.915874,
+        13.675625
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "clay",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 33.09999996423721,
+      "rendererTextures": 7,
+      "maps": [],
+      "times": [
+        16.80000001192093,
+        15.800000011920929,
+        16.80000001192093,
+        16.19999998807907,
+        17.399999976158142,
+        16.80000001192093,
+        17.19999998807907,
+        15.600000023841858,
+        19.100000023841858
+      ],
+      "gpuTimes": [
+        10.441791,
+        12.717791,
+        12.4335,
+        11.805458,
+        14.429375,
+        11.120291,
+        11.050458,
+        10.875166
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "temple",
+      "movement": "sun",
+      "selectionMs": 33.19999998807907,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        14.699999988079071,
+        16.399999976158142,
+        17.69999998807907,
+        17.100000023841858,
+        16.5,
+        16.399999976158142,
+        15.200000047683716,
+        17.299999952316284,
+        18.80000001192093
+      ],
+      "gpuTimes": [
+        23.575624,
+        24.993375,
+        24.138833,
+        27.914375,
+        26.853,
+        26.959375,
+        30.503499
+      ],
+      "calls": 1384,
+      "triangles": 43866704,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "basalt",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 29.399999976158142,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16,
+        15.800000011920929,
+        18.30000001192093,
+        15.599999964237213,
+        16.900000035762787,
+        17.399999976158142,
+        16.600000023841858,
+        15.399999976158142,
+        18.30000001192093
+      ],
+      "gpuTimes": [
+        16.947458,
+        15.212541,
+        14.980874,
+        13.633708,
+        16.341708,
+        15.30525,
+        20.363291,
+        14.816499
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 31.899999976158142,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        15.299999952316284,
+        16.200000047683716,
+        17.19999998807907,
+        16.80000001192093,
+        16.299999952316284,
+        16.600000023841858,
+        17.100000023841858,
+        16.5,
+        16.19999998807907
+      ],
+      "gpuTimes": [
+        7.3095,
+        7.4925,
+        7.376249,
+        7.904624,
+        7.380875,
+        8.443916,
+        7.378624,
+        8.158583,
+        7.466499
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "occlusion",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 29,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16,
+        16.899999976158142,
+        15,
+        17.80000001192093,
+        16,
+        17.100000023841858,
+        17.30000001192093,
+        16.19999998807907,
+        16.599999964237213
+      ],
+      "gpuTimes": [
+        14.207375,
+        14.290833,
+        18.39475,
+        15.5585,
+        15.929958,
+        15.39975,
+        14.349624,
+        13.982916
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "occlusion",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32.5,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.80000001192093,
+        17.100000023841858,
+        16.19999998807907,
+        17.5,
+        15.699999988079071,
+        17,
+        16.600000023841858,
+        16.5,
+        16.799999952316284
+      ],
+      "gpuTimes": [
+        8.16675,
+        8.516166,
+        8.171125,
+        8.520833,
+        8.195333,
+        8.405583,
+        8.140624,
+        8.352208,
+        8.114958
+      ],
+      "calls": 152,
+      "triangles": 12404831,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "high",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.09999996423721,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17,
+        15.699999988079071,
+        16.30000001192093,
+        16.19999998807907,
+        17.5,
+        15.899999976158142,
+        16.900000035762787,
+        17.099999964237213,
+        15.800000011920929
+      ],
+      "gpuTimes": [
+        20.086833,
+        16.815125,
+        21.575166,
+        18.69875,
+        17.717291,
+        16.451666,
+        17.381875,
+        16.717374
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "clay",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32.19999998807907,
+      "rendererTextures": 7,
+      "maps": [],
+      "times": [
+        16.30000001192093,
+        17.30000001192093,
+        16.599999964237213,
+        16.100000023841858,
+        17.19999998807907,
+        17.900000035762787,
+        15.5,
+        17.599999964237213,
+        16.400000035762787
+      ],
+      "gpuTimes": [
+        5.033166,
+        5.121874,
+        5.137708,
+        5.565625,
+        5.091124,
+        5.555249,
+        5.316791,
+        5.751791,
+        5.280999
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 31.19999998807907,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.400000035762787,
+        16.299999952316284,
+        17.700000047683716,
+        14.799999952316284,
+        17.5,
+        17.100000023841858,
+        15.600000023841858,
+        16.899999976158142,
+        17.69999998807907
+      ],
+      "gpuTimes": [
+        25.574833,
+        22.029749,
+        23.585708,
+        20.951124,
+        23.753124,
+        19.661874,
+        23.198416,
+        20.793916
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "high",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32.80000001192093,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.30000001192093,
+        15.199999988079071,
+        18.100000023841858,
+        14.699999988079071,
+        17.099999964237213,
+        17.900000035762787,
+        14.5,
+        18.69999998807907,
+        14.5
+      ],
+      "gpuTimes": [
+        9.937375,
+        10.272999,
+        9.931458,
+        10.161208,
+        9.889208,
+        10.557166,
+        9.87475,
+        9.960124,
+        9.957374
+      ],
+      "calls": 152,
+      "triangles": 12404831,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "weathered",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 29,
+      "rendererTextures": 11,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16,
+        15.199999988079071,
+        16.400000035762787,
+        18.5,
+        15.5,
+        16.899999976158142,
+        16.19999998807907,
+        17,
+        17.400000035762787
+      ],
+      "gpuTimes": [
+        15.704,
+        14.604124,
+        17.756374,
+        15.197124,
+        15.209375,
+        18.818375,
+        16.712,
+        15.283375
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17,
+        18.19999998807907,
+        14.399999976158142,
+        17.19999998807907,
+        16.600000023841858,
+        16.100000023841858,
+        18.5,
+        16.69999998807907,
+        16.099999964237213
+      ],
+      "gpuTimes": [
+        9.056208,
+        9.274291,
+        9.126749,
+        9.852125,
+        9.136083,
+        9.336708,
+        8.995041,
+        9.051583,
+        9.028166
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 29.599999964237213,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        15.800000011920929,
+        17.099999964237213,
+        15.800000011920929,
+        16.19999998807907,
+        18,
+        15.700000047683716,
+        17.19999998807907,
+        17.099999964237213,
+        14.900000035762787
+      ],
+      "gpuTimes": [
+        17.026749,
+        13.518,
+        15.891458,
+        14.153583,
+        15.244,
+        14.120416,
+        18.878625,
+        15.162041
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 33.80000001192093,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.5,
+        17,
+        16.900000035762787,
+        16.399999976158142,
+        17.100000023841858,
+        15,
+        19.19999998807907,
+        14.699999988079071,
+        19.69999998807907
+      ],
+      "gpuTimes": [
+        8.957625,
+        9.001041,
+        8.936624,
+        10.155541,
+        9.05425,
+        9.187249,
+        9.062708,
+        9.375374,
+        8.962958
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "basalt",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 28.099999964237213,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.299999952316284,
+        16.600000023841858,
+        15.899999976158142,
+        17.400000035762787,
+        17.19999998807907,
+        15.699999988079071,
+        17.5,
+        15.5,
+        16.19999998807907
+      ],
+      "gpuTimes": [
+        8.338166,
+        7.657874,
+        7.570624,
+        7.615583,
+        7.981833,
+        7.598583,
+        7.7365,
+        7.632999,
+        7.788958
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "high",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32.10000002384186,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17,
+        15.599999964237213,
+        17.19999998807907,
+        14.800000011920929,
+        18.400000035762787,
+        14.899999976158142,
+        18.80000001192093,
+        15.300000011920929,
+        18
+      ],
+      "gpuTimes": [
+        9.901083,
+        10.366041,
+        10.001166,
+        10.408333,
+        9.831708,
+        10.29175,
+        9.931,
+        10.522708,
+        9.956624
+      ],
+      "calls": 152,
+      "triangles": 12404831,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "weathered",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 31.69999998807907,
+      "rendererTextures": 11,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.400000035762787,
+        16.899999976158142,
+        16.80000001192093,
+        16.69999998807907,
+        17.19999998807907,
+        16.200000047683716,
+        15,
+        18,
+        17.19999998807907
+      ],
+      "gpuTimes": [
+        7.282125,
+        7.524333,
+        7.58525,
+        7.365375,
+        8.222,
+        7.438666,
+        8.092791,
+        7.420749,
+        8.193749
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "sun",
+      "selectionMs": 29,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.600000023841858,
+        15.399999976158142,
+        17.80000001192093,
+        15.199999988079071,
+        17,
+        17.19999998807907,
+        15.900000035762787,
+        16.19999998807907,
+        18.100000023841858
+      ],
+      "gpuTimes": [
+        14.842458,
+        19.91,
+        17.6855,
+        20.073249,
+        13.808833,
+        20.316333,
+        14.538499,
+        15.34475
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.90000003576279,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.80000001192093,
+        16,
+        16.599999964237213,
+        15.900000035762787,
+        17.599999964237213,
+        15.100000023841858,
+        17,
+        18,
+        15.300000011920929
+      ],
+      "gpuTimes": [
+        22.335875,
+        19.452875,
+        20.270416,
+        16.552458,
+        15.857374,
+        17.809875,
+        20.414666,
+        15.895291
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "basalt",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.69999998807907,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.399999976158142,
+        15.100000023841858,
+        16.69999998807907,
+        18.599999964237213,
+        14.900000035762787,
+        17.599999964237213,
+        17.100000023841858,
+        15.899999976158142,
+        16.600000023841858
+      ],
+      "gpuTimes": [
+        14.354708,
+        18.817916,
+        15.297541,
+        14.370749,
+        13.849041,
+        19.438041,
+        18.716333,
+        20.419083
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 31.399999976158142,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.100000023841858,
+        15.599999964237213,
+        17.30000001192093,
+        15.600000023841858,
+        16.5,
+        18.19999998807907,
+        15.100000023841858,
+        16.099999964237213,
+        18.80000001192093
+      ],
+      "gpuTimes": [
+        17.883291,
+        15.074958,
+        14.118541,
+        14.783833,
+        14.008124,
+        14.518666,
+        16.368083,
+        14.584249
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "occlusion",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32.59999996423721,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        15.899999976158142,
+        16.30000001192093,
+        17.69999998807907,
+        15.399999976158142,
+        16.700000047683716,
+        18.299999952316284,
+        14.400000035762787,
+        17.19999998807907,
+        18.19999998807907
+      ],
+      "gpuTimes": [
+        8.54875,
+        8.891041,
+        8.376541,
+        8.843708,
+        8.484833,
+        8.351333,
+        8.438458,
+        8.884666,
+        8.415249
+      ],
+      "calls": 152,
+      "triangles": 12404831,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "clay",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 31.5,
+      "rendererTextures": 7,
+      "maps": [],
+      "times": [
+        16.100000023841858,
+        17.600000023841858,
+        16.69999998807907,
+        15.199999988079071,
+        17.899999976158142,
+        16.700000047683716,
+        15.399999976158142,
+        17.899999976158142,
+        15.600000023841858
+      ],
+      "gpuTimes": [
+        5.579208,
+        5.187375,
+        5.147874,
+        5.228458,
+        5.852208,
+        5.225166,
+        5.568916,
+        5.216458,
+        5.220541
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "temple",
+      "movement": "sun",
+      "selectionMs": 29.80000001192093,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.799999952316284,
+        16.700000047683716,
+        16.299999952316284,
+        15.800000011920929,
+        14.800000011920929,
+        19.399999976158142,
+        15.400000035762787,
+        17.30000001192093,
+        16.599999964237213
+      ],
+      "gpuTimes": [
+        29.038625,
+        26.696625,
+        26.605874,
+        29.157874,
+        29.493166,
+        33.608416,
+        33.458333
+      ],
+      "calls": 1384,
+      "triangles": 43866704,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 24.19999998807907,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.69999998807907,
+        16.400000035762787,
+        17.099999964237213,
+        16.600000023841858,
+        15.699999988079071,
+        17.099999964237213,
+        17.100000023841858,
+        16.19999998807907,
+        17.100000023841858
+      ],
+      "gpuTimes": [
+        8.185333,
+        7.647166,
+        8.094958,
+        7.650166,
+        8.163666,
+        7.618249,
+        7.892666,
+        7.761416,
+        7.8015
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "occlusion",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 31.799999952316284,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.600000023841858,
+        15.699999988079071,
+        16.19999998807907,
+        18.30000001192093,
+        15,
+        16.5,
+        18.19999998807907,
+        15.399999976158142,
+        16.30000001192093
+      ],
+      "gpuTimes": [
+        15.34225,
+        16.885249,
+        15.843833,
+        14.534374,
+        13.866625,
+        17.541499,
+        14.608875,
+        15.70175,
+        14.719625
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "weathered",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 31.69999998807907,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.899999976158142,
+        15.400000035762787,
+        18,
+        15.599999964237213,
+        16.200000047683716,
+        18,
+        15.899999976158142,
+        16.600000023841858,
+        17.599999964237213
+      ],
+      "gpuTimes": [
+        16.606666,
+        14.965333,
+        18.068125,
+        18.373208,
+        19.760624,
+        14.036958,
+        19.356374,
+        15.982416
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "clay",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.60000002384186,
+      "rendererTextures": 7,
+      "maps": [],
+      "times": [
+        16.80000001192093,
+        16.600000023841858,
+        16.19999998807907,
+        15.699999988079071,
+        17.899999976158142,
+        16.5,
+        15.600000023841858,
+        18,
+        14.5
+      ],
+      "gpuTimes": [
+        12.019958,
+        10.840541,
+        11.212124,
+        13.341374,
+        13.497708,
+        12.893625,
+        11.550499,
+        11.153958,
+        12.542999
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "high",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 33.200000047683716,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17,
+        14.899999976158142,
+        18.400000035762787,
+        15.599999964237213,
+        15.900000035762787,
+        19.099999964237213,
+        15.699999988079071,
+        16.700000047683716,
+        16.899999976158142
+      ],
+      "gpuTimes": [
+        15.58975,
+        19.332916,
+        16.554749,
+        21.484291,
+        16.17175,
+        16.680583,
+        16.921125,
+        17.984291
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "basalt",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32.799999952316284,
+      "rendererTextures": 11,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.80000001192093,
+        16.69999998807907,
+        15.599999964237213,
+        18.400000035762787,
+        15.399999976158142,
+        17.600000023841858,
+        16.099999964237213,
+        16.200000047683716,
+        17.799999952316284
+      ],
+      "gpuTimes": [
+        7.619375,
+        7.6615,
+        7.891333,
+        7.558249,
+        7.96175,
+        7.553833,
+        7.7015,
+        7.555874,
+        8.246125
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "occlusion",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 28.19999998807907,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        15.5,
+        16.399999976158142,
+        14.900000035762787,
+        18.19999998807907,
+        18.19999998807907,
+        13.800000011920929,
+        19,
+        17.19999998807907,
+        16.399999976158142
+      ],
+      "gpuTimes": [
+        8.386624,
+        8.545125,
+        8.531166,
+        9.224624,
+        8.548416,
+        8.518208,
+        8.493333,
+        8.390291,
+        8.373749
+      ],
+      "calls": 152,
+      "triangles": 12404831,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 29.900000035762787,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.30000001192093,
+        15.299999952316284,
+        17.400000035762787,
+        16.099999964237213,
+        16.900000035762787,
+        16.69999998807907,
+        16.80000001192093,
+        17.099999964237213,
+        16.400000035762787
+      ],
+      "gpuTimes": [
+        17.178916,
+        14.572124,
+        13.942541,
+        14.507041,
+        18.73975,
+        16.640625,
+        18.928083,
+        14.66975
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32.200000047683716,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        14.399999976158142,
+        17.5,
+        18,
+        17.100000023841858,
+        15.5,
+        18.100000023841858,
+        14.899999976158142,
+        17.600000023841858,
+        16.599999964237213
+      ],
+      "gpuTimes": [
+        7.606458,
+        8.090333,
+        7.587,
+        8.201291,
+        7.5615,
+        8.406208,
+        7.527208,
+        7.863833,
+        7.535624
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 29.900000035762787,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.299999952316284,
+        15.400000035762787,
+        17.399999976158142,
+        17.30000001192093,
+        16.399999976158142,
+        16.19999998807907,
+        17,
+        16.19999998807907,
+        16.30000001192093
+      ],
+      "gpuTimes": [
+        20.279416,
+        16.289749,
+        22.640666,
+        22.907249,
+        22.798041,
+        19.986749,
+        18.496208,
+        17.988
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "weathered",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.19999998807907,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        15.5,
+        16.600000023841858,
+        18,
+        15.699999988079071,
+        16.30000001192093,
+        18.30000001192093,
+        15.799999952316284,
+        17,
+        17.200000047683716
+      ],
+      "gpuTimes": [
+        14.828583,
+        17.703833,
+        17.358999,
+        19.60625,
+        15.550541,
+        13.964249,
+        15.400999,
+        14.077999
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "high",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32.10000002384186,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.899999976158142,
+        14.900000035762787,
+        18.799999952316284,
+        13.900000035762787,
+        17.80000001192093,
+        17.599999964237213,
+        14.699999988079071,
+        18.600000023841858,
+        17.5
+      ],
+      "gpuTimes": [
+        10.213583,
+        9.974291,
+        10.40075,
+        9.78725,
+        10.425249,
+        9.874916,
+        10.168916,
+        9.922875,
+        10.387249
+      ],
+      "calls": 152,
+      "triangles": 12404831,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "temple",
+      "movement": "sun",
+      "selectionMs": 30,
+      "rendererTextures": 11,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.400000035762787,
+        15.899999976158142,
+        15.300000011920929,
+        17.100000023841858,
+        17.099999964237213,
+        17,
+        16.80000001192093,
+        15.800000011920929,
+        18.30000001192093
+      ],
+      "gpuTimes": [
+        25.279874,
+        26.89,
+        27.077916,
+        28.024333,
+        25.70425,
+        27.912374,
+        29.42
+      ],
+      "calls": 1384,
+      "triangles": 43866704,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "occlusion",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 31.900000035762787,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.399999976158142,
+        14.600000023841858,
+        17.69999998807907,
+        16.30000001192093,
+        16.599999964237213,
+        17.19999998807907,
+        16.200000047683716,
+        16.599999964237213,
+        17.400000035762787
+      ],
+      "gpuTimes": [
+        17.734499,
+        17.965374,
+        16.910333,
+        14.81925,
+        18.177541,
+        14.135916,
+        15.051375,
+        14.650916
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "basalt",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.39999997615814,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.69999998807907,
+        16.400000035762787,
+        15.599999964237213,
+        17.200000047683716,
+        16.899999976158142,
+        16.69999998807907,
+        15.300000011920929,
+        18.899999976158142,
+        14.5
+      ],
+      "gpuTimes": [
+        14.097208,
+        14.681499,
+        14.385999,
+        19.2485,
+        16.462333,
+        16.573916,
+        13.950875,
+        19.195458
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "clay",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.39999997615814,
+      "rendererTextures": 7,
+      "maps": [],
+      "times": [
+        16.400000035762787,
+        15.599999964237213,
+        16.600000023841858,
+        17.5,
+        16.19999998807907,
+        16.80000001192093,
+        17.19999998807907,
+        15.400000035762787,
+        16.69999998807907
+      ],
+      "gpuTimes": [
+        11.732375,
+        12.717375,
+        12.105125,
+        10.877125,
+        13.878416,
+        11.06925,
+        11.992416,
+        11.852333,
+        11.286541
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 29.799999952316284,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        14.600000023841858,
+        18.80000001192093,
+        16.19999998807907,
+        14.899999976158142,
+        18.200000047683716,
+        16.5,
+        14.899999976158142,
+        19.30000001192093,
+        16.399999976158142
+      ],
+      "gpuTimes": [
+        8.792249,
+        8.987499,
+        8.836583,
+        9.636875,
+        8.799416,
+        9.613125,
+        8.784875,
+        9.034499,
+        8.769874
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "weathered",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 33,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        18.900000035762787,
+        16,
+        14.699999988079071,
+        17.600000023841858,
+        17.399999976158142,
+        14.899999976158142,
+        18.5,
+        16.5,
+        15.100000023841858
+      ],
+      "gpuTimes": [
+        7.554,
+        7.230499,
+        7.596416,
+        7.21625,
+        7.580875,
+        7.23325,
+        7.172874,
+        7.272583,
+        7.493
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "sun",
+      "selectionMs": 30.099999964237213,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.80000001192093,
+        15,
+        17.30000001192093,
+        17.799999952316284,
+        15,
+        17.600000023841858,
+        17.30000001192093,
+        15.300000011920929,
+        17
+      ],
+      "gpuTimes": [
+        14.154041,
+        14.323875,
+        14.69975,
+        14.9035,
+        14.07475,
+        15.1215,
+        16.800249,
+        19.104624
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "high",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.60000002384186,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16,
+        16.399999976158142,
+        17.600000023841858,
+        15.099999964237213,
+        17.600000023841858,
+        16.600000023841858,
+        16.399999976158142,
+        17.100000023841858,
+        16.899999976158142
+      ],
+      "gpuTimes": [
+        21.4915,
+        17.638833,
+        17.32275,
+        16.003666,
+        17.695125,
+        17.688416,
+        20.079166,
+        16.844541
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "desktop",
+      "trial": 3,
+      "preset": "clay",
+      "effect": "standard",
+      "view": "mahanasi",
+      "movement": "orbit",
+      "selectionMs": 32.40000003576279,
+      "rendererTextures": 7,
+      "maps": [],
+      "times": [
+        18.600000023841858,
+        16.399999976158142,
+        15,
+        18.5,
+        16.600000023841858,
+        15.199999988079071,
+        18.099999964237213,
+        16.200000047683716,
+        14.5
+      ],
+      "gpuTimes": [
+        5.315208,
+        5.741083,
+        5.246791,
+        5.389624,
+        5.222583,
+        5.311041,
+        5.242374,
+        5.567374,
+        5.230666
+      ],
+      "calls": 151,
+      "triangles": 12404830,
+      "cssViewport": [
+        940,
+        732
+      ],
+      "drawingBuffer": [
+        940,
+        732
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 1,
+      "preset": "basalt",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 163.4000000357628,
+      "rendererTextures": 4,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.099999964237213,
+        16.400000035762787,
+        16.099999964237213,
+        17.5,
+        17.19999998807907,
+        15,
+        17.600000023841858,
+        16.5,
+        17.5
+      ],
+      "gpuTimes": [
+        26.240708,
+        28.470291,
+        31.12225,
+        32.947333,
+        35.901374,
+        33.585749,
+        30.183458
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "occlusion",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 26.600000023841858,
+      "rendererTextures": 6,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.19999998807907,
+        16,
+        16.900000035762787,
+        15.899999976158142,
+        17,
+        17.30000001192093,
+        17.5,
+        16.19999998807907,
+        16
+      ],
+      "gpuTimes": [
+        27.106583,
+        28.148249,
+        30.893708,
+        32.399291,
+        31.257166,
+        29.600416,
+        29.66475
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 28.5,
+      "rendererTextures": 8,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.599999964237213,
+        15.200000047683716,
+        16.799999952316284,
+        17.200000047683716,
+        17.5,
+        15.899999976158142,
+        17,
+        15.800000011920929,
+        17.599999964237213
+      ],
+      "gpuTimes": [
+        28.307999,
+        28.971666,
+        30.095208,
+        29.753624,
+        29.201249,
+        30.709375,
+        38.356833
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 1,
+      "preset": "weathered",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 21,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.100000023841858,
+        17.099999964237213,
+        16,
+        16.600000023841858,
+        15.699999988079071,
+        15.800000011920929,
+        16.69999998807907,
+        18.30000001192093,
+        16.80000001192093
+      ],
+      "gpuTimes": [
+        27.540666,
+        27.730749,
+        27.231874,
+        26.849124,
+        28.743,
+        32.686125,
+        32.006749
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "high",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 29.19999998807907,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.19999998807907,
+        17.100000023841858,
+        16.899999976158142,
+        16.5,
+        16.600000023841858,
+        20.69999998807907,
+        19.19999998807907,
+        23.200000047683716,
+        19.099999964237213
+      ],
+      "gpuTimes": [
+        44.999625,
+        42.770874,
+        37.693958,
+        40.221875,
+        40.076749,
+        39.655958
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 1,
+      "preset": "clay",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 17.19999998807907,
+      "rendererTextures": 7,
+      "maps": [],
+      "times": [
+        16.200000047683716,
+        17.69999998807907,
+        15.5,
+        17.899999976158142,
+        14.5,
+        17.30000001192093,
+        16.899999976158142,
+        15.300000011920929,
+        17.80000001192093
+      ],
+      "gpuTimes": [
+        14.253041,
+        13.754875,
+        18.576833,
+        15.175874,
+        14.279374,
+        14.789125,
+        14.674499,
+        13.950749
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 1,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.09999996423721,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        18.099999964237213,
+        16.400000035762787,
+        15.699999988079071,
+        17.30000001192093,
+        16.399999976158142,
+        17.600000023841858,
+        24.599999964237213,
+        24.80000001192093,
+        19.19999998807907
+      ],
+      "gpuTimes": [
+        46.504375,
+        46.129041,
+        46.9215,
+        45.70725,
+        41.37175,
+        39.914124
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 8.899999976158142,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.400000035762787,
+        16.099999964237213,
+        17.100000023841858,
+        16,
+        19.30000001192093,
+        28.69999998807907,
+        2.899999976158142,
+        19.700000047683716,
+        23.69999998807907
+      ],
+      "gpuTimes": [
+        61.97275,
+        55.971958,
+        47.205208,
+        41.202458,
+        43.407499
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 15.099999964237213,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.900000035762787,
+        16.30000001192093,
+        17.19999998807907,
+        16.399999976158142,
+        16.19999998807907,
+        17.200000047683716,
+        16.5,
+        16.599999964237213,
+        16.80000001192093
+      ],
+      "gpuTimes": [
+        29.424583,
+        31.34625,
+        38.042041,
+        35.709166,
+        31.305,
+        31.390875,
+        32.250874
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 2,
+      "preset": "clay",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 15.599999964237213,
+      "rendererTextures": 7,
+      "maps": [],
+      "times": [
+        16.19999998807907,
+        15.800000011920929,
+        16.30000001192093,
+        18.19999998807907,
+        16.30000001192093,
+        16.69999998807907,
+        17.19999998807907,
+        15.699999988079071,
+        16.900000035762787
+      ],
+      "gpuTimes": [
+        14.201208,
+        14.42875,
+        14.198791,
+        13.873041,
+        14.093875,
+        14.350666,
+        16.978124,
+        16.120999
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "high",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 29.400000035762787,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17.299999952316284,
+        16.900000035762787,
+        16.099999964237213,
+        16.400000035762787,
+        16.099999964237213,
+        17,
+        16.700000047683716,
+        16.69999998807907,
+        16.399999976158142
+      ],
+      "gpuTimes": [
+        40.720999,
+        39.780291,
+        36.795999,
+        41.569,
+        40.816,
+        37.887208
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 2,
+      "preset": "fresh",
+      "effect": "occlusion",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 5.199999988079071,
+      "rendererTextures": 11,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        18,
+        17.099999964237213,
+        15.400000035762787,
+        19,
+        17.099999964237213,
+        16.600000023841858,
+        15.699999988079071,
+        17,
+        16.69999998807907
+      ],
+      "gpuTimes": [
+        26.0065,
+        30.748374,
+        32.162,
+        30.12925,
+        31.834124,
+        31.907291,
+        29.946874
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 2,
+      "preset": "basalt",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 26.899999976158142,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.5,
+        16.100000023841858,
+        17.19999998807907,
+        17.099999964237213,
+        16.80000001192093,
+        16.30000001192093,
+        16.399999976158142,
+        16.400000035762787,
+        17.19999998807907
+      ],
+      "gpuTimes": [
+        25.02325,
+        29.363083,
+        32.71925,
+        32.174875,
+        28.894124,
+        29.686958,
+        28.312375
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 2,
+      "preset": "weathered",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 29.69999998807907,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        15.100000023841858,
+        17.399999976158142,
+        16.30000001192093,
+        16.69999998807907,
+        16.5,
+        16.80000001192093,
+        16.19999998807907,
+        17.30000001192093,
+        15.699999988079071
+      ],
+      "gpuTimes": [
+        27.413874,
+        28.522541,
+        29.43875,
+        29.981541,
+        29.390249,
+        34.127333,
+        34.455374
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 3,
+      "preset": "clay",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 28.900000035762787,
+      "rendererTextures": 7,
+      "maps": [],
+      "times": [
+        16.399999976158142,
+        15.800000011920929,
+        16.19999998807907,
+        18,
+        15.600000023841858,
+        16.899999976158142,
+        17.400000035762787,
+        15.799999952316284,
+        16.80000001192093
+      ],
+      "gpuTimes": [
+        17.848249,
+        14.480583,
+        14.488541,
+        14.38775,
+        14.135208,
+        15.519624,
+        14.4845,
+        14.856999
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "occlusion",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 32.5,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        17,
+        16.30000001192093,
+        16.69999998807907,
+        16.80000001192093,
+        16.69999998807907,
+        16.399999976158142,
+        17,
+        16.80000001192093,
+        16.69999998807907
+      ],
+      "gpuTimes": [
+        37.03725,
+        36.889125,
+        31.416499,
+        31.494041,
+        35.929999,
+        36.065666,
+        32.59675
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 3,
+      "preset": "weathered",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 17.900000035762787,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.700000047683716,
+        16.399999976158142,
+        17.100000023841858,
+        16.19999998807907,
+        16.5,
+        17.69999998807907,
+        24.19999998807907,
+        20.5,
+        26.100000023841858
+      ],
+      "gpuTimes": [
+        49.875041,
+        55.533375,
+        47.893416,
+        39.374708,
+        43.738166,
+        47.538916
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "shadows",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 10.5,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.899999976158142,
+        17.19999998807907,
+        15.5,
+        18,
+        16.69999998807907,
+        17,
+        25.30000001192093,
+        23.400000035762787,
+        2.899999976158142
+      ],
+      "gpuTimes": [
+        52.045999,
+        48.735041,
+        42.193375,
+        44.8965,
+        44.327375
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 3,
+      "preset": "basalt",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 14.600000023841858,
+      "rendererTextures": 9,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        16.400000035762787,
+        16.399999976158142,
+        15.100000023841858,
+        18,
+        17,
+        16.799999952316284,
+        15.900000035762787,
+        17.599999964237213,
+        16.30000001192093
+      ],
+      "gpuTimes": [
+        30.920166,
+        28.62825,
+        30.112208,
+        28.442625,
+        27.467583,
+        29.098041,
+        31.752875
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "high",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 27.30000001192093,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        15.699999988079071,
+        17.19999998807907,
+        15.800000011920929,
+        17.80000001192093,
+        14.899999976158142,
+        19.100000023841858,
+        16.69999998807907,
+        14.699999988079071,
+        20.69999998807907
+      ],
+      "gpuTimes": [
+        40.558333,
+        39.658249,
+        38.273999,
+        46.5805,
+        44.22475,
+        37.229458
+      ],
+      "calls": 693,
+      "triangles": 21933353,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    },
+    {
+      "device": "Pixel 7 emulation",
+      "trial": 3,
+      "preset": "fresh",
+      "effect": "standard",
+      "view": "temple",
+      "movement": "orbit",
+      "selectionMs": 4.199999988079071,
+      "rendererTextures": 11,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ],
+      "times": [
+        14.800000011920929,
+        16.69999998807907,
+        16.600000023841858,
+        18.399999976158142,
+        14.900000035762787,
+        18.5,
+        16.69999998807907,
+        15,
+        18
+      ],
+      "gpuTimes": [
+        27.639166,
+        25.034083,
+        26.219125,
+        27.983499,
+        30.128541,
+        29.079791,
+        28.199541
+      ],
+      "calls": 692,
+      "triangles": 21933352,
+      "cssViewport": [
+        412,
+        839
+      ],
+      "drawingBuffer": [
+        618,
+        1258
+      ],
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)"
+    }
+  ],
+  "formats": [
+    {
+      "transport": "auto",
+      "preset": "clay",
+      "selectionMs": 30.600000023841858,
+      "rendererTextures": 1,
+      "maps": []
+    },
+    {
+      "transport": "auto",
+      "preset": "basalt",
+      "selectionMs": 184.5,
+      "rendererTextures": 4,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ]
+    },
+    {
+      "transport": "auto",
+      "preset": "weathered",
+      "selectionMs": 14,
+      "rendererTextures": 6,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ]
+    },
+    {
+      "transport": "auto",
+      "preset": "fresh",
+      "selectionMs": 17.5,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": true,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 699064
+        },
+        {
+          "compressed": true,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 349552
+        }
+      ]
+    },
+    {
+      "transport": "webp",
+      "preset": "basalt",
+      "selectionMs": 104.79999995231628,
+      "rendererTextures": 4,
+      "maps": [
+        {
+          "compressed": false,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 0
+        },
+        {
+          "compressed": false,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 0
+        }
+      ]
+    },
+    {
+      "transport": "webp",
+      "preset": "weathered",
+      "selectionMs": 37.19999998807907,
+      "rendererTextures": 6,
+      "maps": [
+        {
+          "compressed": false,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 0
+        },
+        {
+          "compressed": false,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 0
+        }
+      ]
+    },
+    {
+      "transport": "webp",
+      "preset": "fresh",
+      "selectionMs": 24.299999952316284,
+      "rendererTextures": 7,
+      "maps": [
+        {
+          "compressed": false,
+          "width": 1024,
+          "height": 1024,
+          "mipBytes": 0
+        },
+        {
+          "compressed": false,
+          "width": 512,
+          "height": 512,
+          "mipBytes": 0
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

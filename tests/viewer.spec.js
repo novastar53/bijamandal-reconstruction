@@ -176,6 +176,7 @@ test('archives v10.4c with its independent instanced gavākṣa jāla toggle', a
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
     const version = `v10.4c-${id}`;
     if (await choice.inputValue() !== version) await choice.selectOption(version);
+    await expect(page.locator('#status')).toBeEmpty();
     await expect(jala).toBeChecked();
     await expect(page.locator('#height')).toHaveText(height);
     await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
@@ -246,5 +247,234 @@ test('production v10.5d loads three heights, independently toggles ornament and 
     await expect(page.getByRole('alert')).toBeHidden();
   }
   await expect(page.getByRole('alert')).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test('PBR presets change the surface while keeping model dimensions, layers and sections', async ({ page }) => {
+  test.skip(!hasModels, 'Run npm run build:models for the material-study viewer.');
+  test.setTimeout(180_000);
+  await page.setViewportSize({ width: 1000, height: 740 });
+  const errors = [];
+  const glbs = [];
+  page.on('pageerror', error => errors.push(error.message));
+  page.on('console', message => {
+    if (message.type() === 'error' && message.text().includes('THREE.WebGLProgram')) errors.push(message.text());
+  });
+  page.on('request', request => {
+    if (request.url().endsWith('.glb')) glbs.push(request.url());
+  });
+  await page.goto('./');
+  const material = page.getByLabel('Surface material');
+  await expect(page.locator('#height')).toHaveText('82.49 m');
+  await expect(material).toHaveValue('clay');
+  await expect(material.getByRole('option')).toHaveCount(4);
+  const canvas = page.locator('canvas');
+  const clay = await canvas.screenshot();
+  await expect(page.locator('#stone-daylight')).toBeHidden();
+  await material.selectOption('basalt');
+  await expect(page.locator('#surface-note')).toHaveText('Alternative visualisation. Basalt is not established for this reconstruction.', { timeout: 30_000 });
+  expect((await canvas.screenshot()).equals(clay)).toBe(false);
+  await material.selectOption('weathered');
+  await expect(page.locator('#surface-note')).toHaveText('Colour and patina informed by photographs of the Bijamaṇḍal remains.', { timeout: 30_000 });
+  await material.selectOption('fresh');
+  await expect(page.locator('#surface-note')).toBeHidden({ timeout: 30_000 });
+  const standard = await canvas.screenshot();
+  const quality = page.getByLabel('Rendering quality');
+  const shadows = page.getByRole('checkbox', { name: 'Soft directional shadows' });
+  const occlusion = page.getByRole('checkbox', { name: 'Ambient occlusion' });
+  await page.getByLabel('Daylight', { exact: true }).selectOption('oblique');
+  await expect(page.locator('#sun-elevation-value')).toHaveText('22°');
+  await page.getByLabel('Sun direction').press('ArrowRight');
+  await expect(page.locator('#sun-azimuth-value')).toHaveText('25°');
+  await quality.selectOption('high');
+  await expect(shadows).toBeChecked();
+  const high = await canvas.screenshot();
+  expect(high.equals(standard)).toBe(false);
+  if (await occlusion.isEnabled()) {
+    await expect(occlusion).toBeChecked();
+    await shadows.uncheck();
+    await expect(quality).toHaveValue('custom');
+    expect((await canvas.screenshot()).equals(high)).toBe(false);
+    await shadows.check();
+  }
+  await expect(page.locator('#height')).toHaveText('82.49 m');
+  await page.getByRole('checkbox', { name: 'Mahānāsī', exact: true }).uncheck();
+  await expect(page.getByRole('checkbox', { name: 'Gavākṣa jāla', exact: true })).toBeChecked();
+  await page.getByLabel('Cut plane').selectOption('x');
+  await page.getByLabel('Position').press('ArrowRight');
+  await expect(page.locator('#section-value')).toHaveText('0.3 m');
+  await material.selectOption('clay');
+  await expect(page.locator('#stone-daylight')).toBeHidden();
+  await expect(page.getByLabel('Cut plane')).toHaveValue('x');
+  await expect(page.getByRole('checkbox', { name: 'Mahānāsī', exact: true })).not.toBeChecked();
+  expect(glbs).toHaveLength(1);
+  await material.selectOption('basalt');
+  await expect(page.locator('#surface-note')).toHaveText('Alternative visualisation. Basalt is not established for this reconstruction.');
+  await page.getByLabel('Model version').selectOption('v10.4c-h1');
+  await expect(page.locator('#status')).toBeEmpty();
+  await expect(material).toHaveValue('basalt');
+  await expect(quality).toHaveValue('high');
+  await expect(page.getByRole('checkbox', { name: 'Mahānāsīs & latās', exact: true })).toBeChecked();
+  await expect(page.getByRole('alert')).toBeHidden();
+  expect(errors).toEqual([]);
+});
+
+test('stone release shares lazy maps across rapid surface changes and repeated model loads', async ({ page }) => {
+  test.skip(!hasModels, 'Run against the model-inclusive build.');
+  const assets = [];
+  page.on('request', request => {
+    const url = new URL(request.url());
+    if (/\.(webp|ktx2|hdr)$/.test(url.pathname)) assets.push(url.pathname);
+  });
+  let releaseFresh;
+  const freshGate = new Promise(resolve => { releaseFresh = resolve; });
+  await page.route(/fresh-albedo-.*\.webp$/, async route => {
+    await freshGate;
+    await route.continue();
+  });
+  try {
+    await page.goto('./?stoneTextures=webp');
+    const material = page.getByLabel('Surface material');
+    const quality = page.getByLabel('Rendering quality');
+    const choice = page.getByLabel('Model version');
+    await expect(page.locator('#height')).toHaveText('82.49 m');
+    await expect(material).toHaveValue('clay');
+    await expect(page.locator('#stone-daylight')).toBeHidden();
+    expect(assets).toEqual([]);
+    await material.selectOption('fresh');
+    await expect(page.locator('#surface-note')).toContainText('Loading stone maps');
+    await material.selectOption('basalt');
+    await expect(page.locator('#surface-note')).toContainText('Alternative visualisation');
+    await expect(quality).toHaveValue('standard');
+    const freshResponse = page.waitForResponse(/fresh-albedo-.*\.webp$/);
+    releaseFresh();
+    await freshResponse;
+    const canvas = page.locator('canvas');
+    const basalt = await canvas.screenshot();
+    await material.selectOption('weathered');
+    await expect(page.locator('#surface-note')).toContainText('Colour and patina');
+    await material.selectOption('fresh');
+    await expect(page.locator('#surface-note')).toBeHidden();
+    expect((await canvas.screenshot()).equals(basalt)).toBe(false);
+    for (const [id, height] of [['v10.5d-h3', '96.29 m'], ['v10.4c-h1', '82.49 m'], ['v10.5d-h3', '96.29 m']]) {
+      await choice.selectOption(id);
+      await expect(page.locator('#status')).toBeEmpty();
+      await expect(choice).toHaveValue(id);
+      await expect(page.locator('#height')).toHaveText(height);
+      await expect(material).toHaveValue('fresh');
+    }
+    await material.selectOption('clay');
+    await material.selectOption('weathered');
+    await expect(page.locator('#surface-note')).toContainText('Colour and patina');
+    expect(assets).toHaveLength(6);
+    expect(new Set(assets).size).toBe(6);
+    expect(assets.filter(url => url.includes('sandstone-surface'))).toHaveLength(1);
+    expect(assets.filter(url => url.endsWith('.hdr'))).toHaveLength(1);
+  } finally {
+    releaseFresh();
+  }
+});
+
+test('stone release recovers from texture errors and supports unavailable floating-point targets', async ({ page }) => {
+  test.skip(!hasModels, 'Run against the model-inclusive build.');
+  // Keep compressed texture detection real and remove only floating-point target support.
+  await page.addInitScript(() => {
+    const gl = WebGL2RenderingContext.prototype;
+    const original = gl.getExtension;
+    gl.getExtension = function (name) {
+      return /^EXT_color_buffer_(half_)?float$/.test(name) ? null : original.call(this, name);
+    };
+  });
+  let failWebP = true;
+  await page.route(/\.ktx2$/, route => route.abort());
+  await page.route(/basalt-albedo-.*\.webp$/, route => failWebP ? route.abort() : route.continue());
+  await page.goto('./');
+  await expect(page.locator('#height')).toHaveText('82.49 m');
+  const material = page.getByLabel('Surface material');
+  const canvas = page.locator('canvas');
+  const clay = await canvas.screenshot();
+  await material.selectOption('basalt');
+  await expect(page.locator('#surface-note')).toContainText('The selected maps could not be loaded');
+  await expect(material).toHaveValue('clay');
+  expect((await canvas.screenshot()).equals(clay)).toBe(true);
+  failWebP = false;
+  const fallback = page.waitForResponse(/basalt-albedo-.*\.webp$/);
+  await material.selectOption('basalt');
+  expect((await fallback).ok()).toBe(true);
+  await expect(page.locator('#surface-note')).toContainText('Alternative visualisation');
+  await expect(page.locator('#stone-occlusion-note')).toBeVisible();
+  await page.getByLabel('Rendering quality').selectOption('high');
+  await expect(page.getByRole('checkbox', { name: 'Ambient occlusion' })).toBeDisabled();
+  await expect(page.getByRole('checkbox', { name: 'Soft directional shadows' })).toBeChecked();
+  expect((await canvas.screenshot()).equals(clay)).toBe(false);
+});
+
+test('stone release draws AO in both projections and regenerates shadows once on slider release', async ({ page }) => {
+  test.skip(!hasModels, 'Run against the model-inclusive build.');
+  await page.setViewportSize({ width: 1200, height: 900 });
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  page.on('console', message => {
+    if (message.type() === 'error' && /THREE|WebGL/.test(message.text())) errors.push(message.text());
+  });
+  await page.goto('./');
+  await expect(page.locator('#height')).toHaveText('82.49 m');
+  const choice = page.getByLabel('Model version');
+  await choice.selectOption('v10.5d-h3');
+  await expect(page.locator('#height')).toHaveText('96.29 m');
+  await page.getByLabel('Surface material').selectOption('fresh');
+  await expect(page.locator('#stone-daylight')).toBeVisible();
+  await page.getByLabel('Daylight', { exact: true }).selectOption('oblique');
+  const canvas = page.locator('canvas');
+  const shadows = page.getByRole('checkbox', { name: 'Soft directional shadows' });
+  const occlusion = page.getByRole('checkbox', { name: 'Ambient occlusion' });
+  await page.getByText('Display', { exact: true }).click();
+  const ortho = page.locator('#ortho');
+  if (await occlusion.isEnabled()) {
+    for (const orthographic of [false, true]) {
+      await ortho.setChecked(orthographic);
+      await page.getByRole('button', { name: 'Entrance', exact: true }).click();
+      await canvas.hover();
+      await page.mouse.wheel(0, -220);
+      await page.waitForFunction(() => document.querySelector('#status').textContent === '');
+      const plain = await canvas.screenshot();
+      await occlusion.check();
+      expect((await canvas.screenshot()).equals(plain)).toBe(false);
+      await page.getByLabel('Cut plane').selectOption('x');
+      const section = await canvas.screenshot();
+      await page.getByLabel('Position').press('ArrowRight');
+      await page.getByRole('checkbox', { name: 'Mahānāsī', exact: true }).uncheck();
+      expect((await canvas.screenshot()).equals(section)).toBe(false);
+      await page.getByRole('checkbox', { name: 'Mahānāsī', exact: true }).check();
+      await page.getByLabel('Cut plane').selectOption('');
+      await occlusion.uncheck();
+    }
+  }
+  await page.getByRole('button', { name: 'Orbit', exact: true }).click();
+  await shadows.check();
+  const calls = async () => Number((await page.locator('#stats').textContent()).split(' draw calls')[0].replace(/\D/g, ''));
+  const slider = page.locator('#sun-azimuth');
+  await slider.scrollIntoViewIfNeeded();
+  const bounds = await slider.boundingBox();
+  const x = bounds.x + bounds.width * .6;
+  const y = bounds.y + bounds.height / 2;
+  await page.mouse.move(x, y);
+  const originalAngle = await slider.inputValue();
+  await page.mouse.down();
+  await page.mouse.move(x + bounds.width * .12, y, { steps: 4 });
+  const waitForFrame = () => page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+  await waitForFrame();
+  const dragging = await calls();
+  expect(dragging).toBeGreaterThan(1);
+  await expect(slider).not.toHaveValue(originalAngle);
+  expect(dragging).toBeLessThan(1000);
+  await page.mouse.up();
+  await expect.poll(calls).toBeGreaterThan(dragging);
+  const released = await canvas.screenshot();
+  await canvas.hover();
+  await page.mouse.wheel(0, -50);
+  await expect.poll(calls).toBeLessThanOrEqual(dragging);
+  expect((await canvas.screenshot()).equals(released)).toBe(false);
+  await expect(shadows).toBeChecked();
   expect(errors).toEqual([]);
 });
