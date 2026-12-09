@@ -6,8 +6,10 @@ import { preview } from 'vite';
 const publicUrl = process.argv[2] === '-' ? null : process.argv[2];
 const output = process.argv[3];
 const versions = process.argv.length > 4 ? process.argv.slice(4) : ['v10.4c', 'v10.5d'];
+const hypotheses = (process.env.BIJAMANDAL_BENCH_HYPOTHESES ?? 'h1,h2,h3').split(',');
 const trials = Number(process.env.BIJAMANDAL_BENCH_TRIALS ?? 2);
 if (!Number.isInteger(trials) || trials < 1) throw new Error('Choose a positive trial count.');
+if (hypotheses.some(id => !['h1', 'h2', 'h3'].includes(id))) throw new Error('Choose the hypotheses from h1, h2 and h3.');
 const viewport = { width: 1280, height: 900 };
 const rendererArgs = process.env.BIJAMANDAL_BENCH_SOFTWARE === '1'
   ? ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']
@@ -17,7 +19,7 @@ const baseUrl = publicUrl ?? 'http://127.0.0.1:4195/';
 const browser = await chromium.launch({ executablePath: process.env.BIJAMANDAL_CHROMIUM, args: rendererArgs });
 const results = [];
 try {
-  for (const id of ['h1', 'h2', 'h3']) {
+  for (const id of hypotheses) {
     for (const version of versions) {
       const model = `${version}-${id}`;
       for (let trial = 1; trial <= trials; trial++) {
@@ -84,12 +86,18 @@ try {
           });
           await page.goto(baseUrl, { waitUntil: 'domcontentloaded' });
           const chooser = page.getByLabel('Model version');
-          if (await chooser.inputValue() !== model) await chooser.selectOption(model);
+          await expect(chooser.locator(`option[value="${model}"]`)).toHaveCount(1);
+          if (await chooser.inputValue() !== model) await chooser.selectOption(model, { force: true });
           await expect(chooser).toHaveValue(model);
           await page.waitForFunction(id => document.querySelector('#status')?.textContent === '' &&
             document.querySelector('#stats')?.textContent.includes('draw calls') &&
             performance.getEntriesByType('resource').some(entry => entry.name.endsWith(`/${id}.glb`) && entry.responseEnd > 0), model,
-          { timeout: 90_000 });
+          { timeout: 35_000 }).catch(async (error) => {
+            const status = await page.locator('#status').textContent();
+            const failure = await page.locator('#stage-error').textContent();
+            throw new Error(`${model} trial ${trial} did not render. Status: ${status || 'empty'}. Error: ${failure || 'empty'}.`,
+              { cause: error });
+          });
           await expect(page.getByRole('alert')).toBeHidden();
           await expect(page.getByLabel('Gavākṣa jāla', { exact: true })).toHaveCount(version === 'v10.3' ? 0 : 1);
           await expect(page.getByRole('checkbox', { name: 'Mahānāsī', exact: true })).toHaveCount(version === 'v10.5d' ? 1 : 0);
