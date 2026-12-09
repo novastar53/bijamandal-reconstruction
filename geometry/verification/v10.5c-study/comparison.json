@@ -1,0 +1,71 @@
+{
+  "retained_archives": {
+    "H2": {
+      "height_m": 85.75842045031095,
+      "sha256": "7863de5bab4f15a8801c8f5c2c5a8731fccf89b0131d1f9ebe39bd32dc8cdba8"
+    },
+    "H3": {
+      "height_m": 96.28999939767937,
+      "sha256": "35e25a50edb45bc9aafa9507bf7bb626bf8d6ffe3af2c9b50c15b63970136369"
+    },
+    "H1": {
+      "height_m": 82.48999939767938,
+      "sha256": "af934a3a32e03f6cc10c1049ffa44ce9f0a37edf38f48d60304c1f42ada1b7b1"
+    }
+  },
+  "figure_24g_landmarks_u": {
+    "Aperture crown": [
+      0.0,
+      0.5101538461538462
+    ],
+    "Right inner spring": [
+      0.13707692307692307,
+      0.3543846153846154
+    ],
+    "Sill": [
+      0.3800769230769231,
+      0.155
+    ]
+  },
+  "variants": {
+    "B": {
+      "width_u": 0.36,
+      "width_m": 1.8179999999999998,
+      "oval_height_u": 0.410204081632653,
+      "oval_height_m": 2.01,
+      "centre_u": 0.3898979591836735,
+      "crown_u": 0.595,
+      "bottom_of_oval_u": 0.184795918367347,
+      "aperture_and_throat_area_u2": 0.12178137748942358,
+      "available_gable_stone_u2": 0.3097247754913002,
+      "foliate_plan_area_u2": 0.0437636462148125,
+      "depth_to_width": 0.3666666666666667
+    },
+    "A": {
+      "width_u": 0.452,
+      "width_m": 2.2826,
+      "oval_height_u": 0.454,
+      "oval_height_m": 2.2246,
+      "centre_u": 0.45200000000000007,
+      "crown_u": 0.679,
+      "bottom_of_oval_u": 0.22500000000000003,
+      "aperture_and_throat_area_u2": 0.17544920913773243,
+      "available_gable_stone_u2": 0.2562927010492032,
+      "foliate_plan_area_u2": 0.025246206020300702,
+      "depth_to_width": 0.2920353982300885
+    },
+    "C": {
+      "width_u": 0.28,
+      "width_m": 1.4140000000000001,
+      "oval_height_u": 0.32040816326530613,
+      "oval_height_m": 1.57,
+      "centre_u": 0.3497959183673469,
+      "crown_u": 0.51,
+      "bottom_of_oval_u": 0.18959183673469387,
+      "aperture_and_throat_area_u2": 0.07537692875973645,
+      "available_gable_stone_u2": 0.3559322755924172,
+      "foliate_plan_area_u2": 0.05216642882302648,
+      "depth_to_width": 0.4714285714285714
+    }
+  }
+}

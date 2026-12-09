@@ -78,12 +78,17 @@ def protected_air(z, bowl_and_throat):
     offset = (height - APERTURE_CENTRE[1])/APERTURE_RZ
     oval_width = APERTURE_RX*np.sqrt(max(0., 1-offset**2))
     throat_width = .086 if .147 < height < .285 else 0.
-    half_width = MAW * (max(oval_width, throat_width) - .006)
+    return exterior_air(z, bowl_and_throat, max(oval_width, throat_width), bool(oval_width))
+
+
+def exterior_air(z, bowl_and_throat, half_width_u, through_oval):
+    """Subtract the cut stone from an inset opening extended to the exterior."""
+    half_width = MAW * (half_width_u - .006)
     if half_width <= 0:
         return box(0., 0., 0., 0.)
     datum = radius(z - EXTRA) + .38
     front = datum + MAW * .20
-    floor = CUP_LIP - (DEEP_RECESS * 1.01 if oval_width else DEEP_RECESS * .83)
+    floor = CUP_LIP - DEEP_RECESS * (1.01 if through_oval else .83)
     air = box(datum + MAW*floor, -half_width, front, half_width).difference(bowl_and_throat)
     polygons = air.geoms if hasattr(air, "geoms") else (air,)
     return union_all([p for p in polygons if not p.is_empty and p.bounds[2] >= front - LENGTH_TOLERANCE])
@@ -140,7 +145,7 @@ def check_interfaces(reports, rows):
             "max_retained_edges_in_air_m": max(row["retained_edges_in_air_m"] for row in rows)}
 
 
-def measure(archive, components, placed, previous):
+def measure(archive, components, placed, previous, *, opening_air=protected_air):
     old = tm.util.concatenate(list(previous.values())).bounds
     bounds = tm.util.concatenate(list(placed.values())).bounds
     assert np.all(bounds[0] >= old[0] - 2e-5) and np.all(bounds[1] <= old[1] + 2e-5), (bounds, old)
@@ -156,7 +161,7 @@ def measure(archive, components, placed, previous):
         parts = {name: stone_cut(section, z)[0] for name, section in trial_sections.items()}
         stone = union_all(list(parts.values()))
         bowl = union_all([parts[BOWL], parts[THROAT]])
-        air = protected_air(z, bowl)
+        air = opening_air(z, bowl)
         wall = union_all([polygon for name, polygon in parts.items() if name not in (BOWL, THROAT)])
         internal = wall.intersection(air).area
         row = {"elevation_m": float(z), "protected_air_m2": air.area,
