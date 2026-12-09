@@ -65,7 +65,9 @@ if (triangleHash(source) !== referenceHash) throw new Error('Vertex reordering c
 const stale = new Set(plan.replaced_names);
 const names = new Set(plan.cardinals.map((cardinal) => `${plan.prototype}_${cardinal}`));
 const report = {};
-const variants = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(plan.repeats);
+const auditCopy = !process.argv.includes('--no-audit-copy');
+const requested = process.argv.slice(2).filter((argument) => argument !== '--no-audit-copy');
+const variants = requested.length ? requested : Object.keys(plan.repeats);
 for (const id of variants) {
   if (!plan.repeats[id]) throw new Error(`Unknown hypothesis ${id}.`);
   const baseline = await io.read(fileURLToPath(new URL(`v10.4c-${id}.glb`, assets)));
@@ -118,8 +120,10 @@ for (const id of variants) {
   }
   await writeFile(new URL(`v10.5d-${id}.glb`, assets), binary);
   // Uncompressed audit copy of this exact decoded web export for the Python sections.
-  roundTrip.listExtensionsUsed().find((extension) => extension.extensionName === 'EXT_meshopt_compression').dispose();
-  await io.write(fileURLToPath(new URL(`decoded-v10.5d-${id}.glb`, study)), decoded);
+  if (auditCopy) {
+    roundTrip.listExtensionsUsed().find((extension) => extension.extensionName === 'EXT_meshopt_compression').dispose();
+    await io.write(fileURLToPath(new URL(`decoded-v10.5d-${id}.glb`, study)), decoded);
+  }
   report[id] = { compressed_glb_bytes: binary.byteLength, approved_oriented_triangle_sha256: referenceHash,
     removed_legacy_nodes: old.length, retained_mesh_nodes: Object.keys(expected).length, instances: 4,
     shared_mahanasi_meshes: 1, retained_accessors_and_transforms_identical: true, repeats_per_face: plan.repeats[id] };

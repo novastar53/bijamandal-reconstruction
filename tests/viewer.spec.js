@@ -1,8 +1,7 @@
 import { existsSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
-const hasModels = existsSync('dist/generated/v10.1.glb');
-const hasMahanasiReview = existsSync('dist/generated/v10.5d-h1.glb');
+const hasModels = Boolean(process.env.BIJAMANDAL_VIEWER_URL) || existsSync('dist/generated/v10.1.glb');
 const archive = 'viewer/models/bijamandal_v10_0_access.glb';
 
 test('interface loads under the Pages project path and rejects an invalid file', async ({ page }) => {
@@ -34,7 +33,7 @@ test('compares each refined hypothesis with its v10.2 baseline at the same ortho
   const compare = page.getByRole('button', { name: 'Compare at same scale' });
   const scale = page.locator('#scale-bar');
   await expect(page.locator('#height')).toHaveText('82.49 m');
-  await expect(choice).toHaveValue('v10.4c-h1');
+  await expect(choice).toHaveValue('v10.5d-h1');
   await choice.selectOption('v10.3-h1');
   await expect(page.getByLabel('Gavākṣa jāla')).toHaveCount(0);
   await page.getByLabel('Show markers on model').uncheck();
@@ -156,7 +155,7 @@ test('opens the original archival GLB locally without network upload', async ({ 
   expect(outbound).toEqual([]);
 });
 
-test('defaults to v10.4c H1 and toggles the instanced gavākṣa jāla independently', async ({ page }) => {
+test('archives v10.4c with its independent instanced gavākṣa jāla toggle', async ({ page }) => {
   test.skip(!hasModels, 'Run npm run build:models for the production viewer.');
   test.setTimeout(150_000);
   const errors = [];
@@ -166,8 +165,7 @@ test('defaults to v10.4c H1 and toggles the instanced gavākṣa jāla independe
   const stats = page.locator('#stats');
   const jala = page.getByLabel('Gavākṣa jāla', { exact: true });
   const spine = page.getByLabel('Mahānāsīs & latās', { exact: true });
-  await expect(choice).toHaveValue('v10.4c-h1');
-  await expect(jala).toBeChecked();
+  await expect(choice).toHaveValue('v10.5d-h1');
   for (const release of ['v10.2', 'v10.3']) {
     for (const hypothesis of ['h1', 'h2', 'h3']) {
       await expect(choice.locator(`option[value="${release}-${hypothesis}"]`)).toHaveCount(1);
@@ -193,8 +191,8 @@ test('defaults to v10.4c H1 and toggles the instanced gavākṣa jāla independe
   expect(errors).toEqual([]);
 });
 
-test('v10.5d review loads three heights and sections the independently toggled mahānāsī', async ({ page }) => {
-  test.skip(!hasMahanasiReview, 'Run npm run build:review for the integration models.');
+test('production v10.5d loads three heights, independently toggles ornament and opens the archives', async ({ page }) => {
+  test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
   test.setTimeout(300_000);
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
@@ -206,9 +204,10 @@ test('v10.5d review loads three heights and sections the independently toggled m
   const supports = page.getByRole('checkbox', { name: 'Latā spine, rails & seats', exact: true });
   const section = page.getByLabel('Cut plane');
   const calls = async () => Number((await page.locator('#stats').textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
-  await expect(choice).toHaveValue('v10.4c-h1');
+  await expect(choice).toHaveValue('v10.5d-h1');
+  await expect(choice.locator('option[value^="v10."]')).toHaveCount(14);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
-    await choice.selectOption(`v10.5d-${id}`);
+    if (await choice.inputValue() !== `v10.5d-${id}`) await choice.selectOption(`v10.5d-${id}`);
     await expect(mahanasi).toBeChecked();
     await expect(page.locator('#height')).toHaveText(height);
     await page.getByRole('button', { name: 'Side', exact: true }).click();
@@ -227,14 +226,23 @@ test('v10.5d review loads three heights and sections the independently toggled m
     await expect.poll(calls).toBe(all);
     await section.selectOption('x');
     await expect(page.locator('#section-options')).toBeVisible();
+    await page.getByLabel('Position').press('ArrowRight');
+    await expect(page.locator('#section-value')).toHaveText('0.3 m');
+    await page.getByLabel('Position').press('ArrowLeft');
     await page.getByLabel('Reverse cut').check({ force: true });
     await expect(page.locator('#section-value')).toHaveText('0.0 m');
     await section.selectOption('');
   }
-  for (const release of ['v10.2', 'v10.3', 'v10.4c']) {
-    for (const id of ['h1', 'h2', 'h3']) {
-      await expect(choice.locator(`option[value="${release}-${id}"]`)).toHaveCount(1);
-    }
+  for (const [version, height] of [
+    ['v10.0', '82.49 m'], ['v10.1', '82.49 m'],
+    ...['v10.2', 'v10.3', 'v10.4c'].flatMap(release =>
+      [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']].map(([id, height]) => [`${release}-${id}`, height])),
+  ]) {
+    await choice.selectOption(version);
+    await expect(page.getByRole('status')).toHaveText('');
+    await expect(page.locator('#height')).toHaveText(height);
+    await expect(mahanasi).toHaveCount(0);
+    await expect(page.getByRole('alert')).toBeHidden();
   }
   await expect(page.getByRole('alert')).toBeHidden();
   expect(errors).toEqual([]);

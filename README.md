@@ -1,6 +1,6 @@
 # Bijamaṇḍal reconstruction
 
-A procedural, comparative reconstruction of the lost Paramāra-period shrine at Vidisha. v10.4c incorporates continuous gavākṣa jālas into all four cardinal faces of each elevation hypothesis. The model draws on surviving platform masonry and comparative Bhūmija architecture. See [provenance and modelling assumptions](docs/provenance.md).
+A procedural, comparative reconstruction of the lost Paramāra-period shrine at Vidisha. v10.5d incorporates the approved carved mahānāsī on all four faces of every elevation hypothesis, with the continuous v10.4c gavākṣa jāla retained. The model draws on surviving platform masonry and comparative Bhūmija architecture. See [provenance and modelling assumptions](docs/provenance.md).
 
 ![v10.0 archival preview](viewer/poster.png)
 
@@ -23,9 +23,9 @@ node scripts/prepare-lata-integration.mjs
 npm run dev
 ```
 
-Open the local URL printed by Vite. The viewer starts on v10.4c H1 and loads other versions when selected. Drag to orbit, right-drag or Shift-drag to pan, and scroll or pinch to zoom. The model view also supports arrow keys, plus and minus, and R to reset. Choose **Entrance** or select an annotation for a closer look. Use **Cross-section** to cut along a cardinal axis or at a height, move the cut, and reverse the retained side. The clipping plane exposes the existing geometry and leaves intersected surfaces open.
+Open the local URL printed by Vite. The viewer starts on v10.5d H1 and loads other versions when selected. Drag to orbit, right-drag or Shift-drag to pan, and scroll or pinch to zoom. The model view also supports arrow keys, plus and minus, and R to reset. Choose **Entrance** or select an annotation for a closer look. Use **Cross-section** to cut along a cardinal axis or at a height, move the cut, and reverse the retained side. The clipping plane exposes the existing geometry and leaves intersected surfaces open.
 
-Choose H1, H2, or H3 under **v10.4c cardinal latās**, **v10.3 refined kūṭastambhas**, or **v10.2 elevation hypotheses**. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use **Gavākṣa jāla** to turn the v10.4c carving on or off independently of the mahānāsīs, spine and rails.
+Choose H1, H2, or H3 under **v10.5d cardinal mahānāsīs**, or open an earlier release from the same catalogue. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use **Mahānāsī** and **Gavākṣa jāla** to inspect the carvings independently. The latā spine, rails and receiving seats have a separate control.
 
 Use **Open local GLB** to open a self-contained model on your device. Bundled models include project-specific annotations and dimensions.
 
@@ -37,13 +37,14 @@ Use **Open local GLB** to open a self-contained model on your device. Bundled mo
 - `geometry/bijamandal_v10_3_integration.py` builds three new GLBs from the archived v10.2 elevations and replaces the upper kūṭastambha chains with the reviewed v10.3b components. It accepts optional arguments `H1`, `H2` or `H3`. See the [integration checks](geometry/verification/v10.3/).
 - `geometry/bijamandal_v10_4c_integration.py web` generates the three accepted ornament meshes. `node scripts/prepare-lata-integration.mjs` instances them in the v10.3 web scenes, verifies retained mesh data and writes the v10.4c web models. See the [four-face verification](geometry/verification/v10.4c-integration/).
 - `npm run models` generates the earlier, simplified Meshopt GLBs in `viewer/generated/`. The viewer groups repeated geometry into GPU instances, caps device pixel ratio and redraws on demand, except during auto-rotation. Keep the full-detail models for archival inspection or editing.
+- `geometry/bijamandal_v10_5d_integration.py components` builds the accepted carving and the two local aperture archives. `node scripts/prepare-mahanasi-integration.mjs --no-audit-copy` produces the three v10.5d web models from the v10.4c web exports.
 - `geometry/build.py` retains the full plan-to-temple pipeline. It generates a fresh baseline and adds v10.1 in `viewer/generated/`. The pipeline also regenerates historical intermediate checks and previews in `geometry/`, so run it in a disposable copy when comparing results against the checked-in files. Satellite registration is a separate research step requiring the original private imagery.
 
 ## Static build and checks
 
 ```sh
 npm run build          # App and local-file picker
-npm run build:models   # App and the eleven generated web GLBs
+npm run build:models   # App and all fourteen generated web GLBs
 npm run preview
 ```
 
@@ -51,7 +52,7 @@ Both builds write to `dist/` and work under a project subpath. To test either bu
 
 ## GitHub Pages
 
-See the [v10.4c production verification and live benchmark](docs/v10.4c-release-verification.md).
+See the [v10.5d integration and verification](docs/v10.5d-mahanasi-integration.md) and the [previous live benchmark](docs/v10.4c-release-verification.md).
 
 The workflow is manually dispatched from the default branch. On a Pages-eligible GitHub plan, select **GitHub Actions** under **Settings → Pages**, then run **Deploy viewer to Pages**. The default publishes the app with a local-file picker. It does not include the archived model, generated models, poster, or research material.
 

@@ -5,6 +5,7 @@ import { preview } from 'vite';
 
 const publicUrl = process.argv[2] === '-' ? null : process.argv[2];
 const output = process.argv[3];
+const versions = process.argv.length > 4 ? process.argv.slice(4) : ['v10.4c', 'v10.5d'];
 const trials = Number(process.env.BIJAMANDAL_BENCH_TRIALS ?? 2);
 if (!Number.isInteger(trials) || trials < 1) throw new Error('Choose a positive trial count.');
 const viewport = { width: 1280, height: 900 };
@@ -17,7 +18,7 @@ const browser = await chromium.launch({ executablePath: process.env.BIJAMANDAL_C
 const results = [];
 try {
   for (const id of ['h1', 'h2', 'h3']) {
-    for (const version of ['v10.3', 'v10.4c']) {
+    for (const version of versions) {
       const model = `${version}-${id}`;
       for (let trial = 1; trial <= trials; trial++) {
         const context = await browser.newContext({ viewport, deviceScaleFactor: 1 });
@@ -83,14 +84,15 @@ try {
           });
           await page.goto(baseUrl, { waitUntil: 'domcontentloaded' });
           const chooser = page.getByLabel('Model version');
-          if (model !== 'v10.4c-h1') await chooser.selectOption(model);
+          if (await chooser.inputValue() !== model) await chooser.selectOption(model);
           await expect(chooser).toHaveValue(model);
           await page.waitForFunction(id => document.querySelector('#status')?.textContent === '' &&
             document.querySelector('#stats')?.textContent.includes('draw calls') &&
             performance.getEntriesByType('resource').some(entry => entry.name.endsWith(`/${id}.glb`) && entry.responseEnd > 0), model,
           { timeout: 90_000 });
           await expect(page.getByRole('alert')).toBeHidden();
-          await expect(page.getByLabel('Gavākṣa jāla', { exact: true })).toHaveCount(version === 'v10.4c' ? 1 : 0);
+          await expect(page.getByLabel('Gavākṣa jāla', { exact: true })).toHaveCount(version === 'v10.3' ? 0 : 1);
+          await expect(page.getByRole('checkbox', { name: 'Mahānāsī', exact: true })).toHaveCount(version === 'v10.5d' ? 1 : 0);
           const initial = await page.evaluate(id => {
             const row = performance.getEntriesByType('resource').find(item => item.name.endsWith(`/${id}.glb`));
             const frame = window.viewerBench.frames.find(t => t >= row.responseEnd);

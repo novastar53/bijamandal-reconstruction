@@ -9,11 +9,12 @@ export const hypotheses = [
 const lataModels = study.hypotheses.map((model) => ({
   ...model, id: model.id.replace('v10.2', 'v10.4c'), group: 'v10.4c cardinal latās',
 }));
-export const reviewModels = study.hypotheses.map((model) => ({
-  ...model, id: model.id.replace('v10.2', 'v10.5d'), group: 'v10.5d mahānāsī review',
+const mahanasiModels = study.hypotheses.map((model) => ({
+  ...model, id: model.id.replace('v10.2', 'v10.5d'), group: 'v10.5d cardinal mahānāsīs',
 }));
-export const defaultModel = lataModels[0].id;
+export const defaultModel = mahanasiModels[0].id;
 export const modelCatalog = [
+  ...mahanasiModels,
   ...lataModels,
   ...hypotheses,
   { id: 'v10.1', label: 'v10.1 baseline', bhumis: 7, targetHeightM: 82.49 },

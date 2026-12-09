@@ -57,6 +57,8 @@ jobs:
           npm run models
           python geometry/bijamandal_v10_4c_integration.py web
           node scripts/prepare-lata-integration.mjs
+          python geometry/bijamandal_v10_5d_integration.py components --checks viewer/generated/v10.5d-release-checks
+          node scripts/prepare-mahanasi-integration.mjs --no-audit-copy
           npm run build:models
       - name: Build the local-file viewer
         if: '!inputs.include_models'
