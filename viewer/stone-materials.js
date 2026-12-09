@@ -5,16 +5,16 @@ export const stonePresets = {
   basalt: {
     label: 'Black basalt',
     note: 'Alternative visualisation. Basalt is not established for this reconstruction.',
-    surface: 'basalt', tile: 1.22, bump: .27, roughness: [.73, .89], variation: .105,
+    surface: 'basalt', tile: .91, bump: .29, roughness: [.76, .91], variation: .075, sky: 1,
   },
   weathered: {
     label: 'Weathered dark sandstone',
     note: 'Colour and patina informed by photographs of the Bijamaṇḍal remains.',
-    surface: 'sandstone', tile: 1.36, bump: .24, roughness: [.78, .96], variation: .14,
+    surface: 'sandstone', tile: 1.36, bump: .24, roughness: [.78, .96], variation: .14, sky: 1,
   },
   fresh: {
     label: 'Freshly carved sandstone',
-    surface: 'sandstone', tile: .93, bump: .15, roughness: [.71, .88], variation: .055,
+    surface: 'sandstone', tile: .80, bump: .18, roughness: [.75, .90], variation: .055, sky: .79,
   },
 };
 
@@ -83,7 +83,8 @@ const sampleStone = `
 
 function materialFor(preset, albedo, surface, flatShading) {
   const material = new THREE.MeshStandardMaterial({
-    name: preset.label, color: 0xffffff, metalness: 0, roughness: 1, side: THREE.DoubleSide, flatShading,
+    name: preset.label, color: 0xffffff, metalness: 0, roughness: 1,
+    side: THREE.DoubleSide, shadowSide: THREE.DoubleSide, clipShadows: true, flatShading,
   });
   material.onBeforeCompile = shader => {
     Object.assign(shader.uniforms, {
@@ -187,6 +188,7 @@ export function createStoneLibrary(renderer, { preferCompressed = true } = {}) {
           smooth: materialFor(preset, albedo, surface, false),
           flat: materialFor(preset, albedo, surface, true),
           environment: sky.texture,
+          sky: preset.sky,
           maps: [albedo, surface],
         };
       });

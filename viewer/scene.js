@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { layerOf } from './architecture.js';
 import { createStoneLibrary } from './stone-materials.js';
+import { createStoneOcclusion, daylight, placeSun } from './stone-lighting.js';
 
 const fov = 36;
 const perspectiveSlope = Math.tan(THREE.MathUtils.degToRad(fov / 2));
@@ -88,6 +89,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   renderer.localClippingEnabled = true;
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
   const stoneLibrary = createStoneLibrary(renderer, { preferCompressed });
+  const occlusion = createStoneOcclusion(renderer);
   const scene = new THREE.Scene();
   const perspective = new THREE.PerspectiveCamera(fov, 1, 0.05, 1000);
   const orthographic = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.05, 1000);
@@ -104,11 +106,14 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   const ambient = new THREE.AmbientLight('#fff1e4', 0.7);
   const hemisphere = new THREE.HemisphereLight('#fff5e7', '#8c7764', 2.1);
   const stoneSun = new THREE.DirectionalLight('#fff4e4', 2.35);
-  stoneSun.position.set(-2.1, 3.2, 2.7);
+  stoneSun.shadow.mapSize.setScalar(Math.min(2048, renderer.capabilities.maxTextureSize));
+  stoneSun.shadow.radius = 2.4;
+  stoneSun.shadow.bias = -.00017;
+  renderer.shadowMap.autoUpdate = false;
   const stoneBounce = new THREE.HemisphereLight('#e9f3ff', '#92785e', .86);
   const clayLights = [sunlight, fill, hemisphere, ambient];
   const daylightLights = [stoneSun, stoneBounce];
-  scene.add(...clayLights, ...daylightLights);
+  scene.add(...clayLights, ...daylightLights, stoneSun.target);
   daylightLights.forEach(light => light.visible = false);
 
   let model;
@@ -125,7 +130,11 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   let useStone = false;
   let surface;
   let surfaceRequest = 0;
-  const draw = () => renderer.render(scene, camera);
+  let lighting = { profile: 'diffuse', ...daylight.diffuse, shadows: false, ambientOcclusion: false };
+  const draw = () => {
+    if (surface && lighting.ambientOcclusion && occlusion) occlusion.render(scene, camera);
+    else renderer.render(scene, camera);
+  };
 
   function resize() {
     const { clientWidth, clientHeight } = canvas;
@@ -208,12 +217,33 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
       }
     }
     scene.environment = surface?.environment ?? null;
-    scene.environmentIntensity = .72;
     scene.environmentRotation.y = .56;
     clayLights.forEach(light => light.visible = !surface);
     daylightLights.forEach(light => light.visible = Boolean(surface));
     renderer.toneMapping = surface ? THREE.ACESFilmicToneMapping : THREE.NoToneMapping;
+    applyLighting();
     updateMaterials();
+  }
+
+  function updateShadow() {
+    if (stoneSun.castShadow) renderer.shadowMap.needsUpdate = true;
+  }
+
+  function applyLighting() {
+    const shadows = Boolean(surface && lighting.shadows);
+    stoneSun.castShadow = renderer.shadowMap.enabled = shadows;
+    for (const mesh of originalMeshes.keys()) mesh.castShadow = mesh.receiveShadow = shadows;
+    if (bounds && surface) placeSun(stoneSun, bounds, lighting.azimuth, lighting.elevation);
+    stoneSun.intensity = lighting.intensity;
+    stoneBounce.intensity = lighting.bounce * (surface?.sky ?? 1);
+    scene.environmentIntensity = lighting.sky * (surface?.sky ?? 1);
+    if (!shadows && stoneSun.shadow.map) {
+      stoneSun.shadow.map.dispose();
+      stoneSun.shadow.map = null;
+    }
+    if (!surface || !lighting.ambientOcclusion) occlusion?.release();
+    updateShadow();
+    invalidate();
   }
 
   function setModel(source, canonical) {
@@ -296,6 +326,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     },
     setLayer(key, visible) {
       model.groups.get(key).visible = visible;
+      updateShadow();
       invalidate();
     },
     setStone(enabled) {
@@ -310,6 +341,11 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
       applySurface();
       return true;
     },
+    setLighting(profile, azimuth, elevation, { shadows, ambientOcclusion }) {
+      lighting = { ...daylight[profile], azimuth, elevation, shadows, ambientOcclusion };
+      applyLighting();
+    },
+    supportsStoneOcclusion: Boolean(occlusion),
     getSurfaceInfo() {
       return {
         rendererTextures: renderer.info.memory.textures,
@@ -330,6 +366,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
         clippingPlane.normal[axis] = sign;
         clippingPlane.constant = -offset * sign;
       }
+      updateShadow();
       if (clipping !== wasClipping) updateMaterials();
       else invalidate();
     },

@@ -15,15 +15,18 @@ def image(root, name):
     return np.asarray(Image.open(root / f"{name}.png").convert("RGB"), dtype=np.float32) / 255.
 
 
-def grade(scan, target, grain, mottling):
+def grade(scan, target, grain, mottling, *, chroma_weight=.20, grain_limit=None):
     luminance = scan @ np.array([.2126, .7152, .0722])
     smooth = gaussian_filter(luminance, 10., mode="wrap")
     medium = gaussian_filter(luminance, 2., mode="wrap")
-    variation = grain * (luminance - medium) + mottling * (smooth - np.median(smooth))
+    fine = luminance - medium
+    if grain_limit is not None:
+        fine = np.clip(fine, -grain_limit, grain_limit)
+    variation = grain * fine + mottling * (smooth - np.median(smooth))
     # Retain a little mineral colour from the scan at middle and fine scales.
     chroma = scan - luminance[:, :, None]
     chroma -= np.median(chroma, axis=(0, 1))
-    rgb = np.array(target) / 255. + variation[:, :, None] + chroma * .20
+    rgb = np.array(target) / 255. + variation[:, :, None] + chroma * chroma_weight
     return Image.fromarray(np.uint8(np.clip(rgb, 0., 1.) * 255 + .5))
 
 
@@ -51,7 +54,7 @@ def main():
     basalt = image(args.sources, "rock_01-albedo")
     sandstone = image(args.sources, "rock_surface-albedo")
     colors = {
-        "basalt-albedo": grade(basalt, (73, 74, 73), .57, .24),
+        "basalt-albedo": grade(basalt, (63, 61, 59), .83, .16, chroma_weight=.09, grain_limit=.055),
         "weathered-albedo": grade(sandstone, (88, 72, 60), .72, .64),
         "fresh-albedo": grade(sandstone, (170, 137, 102), .71, .19),
     }

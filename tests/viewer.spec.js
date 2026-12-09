@@ -176,6 +176,7 @@ test('archives v10.4c with its independent instanced gavākṣa jāla toggle', a
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
     const version = `v10.4c-${id}`;
     if (await choice.inputValue() !== version) await choice.selectOption(version);
+    await expect(page.locator('#status')).toBeEmpty();
     await expect(jala).toBeChecked();
     await expect(page.locator('#height')).toHaveText(height);
     await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
@@ -269,6 +270,7 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
   await expect(material.getByRole('option')).toHaveCount(4);
   const canvas = page.locator('canvas');
   const clay = await canvas.screenshot();
+  await expect(page.locator('#stone-daylight')).toBeHidden();
   await material.selectOption('basalt');
   await expect(page.locator('#surface-note')).toHaveText('Alternative visualisation. Basalt is not established for this reconstruction.', { timeout: 30_000 });
   expect((await canvas.screenshot()).equals(clay)).toBe(false);
@@ -276,6 +278,25 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
   await expect(page.locator('#surface-note')).toHaveText('Colour and patina informed by photographs of the Bijamaṇḍal remains.', { timeout: 30_000 });
   await material.selectOption('fresh');
   await expect(page.locator('#surface-note')).toBeHidden({ timeout: 30_000 });
+  const standard = await canvas.screenshot();
+  const quality = page.getByLabel('Rendering quality');
+  const shadows = page.getByRole('checkbox', { name: 'Soft directional shadows' });
+  const occlusion = page.getByRole('checkbox', { name: 'Ambient occlusion' });
+  await page.getByLabel('Daylight', { exact: true }).selectOption('oblique');
+  await expect(page.locator('#sun-elevation-value')).toHaveText('22°');
+  await page.getByLabel('Sun direction').press('ArrowRight');
+  await expect(page.locator('#sun-azimuth-value')).toHaveText('25°');
+  await quality.selectOption('high');
+  await expect(shadows).toBeChecked();
+  const high = await canvas.screenshot();
+  expect(high.equals(standard)).toBe(false);
+  if (await occlusion.isEnabled()) {
+    await expect(occlusion).toBeChecked();
+    await shadows.uncheck();
+    await expect(quality).toHaveValue('custom');
+    expect((await canvas.screenshot()).equals(high)).toBe(false);
+    await shadows.check();
+  }
   await expect(page.locator('#height')).toHaveText('82.49 m');
   await page.getByRole('checkbox', { name: 'Mahānāsī', exact: true }).uncheck();
   await expect(page.getByRole('checkbox', { name: 'Gavākṣa jāla', exact: true })).toBeChecked();
@@ -283,6 +304,7 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
   await page.getByLabel('Position').press('ArrowRight');
   await expect(page.locator('#section-value')).toHaveText('0.3 m');
   await material.selectOption('clay');
+  await expect(page.locator('#stone-daylight')).toBeHidden();
   await expect(page.getByLabel('Cut plane')).toHaveValue('x');
   await expect(page.getByRole('checkbox', { name: 'Mahānāsī', exact: true })).not.toBeChecked();
   expect(glbs).toHaveLength(1);
@@ -291,6 +313,7 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
   await page.getByLabel('Model version').selectOption('v10.4c-h1');
   await expect(page.locator('#status')).toBeEmpty();
   await expect(material).toHaveValue('basalt');
+  await expect(quality).toHaveValue('high');
   await expect(page.getByRole('checkbox', { name: 'Mahānāsīs & latās', exact: true })).toBeChecked();
   await expect(page.getByRole('alert')).toBeHidden();
   expect(errors).toEqual([]);

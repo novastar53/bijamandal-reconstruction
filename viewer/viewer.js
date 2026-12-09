@@ -2,6 +2,7 @@ import { LoadingManager, Vector3 } from 'three';
 import { annotations, layers } from './architecture.js';
 import { defaultModel, modelCatalog } from './model-catalog.js';
 import { createStage, disposeScene } from './scene.js';
+import { daylight } from './stone-lighting.js';
 import { stonePresets } from './stone-materials.js';
 
 const $ = (id) => document.getElementById(id);
@@ -20,6 +21,43 @@ let modelBytes;
 let activeLoad;
 let surfaceRequest = 0;
 let currentSurface = 'clay';
+
+function bindDaylight() {
+  const profile = $('daylight-profile');
+  const azimuth = $('sun-azimuth');
+  const elevation = $('sun-elevation');
+  const quality = $('stone-quality');
+  const shadows = $('stone-shadows');
+  const ambient = $('stone-occlusion');
+  ambient.disabled = !stage.supportsStoneOcclusion;
+  $('stone-occlusion-note').hidden = !ambient.disabled;
+
+  function update() {
+    $('sun-azimuth-value').value = `${azimuth.value.replace('-', '−')}°`;
+    $('sun-elevation-value').value = `${elevation.value}°`;
+    stage.setLighting(profile.value, azimuth.valueAsNumber, elevation.valueAsNumber, {
+      shadows: shadows.checked, ambientOcclusion: ambient.checked,
+    });
+  }
+  profile.addEventListener('change', () => {
+    azimuth.value = daylight[profile.value].azimuth;
+    elevation.value = daylight[profile.value].elevation;
+    update();
+  });
+  azimuth.addEventListener('input', update);
+  elevation.addEventListener('input', update);
+  quality.addEventListener('change', () => {
+    shadows.checked = quality.value === 'high';
+    ambient.checked = shadows.checked && !ambient.disabled;
+    update();
+  });
+  for (const toggle of [shadows, ambient]) toggle.addEventListener('change', () => {
+    if (!shadows.checked && !ambient.checked) quality.value = 'standard';
+    else if (shadows.checked && (ambient.checked || ambient.disabled)) quality.value = 'high';
+    else quality.value = 'custom';
+    update();
+  });
+}
 let loader;
 let comparing = false;
 let markers = [];
@@ -240,6 +278,7 @@ function loadVersion(version) {
 function initialize() {
   const preferCompressed = new URLSearchParams(window.location.search).get('stoneTextures') !== 'webp';
   stage = createStage(canvas, updateFrame, { preferCompressed });
+  bindDaylight();
   $('model-picker').hidden = !__MODEL_BUNDLE__;
   const groups = new Map();
   for (const model of modelCatalog) {
@@ -286,6 +325,7 @@ function initialize() {
       const applied = await stage.setSurface(desired);
       if (!applied || request !== surfaceRequest) return;
       currentSurface = desired;
+      $('stone-daylight').hidden = desired === 'clay';
       note.textContent = contextualNote;
       note.hidden = !contextualNote;
     } catch {
