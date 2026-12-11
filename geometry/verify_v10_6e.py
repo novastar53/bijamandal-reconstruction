@@ -27,6 +27,12 @@ PREFIX="jangha_v10_6e_"
 REFLECT_X=np.diag([-1.,1.,1.,1.])
 SECTION_EPS=3e-6
 CLEARANCE_TOL=1e-6
+# The pipal relief terminates at y=.518 in the approved karṇa design. Allow
+# contact only in that last crest band and within its x/outward envelope.
+KARNA_CREST_HEIGHT=(.516, .518001)
+KARNA_CREST=box(-.050, -.059, .050, -.0435)
+KARNA_CREST_MAX_AREA_M2=.0011
+GABLE_PAIR={"pediment-relief", "pediment-rim"}
 GROUPS={
     "cardinal_bhadra": ("bhadra_",),
     "entrance": ("portal_","access_facade","access_stair","access_cheek"),
@@ -62,36 +68,43 @@ def section_schedule(parts):
             high=min(a.bounds[1,1],b.bounds[1,1])
             levels.update(np.linspace(low,high,15)[1:-1])
     levels.update(round(float(y),7) for y in short)
+    levels.update(np.linspace(.5155,.5185,61))
     for value in profile:
         levels.add(round(float(value)-SECTION_EPS,7))
         levels.add(round(float(value)+SECTION_EPS,7))
     return sorted(y for y in levels if 0.<y<1.)
 
 
-def scheduled_contact_class(a,b,area):
-    # The pointed pipal tip and perimeter form one seated carved gable.
-    # Check their shared stone only at the fine crest junction.
-    if {a,b}=={"pediment-relief","pediment-rim"} and area<=.0011:
-        return "pipal tip joined to moulded gable rim"
-    return joint_class(a,b)
-
-
-def test_scheduled_joints(parts, get, levels, lengths):
+def test_scheduled_joints(template, parts, get, levels, lengths):
     hot={}
+    crest=[]
     pairs=[(a,b) for a,b in combinations(parts,2) if aabb_overlap(parts[a].bounds,parts[b].bounds)]
     for y in levels:
         curves={name:get(name,y) for name in parts}
         for a,b in pairs:
-            area=curves[a].intersection(curves[b]).area*lengths[0]*lengths[2]
-            if area>TOLERANCE:
-                classification=scheduled_contact_class(a,b,area)
-                assert classification,(a,b,y,area)
-                hot[a,b]=max(area,hot.get((a,b),0.))
+            shared=curves[a].intersection(curves[b])
+            area=shared.area*lengths[0]*lengths[2]
+            if area<=TOLERANCE:
+                continue
+            classification=joint_class(a,b)
+            if {a,b}==GABLE_PAIR:
+                assert template.startswith("karna-"), (template,a,b,y)
+                assert KARNA_CREST_HEIGHT[0]<=y<=KARNA_CREST_HEIGHT[1], (template,y,shared.bounds)
+                assert KARNA_CREST.covers(shared), (template,y,shared.bounds)
+                assert area<=KARNA_CREST_MAX_AREA_M2, (template,y,area)
+                classification="pipal tip joined to moulded gable rim"
+                x0,n0,x1,n1=shared.bounds
+                crest.append({"height_above_mount_m":y*lengths[1], "local_y":y,
+                              "across_m":[x0*lengths[0],x1*lengths[0]],
+                              "outward_m":[-n1*lengths[2],-n0*lengths[2]], "area_m2":area})
+            assert classification,(template,a,b,y,area)
+            if area>hot.get((a,b),{}).get("peak_area_m2",0.):
+                hot[a,b]={"part_a":a,"part_b":b,"classification":classification,"peak_area_m2":area}
+    assert bool(crest)==template.startswith("karna-"), (template,crest)
     graph=verify_joints(parts,lengths)
     intended={frozenset((row["a"],row["b"])) for row in graph}
     assert intended<={frozenset(pair) for pair in hot}, intended-{frozenset(pair) for pair in hot}
-    return graph, [{"part_a":a,"part_b":b,"classification":scheduled_contact_class(a,b,area),
-                    "peak_area_m2":area} for (a,b),area in sorted(hot.items())]
+    return graph, [hot[pair] for pair in sorted(hot)], crest
 
 
 def pedestal(parts,get,lengths,lip,back):
@@ -265,8 +278,8 @@ def inspect_export(path,plan,checks,id,variant):
     templates={}
     curves={}
     for key,(parts,lengths,get) in defs.items():
-        graph, contact=test_scheduled_joints(parts,get,schedule,lengths)
-        templates[key]={"graph":graph,"scheduled_contacts":contact}
+        graph, contact, crest=test_scheduled_joints(key,parts,get,schedule,lengths)
+        templates[key]={"graph":graph,"scheduled_contacts":contact,"karna_pipal_crest_sections":crest}
         curves[key]={y:union_all([get(name,y) for name in parts]) for y in schedule}
     lip,back,_=plan["depth_config"]
     seat_rows=[]

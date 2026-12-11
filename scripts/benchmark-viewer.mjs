@@ -5,7 +5,7 @@ import { preview } from 'vite';
 
 const publicUrl = process.argv[2] === '-' ? null : process.argv[2];
 const output = process.argv[3];
-const versions = process.argv.length > 4 ? process.argv.slice(4) : ['v10.4c', 'v10.5d'];
+const versions = process.argv.length > 4 ? process.argv.slice(4) : ['v10.5d', 'v10.6e'];
 const hypotheses = (process.env.BIJAMANDAL_BENCH_HYPOTHESES ?? 'h1,h2,h3').split(',');
 const trials = Number(process.env.BIJAMANDAL_BENCH_TRIALS ?? 2);
 if (!Number.isInteger(trials) || trials < 1) throw new Error('Choose a positive trial count.');
@@ -101,6 +101,7 @@ try {
           await expect(page.getByRole('alert')).toBeHidden();
           await expect(page.getByLabel('Gavākṣa jāla', { exact: true })).toHaveCount(version === 'v10.3' ? 0 : 1);
           await expect(page.getByRole('checkbox', { name: 'Mahānāsī', exact: true })).toHaveCount(['v10.5d', 'v10.6e'].includes(version) ? 1 : 0);
+          await expect(page.getByRole('checkbox', { name: 'Jaṅghā detail', exact: true })).toHaveCount(version === 'v10.6e' ? 1 : 0);
           const initial = await page.evaluate(id => {
             const row = performance.getEntriesByType('resource').find(item => item.name.endsWith(`/${id}.glb`));
             const frame = window.viewerBench.frames.find(t => t >= row.responseEnd);

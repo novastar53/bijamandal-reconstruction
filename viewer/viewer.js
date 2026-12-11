@@ -1,6 +1,6 @@
 import { LoadingManager, Vector3 } from 'three';
 import { annotations, layers } from './architecture.js';
-import { defaultModel, modelCatalog as releasedModels, janghaReviewModels } from './model-catalog.js';
+import { defaultModel, modelCatalog } from './model-catalog.js';
 import { createStage, disposeScene } from './scene.js';
 import { daylight } from './stone-lighting.js';
 import { stonePresets } from './stone-materials.js';
@@ -12,7 +12,6 @@ const error = $('stage-error');
 const views = [...document.querySelectorAll('[data-view]')];
 const position = new Vector3();
 const projected = new Vector3();
-const modelCatalog = __JANGHA_REVIEW__ ? [...releasedModels, ...janghaReviewModels] : releasedModels;
 const comparisonHeight = Math.max(...modelCatalog.map((model) => model.targetHeightM));
 const fractions = new Map([[0.25, '¼'], [0.375, '⅜'], [1.125, '1⅛'], [1.5, '1½'], [2, '2']]);
 let stage;

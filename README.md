@@ -1,6 +1,6 @@
 # Bijamaṇḍal reconstruction
 
-A procedural, comparative reconstruction of the lost Paramāra-period shrine at Vidisha. v10.5d incorporates the approved carved mahānāsī on all four faces of every elevation hypothesis, with the continuous v10.4c gavākṣa jāla retained. The model draws on surviving platform masonry and comparative Bhūmija architecture. See [provenance and modelling assumptions](docs/provenance.md).
+A procedural, comparative reconstruction of the lost Paramāra-period shrine at Vidisha. v10.6e incorporates the approved jaṅghā on all forty decorated faces of each elevation hypothesis. It retains the carved mahānāsīs and continuous gavākṣa jāla. The model draws on surviving platform masonry and comparative Bhūmija architecture. See [provenance and modelling assumptions](docs/provenance.md).
 
 ![v10.0 archival preview](viewer/poster.png)
 
@@ -23,9 +23,9 @@ node scripts/prepare-lata-integration.mjs
 npm run dev
 ```
 
-Open the local URL printed by Vite. The viewer starts on v10.5d H1 and loads other versions when selected. Drag to orbit, right-drag or Shift-drag to pan, and scroll or pinch to zoom. The model view also supports arrow keys, plus and minus, and R to reset. Choose **Entrance** or select an annotation for a closer look. Use **Cross-section** to cut along a cardinal axis or at a height, move the cut, and reverse the retained side. The clipping plane exposes the existing geometry and leaves intersected surfaces open.
+Open the local URL printed by Vite. The viewer starts on v10.6e H1 and loads other versions when selected. Drag to orbit, right-drag or Shift-drag to pan, and scroll or pinch to zoom. The model view also supports arrow keys, plus and minus, and R to reset. Choose **Entrance** or select an annotation for a closer look. Use **Cross-section** to cut along a cardinal axis or at a height, move the cut, and reverse the retained side. The clipping plane exposes the existing geometry and leaves intersected surfaces open.
 
-Choose H1, H2, or H3 under **v10.5d cardinal mahānāsīs**, or open an earlier release from the same catalogue. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use **Mahānāsī** and **Gavākṣa jāla** to inspect the carvings independently. The latā spine, rails and receiving seats have a separate control.
+Choose H1, H2, or H3 under **v10.6e integrated jaṅghā**, or open an earlier release from the same catalogue. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use **Jaṅghā detail** to see the structural wall separately from its niche and pilaster trim. Use **Mahānāsī** and **Gavākṣa jāla** to inspect the superstructure carvings independently. The latā spine, rails and receiving seats have a separate control.
 
 Use **Open local GLB** to open a self-contained model on your device. Bundled models include project-specific annotations and dimensions.
 
@@ -44,7 +44,7 @@ Use **Open local GLB** to open a self-contained model on your device. Bundled mo
 
 ```sh
 npm run build          # App and local-file picker
-npm run build:models   # App and all fourteen generated web GLBs
+npm run build:models   # App and all seventeen approved web GLBs
 npm run preview
 ```
 
@@ -52,8 +52,8 @@ Both builds write to `dist/` and work under a project subpath. To test either bu
 
 ## GitHub Pages
 
-See the [v10.5d production verification and live benchmark](docs/v10.5d-release-verification.md) and the [integrated assembly checks](docs/v10.5d-mahanasi-integration.md).
+See the [v10.6e release verification](docs/v10.6e-release-verification.md) and the [integrated assembly checks](docs/v10.6e-integrated-jangha.md).
 
 The workflow is manually dispatched from the default branch. On a Pages-eligible GitHub plan, select **GitHub Actions** under **Settings → Pages**, then run **Deploy viewer to Pages**. The default publishes the app with a local-file picker. It does not include the archived model, generated models, poster, or research material.
 
-To publish the derived GLBs publicly, first approve them for public distribution. Set the repository Actions variable `PAGES_MODEL_PUBLIC_APPROVED=true` and dispatch the workflow with **Include the approved web models and elevation hypotheses** selected. The workflow builds the web derivatives on the runner and uploads only `dist/`. GitHub Pages visibility is separate from repository visibility. [GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [GitHub Pages site visibility](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
+To publish the derived GLBs publicly, first approve them for public distribution. Set the repository Actions variable `PAGES_MODEL_PUBLIC_APPROVED=true` and dispatch the workflow with **Include the approved web models and elevation hypotheses** selected. The workflow restores all seventeen approved GLBs from the [v10.6e release archive](https://github.com/novastar53/bijamandal-reconstruction/releases/tag/v10.6e) or an optional Pages run ID containing the same files. It verifies each file against the [production checksum manifest](docs/v10.6e-production-models.sha256) before uploading `dist/`. Use that same archive under `viewer/` to build the approved model bundle locally. GitHub Pages visibility is separate from repository visibility. [GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [GitHub Pages site visibility](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
