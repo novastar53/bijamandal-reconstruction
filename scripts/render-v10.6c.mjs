@@ -1,4 +1,4 @@
-/** Render local v10.6c study meshes with the released viewer's stone library. */
+/** Render local jaṅghā study meshes with the released viewer's stone library. */
 import { mkdir, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -9,11 +9,19 @@ const root = path.resolve(viewer);
 const require = createRequire(path.join(root, 'package.json'));
 const { createServer } = await import(require.resolve('vite'));
 const { chromium } = require('@playwright/test');
-const scratch = path.join(root, 'viewer/generated/v10.6c-study');
+const integrated = process.argv.includes('--v10.6d');
+const study = integrated ? 'v10.6d' : 'v10.6c';
+const entry = '/generated/' + study + '-study';
+const scratch = path.join(root, 'viewer', entry);
+const matchedArchives = {
+  'karna-v106c': '../v10.6c-study/karna-55.glb',
+  'pratiratha-v106c': '../v10.6c-study/pratiratha-35.glb',
+  'quadrant-v106c': '../v10.6c-study/quadrant-trial.glb',
+};
 const captures = path.join(scratch, 'captures');
 await mkdir(captures, { recursive: true });
 await writeFile(path.join(scratch, 'render.html'), `<!doctype html><meta charset="utf-8">
-<link rel="icon" href="data:,"><title>v10.6c pilaster study</title>
+<link rel="icon" href="data:,"><title>${study} pilaster study</title>
 <style>html,body{margin:0;background:#eee9df;overflow:hidden}canvas{display:block}</style>
 <canvas></canvas><script type="module" src="./render.js"></script>`);
 await writeFile(path.join(scratch, 'render.js'), `
@@ -44,6 +52,7 @@ const clay = new THREE.MeshStandardMaterial({
 });
 const loader = new GLTFLoader();
 const poses = await fetch('./views.json').then(response => response.json());
+const matchedArchives = ${JSON.stringify(matchedArchives)};
 const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, .05, 300);
 const normal = v => new THREE.Vector3(...v);
 let model;
@@ -58,7 +67,7 @@ async function load(id) {
     for (const [node, original] of meshes) node.material = original;
     disposeScene(model);
   }
-  model = (await loader.loadAsync('./' + id + '.glb')).scene;
+  model = (await loader.loadAsync(matchedArchives[id] ?? './' + id + '.glb')).scene;
   current = id;
   meshes = [];
   model.traverse(node => { if (node.isMesh) meshes.push([node, node.material]); });
@@ -75,7 +84,9 @@ window.captureBay = async ({ model: id, role, view, material, light }) => {
   sun.intensity = profile.intensity;
   scene.environmentIntensity = profile.sky;
   sun.castShadow = light === 'oblique';
-  const basis = normal(poses[role]?.normal ?? [1, 0, 0]);
+  const north = view === 'quadrant-north';
+  const fullOblique = ${integrated} && view === 'quadrant-oblique';
+  const basis = normal(poses[role]?.normal ?? (north ? [0, 0, -1] : fullOblique ? [1, 0, -.82] : [1, 0, 0]));
   const across = normal(poses[role]?.across ?? [0, 0, 1]);
   for (const [node] of meshes) {
     node.castShadow = node.receiveShadow = sun.castShadow;
@@ -90,8 +101,15 @@ window.captureBay = async ({ model: id, role, view, material, light }) => {
   let span;
   if (view.startsWith('quadrant')) {
     centre = new THREE.Vector3(8.9, 16.7, -8.9);
-    direction = view.endsWith('east') ? new THREE.Vector3(1, 0, 0) : new THREE.Vector3(1, .30, -.82);
-    span = 20.0;
+    direction = view.endsWith('east') ? new THREE.Vector3(1, 0, 0)
+      : view.endsWith('north') ? new THREE.Vector3(0, 0, -1) : new THREE.Vector3(1, .30, -.82);
+    span = ${integrated ? 22 : 20};
+  } else if (view.startsWith('recess')) {
+    centre = normal(poses[role].centre);
+    centre.y -= 1.85;
+    direction = basis.clone();
+    if (view.endsWith('oblique')) direction.addScaledVector(across, .48).y = .09;
+    span = 3.2;
   } else if (view === 'waist') {
     centre = normal(poses[role].waist);
     direction = basis;
@@ -137,28 +155,52 @@ try {
   page.on('console', message => {
     if (message.type() === 'error') errors.push(message.text());
   });
-  await page.goto('http://127.0.0.1:4206/generated/v10.6c-study/render.html');
+  await page.goto('http://127.0.0.1:4206' + entry + '/render.html');
   await page.waitForFunction(() => typeof window.captureBay === 'function');
   async function record(model, role, view, material, light) {
     const name = [model, view, material, light].join('-');
     await page.evaluate(options => window.captureBay(options), { model, role, view, material, light });
     await page.locator('canvas').screenshot({ path: path.join(captures, name + '.png') });
   }
-  for (const [role, selected] of [['karna', 55], ['pratiratha', 35]]) {
-    for (const width of [35, 55, 75]) await record(role + '-' + width, role, 'waist', 'clay', 'oblique');
-    for (const view of ['front', 'oblique']) {
-      await record(role + '-' + selected, role, view, 'clay', 'diffuse');
-      await record(role + '-niche', role, view, 'clay', 'diffuse');
+  if (integrated) {
+    for (const role of ['karna', 'pratiratha']) {
+      for (const model of ['v106c', 'deeper']) {
+        for (const view of ['front', 'oblique']) await record(role + '-' + model, role, view, 'clay', 'diffuse');
+      }
+      for (const model of ['standard', 'deeper']) {
+        for (const material of ['clay', 'weathered']) {
+          await record(role + '-' + model, role, 'recess-oblique', material, 'oblique');
+        }
+        await record(role + '-' + model, role, 'recess-front', 'clay', 'diffuse');
+      }
+    }
+    for (const model of ['quadrant-v106c', 'quadrant-v106d']) {
+      for (const view of ['quadrant-east', 'quadrant-north', 'quadrant-oblique']) {
+        await record(model, null, view, 'clay', 'diffuse');
+      }
     }
     for (const material of ['clay', 'weathered']) {
-      for (const light of ['diffuse', 'oblique']) await record(role + '-niche', role, 'oblique', material, light);
+      for (const light of ['diffuse', 'oblique']) {
+        await record('quadrant-v106d', null, 'quadrant-oblique', material, light);
+      }
     }
-  }
-  for (const model of ['quadrant-retained', 'quadrant-trial']) {
-    for (const view of ['quadrant-east', 'quadrant-oblique']) await record(model, null, view, 'clay', 'diffuse');
-  }
-  for (const material of ['clay', 'weathered']) {
-    for (const light of ['diffuse', 'oblique']) await record('quadrant-trial', null, 'quadrant-oblique', material, light);
+  } else {
+    for (const [role, selected] of [['karna', 55], ['pratiratha', 35]]) {
+      for (const width of [35, 55, 75]) await record(role + '-' + width, role, 'waist', 'clay', 'oblique');
+      for (const view of ['front', 'oblique']) {
+        await record(role + '-' + selected, role, view, 'clay', 'diffuse');
+        await record(role + '-niche', role, view, 'clay', 'diffuse');
+      }
+      for (const material of ['clay', 'weathered']) {
+        for (const light of ['diffuse', 'oblique']) await record(role + '-niche', role, 'oblique', material, light);
+      }
+    }
+    for (const model of ['quadrant-retained', 'quadrant-trial']) {
+      for (const view of ['quadrant-east', 'quadrant-oblique']) await record(model, null, view, 'clay', 'diffuse');
+    }
+    for (const material of ['clay', 'weathered']) {
+      for (const light of ['diffuse', 'oblique']) await record('quadrant-trial', null, 'quadrant-oblique', material, light);
+    }
   }
   if (errors.length) throw new Error(errors.join('\n'));
 } finally {

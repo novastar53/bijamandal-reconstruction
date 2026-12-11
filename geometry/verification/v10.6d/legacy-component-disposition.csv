@@ -1,0 +1,121 @@
+bay,node,triangles,min_local_height,max_local_height,disposition
+S1-2-1,old_wall_S1-2-1_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-2-1,old_wall_S1-2-1_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-2-1,old_wall_S1-2-1_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-2-1,old_wall_S1-2-1_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-2-1,old_wall_S1-2-1_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-2-1,old_wall_S1-2-1_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-2-1,old_wall_S1-2-1_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-2-1,old_wall_S1-2-1_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-2-1,old_wall_S1-2-1_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-2-1,old_wall_S1-2-1_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-2-1,old_wall_S1-2-1_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-2-1,old_wall_S1-2-1_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
+S1-2-2,old_wall_S1-2-2_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-2-2,old_wall_S1-2-2_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-2-2,old_wall_S1-2-2_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-2-2,old_wall_S1-2-2_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-2-2,old_wall_S1-2-2_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-2-2,old_wall_S1-2-2_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-2-2,old_wall_S1-2-2_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-2-2,old_wall_S1-2-2_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-2-2,old_wall_S1-2-2_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-2-2,old_wall_S1-2-2_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-2-2,old_wall_S1-2-2_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-2-2,old_wall_S1-2-2_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
+S1-3-1,old_wall_S1-3-1_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-3-1,old_wall_S1-3-1_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-3-1,old_wall_S1-3-1_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-3-1,old_wall_S1-3-1_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-3-1,old_wall_S1-3-1_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-3-1,old_wall_S1-3-1_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-3-1,old_wall_S1-3-1_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-3-1,old_wall_S1-3-1_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-3-1,old_wall_S1-3-1_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-3-1,old_wall_S1-3-1_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-3-1,old_wall_S1-3-1_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-3-1,old_wall_S1-3-1_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
+S1-3-2,old_wall_S1-3-2_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-3-2,old_wall_S1-3-2_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-3-2,old_wall_S1-3-2_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-3-2,old_wall_S1-3-2_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-3-2,old_wall_S1-3-2_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-3-2,old_wall_S1-3-2_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-3-2,old_wall_S1-3-2_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-3-2,old_wall_S1-3-2_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-3-2,old_wall_S1-3-2_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-3-2,old_wall_S1-3-2_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-3-2,old_wall_S1-3-2_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-3-2,old_wall_S1-3-2_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
+S1-4-1,old_wall_S1-4-1_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-4-1,old_wall_S1-4-1_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-4-1,old_wall_S1-4-1_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-4-1,old_wall_S1-4-1_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-4-1,old_wall_S1-4-1_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-4-1,old_wall_S1-4-1_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-4-1,old_wall_S1-4-1_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-4-1,old_wall_S1-4-1_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-4-1,old_wall_S1-4-1_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-4-1,old_wall_S1-4-1_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-4-1,old_wall_S1-4-1_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-4-1,old_wall_S1-4-1_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
+S1-4-2,old_wall_S1-4-2_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-4-2,old_wall_S1-4-2_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-4-2,old_wall_S1-4-2_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-4-2,old_wall_S1-4-2_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-4-2,old_wall_S1-4-2_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-4-2,old_wall_S1-4-2_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-4-2,old_wall_S1-4-2_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-4-2,old_wall_S1-4-2_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-4-2,old_wall_S1-4-2_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-4-2,old_wall_S1-4-2_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-4-2,old_wall_S1-4-2_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-4-2,old_wall_S1-4-2_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
+S1-5-1,old_wall_S1-5-1_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-5-1,old_wall_S1-5-1_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-5-1,old_wall_S1-5-1_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-5-1,old_wall_S1-5-1_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-5-1,old_wall_S1-5-1_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-5-1,old_wall_S1-5-1_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-5-1,old_wall_S1-5-1_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-5-1,old_wall_S1-5-1_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-5-1,old_wall_S1-5-1_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-5-1,old_wall_S1-5-1_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-5-1,old_wall_S1-5-1_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-5-1,old_wall_S1-5-1_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
+S1-5-2,old_wall_S1-5-2_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-5-2,old_wall_S1-5-2_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-5-2,old_wall_S1-5-2_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-5-2,old_wall_S1-5-2_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-5-2,old_wall_S1-5-2_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-5-2,old_wall_S1-5-2_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-5-2,old_wall_S1-5-2_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-5-2,old_wall_S1-5-2_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-5-2,old_wall_S1-5-2_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-5-2,old_wall_S1-5-2_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-5-2,old_wall_S1-5-2_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-5-2,old_wall_S1-5-2_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
+S1-6-1,old_wall_S1-6-1_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-6-1,old_wall_S1-6-1_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-6-1,old_wall_S1-6-1_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-6-1,old_wall_S1-6-1_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-6-1,old_wall_S1-6-1_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-6-1,old_wall_S1-6-1_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-6-1,old_wall_S1-6-1_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-6-1,old_wall_S1-6-1_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-6-1,old_wall_S1-6-1_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-6-1,old_wall_S1-6-1_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-6-1,old_wall_S1-6-1_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-6-1,old_wall_S1-6-1_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
+S1-6-2,old_wall_S1-6-2_02_pilaster_shaft,176,0.09000000357627869,0.8899999856948853,Retain the structural shaft and use its original transform.
+S1-6-2,old_wall_S1-6-2_03_pedestal,160,-9.123619142749368e-19,0.09000000357627869,Reinterpret the stepped pedestal as the receiving foot.
+S1-6-2,old_wall_S1-6-2_04_capital,160,0.8899999856948853,1.0,Reinterpret the moulded capital as a layered cushion and abacus.
+S1-6-2,old_wall_S1-6-2_05_niche_colonnettes,640,0.11500000208616257,0.34299999475479126,"Refine the two colonnettes as faceted bases, shafts, bands and necks."
+S1-6-2,old_wall_S1-6-2_06_miniature_pavilions,360,0.3449999988079071,0.4129999876022339,Carry the miniature pavilion function into the two architectural pediment envelopes.
+S1-6-2,old_wall_S1-6-2_07_torana_arch,1812,0.3300151526927948,0.5229846835136414,Archive the pointed arch. Its isolated outline does not determine the niche head.
+S1-6-2,old_wall_S1-6-2_08_torana_inner_fillet,1852,0.33050307631492615,0.5044999718666077,Reinterpret the inner fillet as a splayed reveal with a returned edge.
+S1-6-2,old_wall_S1-6-2_12_upper_panel,20,0.550000011920929,0.875,Replace the upper panel with a continuous fluted shaft facing.
+S1-6-2,old_wall_S1-6-2_14_grasamukha_mask,11520,0.7760000228881836,0.8619999885559082,Archive the mask. Its position in this quadrant is conjectural.
+S1-6-2,old_wall_S1-6-2_16_chain,8520,0.621999979019165,0.7879999876022339,Archive the pendent chain. No source fixes a chain at these mounts.
+S1-6-2,old_wall_S1-6-2_17_bell,1760,0.5789999961853027,0.6359999775886536,Archive the bell together with its associated chain arrangement.
+S1-6-2,old_wall_S1-6-2_20_niche_border_beading,16640,0.1459999978542328,0.5289999842643738,Reinterpret the continuous bead line as short colonnette bands.
