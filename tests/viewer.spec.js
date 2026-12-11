@@ -15,6 +15,7 @@ test('interface loads under the Pages project path and rejects an invalid file',
     expect((await page.request.get('./generated/v10.1.glb')).status()).toBe(404);
     expect((await page.request.get('./generated/v10.3-h3.glb')).status()).toBe(404);
     expect((await page.request.get('./generated/v10.4c-h1.glb')).status()).toBe(404);
+    expect((await page.request.get('./generated/v10.6e-h1.glb')).status()).toBe(404);
     expect((await page.request.get('./poster.png')).status()).toBe(404);
   }
   await page.getByLabel('Open local GLB').setInputFiles({
@@ -33,7 +34,7 @@ test('compares each refined hypothesis with its v10.2 baseline at the same ortho
   const compare = page.getByRole('button', { name: 'Compare at same scale' });
   const scale = page.locator('#scale-bar');
   await expect(page.locator('#height')).toHaveText('82.49 m');
-  await expect(choice).toHaveValue('v10.5d-h1');
+  await expect(choice).toHaveValue('v10.6e-h1');
   await choice.selectOption('v10.3-h1');
   await expect(page.getByLabel('Gavākṣa jāla')).toHaveCount(0);
   await page.getByLabel('Show markers on model').uncheck();
@@ -165,7 +166,7 @@ test('archives v10.4c with its independent instanced gavākṣa jāla toggle', a
   const stats = page.locator('#stats');
   const jala = page.getByLabel('Gavākṣa jāla', { exact: true });
   const spine = page.getByLabel('Mahānāsīs & latās', { exact: true });
-  await expect(choice).toHaveValue('v10.5d-h1');
+  await expect(choice).toHaveValue('v10.6e-h1');
   for (const release of ['v10.2', 'v10.3']) {
     for (const hypothesis of ['h1', 'h2', 'h3']) {
       await expect(choice.locator(`option[value="${release}-${hypothesis}"]`)).toHaveCount(1);
@@ -192,7 +193,7 @@ test('archives v10.4c with its independent instanced gavākṣa jāla toggle', a
   expect(errors).toEqual([]);
 });
 
-test('production v10.5d loads three heights, independently toggles ornament and opens the archives', async ({ page }) => {
+test('production v10.6e loads three heights, independently toggles ornament and opens the archives', async ({ page }) => {
   test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
   test.setTimeout(300_000);
   const errors = [];
@@ -205,10 +206,10 @@ test('production v10.5d loads three heights, independently toggles ornament and 
   const supports = page.getByRole('checkbox', { name: 'Latā spine, rails & seats', exact: true });
   const section = page.getByLabel('Cut plane');
   const calls = async () => Number((await page.locator('#stats').textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
-  await expect(choice).toHaveValue('v10.5d-h1');
-  await expect(choice.locator('option[value^="v10."]')).toHaveCount(14);
+  await expect(choice).toHaveValue('v10.6e-h1');
+  await expect(choice.locator('option[value^="v10."]')).toHaveCount(17);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
-    if (await choice.inputValue() !== `v10.5d-${id}`) await choice.selectOption(`v10.5d-${id}`);
+    if (await choice.inputValue() !== `v10.6e-${id}`) await choice.selectOption(`v10.6e-${id}`);
     await expect(mahanasi).toBeChecked();
     await expect(page.locator('#height')).toHaveText(height);
     await page.getByRole('button', { name: 'Side', exact: true }).click();
@@ -236,14 +237,14 @@ test('production v10.5d loads three heights, independently toggles ornament and 
   }
   for (const [version, height] of [
     ['v10.0', '82.49 m'], ['v10.1', '82.49 m'],
-    ...['v10.2', 'v10.3', 'v10.4c'].flatMap(release =>
+    ...['v10.2', 'v10.3', 'v10.4c', 'v10.5d'].flatMap(release =>
       [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']].map(([id, height]) => [`${release}-${id}`, height])),
   ]) {
     await choice.selectOption(version);
     await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
     await expect(choice).toHaveValue(version);
     await expect(page.locator('#height')).toHaveText(height);
-    await expect(mahanasi).toHaveCount(0);
+    await expect(mahanasi).toHaveCount(version.startsWith('v10.5d-') ? 1 : 0);
     await expect(page.getByRole('alert')).toBeHidden();
   }
   await expect(page.getByRole('alert')).toBeHidden();
@@ -489,5 +490,59 @@ test('stone release draws AO in both projections and regenerates shadows once on
   await expect.poll(calls).toBeLessThanOrEqual(dragging);
   expect((await canvas.screenshot()).equals(released)).toBe(false);
   await expect(shadows).toBeChecked();
+  expect(errors).toEqual([]);
+});
+
+test('production jaṅghā toggles separately from its structural wall on all three models', async ({ page }) => {
+  test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
+  test.setTimeout(240_000);
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto('./');
+  const choice = page.getByLabel('Model version');
+  const jangha = page.getByRole('checkbox', { name: 'Jaṅghā detail', exact: true });
+  const wall = page.getByRole('checkbox', { name: 'Wall & portals', exact: true });
+  const jala = page.getByRole('checkbox', { name: 'Gavākṣa jāla', exact: true });
+  const mahanasi = page.getByRole('checkbox', { name: 'Mahānāsī', exact: true });
+  const calls = async () => {
+    const stats = await page.locator('#stats').textContent();
+    return Number(stats.split(' draw calls')[0].replace(/\D/g, ''));
+  };
+  await expect(choice).toHaveValue('v10.6e-h1');
+  await expect(choice.locator('option[value^="v10.6e-"]')).toHaveCount(3);
+  for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
+    await choice.selectOption(`v10.6e-${id}`);
+    await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
+    await expect(page.locator('#height')).toHaveText(height);
+    await expect(jangha).toBeChecked();
+    await page.getByRole('button', { name: 'Side', exact: true }).click();
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    const all = await calls();
+    await jangha.uncheck({ force: true });
+    await expect.poll(calls).toBeLessThan(all);
+    // The 39 reusable meshes are the upper bound after instancing; culling
+    // and GLTFLoader's primitive cache can reduce the visible draw count.
+    expect(all - await calls()).toBeLessThanOrEqual(39);
+    for (const layer of [wall, jala, mahanasi]) await expect(layer).toBeChecked();
+    const detailsOff = await calls();
+    await wall.uncheck({ force: true });
+    await expect.poll(calls).toBeLessThan(detailsOff);
+    await wall.check({ force: true });
+    await jangha.check({ force: true });
+    await expect.poll(calls).toBe(all);
+    await page.getByLabel('Cut plane').selectOption('y');
+    await expect(page.locator('#section-options')).toBeVisible();
+    await page.getByLabel('Cut plane').selectOption('');
+    await expect(page.getByRole('alert')).toBeHidden();
+  }
+  const material = page.getByLabel('Surface material');
+  await material.selectOption('weathered');
+  await expect(page.locator('#surface-note')).toContainText('Colour and patina informed by photographs');
+  await expect(jangha).toBeChecked();
+  await material.selectOption('clay');
+  await choice.selectOption('v10.5d-h1');
+  await expect(page.locator('#status')).toBeEmpty();
+  await expect(jangha).toHaveCount(0);
+  await expect(wall).toBeChecked();
   expect(errors).toEqual([]);
 });
