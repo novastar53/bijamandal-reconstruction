@@ -1,0 +1,13 @@
+{
+  "bytes": 28408248,
+  "retained_mesh_nodes": 642,
+  "new_detail_nodes": 520,
+  "shared_meshes": 39,
+  "superseded_trim_nodes": 440,
+  "bounds_and_geometry_checked_in_python": "v10.6e-h1.glb",
+  "retained_accessors_identical": true,
+  "retained_maximum_transform_delta": 0,
+  "templates_oriented_triangles_identical": true,
+  "baseline_sha256": "2ff373eeedd492be0e0702d7210b2f6b6d84f3eb7bf8ed31868b150f21a43b62",
+  "output_sha256": "aed606b5ff0b57a3d6a2b3c2271000569650849b011dc00a4b5aaff91c6fb07d"
+}

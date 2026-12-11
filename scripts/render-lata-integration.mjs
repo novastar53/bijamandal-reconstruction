@@ -7,11 +7,13 @@ import { createServer } from 'vite';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const stage = process.argv[2];
-const study = stage === 'mahanasi' ? 'v10.5d-study' : 'v10.4c-density-review';
+const study = {
+  mahanasi: 'v10.5d-study', jangha: 'v10.6e-study',
+}[stage] ?? 'v10.4c-density-review';
 const review = join(root, 'viewer/generated', study);
 const checks = join(root, 'geometry/verification/v10.4c-integration');
 const directory = resolve(process.argv[3] ?? join(review, 'captures'));
-if (!['density', 'full', 'mahanasi'].includes(stage)) throw new Error('Choose density, full or mahanasi.');
+if (!['density', 'full', 'mahanasi', 'jangha'].includes(stage)) throw new Error('Choose density, full, mahanasi or jangha.');
 await mkdir(directory, { recursive: true });
 await writeFile(join(review, 'render.html'), `<!doctype html><meta charset="utf-8"><title>Latā renders</title>
 <style>html,body{margin:0;background:#f4efe5}canvas{display:block}</style><script type="module" src="./render-runtime.js"></script>`);
@@ -73,7 +75,8 @@ await server.listen();
 let browser;
 try {
   browser = await chromium.launch({ executablePath: process.env.BIJAMANDAL_CHROMIUM,
-    args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'], });
+    args: stage === 'jangha' ? ['--enable-gpu']
+      : ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'], });
   const page = await browser.newPage({ viewport: { width: 690, height: 770 } });
   await page.goto(`http://127.0.0.1:4196/generated/${study}/render.html`);
   await page.waitForFunction(() => typeof window.frame === 'function');
@@ -98,6 +101,19 @@ try {
         await shot(`${label}-lower`, { ...detail, center:[15.83,31.39,0], span:7.35 });
         await shot(`${label}-upper`, { ...detail, center:[9.70,tops[id]-2.08,0], span:5.25 });
         console.log(`Rendered actual ${label} context`);
+      }
+    }
+  } else if (stage === 'jangha') {
+    const bay = { center: [10.7, 15.2, -9.8], direction: [1, .06, -.83], span: 13,
+      width: 690, height: 572 };
+    for (const id of ['h1', 'h2', 'h3']) {
+      for (const version of ['v10.5d', 'v10.6e']) {
+        const label = `${version}-${id}`;
+        await page.evaluate(url => window.contextModel(url, false), `/generated/${label}.glb`);
+        await shot(`${label}-elevation`, fullElevation);
+        await shot(`${label}-oblique`, fullOblique);
+        await shot(`${label}-wall`, bay);
+        console.log(`Rendered ${label} elevation, oblique and wall`);
       }
     }
   } else if (stage === 'full') {

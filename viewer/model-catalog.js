@@ -12,6 +12,11 @@ const lataModels = study.hypotheses.map((model) => ({
 const mahanasiModels = study.hypotheses.map((model) => ({
   ...model, id: model.id.replace('v10.2', 'v10.5d'), group: 'v10.5d cardinal mahānāsīs',
 }));
+export const janghaReviewModels = study.hypotheses.map((model) => ({
+  ...model,
+  id: model.id.replace('v10.2', 'v10.6e'),
+  group: 'v10.6e jaṅghā review',
+}));
 export const defaultModel = mahanasiModels[0].id;
 export const modelCatalog = [
   ...mahanasiModels,

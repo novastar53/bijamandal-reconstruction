@@ -100,7 +100,7 @@ try {
           });
           await expect(page.getByRole('alert')).toBeHidden();
           await expect(page.getByLabel('Gavākṣa jāla', { exact: true })).toHaveCount(version === 'v10.3' ? 0 : 1);
-          await expect(page.getByRole('checkbox', { name: 'Mahānāsī', exact: true })).toHaveCount(version === 'v10.5d' ? 1 : 0);
+          await expect(page.getByRole('checkbox', { name: 'Mahānāsī', exact: true })).toHaveCount(['v10.5d', 'v10.6e'].includes(version) ? 1 : 0);
           const initial = await page.evaluate(id => {
             const row = performance.getEntriesByType('resource').find(item => item.name.endsWith(`/${id}.glb`));
             const frame = window.viewerBench.frames.find(t => t >= row.responseEnd);

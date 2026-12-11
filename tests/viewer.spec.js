@@ -206,7 +206,7 @@ test('production v10.5d loads three heights, independently toggles ornament and 
   const section = page.getByLabel('Cut plane');
   const calls = async () => Number((await page.locator('#stats').textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
   await expect(choice).toHaveValue('v10.5d-h1');
-  await expect(choice.locator('option[value^="v10."]')).toHaveCount(14);
+  await expect(choice.locator('option[value^="v10."]:not([value^="v10.6e-"])')).toHaveCount(14);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
     if (await choice.inputValue() !== `v10.5d-${id}`) await choice.selectOption(`v10.5d-${id}`);
     await expect(mahanasi).toBeChecked();
@@ -489,5 +489,58 @@ test('stone release draws AO in both projections and regenerates shadows once on
   await expect.poll(calls).toBeLessThanOrEqual(dragging);
   expect((await canvas.screenshot()).equals(released)).toBe(false);
   await expect(shadows).toBeChecked();
+  expect(errors).toEqual([]);
+});
+
+test('review jaṅghā toggles separately from its structural wall on all three models', async ({ page }) => {
+  test.skip(process.env.BIJAMANDAL_EXPECT_JANGHA_REVIEW !== '1', 'Run against the review build.');
+  test.setTimeout(240_000);
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto('./');
+  const choice = page.getByLabel('Model version');
+  const jangha = page.getByRole('checkbox', { name: 'Jaṅghā detail', exact: true });
+  const wall = page.getByRole('checkbox', { name: 'Wall & portals', exact: true });
+  const jala = page.getByRole('checkbox', { name: 'Gavākṣa jāla', exact: true });
+  const mahanasi = page.getByRole('checkbox', { name: 'Mahānāsī', exact: true });
+  const calls = async () => {
+    const stats = await page.locator('#stats').textContent();
+    return Number(stats.split(' draw calls')[0].replace(/\D/g, ''));
+  };
+  await expect(choice.locator('option[value^="v10.6e-"]')).toHaveCount(3);
+  for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
+    await choice.selectOption(`v10.6e-${id}`);
+    await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
+    await expect(page.locator('#height')).toHaveText(height);
+    await expect(jangha).toBeChecked();
+    await page.getByRole('button', { name: 'Side', exact: true }).click();
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    const all = await calls();
+    await jangha.uncheck({ force: true });
+    await expect.poll(calls).toBeLessThan(all);
+    // The 39 reusable meshes are the upper bound after instancing; culling
+    // and GLTFLoader's primitive cache can reduce the visible draw count.
+    expect(all - await calls()).toBeLessThanOrEqual(39);
+    for (const layer of [wall, jala, mahanasi]) await expect(layer).toBeChecked();
+    const detailsOff = await calls();
+    await wall.uncheck({ force: true });
+    await expect.poll(calls).toBeLessThan(detailsOff);
+    await wall.check({ force: true });
+    await jangha.check({ force: true });
+    await expect.poll(calls).toBe(all);
+    await page.getByLabel('Cut plane').selectOption('y');
+    await expect(page.locator('#section-options')).toBeVisible();
+    await page.getByLabel('Cut plane').selectOption('');
+    await expect(page.getByRole('alert')).toBeHidden();
+  }
+  const material = page.getByLabel('Surface material');
+  await material.selectOption('weathered');
+  await expect(page.locator('#surface-note')).toContainText('Colour and patina informed by photographs');
+  await expect(jangha).toBeChecked();
+  await material.selectOption('clay');
+  await choice.selectOption('v10.5d-h1');
+  await expect(page.locator('#status')).toBeEmpty();
+  await expect(jangha).toHaveCount(0);
+  await expect(wall).toBeChecked();
   expect(errors).toEqual([]);
 });

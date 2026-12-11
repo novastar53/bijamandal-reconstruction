@@ -1,6 +1,7 @@
 export const layers = {
   base: 'Platform & stairs',
   wall: 'Wall & portals',
+  jangha: 'Jaṅghā detail',
   bhadra: 'Cardinal bhadras',
   tower: 'Bhūmis & miniature shrines',
   refined: 'Refined kūṭastambhas',
@@ -18,6 +19,7 @@ export function layerOf(name) {
   if (/^bhadra_/i.test(name)) return 'bhadra';
   if (/^crown_/i.test(name)) return 'crown';
   if (/^(lata_|mahanasi_)/i.test(name)) return 'relief';
+  if (/^jangha_v10_6e(?:_|$)/i.test(name)) return 'jangha';
   if (/^(old_wall|access_wall|access_facade|portal_)/i.test(name)) return 'wall';
   if (/^(access_base|access_stair|access_cheek)/i.test(name)) return 'base';
   if (/^[sn][1-4]-[1-6](?:_|$)|^(cornice|tier_backing|upper_backing)/i.test(name)) return 'tower';
