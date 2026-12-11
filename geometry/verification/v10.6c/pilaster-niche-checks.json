@@ -1,0 +1,526 @@
+{
+  "retained_heights_m": [
+    82.49,
+    85.76,
+    96.29
+  ],
+  "archived_wall_nodes_identical": 761,
+  "glb_round_trip": {
+    "common_nodes_unchanged": 231,
+    "removed_local_trim_nodes": 22,
+    "new_closed_nodes": 30
+  },
+  "edited_faces": 2,
+  "quadrant_trials": {
+    "karna": 0.55,
+    "pratiratha": 0.35
+  },
+  "bays": {
+    "karna": {
+      "archive_face_centre_world_m": [
+        11.423965518269046,
+        10.482219356544661,
+        16.704964210526317
+      ],
+      "outward_normal_world": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "width_axis_world": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "usable_face_width_m": 0.9791631489007455,
+      "prior_central_cover_projection_m": 0.027586206279951953,
+      "archived_trim_removed_in_review": [
+        "old_wall_S1-4-1_03_pedestal",
+        "old_wall_S1-4-1_04_capital",
+        "old_wall_S1-4-1_05_niche_colonnettes",
+        "old_wall_S1-4-1_06_miniature_pavilions",
+        "old_wall_S1-4-1_07_torana_arch",
+        "old_wall_S1-4-1_08_torana_inner_fillet",
+        "old_wall_S1-4-1_12_upper_panel",
+        "old_wall_S1-4-1_14_grasamukha_mask",
+        "old_wall_S1-4-1_16_chain",
+        "old_wall_S1-4-1_17_bell",
+        "old_wall_S1-4-1_20_niche_border_beading"
+      ],
+      "trials": {
+        "0.35": {
+          "recess_clearance_to_niche_lip_m": 0.11586206896551726,
+          "recess_rays": 84,
+          "recess_max_face_depth_m": 0.016551724137931035,
+          "projected_ornament_width_m": 0.34270710211526095,
+          "projected_ornament_height_m": 0.42495680662292323,
+          "intentional_sampled_contact_m2": {
+            "pedestal": {
+              "shaft": 0.0687074736221392
+            },
+            "capital": {
+              "shaft": 0.06870747354256633
+            },
+            "shaft-fillet-w": {
+              "shaft": 0.0003944976448272668
+            },
+            "colonnette-w": {
+              "shaft": 0.004241418866840174,
+              "niche-pedestal": 0.0185189135754,
+              "niche-architrave": 0.01904156564459766
+            },
+            "niche-reveal-w": {
+              "shaft": 0.006385460867589377,
+              "colonnette-w": 0.009549212912403916,
+              "recess-back": 0.00617897414364513
+            },
+            "shaft-fillet-e": {
+              "shaft": 0.0003944976448272668
+            },
+            "colonnette-e": {
+              "shaft": 0.004241418856991255,
+              "niche-pedestal": 0.0185189135754,
+              "niche-architrave": 0.019041565644597663
+            },
+            "niche-reveal-e": {
+              "shaft": 0.006385460936347663,
+              "colonnette-e": 0.009549212934544403,
+              "recess-back": 0.006178974143645131
+            },
+            "niche-pedestal": {
+              "shaft": 0.06693151216804372
+            },
+            "recess-back": {
+              "niche-pedestal": 0.027830595010462846,
+              "access_wall_shell_openings": 0.05026828138009778
+            },
+            "niche-architrave": {
+              "colonnette-w": 0.019389684577675863,
+              "colonnette-e": 0.019389684577675863
+            },
+            "pediment-seat": {
+              "shaft": 0.034821178737187417,
+              "niche-architrave": 0.10176849548824381
+            },
+            "miniature-pediment": {
+              "pediment-seat": 0.03463799966491063
+            },
+            "waist-tablet": {
+              "shaft": 0.01672445083458682
+            },
+            "waist-leaf": {
+              "waist-tablet": 0.004726994458817679
+            }
+          },
+          "unintended_neighbor_overlap": {},
+          "closed_components": 16,
+          "nearest_neighbour_section_clearances_m": {
+            "old_wall_S1-4-2_04_capital": 0.21685088136750127,
+            "old_wall_S1-4-2_03_pedestal": 0.2604166593384895,
+            "old_wall_S1-4-2_02_pilaster_shaft": 0.5248997655786757
+          },
+          "within_archived_bay_envelope": true
+        },
+        "0.55": {
+          "recess_clearance_to_niche_lip_m": 0.11586206896551726,
+          "recess_rays": 84,
+          "recess_max_face_depth_m": 0.016551724137931035,
+          "projected_ornament_width_m": 0.53853973189541,
+          "projected_ornament_height_m": 0.6677892675503079,
+          "intentional_sampled_contact_m2": {
+            "pedestal": {
+              "shaft": 0.0687074736221392
+            },
+            "capital": {
+              "shaft": 0.06870747354256633
+            },
+            "shaft-fillet-w": {
+              "shaft": 0.0003944976448272668
+            },
+            "colonnette-w": {
+              "shaft": 0.004241418866840174,
+              "niche-pedestal": 0.0185189135754,
+              "niche-architrave": 0.01904156564459766
+            },
+            "niche-reveal-w": {
+              "shaft": 0.006385460867589377,
+              "colonnette-w": 0.009549212912403916,
+              "recess-back": 0.00617897414364513
+            },
+            "shaft-fillet-e": {
+              "shaft": 0.0003944976448272668
+            },
+            "colonnette-e": {
+              "shaft": 0.004241418856991255,
+              "niche-pedestal": 0.0185189135754,
+              "niche-architrave": 0.019041565644597663
+            },
+            "niche-reveal-e": {
+              "shaft": 0.006385460936347663,
+              "colonnette-e": 0.009549212934544403,
+              "recess-back": 0.006178974143645131
+            },
+            "niche-pedestal": {
+              "shaft": 0.06693151216804372
+            },
+            "recess-back": {
+              "niche-pedestal": 0.027830595010462846,
+              "access_wall_shell_openings": 0.05026828138009778
+            },
+            "niche-architrave": {
+              "colonnette-w": 0.019389684577675863,
+              "colonnette-e": 0.019389684577675863
+            },
+            "pediment-seat": {
+              "shaft": 0.034821178737187417,
+              "niche-architrave": 0.10176849548824381
+            },
+            "miniature-pediment": {
+              "pediment-seat": 0.03463799966491063
+            },
+            "waist-tablet": {
+              "shaft": 0.01672445083458682
+            },
+            "waist-leaf": {
+              "waist-tablet": 0.007428134260273086
+            }
+          },
+          "unintended_neighbor_overlap": {},
+          "closed_components": 16,
+          "nearest_neighbour_section_clearances_m": {
+            "old_wall_S1-4-2_04_capital": 0.21685088136750127,
+            "old_wall_S1-4-2_03_pedestal": 0.2604166593384895,
+            "old_wall_S1-4-2_02_pilaster_shaft": 0.5248997655786757
+          },
+          "within_archived_bay_envelope": true
+        },
+        "0.75": {
+          "recess_clearance_to_niche_lip_m": 0.11586206896551726,
+          "recess_rays": 84,
+          "recess_max_face_depth_m": 0.016551724137931035,
+          "projected_ornament_width_m": 0.7343723616755592,
+          "projected_ornament_height_m": 0.9106217284776926,
+          "intentional_sampled_contact_m2": {
+            "pedestal": {
+              "shaft": 0.0687074736221392
+            },
+            "capital": {
+              "shaft": 0.06870747354256633
+            },
+            "shaft-fillet-w": {
+              "shaft": 0.0003944976448272668
+            },
+            "colonnette-w": {
+              "shaft": 0.004241418866840174,
+              "niche-pedestal": 0.0185189135754,
+              "niche-architrave": 0.01904156564459766
+            },
+            "niche-reveal-w": {
+              "shaft": 0.006385460867589377,
+              "colonnette-w": 0.009549212912403916,
+              "recess-back": 0.00617897414364513
+            },
+            "shaft-fillet-e": {
+              "shaft": 0.0003944976448272668
+            },
+            "colonnette-e": {
+              "shaft": 0.004241418856991255,
+              "niche-pedestal": 0.0185189135754,
+              "niche-architrave": 0.019041565644597663
+            },
+            "niche-reveal-e": {
+              "shaft": 0.006385460936347663,
+              "colonnette-e": 0.009549212934544403,
+              "recess-back": 0.006178974143645131
+            },
+            "niche-pedestal": {
+              "shaft": 0.06693151216804372
+            },
+            "recess-back": {
+              "niche-pedestal": 0.027830595010462846,
+              "access_wall_shell_openings": 0.05026828138009778
+            },
+            "niche-architrave": {
+              "colonnette-w": 0.019389684577675863,
+              "colonnette-e": 0.019389684577675863
+            },
+            "pediment-seat": {
+              "shaft": 0.034821178737187417,
+              "niche-architrave": 0.10176849548824381
+            },
+            "miniature-pediment": {
+              "pediment-seat": 0.03463799966491063
+            },
+            "waist-tablet": {
+              "shaft": 0.01672445083458682
+            },
+            "waist-leaf": {
+              "waist-tablet": 0.010129273951026046
+            }
+          },
+          "unintended_neighbor_overlap": {},
+          "closed_components": 16,
+          "nearest_neighbour_section_clearances_m": {
+            "old_wall_S1-4-2_04_capital": 0.21685088136750127,
+            "old_wall_S1-4-2_03_pedestal": 0.2604166593384895,
+            "old_wall_S1-4-2_02_pilaster_shaft": 0.5248997655786757
+          },
+          "within_archived_bay_envelope": true
+        }
+      }
+    },
+    "pratiratha": {
+      "archive_face_centre_world_m": [
+        13.470056092716462,
+        7.677336755698026,
+        16.704964210526317
+      ],
+      "outward_normal_world": [
+        0.9749279121818236,
+        -0.22252093395631437,
+        0.0
+      ],
+      "width_axis_world": [
+        -0.2225209339563144,
+        -0.9749279121818237,
+        0.0
+      ],
+      "usable_face_width_m": 0.9791631489007442,
+      "prior_central_cover_projection_m": 0.02758620627995195,
+      "archived_trim_removed_in_review": [
+        "old_wall_S1-3-1_03_pedestal",
+        "old_wall_S1-3-1_04_capital",
+        "old_wall_S1-3-1_05_niche_colonnettes",
+        "old_wall_S1-3-1_06_miniature_pavilions",
+        "old_wall_S1-3-1_07_torana_arch",
+        "old_wall_S1-3-1_08_torana_inner_fillet",
+        "old_wall_S1-3-1_12_upper_panel",
+        "old_wall_S1-3-1_14_grasamukha_mask",
+        "old_wall_S1-3-1_16_chain",
+        "old_wall_S1-3-1_17_bell",
+        "old_wall_S1-3-1_20_niche_border_beading"
+      ],
+      "trials": {
+        "0.35": {
+          "recess_clearance_to_niche_lip_m": 0.11586206896551723,
+          "recess_rays": 84,
+          "recess_max_face_depth_m": 0.016551724137931035,
+          "projected_ornament_width_m": 0.34270710211526045,
+          "projected_ornament_height_m": 0.397540238453702,
+          "intentional_sampled_contact_m2": {
+            "pedestal": {
+              "shaft": 0.06870747362213911
+            },
+            "capital": {
+              "shaft": 0.06870747354256623
+            },
+            "shaft-fillet-w": {
+              "shaft": 0.0003944976448272662
+            },
+            "colonnette-w": {
+              "shaft": 0.004241418866840167,
+              "niche-pedestal": 0.018518913575399972,
+              "niche-architrave": 0.01904156564459763
+            },
+            "niche-reveal-w": {
+              "shaft": 0.006385460867589368,
+              "colonnette-w": 0.009549212912403902,
+              "recess-back": 0.00617897414364512
+            },
+            "shaft-fillet-e": {
+              "shaft": 0.0003944976448272662
+            },
+            "colonnette-e": {
+              "shaft": 0.004241418856991249,
+              "niche-pedestal": 0.018518913575399972,
+              "niche-architrave": 0.019041565644597632
+            },
+            "niche-reveal-e": {
+              "shaft": 0.006385460936347654,
+              "colonnette-e": 0.00954921293454439,
+              "recess-back": 0.006178974143645121
+            },
+            "niche-pedestal": {
+              "shaft": 0.06693151216804362
+            },
+            "recess-back": {
+              "niche-pedestal": 0.027830595010462804,
+              "access_wall_shell_openings": 0.05026849103544248
+            },
+            "niche-architrave": {
+              "colonnette-w": 0.019389684577675835,
+              "colonnette-e": 0.019389684577675835
+            },
+            "pediment-seat": {
+              "shaft": 0.03482117873718737,
+              "niche-architrave": 0.10176849548824365
+            },
+            "miniature-pediment": {
+              "pediment-seat": 0.03740053951548627
+            },
+            "waist-tablet": {
+              "shaft": 0.016724450834586797
+            },
+            "waist-leaf": {
+              "waist-tablet": 0.004726994458817673
+            }
+          },
+          "unintended_neighbor_overlap": {},
+          "closed_components": 16,
+          "nearest_neighbour_section_clearances_m": {
+            "old_wall_S1-3-2_04_capital": 0.2168508813675011,
+            "old_wall_S1-3-2_03_pedestal": 0.26041665933848934,
+            "old_wall_S1-3-2_02_pilaster_shaft": 0.5248997655786752
+          },
+          "within_archived_bay_envelope": true
+        },
+        "0.55": {
+          "recess_clearance_to_niche_lip_m": 0.11586206896551723,
+          "recess_rays": 84,
+          "recess_max_face_depth_m": 0.016551724137931035,
+          "projected_ornament_width_m": 0.5385397318954094,
+          "projected_ornament_height_m": 0.6247060889986752,
+          "intentional_sampled_contact_m2": {
+            "pedestal": {
+              "shaft": 0.06870747362213911
+            },
+            "capital": {
+              "shaft": 0.06870747354256623
+            },
+            "shaft-fillet-w": {
+              "shaft": 0.0003944976448272662
+            },
+            "colonnette-w": {
+              "shaft": 0.004241418866840167,
+              "niche-pedestal": 0.018518913575399972,
+              "niche-architrave": 0.01904156564459763
+            },
+            "niche-reveal-w": {
+              "shaft": 0.006385460867589368,
+              "colonnette-w": 0.009549212912403902,
+              "recess-back": 0.00617897414364512
+            },
+            "shaft-fillet-e": {
+              "shaft": 0.0003944976448272662
+            },
+            "colonnette-e": {
+              "shaft": 0.004241418856991249,
+              "niche-pedestal": 0.018518913575399972,
+              "niche-architrave": 0.019041565644597632
+            },
+            "niche-reveal-e": {
+              "shaft": 0.006385460936347654,
+              "colonnette-e": 0.00954921293454439,
+              "recess-back": 0.006178974143645121
+            },
+            "niche-pedestal": {
+              "shaft": 0.06693151216804362
+            },
+            "recess-back": {
+              "niche-pedestal": 0.027830595010462804,
+              "access_wall_shell_openings": 0.05026849103544248
+            },
+            "niche-architrave": {
+              "colonnette-w": 0.019389684577675835,
+              "colonnette-e": 0.019389684577675835
+            },
+            "pediment-seat": {
+              "shaft": 0.03482117873718737,
+              "niche-architrave": 0.10176849548824365
+            },
+            "miniature-pediment": {
+              "pediment-seat": 0.03740053951548627
+            },
+            "waist-tablet": {
+              "shaft": 0.016724450834586797
+            },
+            "waist-leaf": {
+              "waist-tablet": 0.007428134260273076
+            }
+          },
+          "unintended_neighbor_overlap": {},
+          "closed_components": 16,
+          "nearest_neighbour_section_clearances_m": {
+            "old_wall_S1-3-2_04_capital": 0.2168508813675011,
+            "old_wall_S1-3-2_03_pedestal": 0.26041665933848934,
+            "old_wall_S1-3-2_02_pilaster_shaft": 0.5248997655786752
+          },
+          "within_archived_bay_envelope": true
+        },
+        "0.75": {
+          "recess_clearance_to_niche_lip_m": 0.11586206896551723,
+          "recess_rays": 84,
+          "recess_max_face_depth_m": 0.016551724137931035,
+          "projected_ornament_width_m": 0.7343723616755582,
+          "projected_ornament_height_m": 0.8518719395436464,
+          "intentional_sampled_contact_m2": {
+            "pedestal": {
+              "shaft": 0.06870747362213911
+            },
+            "capital": {
+              "shaft": 0.06870747354256623
+            },
+            "shaft-fillet-w": {
+              "shaft": 0.0003944976448272662
+            },
+            "colonnette-w": {
+              "shaft": 0.004241418866840167,
+              "niche-pedestal": 0.018518913575399972,
+              "niche-architrave": 0.01904156564459763
+            },
+            "niche-reveal-w": {
+              "shaft": 0.006385460867589368,
+              "colonnette-w": 0.009549212912403902,
+              "recess-back": 0.00617897414364512
+            },
+            "shaft-fillet-e": {
+              "shaft": 0.0003944976448272662
+            },
+            "colonnette-e": {
+              "shaft": 0.004241418856991249,
+              "niche-pedestal": 0.018518913575399972,
+              "niche-architrave": 0.019041565644597632
+            },
+            "niche-reveal-e": {
+              "shaft": 0.006385460936347654,
+              "colonnette-e": 0.00954921293454439,
+              "recess-back": 0.006178974143645121
+            },
+            "niche-pedestal": {
+              "shaft": 0.06693151216804362
+            },
+            "recess-back": {
+              "niche-pedestal": 0.027830595010462804,
+              "access_wall_shell_openings": 0.05026849103544248
+            },
+            "niche-architrave": {
+              "colonnette-w": 0.019389684577675835,
+              "colonnette-e": 0.019389684577675835
+            },
+            "pediment-seat": {
+              "shaft": 0.03482117873718737,
+              "niche-architrave": 0.10176849548824365
+            },
+            "miniature-pediment": {
+              "pediment-seat": 0.03740053951548627
+            },
+            "waist-tablet": {
+              "shaft": 0.016724450834586797
+            },
+            "waist-leaf": {
+              "waist-tablet": 0.01012927395102603
+            }
+          },
+          "unintended_neighbor_overlap": {},
+          "closed_components": 16,
+          "nearest_neighbour_section_clearances_m": {
+            "old_wall_S1-3-2_04_capital": 0.2168508813675011,
+            "old_wall_S1-3-2_03_pedestal": 0.26041665933848934,
+            "old_wall_S1-3-2_02_pilaster_shaft": 0.5248997655786752
+          },
+          "within_archived_bay_envelope": true
+        }
+      }
+    }
+  }
+}

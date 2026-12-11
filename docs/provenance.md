@@ -166,3 +166,11 @@ Architectural review selected B at 0.360 u width, a 0.595 u crown and a 2.010 m 
 ### v10.5d architectural acceptance
 
 The twelve B assemblies passed final architectural review. The production catalogue uses v10.5d H1 as its default and preserves the eleven earlier web models. The accepted mahānāsī uses the 0.360 u aperture, 0.595 u crown, 2.010 m oval and unfigured 0.132 u recess on all four cardinal faces of each hypothesis. The comparative interpretation and unresolved dating and attribution of site fragments carry through from the aperture study. [Final architectural review](https://github.com/novastar53/bijamandal-reconstruction/pull/20)
+
+### v10.6a jaṅghā inventory and pipal trial under review
+
+The wall study records the released common jaṅghā, cardinal bhadras, corner karṇas, intermediate pratirathas, re-entrant nandīs, niche frames and intervening fields. Udayeśvara supplies the primary comparative wall hierarchy. Gondeśvara supplies an independent comparison for smaller framing and ornament. The documented Bijamaṇḍal leaf and pilastered fragment supply direct evidence for relief vocabulary. Their exact original placements remain unresolved. This trial reuses the approved v10.4b pipal relief on two shaft faces in one local quadrant. The placement and scale are conjectural and the existing niche fields remain unfigured. [Inventory, sections and quadrant study](v10.6a-jangha-study.md)
+
+### v10.6d jaṅghā quadrant under architectural review
+
+The accepted v10.6c single pipal waist retains 55% of the usable karṇa face and 35% of the usable pratiratha face. The surviving Bijamaṇḍal carving in Hardy's Figure 34 and the NMMA fragment catalogued with pilaster framing establish local relief and framing vocabulary. Udayeśvara informs the shaft treatment and alternation of pediments, with secondary comparisons from Un and Gondeśvara. The integrated facings, gable envelopes, mouldings, deeper recess and ten-bay arrangement are comparative and conjectural choices in this local study. The original sites of the documented fragments and the original recess depths remain unresolved. Figures are deferred, and the archived base, wall shell, elevation boundaries, three heights and approved superstructure are preserved. [Evidence, measured profiles, dispositions and renders](v10.6d-niche-quadrant-study.md)
