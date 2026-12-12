@@ -1,0 +1,88 @@
+{
+  "source": "bijamandal_v10_5d-h1.glb",
+  "retained_wall_nodes": 761,
+  "shoulder_size_ratio": 0.76,
+  "shoulder_centre_rise_m": 0.36,
+  "waist": {
+    "S1-4-1": {
+      "mount": "old_wall_S1-4-1_02_pilaster_shaft",
+      "trial_height_m": 0.17999916744140876,
+      "trial_width_along_face_m": 0.1324278014370174,
+      "minimum_sampled_shaft_overlap_m2": 0.0018996539096800818,
+      "other_overlap_m2": {},
+      "section_count": 37,
+      "world_bounds_m": [
+        [
+          11.409620689655172,
+          9.998657233115551,
+          16.095052631578948
+        ],
+        [
+          11.433344827586208,
+          10.13108503455257,
+          16.275051799020357
+        ]
+      ]
+    },
+    "S1-3-1": {
+      "mount": "old_wall_S1-3-1_02_pilaster_shaft",
+      "trial_height_m": 0.17999916744140876,
+      "trial_width_along_face_m": 0.13242780143701724,
+      "minimum_sampled_shaft_overlap_m2": 0.0018996539764973934,
+      "other_overlap_m2": {},
+      "section_count": 37,
+      "world_bounds_m": [
+        [
+          13.348468223573988,
+          7.2058985445217525,
+          16.095052631578948
+        ],
+        [
+          13.398851150663194,
+          7.338198128923498,
+          16.275051799020357
+        ]
+      ]
+    }
+  },
+  "shoulder": {
+    "S1-4-1": {
+      "mount": "old_wall_S1-4-1_02_pilaster_shaft",
+      "section_count": 37,
+      "minimum_shaft_overlap_m2": 0.001097240140871913,
+      "other_overlap_m2": {},
+      "world_bounds_m": [
+        [
+          11.412467586206898,
+          10.014548569287992,
+          16.476652531671917
+        ],
+        [
+          11.430497931034484,
+          10.115193698380128,
+          16.613451898927387
+        ]
+      ],
+      "vertical_gap_to_waist_m": 0.20160073265155987
+    },
+    "S1-3-1": {
+      "mount": "old_wall_S1-3-1_02_pilaster_shaft",
+      "section_count": 37,
+      "minimum_shaft_overlap_m2": 0.0010972401353707814,
+      "other_overlap_m2": {},
+      "world_bounds_m": [
+        [
+          13.354514174824692,
+          7.221774494649962,
+          16.476652531671917
+        ],
+        [
+          13.39280519941249,
+          7.322322178795289,
+          16.613451898927387
+        ]
+      ],
+      "vertical_gap_to_waist_m": 0.20160073265155987
+    }
+  }
+}

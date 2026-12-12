@@ -8,7 +8,7 @@ on:
         type: boolean
         default: false
       approved_model_archive_run:
-        description: Reuse the checksum-pinned v10.5d GLBs from this Pages run ID
+        description: Optional Pages run ID with all seventeen approved GLBs
         type: string
         default: ''
 
@@ -32,50 +32,28 @@ jobs:
           exit 1
       - uses: actions/checkout@v6
         with:
-          lfs: ${{ inputs.include_models && inputs.approved_model_archive_run == '' }}
           persist-credentials: false
       - uses: actions/setup-node@v6
         with:
           node-version: 24
           cache: npm
       - run: npm ci
-      - uses: actions/setup-python@v6
-        if: inputs.include_models && inputs.approved_model_archive_run == ''
-        with:
-          python-version: '3.13'
-          cache: pip
-      - name: Prepare the authorized web models
-        if: inputs.include_models && inputs.approved_model_archive_run == ''
-        env:
-          MPLBACKEND: Agg
-        run: |
-          git lfs fsck
-          python -m pip install -r requirements.txt
-          python geometry/bijamandal_v10_1_bhadras.py
-          python geometry/bijamandal_v10_2_hypotheses.py
-          jobs=()
-          for hypothesis in h1 h2 h3; do
-            python geometry/bijamandal_v10_3_integration.py "$hypothesis" --checks-dir viewer/generated/v10.3-checks &
-            jobs+=("$!")
-          done
-          for job in "${jobs[@]}"; do wait "$job"; done
-          npm run models
-          python geometry/bijamandal_v10_4c_integration.py web
-          node scripts/prepare-lata-integration.mjs
-          python geometry/bijamandal_v10_5d_integration.py components --checks viewer/generated/v10.5d-release-checks
-          node scripts/prepare-mahanasi-integration.mjs --no-audit-copy
-          npm run build:models
-      - name: Reuse the authorized v10.5d model bytes
-        if: inputs.include_models && inputs.approved_model_archive_run != ''
+      - name: Restore and verify the seventeen approved web models
+        if: inputs.include_models
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           APPROVED_MODEL_ARCHIVE_RUN: ${{ inputs.approved_model_archive_run }}
         run: |
-          [[ "$APPROVED_MODEL_ARCHIVE_RUN" =~ ^[0-9]+$ ]]
-          archive="$RUNNER_TEMP/approved-model-archive"
-          gh run download "$APPROVED_MODEL_ARCHIVE_RUN" --name github-pages --dir "$archive"
-          checksums=docs/v10.5d-production-models.sha256
+          archive=$(mktemp -d)
+          if [[ -n "$APPROVED_MODEL_ARCHIVE_RUN" ]]; then
+            [[ "$APPROVED_MODEL_ARCHIVE_RUN" =~ ^[0-9]+$ ]]
+            gh run download "$APPROVED_MODEL_ARCHIVE_RUN" --name github-pages --dir "$archive"
+          else
+            gh release download v10.6e --pattern 'pages-models-v10.6e.tar' --dir "$archive"
+            mv "$archive/pages-models-v10.6e.tar" "$archive/artifact.tar"
+          fi
+          checksums=docs/v10.6e-production-models.sha256
           members=()
           while read -r digest path; do
             members+=("./$path")

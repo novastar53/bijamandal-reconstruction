@@ -1,0 +1,65 @@
+{
+  "source": "v10.5d full-detail archives",
+  "fixed_wall_node_count": 761,
+  "wall_meshes_identical_across_hypotheses": true,
+  "retained_heights_m": [
+    82.49,
+    85.76,
+    96.29
+  ],
+  "wall_shell_limits_m": [
+    10.342631340026855,
+    20.02684211730957
+  ],
+  "plan_anchor_counts": {
+    "Pratiratha": 16,
+    "Karṇa": 4,
+    "Nandī": 16,
+    "Bhadra": 4
+  },
+  "inherited_panel_faces": 40,
+  "legacy_pilaster_and_niche_meshes": 480,
+  "pipal_source": "v10.4b Fig. 34 component",
+  "pipal_trial_mounts": {
+    "S1-4-1": {
+      "mount": "old_wall_S1-4-1_02_pilaster_shaft",
+      "trial_height_m": 0.17999916744140876,
+      "trial_width_along_face_m": 0.1324278014370174,
+      "minimum_sampled_shaft_overlap_m2": 0.0018996539096800818,
+      "other_overlap_m2": {},
+      "section_count": 37,
+      "world_bounds_m": [
+        [
+          11.409620689655172,
+          9.998657233115551,
+          16.095052631578948
+        ],
+        [
+          11.433344827586208,
+          10.13108503455257,
+          16.275051799020357
+        ]
+      ]
+    },
+    "S1-3-1": {
+      "mount": "old_wall_S1-3-1_02_pilaster_shaft",
+      "trial_height_m": 0.17999916744140876,
+      "trial_width_along_face_m": 0.13242780143701724,
+      "minimum_sampled_shaft_overlap_m2": 0.0018996539764973934,
+      "other_overlap_m2": {},
+      "section_count": 37,
+      "world_bounds_m": [
+        [
+          13.348468223573988,
+          7.2058985445217525,
+          16.095052631578948
+        ],
+        [
+          13.398851150663194,
+          7.338198128923498,
+          16.275051799020357
+        ]
+      ]
+    }
+  }
+}

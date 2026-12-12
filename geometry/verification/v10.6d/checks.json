@@ -1,0 +1,5208 @@
+{
+  "archive_unchanged_wall_nodes": 761,
+  "retained_heights_m": [
+    82.49,
+    85.76,
+    96.29
+  ],
+  "isolated_internal_contacts": {
+    "S1-2-1-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.021456870374112383
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.07861397082654933
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0786139707418475
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.07810903847714303
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0043572394723595635
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00982526106530651
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.005698972570176071
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.007455206906522441
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.005698972498854373
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.007455206883035757
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.011188963159913799
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.033503551085061256
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.008249798791121277
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.040228465353117415
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025680725000854714
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02876590344578577
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025680725000854714
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02876590344578577
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.007554211066971719
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.007554211066971719
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.022118578618917976
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.021592842995411365
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.022118578618917976
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.021592842995411365
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.0988326417116737
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.06291840690946927
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.0175560300174783
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.017556030017478304
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0020310989025811
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.006485193407051682
+      }
+    ],
+    "S1-2-1-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.021456870374112383
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.07861397082654933
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0786139707418475
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.07810903847714303
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0019435314701076014
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00982526106530651
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.005698972570176071
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.007455206906522443
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.005698972498854373
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.007455206883035757
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.011188963159913799
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.033503551085061256
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.008249798791121277
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.030987064748068786
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.031214129459961375
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.03422679928802456
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.031214129459961375
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.03422679928802456
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.005899411422041735
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.005899411422041735
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.0271344703946845
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.0274418732804901
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.0271344703946845
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.0274418732804901
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.0988326417116737
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.0629352906756821
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.022000857080691057
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.02200085708069106
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0020310989025811
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.006485193407051682
+      }
+    ],
+    "S1-2-2-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0038081642870192267
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430235028005
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.0351590969583253
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.05498977775004704
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.015343716350341867
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01534371635034187
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-2-2-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0016986183986701438
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502802
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02708224647318861
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.055004533917554006
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01922843092512679
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.019228430925126796
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-3-1-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0038081642870192267
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430235028005
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.0351590969583253
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.05498977775004704
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.015343716350341867
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01534371635034187
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-3-1-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0016986183986701438
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502802
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02708224647318861
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.055004533917554006
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01922843092512679
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.019228430925126796
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-3-2-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0038081642870192267
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430235028005
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.0351590969583253
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.05498977775004704
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.015343716350341867
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01534371635034187
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-3-2-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0016986183986701438
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502802
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02708224647318861
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.055004533917554006
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01922843092512679
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.019228430925126796
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-4-1-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391438
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0687074736336026
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957443
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225483
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0038081642870192354
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.008587136083957059
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004648712272132487
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502815
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0046487122097983525
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743002975793
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.009078364733469358
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.029281619139781407
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.002978171568459041
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.03515909695832538
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02244458227127404
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115824
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02244458227127404
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115824
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995806
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995806
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.01933133039839049
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515051035
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.01933133039839049
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515051035
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08892250355680778
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.05622300475898914
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.016316768270391968
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.016316768270391968
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0009650509792030389
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00433953589661951
+      }
+    ],
+    "S1-4-1-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391438
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0687074736336026
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957443
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225483
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0016986183986701477
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.008587136083957059
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004648712272132487
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502816
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0046487122097983525
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743002975793
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.009078364733469358
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.029281619139781407
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.002978171568459041
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02708224647318867
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02728069774770707
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983114
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02728069774770707
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983114
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.005156000269061822
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.005156000269061822
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.02371514727354693
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989428
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715147273546927
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989428
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08892250355680778
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.06982873071075743
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.020445028227130038
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.020445028227130034
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0009650509792030389
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00433953589661951
+      }
+    ],
+    "S1-4-2-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391438
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0687074736336026
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957443
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225483
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0038081642870192354
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.008587136083957059
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004648712272132487
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502815
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0046487122097983525
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743002975793
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.009078364733469358
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.029281619139781407
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.002978171568459041
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.03515909695832538
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02244458227127404
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115824
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02244458227127404
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115824
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995806
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995806
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.01933133039839049
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515051035
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.01933133039839049
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515051035
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08892250355680778
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.05622300475898914
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.016316768270391968
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.016316768270391968
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0009650509792030389
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00433953589661951
+      }
+    ],
+    "S1-4-2-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391438
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0687074736336026
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957443
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225483
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0016986183986701477
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.008587136083957059
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004648712272132487
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502816
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0046487122097983525
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743002975793
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.009078364733469358
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.029281619139781407
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.002978171568459041
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02708224647318867
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02728069774770707
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983114
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02728069774770707
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983114
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.005156000269061822
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.005156000269061822
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.02371514727354693
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989428
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715147273546927
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989428
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08892250355680778
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.06982873071075743
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.020445028227130038
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.020445028227130034
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0009650509792030389
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00433953589661951
+      }
+    ],
+    "S1-5-1-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0038081642870192267
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430235028005
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.0351590969583253
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.05498977775004704
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.015343716350341867
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01534371635034187
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-5-1-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0016986183986701438
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502802
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02708224647318861
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.055004533917554006
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01922843092512679
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.019228430925126796
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-5-2-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0038081642870192267
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430235028005
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.0351590969583253
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.05498977775004704
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.015343716350341867
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01534371635034187
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-5-2-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0016986183986701438
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502802
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02708224647318861
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.055004533917554006
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01922843092512679
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.019228430925126796
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-6-1-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0038081642870192267
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430235028005
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.0351590969583253
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.022444582271273997
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025140983616115768
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.006602271227995791
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.019331317847117783
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.018871832515050993
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.05498977775004704
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.015343716350341867
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01534371635034187
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-6-1-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.018752994410391396
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747363360245
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06870747355957427
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.06826617006225467
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0016986183986701438
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00858713608395704
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.004980819611159478
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.006515743023502802
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0049808195488253455
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0065157430029757785
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00977899199358978
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.02928161913978134
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.007210204839723787
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02708224647318861
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.027280697747707017
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.029913727609983048
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.00515600026906181
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023715134722274208
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.023983800398989376
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.08637829959672781
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.055004533917554006
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.01922843092512679
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.019228430925126796
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0017751510683035072
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.00566796525272751
+      }
+    ],
+    "S1-6-2-standard": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.021456870374112383
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.07861397082654933
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0786139707418475
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.07810903847714303
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0043572394723595635
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00982526106530651
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.005698972570176071
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.007455206906522441
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.005698972498854373
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.007455206883035757
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.011188963159913799
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.033503551085061256
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.008249798791121277
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.040228465353117415
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025680725000854714
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02876590344578577
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.025680725000854714
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.02876590344578577
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.007554211066971719
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.007554211066971719
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.022118578618917976
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.021592842995411365
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.022118578618917976
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.021592842995411365
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.0988326417116737
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.06291840690946927
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.0175560300174783
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.017556030017478304
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0020310989025811
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.006485193407051682
+      }
+    ],
+    "S1-6-2-deeper": [
+      {
+        "a": "shaft",
+        "b": "upper-facing",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.021456870374112383
+      },
+      {
+        "a": "shaft",
+        "b": "foot",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.07861397082654933
+      },
+      {
+        "a": "shaft",
+        "b": "capital",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0786139707418475
+      },
+      {
+        "a": "shaft",
+        "b": "niche-pedestal",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.07810903847714303
+      },
+      {
+        "a": "shaft",
+        "b": "recess-back",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.0019435314701076014
+      },
+      {
+        "a": "shaft",
+        "b": "niche-architrave",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.00982526106530651
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.005698972570176071
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-left",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.007455206906522443
+      },
+      {
+        "a": "shaft",
+        "b": "colonnette-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.005698972498854373
+      },
+      {
+        "a": "shaft",
+        "b": "niche-reveal-right",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.007455206883035757
+      },
+      {
+        "a": "shaft",
+        "b": "pediment-envelope",
+        "classification": "shaft bearing or side return",
+        "peak_section_m2": 0.011188963159913799
+      },
+      {
+        "a": "upper-facing",
+        "b": "capital",
+        "classification": "upper facing below capital",
+        "peak_section_m2": 0.033503551085061256
+      },
+      {
+        "a": "upper-facing",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.008249798791121277
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "recess-back",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.030987064748068786
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.031214129459961375
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-left",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.03422679928802456
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "colonnette-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.031214129459961375
+      },
+      {
+        "a": "niche-pedestal",
+        "b": "niche-reveal-right",
+        "classification": "sill and upright bearing",
+        "peak_section_m2": 0.03422679928802456
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-left",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.005899411422041735
+      },
+      {
+        "a": "recess-back",
+        "b": "niche-reveal-right",
+        "classification": "reveal or upright return",
+        "peak_section_m2": 0.005899411422041735
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.0271344703946845
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-left",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.0274418732804901
+      },
+      {
+        "a": "niche-architrave",
+        "b": "colonnette-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.0271344703946845
+      },
+      {
+        "a": "niche-architrave",
+        "b": "niche-reveal-right",
+        "classification": "upright head bearing",
+        "peak_section_m2": 0.0274418732804901
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-envelope",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.0988326417116737
+      },
+      {
+        "a": "niche-architrave",
+        "b": "pediment-rim",
+        "classification": "gable receiving seat",
+        "peak_section_m2": 0.0629352906756821
+      },
+      {
+        "a": "colonnette-left",
+        "b": "niche-reveal-left",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.022000857080691057
+      },
+      {
+        "a": "colonnette-right",
+        "b": "niche-reveal-right",
+        "classification": "same-side splayed jamb",
+        "peak_section_m2": 0.02200085708069106
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-rim",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.0020310989025811
+      },
+      {
+        "a": "pediment-envelope",
+        "b": "pediment-relief",
+        "classification": "carved gable on seated envelope",
+        "peak_section_m2": 0.006485193407051682
+      }
+    ]
+  },
+  "integrated_configuration": "deeper",
+  "bays": {
+    "S1-2-1": {
+      "role": "pratiratha",
+      "width_fraction": 0.35,
+      "outward_normal": [
+        0.9009688679024191,
+        -0.43388373911755795,
+        0.0
+      ],
+      "shaft_centre_m": [
+        14.714894725894453,
+        4.385188636850229,
+        10.633157894736842
+      ],
+      "width_axis": [
+        -0.433883739117558,
+        -0.9009688679024191,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.6426358009833402,
+            0.7263043650778402
+          ],
+          "axis_connected_void_m3": 0.19692339908666742,
+          "working_prism_m": [
+            0.36263063069833695,
+            2.0009010526315794,
+            0.10689655172413794
+          ],
+          "working_prism_volume_m3": 0.07756285631414978,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.39211987725545094,
+          "leaf_height_m": 0.45485905761632306,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005739337794368352,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.2502200951912176,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2590762190051055,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.030558740523001112,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.051238616815949746,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.005513227005115245,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.005513268357238718,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.6426358009833402,
+            0.7263043650778402
+          ],
+          "axis_connected_void_m3": 0.25758569497083117,
+          "working_prism_m": [
+            0.36263063069833695,
+            2.0009010526315794,
+            0.1460689655172414
+          ],
+          "working_prism_volume_m3": 0.10598589011185114,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.39211987725545094,
+          "leaf_height_m": 0.45485905761632306,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005739337794368352,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.2502200951912176,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2590762190051055,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.030558740523001112,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.05112367024952468,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.005513227005115245,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.005513268357238718,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        }
+      }
+    },
+    "S1-2-2": {
+      "role": "pratiratha",
+      "width_fraction": 0.35,
+      "outward_normal": [
+        0.433883739117558,
+        0.9009688679024191,
+        0.0
+      ],
+      "shaft_centre_m": [
+        14.370903164450741,
+        5.682436966363931,
+        10.633157894736842
+      ],
+      "width_axis": [
+        0.9009688679024193,
+        -0.4338837391175581,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401489,
+            0.6347795116933987
+          ],
+          "axis_connected_void_m3": 0.1721082030118903,
+          "working_prism_m": [
+            0.3144136378522201,
+            2.0009010526315794,
+            0.10689655172413794
+          ],
+          "working_prism_volume_m3": 0.06724975154188681,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.0050161426098541935,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868879681589204,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2264289002077118,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707940529044825,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.04478185058306084,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818517714651148,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818494562372955,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401489,
+            0.6347795116933987
+          ],
+          "axis_connected_void_m3": 0.22512617235236504,
+          "working_prism_m": [
+            0.3144136378522201,
+            2.0009010526315794,
+            0.1460689655172414
+          ],
+          "working_prism_volume_m3": 0.09189353146175244,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.0050161426098541935,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868879681589204,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2264289002077118,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707940529044825,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.044681387880967094,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818517714651148,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818494562372955,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        }
+      }
+    },
+    "S1-3-1": {
+      "role": "pratiratha",
+      "width_fraction": 0.35,
+      "outward_normal": [
+        0.9749279121818236,
+        -0.22252093395631437,
+        0.0
+      ],
+      "shaft_centre_m": [
+        13.402819683977883,
+        7.692683027234035,
+        10.633157894736843
+      ],
+      "width_axis": [
+        -0.2225209339563144,
+        -0.9749279121818237,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401495,
+            0.6347795116933993
+          ],
+          "axis_connected_void_m3": 0.17210820301189042,
+          "working_prism_m": [
+            0.3144136378522204,
+            2.0009010526315794,
+            0.10689655172413791
+          ],
+          "working_prism_volume_m3": 0.06724975154188685,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005016089370156304,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868918866445666,
+              "max_rear_of_zero_plane_m": 0.06896551724137931
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.22642901866510926,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707887594530022,
+              "max_rear_of_zero_plane_m": 0.022068965517241378
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.0447818019088585,
+              "max_rear_of_zero_plane_m": 0.044137931034482755
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818496656965762,
+              "max_rear_of_zero_plane_m": 0.024827586206896547
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818497685955631,
+              "max_rear_of_zero_plane_m": 0.024827586206896547
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401495,
+            0.6347795116933993
+          ],
+          "axis_connected_void_m3": 0.2251261723523652,
+          "working_prism_m": [
+            0.3144136378522204,
+            2.0009010526315794,
+            0.14606896551724138
+          ],
+          "working_prism_volume_m3": 0.0918935314617525,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005016089370156304,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868918866445666,
+              "max_rear_of_zero_plane_m": 0.06896551724137931
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.22642901866510926,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707887594530022,
+              "max_rear_of_zero_plane_m": 0.022068965517241378
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.04468134048925244,
+              "max_rear_of_zero_plane_m": 0.044137931034482755
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818496656965762,
+              "max_rear_of_zero_plane_m": 0.024827586206896547
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818497685955631,
+              "max_rear_of_zero_plane_m": 0.024827586206896547
+            }
+          }
+        }
+      }
+    },
+    "S1-3-2": {
+      "role": "pratiratha",
+      "width_fraction": 0.35,
+      "outward_normal": [
+        0.2225209339563141,
+        0.9749279121818236,
+        0.0
+      ],
+      "shaft_centre_m": [
+        12.746133437381935,
+        8.737793201671328,
+        10.633157894736843
+      ],
+      "width_axis": [
+        0.9749279121818237,
+        -0.2225209339563141,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401502,
+            0.6347795116934002
+          ],
+          "axis_connected_void_m3": 0.17210820301189067,
+          "working_prism_m": [
+            0.3144136378522208,
+            2.0009010526315794,
+            0.10689655172413794
+          ],
+          "working_prism_volume_m3": 0.06724975154188696,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.00501614975350574,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.2186883983354985,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.22642937788879697,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707948109004682,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.044781857181042925,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818506842977415,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818507871967284,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401502,
+            0.6347795116934002
+          ],
+          "axis_connected_void_m3": 0.22512617235236554,
+          "working_prism_m": [
+            0.3144136378522208,
+            2.0009010526315794,
+            0.1460689655172414
+          ],
+          "working_prism_volume_m3": 0.09189353146175265,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.00501614975350574,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.2186883983354985,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.22642937788879697,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707948109004682,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.04468139430056278,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818506842977415,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818507871967284,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        }
+      }
+    },
+    "S1-4-1": {
+      "role": "karna",
+      "width_fraction": 0.55,
+      "outward_normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "shaft_centre_m": [
+        11.355,
+        10.482219356544661,
+        10.633157894736843
+      ],
+      "width_axis": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401502,
+            0.6187276569737616
+          ],
+          "axis_connected_void_m3": 0.17210820301189067,
+          "working_prism_m": [
+            0.3144136378522208,
+            2.0009010526315794,
+            0.10689655172413794
+          ],
+          "working_prism_volume_m3": 0.06724975154188696,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.53853973189541,
+          "leaf_height_m": 0.6677892675503084,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005015861422303362,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868906290382625,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2264296649507825,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707663269714788,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.0447815941286765,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.0048184593926714194,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.0048184593926714194,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401502,
+            0.6187276569737616
+          ],
+          "axis_connected_void_m3": 0.22512617235236554,
+          "working_prism_m": [
+            0.3144136378522208,
+            2.0009010526315794,
+            0.1460689655172414
+          ],
+          "working_prism_volume_m3": 0.09189353146175265,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.53853973189541,
+          "leaf_height_m": 0.6677892675503084,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005015861422303362,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868906290382625,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2264296649507825,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707663269714788,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.04468113819930465,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.0048184593926714194,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.0048184593926714194,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        }
+      }
+    },
+    "S1-4-2": {
+      "role": "karna",
+      "width_fraction": 0.55,
+      "outward_normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "shaft_centre_m": [
+        10.482219356544663,
+        11.355,
+        10.633157894736843
+      ],
+      "width_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401497,
+            0.6187276569737611
+          ],
+          "axis_connected_void_m3": 0.17210820301189056,
+          "working_prism_m": [
+            0.3144136378522206,
+            2.0009010526315794,
+            0.10689655172413794
+          ],
+          "working_prism_volume_m3": 0.0672497515418869,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.53853973189541,
+          "leaf_height_m": 0.6677892675503084,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005015861422303358,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868906290382606,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2264296649507823,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707663269714767,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.04478159412867646,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818459392671415,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818459392671415,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401497,
+            0.6187276569737611
+          ],
+          "axis_connected_void_m3": 0.22512617235236534,
+          "working_prism_m": [
+            0.3144136378522206,
+            2.0009010526315794,
+            0.1460689655172414
+          ],
+          "working_prism_volume_m3": 0.09189353146175258,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.53853973189541,
+          "leaf_height_m": 0.6677892675503084,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005015861422303358,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868906290382606,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2264296649507823,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707663269714767,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.04468113819930462,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818459392671415,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818459392671415,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        }
+      }
+    },
+    "S1-5-1": {
+      "role": "pratiratha",
+      "width_fraction": 0.35,
+      "outward_normal": [
+        0.9749279121818237,
+        0.2225209339563143,
+        0.0
+      ],
+      "shaft_centre_m": [
+        8.737793201671332,
+        12.746133437381935,
+        10.633157894736843
+      ],
+      "width_axis": [
+        0.22252093395631434,
+        -0.9749279121818237,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401497,
+            0.6347795116933995
+          ],
+          "axis_connected_void_m3": 0.1721082030118905,
+          "working_prism_m": [
+            0.3144136378522206,
+            2.0009010526315794,
+            0.10689655172413788
+          ],
+          "working_prism_volume_m3": 0.06724975154188688,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005016149936333083,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868839833565026,
+              "max_rear_of_zero_plane_m": 0.0689655172413793
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2264293777463454,
+              "max_rear_of_zero_plane_m": 0.06620689655172413
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.02670794856361191,
+              "max_rear_of_zero_plane_m": 0.022068965517241374
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.044781857024683826,
+              "max_rear_of_zero_plane_m": 0.04413793103448275
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.0048185079375537895,
+              "max_rear_of_zero_plane_m": 0.024827586206896544
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818506737065609,
+              "max_rear_of_zero_plane_m": 0.024827586206896544
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401497,
+            0.6347795116933995
+          ],
+          "axis_connected_void_m3": 0.22512617235236526,
+          "working_prism_m": [
+            0.3144136378522206,
+            2.0009010526315794,
+            0.14606896551724136
+          ],
+          "working_prism_volume_m3": 0.09189353146175255,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005016149936333083,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868839833565026,
+              "max_rear_of_zero_plane_m": 0.0689655172413793
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2264293777463454,
+              "max_rear_of_zero_plane_m": 0.06620689655172413
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.02670794856361191,
+              "max_rear_of_zero_plane_m": 0.022068965517241374
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.04468139414833552,
+              "max_rear_of_zero_plane_m": 0.04413793103448275
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.0048185079375537895,
+              "max_rear_of_zero_plane_m": 0.024827586206896544
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818506737065608,
+              "max_rear_of_zero_plane_m": 0.024827586206896544
+            }
+          }
+        }
+      }
+    },
+    "S1-5-2": {
+      "role": "pratiratha",
+      "width_fraction": 0.35,
+      "outward_normal": [
+        -0.2225209339563139,
+        0.9749279121818237,
+        0.0
+      ],
+      "shaft_centre_m": [
+        7.692683027234034,
+        13.40281968397788,
+        10.633157894736843
+      ],
+      "width_axis": [
+        0.9749279121818238,
+        0.22252093395631387,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401507,
+            0.6347795116934007
+          ],
+          "axis_connected_void_m3": 0.17210820301189084,
+          "working_prism_m": [
+            0.31441363785222115,
+            2.0009010526315794,
+            0.10689655172413794
+          ],
+          "working_prism_volume_m3": 0.06724975154188703,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.0050160892742039795,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868918866449064,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.22642901935538204,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707888049137336,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.04478180183822988,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818497878934435,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818496849944567,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401507,
+            0.6347795116934007
+          ],
+          "axis_connected_void_m3": 0.22512617235236573,
+          "working_prism_m": [
+            0.31441363785222115,
+            2.0009010526315794,
+            0.1460689655172414
+          ],
+          "working_prism_volume_m3": 0.09189353146175275,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.0050160892742039795,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.21868918866449064,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.22642901935538204,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.026707888049137336,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.044681340421418164,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818497878934435,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818496849944567,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        }
+      }
+    },
+    "S1-6-1": {
+      "role": "pratiratha",
+      "width_fraction": 0.35,
+      "outward_normal": [
+        0.9009688679024191,
+        0.433883739117558,
+        0.0
+      ],
+      "shaft_centre_m": [
+        5.682436966363927,
+        14.370903164450741,
+        10.633157894736843
+      ],
+      "width_axis": [
+        0.4338837391175581,
+        -0.9009688679024193,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401489,
+            0.6347795116933987
+          ],
+          "axis_connected_void_m3": 0.1721082030118903,
+          "working_prism_m": [
+            0.3144136378522201,
+            2.0009010526315794,
+            0.10689655172413794
+          ],
+          "working_prism_volume_m3": 0.06724975154188681,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005016142613913254,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.2186887968159862,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.22642890159998072,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.02670794072546783,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.044781850716301065,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818494609583546,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818517761861787,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.5616543966401489,
+            0.6347795116933987
+          ],
+          "axis_connected_void_m3": 0.22512617235236504,
+          "working_prism_m": [
+            0.3144136378522201,
+            2.0009010526315794,
+            0.1460689655172414
+          ],
+          "working_prism_volume_m3": 0.09189353146175244,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.3427071021152602,
+          "leaf_height_m": 0.3975402384537018,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005016142613913254,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.2186887968159862,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.22642890159998072,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.02670794072546783,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.04468138801380032,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.004818494609583546,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.004818517761861787,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        }
+      }
+    },
+    "S1-6-2": {
+      "role": "pratiratha",
+      "width_fraction": 0.35,
+      "outward_normal": [
+        -0.43388373911755795,
+        0.9009688679024191,
+        0.0
+      ],
+      "shaft_centre_m": [
+        4.385188636850227,
+        14.714894725894455,
+        10.633157894736842
+      ],
+      "width_axis": [
+        0.9009688679024191,
+        0.43388373911755795,
+        0.0
+      ],
+      "trials": {
+        "standard": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.642635800983339,
+            0.7263043650778388
+          ],
+          "axis_connected_void_m3": 0.19692339908666703,
+          "working_prism_m": [
+            0.36263063069833623,
+            2.0009010526315794,
+            0.10689655172413794
+          ],
+          "working_prism_volume_m3": 0.07756285631414962,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.39211987725545094,
+          "leaf_height_m": 0.45485905761632306,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005739337978588369,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.250220095191943,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2590762180487939,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.030558739750088198,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.051238616771592894,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.005513268514879571,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.005513227162756188,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        },
+        "deeper": {
+          "sampled_mouth_height_m": 2.366821052631579,
+          "mouth_width_range_m": [
+            0.642635800983339,
+            0.7263043650778388
+          ],
+          "axis_connected_void_m3": 0.2575856949708306,
+          "working_prism_m": [
+            0.36263063069833623,
+            2.0009010526315794,
+            0.1460689655172414
+          ],
+          "working_prism_volume_m3": 0.10598589011185093,
+          "section_rows": 75,
+          "depth_stations": 24,
+          "depth_rays_per_section": 7,
+          "leaf_width_m": 0.39211987725545094,
+          "leaf_height_m": 0.45485905761632306,
+          "within_inherited_bay_envelope": true,
+          "shell_contacts": {
+            "shaft": {
+              "classification": "inherited shaft bearing",
+              "peak_section_m2": 0.005739337978588369,
+              "max_rear_of_zero_plane_m": 0.0
+            },
+            "foot": {
+              "classification": "lower course bedding",
+              "peak_section_m2": 0.250220095191943,
+              "max_rear_of_zero_plane_m": 0.06896551724137932
+            },
+            "capital": {
+              "classification": "upper course bedding",
+              "peak_section_m2": 0.2590762180487939,
+              "max_rear_of_zero_plane_m": 0.06620689655172414
+            },
+            "niche-pedestal": {
+              "classification": "sill bedding",
+              "peak_section_m2": 0.030558739750088198,
+              "max_rear_of_zero_plane_m": 0.02206896551724138
+            },
+            "recess-back": {
+              "classification": "backing seal",
+              "peak_section_m2": 0.05112367020634097,
+              "max_rear_of_zero_plane_m": 0.04413793103448276
+            },
+            "niche-reveal-left": {
+              "classification": "left reveal return",
+              "peak_section_m2": 0.005513268514879571,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            },
+            "niche-reveal-right": {
+              "classification": "right reveal return",
+              "peak_section_m2": 0.005513227162756188,
+              "max_rear_of_zero_plane_m": 0.02482758620689655
+            }
+          }
+        }
+      }
+    }
+  },
+  "mirrored_faces": {
+    "S1-2-1 / S1-6-2": {
+      "reflected_centre_error_m": 2.5121479338940403e-15,
+      "normal_error": 0.0,
+      "across_axis_reverses": true
+    },
+    "S1-3-1 / S1-5-2": {
+      "reflected_centre_error_m": 3.66205343881779e-15,
+      "normal_error": 4.847302891456678e-16,
+      "across_axis_reverses": true
+    },
+    "S1-4-1 / S1-4-2": {
+      "reflected_centre_error_m": 1.7763568394002505e-15,
+      "normal_error": 0.0,
+      "across_axis_reverses": true
+    },
+    "S1-5-1 / S1-3-2": {
+      "reflected_centre_error_m": 3.552713678800501e-15,
+      "normal_error": 2.482534153247273e-16,
+      "across_axis_reverses": true
+    },
+    "S1-6-1 / S1-2-2": {
+      "reflected_centre_error_m": 4.782987168225453e-15,
+      "normal_error": 0.0,
+      "across_axis_reverses": true
+    }
+  },
+  "quadrant_interfaces": {
+    "horizontal_levels": 74,
+    "revised_pair_clearance_m": {
+      "S1-2-1 / S1-2-2": 0.23020554503840204,
+      "S1-2-1 / S1-3-1": 2.454426210027091,
+      "S1-2-1 / S1-3-2": 3.7784644994608416,
+      "S1-2-1 / S1-4-1": 5.823229116252455,
+      "S1-2-1 / S1-4-2": 7.280667685492861,
+      "S1-2-1 / S1-5-1": 9.189343946855274,
+      "S1-2-1 / S1-5-2": 10.68818601223382,
+      "S1-2-1 / S1-6-1": 12.43499386186668,
+      "S1-2-1 / S1-6-2": 13.97762696945839,
+      "S1-2-2 / S1-3-1": 0.9506702504579693,
+      "S1-2-2 / S1-3-2": 2.4333616207063162,
+      "S1-2-2 / S1-4-1": 4.3192383087354305,
+      "S1-2-2 / S1-4-2": 5.812799895782386,
+      "S1-2-2 / S1-5-1": 7.65963952629302,
+      "S1-2-2 / S1-5-2": 9.168495164986698,
+      "S1-2-2 / S1-6-1": 10.890558974809766,
+      "S1-2-2 / S1-6-2": 12.43499386186668,
+      "S1-3-1 / S1-3-2": 0.19298727179962696,
+      "S1-3-1 / S1-4-1": 2.4140885903329727,
+      "S1-3-1 / S1-4-2": 3.747759751404565,
+      "S1-3-1 / S1-5-1": 5.812800165883198,
+      "S1-3-1 / S1-5-2": 7.253796874063384,
+      "S1-3-1 / S1-6-1": 9.168495164986698,
+      "S1-3-1 / S1-6-2": 10.68818601223382,
+      "S1-3-2 / S1-4-1": 0.9353917562382972,
+      "S1-3-2 / S1-4-2": 2.4333612252593886,
+      "S1-3-2 / S1-5-1": 4.332395750553269,
+      "S1-3-2 / S1-5-2": 5.812800165883198,
+      "S1-3-2 / S1-6-1": 7.65963952629302,
+      "S1-3-2 / S1-6-2": 9.189343946855274,
+      "S1-4-1 / S1-4-2": 0.19298745483816707,
+      "S1-4-1 / S1-5-1": 2.4333612252593886,
+      "S1-4-1 / S1-5-2": 3.747759751404565,
+      "S1-4-1 / S1-6-1": 5.812799895782386,
+      "S1-4-1 / S1-6-2": 7.280667685492861,
+      "S1-4-2 / S1-5-1": 0.9353917562382972,
+      "S1-4-2 / S1-5-2": 2.4140885903329727,
+      "S1-4-2 / S1-6-1": 4.3192383087354305,
+      "S1-4-2 / S1-6-2": 5.823229116252455,
+      "S1-5-1 / S1-5-2": 0.19298727179962696,
+      "S1-5-1 / S1-6-1": 2.4333616207063162,
+      "S1-5-1 / S1-6-2": 3.7784644994608416,
+      "S1-5-2 / S1-6-1": 0.9506702504579693,
+      "S1-5-2 / S1-6-2": 2.454426210027091,
+      "S1-6-1 / S1-6-2": 0.23020554503840204
+    },
+    "bhadra_clearance_m": {
+      "S1-2-1": {
+        "bhadra_portal_cap_1": 1.1461864016960328,
+        "bhadra_niche_backing_1": 1.3695586454358004
+      },
+      "S1-2-2": {
+        "bhadra_portal_cap_1": 2.6383886462311894,
+        "bhadra_niche_backing_1": 2.912205196418144
+      },
+      "S1-3-1": {
+        "bhadra_portal_cap_1": 4.698293941013837,
+        "bhadra_niche_backing_1": 4.904813725685472
+      },
+      "S1-3-2": {
+        "bhadra_portal_cap_1": 6.103122430915514,
+        "bhadra_niche_backing_1": 6.367649277144784
+      },
+      "S1-4-1": {
+        "bhadra_portal_cap_1": 8.08262984840913,
+        "bhadra_niche_backing_1": 8.238479161142681
+      },
+      "S1-4-2": {
+        "bhadra_portal_cap_2": 8.08262984840913,
+        "bhadra_niche_backing_2": 8.238479161142681
+      },
+      "S1-5-1": {
+        "bhadra_portal_cap_2": 6.103122430915514,
+        "bhadra_niche_backing_2": 6.367649277144784
+      },
+      "S1-5-2": {
+        "bhadra_portal_cap_2": 4.698293941013837,
+        "bhadra_niche_backing_2": 4.904813725685472
+      },
+      "S1-6-1": {
+        "bhadra_portal_cap_2": 2.6383886462311894,
+        "bhadra_niche_backing_2": 2.912205196418144
+      },
+      "S1-6-2": {
+        "bhadra_portal_cap_2": 1.1461864016960328,
+        "bhadra_niche_backing_2": 1.3695586454358004
+      }
+    },
+    "nandi_plan_footprint_clearance_m": {
+      "S1-2-1": {
+        "N1-1": 1.85882399896529,
+        "N1-2": 4.932550868130552,
+        "N1-3": 8.13130556752987,
+        "N1-4": 11.286819246532916
+      },
+      "S1-2-2": {
+        "N1-1": 0.3138217164998301,
+        "N1-2": 3.3887864591711296,
+        "N1-3": 6.588802444453135,
+        "N1-4": 9.741425570944266
+      },
+      "S1-3-1": {
+        "N1-1": 0.3138219059563335,
+        "N1-2": 1.8431877771464098,
+        "N1-3": 4.916397815827861,
+        "N1-4": 8.114233352124232
+      },
+      "S1-3-2": {
+        "N1-1": 1.8431876320624758,
+        "N1-2": 0.31382147394491433,
+        "N1-3": 3.388786228098306,
+        "N1-4": 6.5888022178274355
+      },
+      "S1-4-1": {
+        "N1-1": 3.3805187903767737,
+        "N1-2": 0.30624676537811635,
+        "N1-3": 1.8431874322338857,
+        "N1-4": 4.916397470726374
+      },
+      "S1-4-2": {
+        "N1-1": 4.9163974707263725,
+        "N1-2": 1.8431874322338873,
+        "N1-3": 0.3062467653781146,
+        "N1-4": 3.380518790376776
+      },
+      "S1-5-1": {
+        "N1-1": 6.588802217827433,
+        "N1-2": 3.3887862280983074,
+        "N1-3": 0.3138214739449152,
+        "N1-4": 1.8431876320624776
+      },
+      "S1-5-2": {
+        "N1-1": 8.11423335212423,
+        "N1-2": 4.916397815827863,
+        "N1-3": 1.843187777146411,
+        "N1-4": 0.31382190595633547
+      },
+      "S1-6-1": {
+        "N1-1": 9.741425570944264,
+        "N1-2": 6.588802444453137,
+        "N1-3": 3.3887864591711305,
+        "N1-4": 0.3138217164998276
+      },
+      "S1-6-2": {
+        "N1-1": 11.286819246532914,
+        "N1-2": 8.131305567529871,
+        "N1-3": 4.932550868130554,
+        "N1-4": 1.8588239989652875
+      }
+    },
+    "unexpected_overlap_m2": {}
+  },
+  "actual_glb_roundtrip": {
+    "preserved_nodes": 143,
+    "archived_trim_replaced": 110,
+    "new_closed_nodes": 130,
+    "exported_contact_graphs_unchanged": true,
+    "maximum_allowed_roundtrip_bounds_delta_m": 3e-06,
+    "recess_volume_absolute_delta_m3": {
+      "S1-2-1": 7.998295792344123e-08,
+      "S1-2-2": 8.78237341184196e-09,
+      "S1-3-1": 1.6463320540172077e-08,
+      "S1-3-2": 3.948861360125733e-08,
+      "S1-4-1": 1.566391961693725e-07,
+      "S1-4-2": 1.5645352260951206e-07,
+      "S1-5-1": 4.915526471971354e-08,
+      "S1-5-2": 3.7167150745975874e-08,
+      "S1-6-1": 5.20844420370814e-09,
+      "S1-6-2": 8.203125229089281e-08
+    }
+  },
+  "archived_75_percent_shas": {
+    "karna": "ee93eeac6e0d762c39f4734a8e84a3653cdc3b2332060fc1b44ca06d84a80e07",
+    "pratiratha": "bd4b6721e7e20b20abddf833da92d2c7bebd6e10fa5469680d4d77d8408edc67"
+  }
+}

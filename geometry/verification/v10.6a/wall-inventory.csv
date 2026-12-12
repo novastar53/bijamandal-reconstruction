@@ -1,0 +1,84 @@
+mesh,role,instances,triangles_per_mesh,lower_elevation_m,upper_elevation_m,example_node
+access_facade,Inherited entrance,4,36,5.14,14.14,access_facade_0
+access_wall_shell_openings,Faceted wall shell and intervening fields,1,10000,10.34263,20.02684,access_wall_shell_openings
+bhadra_gavaksha_archivolt,Bhadra façade,4,2064,16.07193,19.11377,bhadra_gavaksha_archivolt_0
+bhadra_gavaksha_borders,Bhadra façade,4,1644,16.07193,19.90684,bhadra_gavaksha_borders_0
+bhadra_gavaksha_field,Bhadra façade,4,1468,16.07193,19.90684,bhadra_gavaksha_field_0
+bhadra_left_capital,Bhadra façade,4,12,22.17842,22.70842,bhadra_left_capital_0
+bhadra_left_pilaster,Bhadra façade,4,12,14.44,22.70842,bhadra_left_pilaster_0
+bhadra_left_pilaster_base,Bhadra façade,4,12,14.38,14.8,bhadra_left_pilaster_base_0
+bhadra_niche_backing,Bhadra façade,4,12,15.7,22.78842,bhadra_niche_backing_0
+bhadra_portal_cap,Bhadra façade,4,12,14.08,14.34,bhadra_portal_cap_0
+bhadra_right_capital,Bhadra façade,4,12,22.17842,22.70842,bhadra_right_capital_0
+bhadra_right_pilaster,Bhadra façade,4,12,14.44,22.70842,bhadra_right_pilaster_0
+bhadra_right_pilaster_base,Bhadra façade,4,12,14.38,14.8,bhadra_right_pilaster_base_0
+bhadra_sill_courses,Bhadra façade,4,12,14.28,15.76,bhadra_sill_courses_0
+bhadra_transition_course_1,Bhadra façade,4,12,22.64842,22.94842,bhadra_transition_course_1_0
+bhadra_transition_course_2,Bhadra façade,4,12,22.94842,23.22842,bhadra_transition_course_2_0
+bhadra_transition_course_3,Bhadra façade,4,12,23.22842,23.62842,bhadra_transition_course_3_0
+old_wall_bay_02_pilaster_shaft,Pilaster,40,176,11.45244,18.73497,old_wall_S1-2-1_02_pilaster_shaft
+old_wall_bay_03_pedestal,Pilaster,40,160,10.63316,11.45244,old_wall_S1-2-1_03_pedestal
+old_wall_bay_04_capital,Pilaster,40,160,18.73497,19.73632,old_wall_S1-2-1_04_capital
+old_wall_bay_05_niche_colonnettes,Niche frame,40,640,11.68002,13.75554,old_wall_S1-2-1_05_niche_colonnettes
+old_wall_bay_06_miniature_pavilions,Niche frame,40,360,13.77375,14.39276,old_wall_S1-2-1_06_miniature_pavilions
+old_wall_bay_07_torana_arch,Niche frame,40,1812,13.63734,15.39397,old_wall_S1-2-1_07_torana_arch
+old_wall_bay_08_torana_inner_fillet,Niche frame,40,1852,13.64178,15.2257,old_wall_S1-2-1_08_torana_inner_fillet
+old_wall_bay_12_upper_panel,Upper panel and ornament,40,20,15.63989,18.59842,old_wall_S1-2-1_12_upper_panel
+old_wall_bay_14_grasamukha_mask,Upper panel and ornament,40,11520,17.69721,18.48008,old_wall_S1-2-1_14_grasamukha_mask
+old_wall_bay_16_chain,Upper panel and ornament,40,8520,16.29532,17.80645,old_wall_S1-2-1_16_chain
+old_wall_bay_17_bell,Upper panel and ornament,40,1760,15.90389,16.42277,old_wall_S1-2-1_17_bell
+old_wall_bay_20_niche_border_beading,Niche frame,40,16640,11.96222,15.44873,old_wall_S1-2-1_20_niche_border_beading
+portal_01_structural_stone_frame,Inherited entrance,4,124,5.4025,11.815,portal_0_01_structural_stone_frame
+portal_02_threshold_0,Inherited entrance,4,20,5.14,5.23,portal_0_02_threshold_0
+portal_02_threshold_1,Inherited entrance,4,20,5.23,5.2975,portal_0_02_threshold_1
+portal_02_threshold_2,Inherited entrance,4,20,5.2975,5.4025,portal_0_02_threshold_2
+portal_03_outer_stambhas,Inherited entrance,4,360,5.4025,10.975,portal_0_03_outer_stambhas
+portal_04_spiral_shaft_carving,Inherited entrance,4,28152,6.02314,10.34686,portal_0_04_spiral_shaft_carving
+portal_05_niche_architrave_0,Inherited entrance,4,2376,11.4475,11.785,portal_0_05_niche_architrave_0
+portal_05_niche_architrave_1,Inherited entrance,4,1320,12.01,12.3475,portal_0_05_niche_architrave_1
+portal_06_lalatabimba_frame,Inherited entrance,4,176,10.3525,10.96,portal_0_06_lalatabimba_frame
+portal_07_lalatabimba_recess,Inherited entrance,4,20,10.4575,10.855,portal_0_07_lalatabimba_recess
+portal_08_floral_fascia,Inherited entrance,4,77760,11.20675,12.56575,portal_0_08_floral_fascia
+portal_figures_guardian_-1,Inherited entrance,4,4160,5.4175,6.13,portal_0_figures_guardian_-1
+portal_figures_guardian_1,Inherited entrance,4,4160,5.4175,6.13,portal_0_figures_guardian_1
+portal_figures_jamb_2,Inherited entrance,4,9600,6.4416,10.13845,portal_0_figures_jamb_2
+portal_figures_jamb_4,Inherited entrance,4,10560,6.4416,10.5244,portal_0_figures_jamb_4
+portal_figures_lintel_row_0,Inherited entrance,4,8640,11.47,11.7325,portal_0_figures_lintel_row_0
+portal_figures_lintel_row_1,Inherited entrance,4,4800,12.0325,12.295,portal_0_figures_lintel_row_1
+portal_jamb_1_fillet_0,Inherited entrance,4,124,5.4025,10.30345,portal_0_jamb_1_fillet_0
+portal_jamb_1_fillet_1,Inherited entrance,4,124,5.4025,10.42993,portal_0_jamb_1_fillet_1
+portal_jamb_1_lower_panels,Inherited entrance,4,352,5.47,6.2275,portal_0_jamb_1_lower_panels
+portal_jamb_1_spiral_foliage,Inherited entrance,4,80776,6.28746,10.39989,portal_0_jamb_1_spiral_foliage
+portal_jamb_1_stone,Inherited entrance,4,124,5.4025,10.43188,portal_0_jamb_1_stone
+portal_jamb_2_figure_frames,Inherited entrance,4,3520,6.41809,10.18546,portal_0_jamb_2_figure_frames
+portal_jamb_2_fillet_0,Inherited entrance,4,124,5.4025,10.45783,portal_0_jamb_2_fillet_0
+portal_jamb_2_fillet_1,Inherited entrance,4,124,5.4025,10.58431,portal_0_jamb_2_fillet_1
+portal_jamb_2_lintel_flowers,Inherited entrance,4,18240,10.45753,10.56061,portal_0_jamb_2_lintel_flowers
+portal_jamb_2_lower_panels,Inherited entrance,4,352,5.47,6.2275,portal_0_jamb_2_lower_panels
+portal_jamb_2_stone,Inherited entrance,4,124,5.4025,10.58626,portal_0_jamb_2_stone
+portal_jamb_3_fillet_0,Inherited entrance,4,124,5.4025,10.61221,portal_0_jamb_3_fillet_0
+portal_jamb_3_fillet_1,Inherited entrance,4,124,5.4025,10.73869,portal_0_jamb_3_fillet_1
+portal_jamb_3_lower_panels,Inherited entrance,4,352,5.47,6.2275,portal_0_jamb_3_lower_panels
+portal_jamb_3_spiral_foliage,Inherited entrance,4,93696,6.28746,10.70865,portal_0_jamb_3_spiral_foliage
+portal_jamb_3_stone,Inherited entrance,4,124,5.4025,10.74064,portal_0_jamb_3_stone
+portal_jamb_4_figure_frames,Inherited entrance,4,3872,6.41809,10.57141,portal_0_jamb_4_figure_frames
+portal_jamb_4_fillet_0,Inherited entrance,4,124,5.4025,10.76659,portal_0_jamb_4_fillet_0
+portal_jamb_4_fillet_1,Inherited entrance,4,124,5.4025,10.89307,portal_0_jamb_4_fillet_1
+portal_jamb_4_lintel_flowers,Inherited entrance,4,24000,10.76629,10.86937,portal_0_jamb_4_lintel_flowers
+portal_jamb_4_lower_panels,Inherited entrance,4,352,5.47,6.2275,portal_0_jamb_4_lower_panels
+portal_jamb_4_stone,Inherited entrance,4,124,5.4025,10.89502,portal_0_jamb_4_stone
+portal_jamb_5_fillet_0,Inherited entrance,4,124,5.4025,10.92097,portal_0_jamb_5_fillet_0
+portal_jamb_5_fillet_1,Inherited entrance,4,124,5.4025,11.04745,portal_0_jamb_5_fillet_1
+portal_jamb_5_lower_panels,Inherited entrance,4,352,5.47,6.2275,portal_0_jamb_5_lower_panels
+portal_jamb_5_spiral_foliage,Inherited entrance,4,104998,6.28746,11.01741,portal_0_jamb_5_spiral_foliage
+portal_jamb_5_stone,Inherited entrance,4,124,5.4025,11.0494,portal_0_jamb_5_stone
+portal_lintel_00,Inherited entrance,4,20,11.14,11.23,portal_0_lintel_00
+portal_lintel_01,Inherited entrance,4,20,11.23,11.305,portal_0_lintel_01
+portal_lintel_02,Inherited entrance,4,20,11.305,11.41,portal_0_lintel_02
+portal_lintel_03,Inherited entrance,4,20,11.41,11.83,portal_0_lintel_03
+portal_lintel_04,Inherited entrance,4,20,11.83,11.905,portal_0_lintel_04
+portal_lintel_05,Inherited entrance,4,20,11.905,11.9725,portal_0_lintel_05
+portal_lintel_06,Inherited entrance,4,20,11.9725,12.4,portal_0_lintel_06
+portal_lintel_07,Inherited entrance,4,20,12.4,12.475,portal_0_lintel_07
+portal_lintel_08,Inherited entrance,4,20,12.475,12.55,portal_0_lintel_08
+portal_lintel_09,Inherited entrance,4,20,12.55,12.64,portal_0_lintel_09
