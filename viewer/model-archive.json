@@ -125,6 +125,44 @@
         "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
         "path": "docs/v10.6e-production-models.sha256"
       }
+    },
+    {
+      "version": "v10.4c",
+      "sourceCommit": "f9dc6bea15159e4a3999a31f08a5f8ad4fa266b6",
+      "tag": "archive-v10.4c",
+      "sourcePaths": [
+        "docs/provenance.md",
+        "docs/v10.4c-density-integration.md",
+        "geometry/verification/v10.4c-integration",
+        "docs/figures/v10.4c-four-face-comparison.png"
+      ],
+      "assets": [
+        {
+          "hypothesis": "H1",
+          "heightM": 82.49,
+          "bytes": 25370072,
+          "sha256": "e88f1a191abb6254f656974ec695fc02eb971fe9b2b76a60af6f731acdb35f80",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.4c/v10.4c-h1.glb"
+        },
+        {
+          "hypothesis": "H2",
+          "heightM": 85.76,
+          "bytes": 25609420,
+          "sha256": "2c4066bad44ed916c380219ee2472c6aef3c6ae116d62834583423e9012bc775",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.4c/v10.4c-h2.glb"
+        },
+        {
+          "hypothesis": "H3",
+          "heightM": 96.29,
+          "bytes": 31178356,
+          "sha256": "eafd7058336ffea8bf26588290f4735680816443571fd31dc0f7897bcd19e38c",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.4c/v10.4c-h3.glb"
+        }
+      ],
+      "approvedChecksums": {
+        "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
+        "path": "docs/v10.6e-production-models.sha256"
+      }
     }
   ]
 }

@@ -1,16 +1,15 @@
 import { existsSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
-test('v10.8d review renders all three hypotheses with independent layers and sections', async ({ page }) => {
-  test.skip(Boolean(process.env.BIJAMANDAL_VIEWER_URL) || !existsSync('dist/generated/v10.8d-h1.glb'),
-    'Requires the local v10.8d review build.');
+test('v10.8d renders all three hypotheses with independent layers and sections', async ({ page }) => {
+  test.skip(!process.env.BIJAMANDAL_VIEWER_URL && !existsSync('dist/generated/v10.8d-h1.glb'),
+    'Requires the v10.8d model bundle.');
   const failures = [];
   page.on('pageerror', error => failures.push(error.message));
   await page.goto('./');
   const choice = page.getByLabel('Model version');
   const stats = page.locator('#stats');
-  await expect(choice).toHaveValue('v10.6e-h1');
-  await expect(choice.getByRole('option')).toHaveCount(12);
+  await expect(choice).toHaveValue('v10.8d-h1');
   const canvas = page.locator('#canvas');
   const cut = page.getByLabel('Cut plane');
   const independent = ['Gavākṣa jāla', 'Mahānāsī', 'Jaṅghā detail', 'Wall & portals', 'Platform & stairs'];
@@ -18,9 +17,8 @@ test('v10.8d review renders all three hypotheses with independent layers and sec
   const crown = page.getByRole('checkbox', { name: 'Crown', exact: true });
 
   for (const [id, height] of [['h1', '82.49'], ['h2', '85.76'], ['h3', '96.29']]) {
-    const response = page.waitForResponse(res => res.ok() && res.url().endsWith(`/v10.8d-${id}.glb`));
-    await choice.selectOption(`v10.8d-${id}`);
-    await response;
+    if (await choice.inputValue() !== `v10.8d-${id}`) await choice.selectOption(`v10.8d-${id}`);
+    await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
     await expect(page.getByLabel('Surface material').getByRole('option')).toHaveCount(4);
     await expect(page.locator('#status')).toBeEmpty();
     await expect(page.locator('#height')).toHaveText(`${height} m`);

@@ -1,10 +1,11 @@
 import { existsSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
+import { activeModelCatalog, archivedModelCatalog, defaultModel } from '../viewer/model-catalog.js';
 import modelArchive from '../viewer/model-archive.json' with { type: 'json' };
 
 const live = Boolean(process.env.BIJAMANDAL_VIEWER_URL);
-const hasModels = live || existsSync('dist/generated/v10.6e-h1.glb');
+const hasModels = live || existsSync('dist/generated/' + defaultModel + '.glb');
 const hasReviewModels = !live && existsSync('dist/generated/v10.1.glb');
 const archive = process.env.BIJAMANDAL_ARCHIVE_GLB || 'viewer/models/bijamandal_v10_0_access.glb';
 
@@ -38,7 +39,7 @@ test('compares each refined hypothesis with its v10.2 baseline at the same ortho
   const compare = page.getByRole('button', { name: 'Compare at same scale' });
   const scale = page.locator('#scale-bar');
   await expect(page.locator('#height')).toHaveText('82.49 m');
-  await expect(choice).toHaveValue('v10.6e-h1');
+  await expect(choice).toHaveValue(defaultModel);
   await choice.selectOption('v10.3-h1');
   await expect(page.getByLabel('Gavākṣa jāla')).toHaveCount(0);
   await page.getByLabel('Show markers on model').uncheck();
@@ -188,7 +189,7 @@ test('archive links work from the keyboard and retired models are separate from 
 });
 
 test('renders v10.4c with its independent instanced gavākṣa jāla toggle', async ({ page }) => {
-  test.skip(!hasModels, 'Run npm run build:models for the production viewer.');
+  test.skip(!hasReviewModels, 'Run npm run build:review with the restored v10.4c archive.');
   test.setTimeout(150_000);
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
@@ -197,7 +198,7 @@ test('renders v10.4c with its independent instanced gavākṣa jāla toggle', as
   const stats = page.locator('#stats');
   const jala = page.getByLabel('Gavākṣa jāla', { exact: true });
   const spine = page.getByLabel('Mahānāsīs & latās', { exact: true });
-  await expect(choice).toHaveValue('v10.6e-h1');
+  await expect(choice).toHaveValue(defaultModel);
   await page.getByText('Display', { exact: true }).click();
   const drawCalls = async () => Number((await stats.textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
@@ -219,7 +220,7 @@ test('renders v10.4c with its independent instanced gavākṣa jāla toggle', as
   expect(errors).toEqual([]);
 });
 
-test('production v10.6e loads three heights, independently toggles ornament and opens all active models', async ({ page }) => {
+test('production v10.8d loads three heights, independently toggles ornament and opens all active models', async ({ page }) => {
   test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
   test.setTimeout(300_000);
   const errors = [];
@@ -232,11 +233,11 @@ test('production v10.6e loads three heights, independently toggles ornament and 
   const supports = page.getByRole('checkbox', { name: 'Latā spine, rails & seats', exact: true });
   const section = page.getByLabel('Cut plane');
   const calls = async () => Number((await page.locator('#stats').textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
-  await expect(choice).toHaveValue('v10.6e-h1');
-  const expectedModels = hasReviewModels ? 17 : existsSync('dist/generated/v10.8d-h1.glb') ? 12 : 9;
+  await expect(choice).toHaveValue(defaultModel);
+  const expectedModels = activeModelCatalog.length + (hasReviewModels ? archivedModelCatalog.length : 0);
   await expect(choice.locator('option[value^="v10."]')).toHaveCount(expectedModels);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
-    if (await choice.inputValue() !== `v10.6e-${id}`) await choice.selectOption(`v10.6e-${id}`);
+    if (await choice.inputValue() !== `v10.8d-${id}`) await choice.selectOption(`v10.8d-${id}`);
     await expect(mahanasi).toBeChecked();
     await expect(page.locator('#height')).toHaveText(height);
     await page.getByRole('button', { name: 'Side', exact: true }).click();
@@ -263,14 +264,14 @@ test('production v10.6e loads three heights, independently toggles ornament and 
     await section.selectOption('');
   }
   for (const [version, height] of [
-    ...['v10.4c', 'v10.5d'].flatMap(release =>
+    ...['v10.5d', 'v10.6e'].flatMap(release =>
       [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']].map(([id, height]) => [`${release}-${id}`, height])),
   ]) {
     await choice.selectOption(version);
     await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
     await expect(choice).toHaveValue(version);
     await expect(page.locator('#height')).toHaveText(height);
-    await expect(mahanasi).toHaveCount(version.startsWith('v10.5d-') ? 1 : 0);
+    await expect(mahanasi).toHaveCount(1);
     await expect(page.getByRole('alert')).toBeHidden();
   }
   await expect(page.getByRole('alert')).toBeHidden();
@@ -337,11 +338,11 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
   expect(glbs).toHaveLength(1);
   await material.selectOption('basalt');
   await expect(page.locator('#surface-note')).toHaveText('Alternative visualisation. Basalt is not established for this reconstruction.');
-  await page.getByLabel('Model version').selectOption('v10.4c-h1');
+  await page.getByLabel('Model version').selectOption('v10.5d-h1');
   await expect(page.locator('#status')).toBeEmpty();
   await expect(material).toHaveValue('basalt');
   await expect(quality).toHaveValue('high');
-  await expect(page.getByRole('checkbox', { name: 'Mahānāsīs & latās', exact: true })).toBeChecked();
+  await expect(page.getByRole('checkbox', { name: 'Latā spine, rails & seats', exact: true })).toBeChecked();
   await expect(page.getByRole('alert')).toBeHidden();
   expect(errors).toEqual([]);
 });
@@ -384,7 +385,7 @@ test('stone release shares lazy maps across rapid surface changes and repeated m
     await material.selectOption('fresh');
     await expect(page.locator('#surface-note')).toBeHidden();
     expect((await canvas.screenshot()).equals(basalt)).toBe(false);
-    for (const [id, height] of [['v10.5d-h3', '96.29 m'], ['v10.4c-h1', '82.49 m'], ['v10.5d-h3', '96.29 m']]) {
+    for (const [id, height] of [['v10.5d-h3', '96.29 m'], ['v10.6e-h1', '82.49 m'], ['v10.5d-h3', '96.29 m']]) {
       await choice.selectOption(id);
       await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
       await expect(choice).toHaveValue(id);
@@ -534,7 +535,7 @@ test('production jaṅghā toggles separately from its structural wall on all th
     const stats = await page.locator('#stats').textContent();
     return Number(stats.split(' draw calls')[0].replace(/\D/g, ''));
   };
-  await expect(choice).toHaveValue('v10.6e-h1');
+  await expect(choice).toHaveValue(defaultModel);
   await expect(choice.locator('option[value^="v10.6e-"]')).toHaveCount(3);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
     await choice.selectOption(`v10.6e-${id}`);
