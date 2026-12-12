@@ -1,0 +1,658 @@
+{
+  "approvedSHA256": "7855e2bd1b51c808e5d21d10c970dfba120ab189977a281731656cd656453a59",
+  "sourceSize": 42604196,
+  "proxySize": 27913896,
+  "sourceTriangles": 26488366,
+  "proxyTriangles": 18228838,
+  "acceptedMeshes": 73,
+  "perMesh": [
+    {
+      "sample": "kutastambha_b2_S1-2",
+      "instances": 4,
+      "sourceTriangles": 67976,
+      "proxyTriangles": 32628,
+      "localBoundsDeviationM": 0.00023174285888671875,
+      "acceptedToTrial": false
+    },
+    {
+      "sample": "kutastambha_b2_N1-1",
+      "instances": 4,
+      "sourceTriangles": 22050,
+      "proxyTriangles": 10584,
+      "localBoundsDeviationM": 0.0000152587890625,
+      "acceptedToTrial": false
+    },
+    {
+      "sample": "kutastambha_b2_S1-3",
+      "instances": 4,
+      "sourceTriangles": 67976,
+      "proxyTriangles": 32628,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b2_N1-2",
+      "instances": 4,
+      "sourceTriangles": 22050,
+      "proxyTriangles": 10584,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b2_S1-4",
+      "instances": 4,
+      "sourceTriangles": 67976,
+      "proxyTriangles": 32628,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b2_N1-3",
+      "instances": 4,
+      "sourceTriangles": 22050,
+      "proxyTriangles": 10584,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b2_S1-5",
+      "instances": 4,
+      "sourceTriangles": 67976,
+      "proxyTriangles": 32628,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b2_N1-4",
+      "instances": 4,
+      "sourceTriangles": 22050,
+      "proxyTriangles": 10584,
+      "localBoundsDeviationM": 0.00001049041748046875,
+      "acceptedToTrial": false
+    },
+    {
+      "sample": "kutastambha_b2_S1-6",
+      "instances": 4,
+      "sourceTriangles": 67976,
+      "proxyTriangles": 32628,
+      "localBoundsDeviationM": 0.00023174285888671875,
+      "acceptedToTrial": false
+    },
+    {
+      "sample": "kutastambha_b3_S1-2",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b3_N1-1",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b3_S1-3",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 9.5367431640625e-7,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b3_N1-2",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b3_S1-4",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b3_N1-3",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b3_S1-5",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 9.5367431640625e-7,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b3_N1-4",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b3_S1-6",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b4_S1-2",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b4_N1-1",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b4_S1-3",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b4_N1-2",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b4_S1-4",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b4_N1-3",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b4_S1-5",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b4_N1-4",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b4_S1-6",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b5_S1-2",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b5_N1-1",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b5_S1-3",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0.00014257431030273438,
+      "acceptedToTrial": false
+    },
+    {
+      "sample": "kutastambha_b5_N1-2",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b5_S1-4",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b5_N1-3",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b5_S1-5",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0.00014257431030273438,
+      "acceptedToTrial": false
+    },
+    {
+      "sample": "kutastambha_b5_N1-4",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b5_S1-6",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b6_S1-2",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b6_N1-1",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b6_S1-3",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b6_N1-2",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b6_S1-4",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b6_N1-3",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b6_S1-5",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b6_N1-4",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b6_S1-6",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b7_S1-2",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0.00005316734313964844,
+      "acceptedToTrial": false
+    },
+    {
+      "sample": "kutastambha_b7_N1-1",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b7_S1-3",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b7_N1-2",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b7_S1-4",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b7_N1-3",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b7_S1-5",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b7_N1-4",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b7_S1-6",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0.00005316734313964844,
+      "acceptedToTrial": false
+    },
+    {
+      "sample": "kutastambha_b8_S1-2",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b8_N1-1",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b8_S1-3",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b8_N1-2",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b8_S1-4",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b8_N1-3",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b8_S1-5",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b8_N1-4",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b8_S1-6",
+      "instances": 4,
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b9_S1-2",
+      "instances": 4,
+      "sourceTriangles": 68080,
+      "proxyTriangles": 32678,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b9_N1-1",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b9_S1-3",
+      "instances": 4,
+      "sourceTriangles": 68064,
+      "proxyTriangles": 32670,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b9_N1-2",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b9_S1-4",
+      "instances": 4,
+      "sourceTriangles": 68048,
+      "proxyTriangles": 32662,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b9_N1-3",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b9_S1-5",
+      "instances": 4,
+      "sourceTriangles": 68056,
+      "proxyTriangles": 32666,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b9_N1-4",
+      "instances": 4,
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "kutastambha_b9_S1-6",
+      "instances": 4,
+      "sourceTriangles": 68080,
+      "proxyTriangles": 32678,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "jangha_v10_6e_S1-2-1--upper-facing",
+      "instances": 8,
+      "sourceTriangles": 62868,
+      "proxyTriangles": 30176,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "jangha_v10_6e_S1-2-1--pediment-rim",
+      "instances": 8,
+      "sourceTriangles": 2166,
+      "proxyTriangles": 1038,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "jangha_v10_6e_S1-2-1--pediment-relief",
+      "instances": 8,
+      "sourceTriangles": 35402,
+      "proxyTriangles": 16992,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "jangha_v10_6e_S1-2-2--upper-facing",
+      "instances": 24,
+      "sourceTriangles": 62868,
+      "proxyTriangles": 30176,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "jangha_v10_6e_S1-2-2--pediment-rim",
+      "instances": 24,
+      "sourceTriangles": 2166,
+      "proxyTriangles": 1038,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "jangha_v10_6e_S1-2-2--pediment-relief",
+      "instances": 24,
+      "sourceTriangles": 35402,
+      "proxyTriangles": 16992,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "jangha_v10_6e_S1-4-1--upper-facing",
+      "instances": 8,
+      "sourceTriangles": 62868,
+      "proxyTriangles": 30176,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "jangha_v10_6e_S1-4-1--pediment-rim",
+      "instances": 8,
+      "sourceTriangles": 2368,
+      "proxyTriangles": 1136,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    },
+    {
+      "sample": "jangha_v10_6e_S1-4-1--pediment-relief",
+      "instances": 8,
+      "sourceTriangles": 36282,
+      "proxyTriangles": 17414,
+      "localBoundsDeviationM": 0,
+      "acceptedToTrial": true
+    }
+  ]
+}

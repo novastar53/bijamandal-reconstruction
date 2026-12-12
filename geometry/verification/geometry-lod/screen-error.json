@@ -1,0 +1,20 @@
+{
+  "distant": {
+    "vertical_span_m": 145,
+    "union_pixels": 100758,
+    "silhouette_iou": 1.0,
+    "mae_rgb": 0.038369161753905395,
+    "pixels_over_12_fraction": 0.0009329284027074774,
+    "threshold_channel": 12,
+    "background_cutoff": 248
+  },
+  "close": {
+    "vertical_span_m": 25,
+    "union_pixels": 875675,
+    "silhouette_iou": 1.0,
+    "mae_rgb": 0.04505743188587851,
+    "pixels_over_12_fraction": 0.000668056071030919,
+    "threshold_channel": 12,
+    "background_cutoff": 248
+  }
+}
