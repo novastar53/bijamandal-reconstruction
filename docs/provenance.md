@@ -194,3 +194,7 @@ The reviewed canopy and two roof envelopes anchor the first-bhūmi integration. 
 ### v10.8d release acceptance
 
 Architectural review accepted the matched assemblies and six numerical export audits at `7fa6e15`. The production release uses those three optimized byte streams. The first-bhūmi roofs retain the smooth collars and the approved footprint and height datums. The summit retains the articulated stone terminal and 36-rib āmalaka. Both ribbed local crests and the comparative metal terminal remain documented options. [Integration report](research/v10.8d-integrated-roofs-and-crown.md) · [Production checksum ledger](v10.8d-production-models.sha256)
+
+### v10.9a cardinal approach selected for local study
+
+Architectural review selected Alternative A's continuous storey and archived the independent wall pavilion. Udayeśvara informs the relationship between the framed wall niche and the larger cardinal head, with Un and Gondeśvara supplying comparative moulding and framing evidence. The measured recess and bearing in the west study describe the model. The site records do not establish those dimensions. ASI records seven excavated south steps. The west stair remains a project constraint, and the original wall passage is unresolved. Detailed west geometry remains under architectural review. [Cardinal study](research/v10.9b-devakostha.md) · [Access evidence](research/v10.9-entrance-orientation.md) · [PR #54](https://github.com/novastar53/bijamandal-reconstruction/pull/54)
