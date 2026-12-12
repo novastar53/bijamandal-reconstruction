@@ -26,6 +26,7 @@ For the first comparison, pick eave edge, springing point, maximum width, crest 
 ## Independent review packages
 
 - [v10.8a first-bhūmi roof and quadrant](v10.8a-first-bhumi-roof.md)
-- [v10.8b summit crown and material alternatives](v10.8b-summit-crown.md)
+- [v10.8b summit crown, material alternatives and integration preparation](v10.8b-summit-crown.md)
+- [v10.8c first-bhūmi ornament, local crests and complete underside bearings](v10.8c-first-bhumi-ornament.md)
 
 The studies have independent generators, verification files and matched plates. The v10.6e production models and viewer remain the reference for both reviews.
