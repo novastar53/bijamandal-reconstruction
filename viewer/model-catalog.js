@@ -4,6 +4,7 @@ import archive from './model-archive.json' with { type: 'json' };
 // Add each approved architectural release at the top. The older releases stay
 // registered so the review build can restore and compare them at the same scale.
 const releases = [
+  ['v10.8d', 'first-bhūmi roofs and summit crown'],
   ['v10.6e', 'integrated jaṅghā'],
   ['v10.5d', 'cardinal mahānāsīs'],
   ['v10.4c', 'cardinal latās'],
@@ -20,7 +21,6 @@ function releaseModels([version, description]) {
 }
 
 export const activeModelCatalog = releases.slice(0, 3).flatMap(releaseModels);
-export const v108dReviewCatalog = releaseModels(['v10.8d', 'first-bhūmi and summit review']);
 export const hypotheses = releases.filter(([version]) => ['v10.2', 'v10.3'].includes(version)).flatMap(releaseModels);
 export const archivedModelCatalog = [
   ...releases.slice(3).flatMap(releaseModels),
@@ -28,7 +28,7 @@ export const archivedModelCatalog = [
   { id: 'v10.0', label: 'v10.0 baseline', bhumis: 7, targetHeightM: 82.49 },
 ];
 export const archiveReleases = archive.releases.toReversed();
-export const approvedChecksums = '../docs/v10.6e-production-models.sha256';
+export const approvedChecksums = '../docs/v10.8d-production-models.sha256';
 export const defaultModel = activeModelCatalog[0].id;
 
 const archivedIds = new Set(archive.releases.flatMap(({ assets }) =>

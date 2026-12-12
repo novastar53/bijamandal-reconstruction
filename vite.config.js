@@ -1,14 +1,12 @@
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
-import { activeModelCatalog, archivedModelCatalog, v108dReviewCatalog } from './viewer/model-catalog.js';
+import { activeModelCatalog, archivedModelCatalog } from './viewer/model-catalog.js';
 
 export default defineConfig(({ command, mode }) => {
   const archiveReview = mode === 'review';
-  const roofCrownReview = mode === 'v10.8d-review';
-  const includeModels = mode === 'reconstruction' || archiveReview || roofCrownReview;
-  const modelCatalog = archiveReview ? [...activeModelCatalog, ...archivedModelCatalog] :
-    roofCrownReview ? [...v108dReviewCatalog, ...activeModelCatalog] : activeModelCatalog;
+  const includeModels = mode === 'reconstruction' || archiveReview;
+  const modelCatalog = archiveReview ? [...activeModelCatalog, ...archivedModelCatalog] : activeModelCatalog;
   return {
     root: fileURLToPath(new URL('./viewer/', import.meta.url)),
     base: './',
@@ -16,7 +14,6 @@ export default defineConfig(({ command, mode }) => {
     define: {
       __MODEL_BUNDLE__: command === 'serve' || includeModels,
       __ARCHIVE_REVIEW__: archiveReview,
-      __V108D_REVIEW__: roofCrownReview,
     },
     build: {
       outDir: fileURLToPath(new URL('./dist/', import.meta.url)),
