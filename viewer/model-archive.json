@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "repository": "novastar53/bijamandal-reconstruction",
+  "releases": [
+    {
+      "version": "v10.0",
+      "sourceCommit": "a3e3767b5610adb525d3928dc660f5a2ab03dcb1",
+      "tag": "archive-v10.0",
+      "sourcePaths": [
+        "docs/provenance.md",
+        "geometry/bijamandal_v10_0_checks.json",
+        "viewer/poster.png"
+      ],
+      "assets": [
+        {
+          "hypothesis": null,
+          "heightM": 82.49,
+          "bytes": 12352696,
+          "sha256": "622ddaceea5f9880504760c1e165d10a1bc37b82b91a8c989e679b26d4495573",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.0/v10.0.glb"
+        }
+      ],
+      "approvedChecksums": {
+        "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
+        "path": "docs/v10.6e-production-models.sha256"
+      }
+    },
+    {
+      "version": "v10.1",
+      "sourceCommit": "bc86c8eecca69bae04fb48b4985b9d45439494f7",
+      "tag": "archive-v10.1",
+      "sourcePaths": [
+        "docs/provenance.md",
+        "geometry/bijamandal_v10_0_checks.json",
+        "geometry/bijamandal_v10_1_bhadras.py",
+        "viewer/poster.png"
+      ],
+      "assets": [
+        {
+          "hypothesis": null,
+          "heightM": 82.49,
+          "bytes": 12399408,
+          "sha256": "eadb1ab8f888066054817c932eac604e013feb213b672aec88b08c725a64f9b2",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.1/v10.1.glb"
+        }
+      ],
+      "approvedChecksums": {
+        "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
+        "path": "docs/v10.6e-production-models.sha256"
+      }
+    },
+    {
+      "version": "v10.2",
+      "sourceCommit": "2249e7ee447b5a1d09d0377f57f2fda4ea3f4520",
+      "tag": "archive-v10.2",
+      "sourcePaths": [
+        "docs/provenance.md",
+        "geometry/verification/v10.2",
+        "docs/figures/v10.2-elevations.png"
+      ],
+      "assets": [
+        {
+          "hypothesis": "H1",
+          "heightM": 82.49,
+          "bytes": 12383788,
+          "sha256": "6db18fae8d086dff7ee659e4f6e20c84b488c202bdb4c639bf5a2054be64d069",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.2/v10.2-h1.glb"
+        },
+        {
+          "hypothesis": "H2",
+          "heightM": 85.76,
+          "bytes": 12385588,
+          "sha256": "24722c72638dcbba769a6c513a0a27b351df97c423ac85a6aeb09490bd15228c",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.2/v10.2-h2.glb"
+        },
+        {
+          "hypothesis": "H3",
+          "heightM": 96.29,
+          "bytes": 13780728,
+          "sha256": "d288991a296c94773baed1f17ccc4e11bf6099a3ed7ab5f7de0410243ea571c1",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.2/v10.2-h3.glb"
+        }
+      ],
+      "approvedChecksums": {
+        "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
+        "path": "docs/v10.6e-production-models.sha256"
+      }
+    },
+    {
+      "version": "v10.3",
+      "sourceCommit": "e6e92a4da879a0100d678afe6f25fff99616b52d",
+      "tag": "archive-v10.3",
+      "sourcePaths": [
+        "docs/provenance.md",
+        "geometry/verification/v10.3",
+        "geometry/verification/v10.3-review",
+        "geometry/verification/v10.3b-review",
+        "docs/figures/v10.3-full-elevations.png",
+        "docs/figures/v10.3-quadrant-baseline-comparison.png"
+      ],
+      "assets": [
+        {
+          "hypothesis": "H1",
+          "heightM": 82.49,
+          "bytes": 22415956,
+          "sha256": "82c8e547a302b65109ecf109c0748622e541ad54adc8974f0b76bc4ac22b0a1f",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.3/v10.3-h1.glb"
+        },
+        {
+          "hypothesis": "H2",
+          "heightM": 85.76,
+          "bytes": 22438032,
+          "sha256": "1e600a318d5dae71b49270e4dca0b98676f540b3756148d379c9cbb0a0f277ba",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.3/v10.3-h2.glb"
+        },
+        {
+          "hypothesis": "H3",
+          "heightM": 96.29,
+          "bytes": 27141532,
+          "sha256": "30bdf3dfb0d6360c68450ddb67b31e4d1df725a0c31af18e673512374cb6ab6a",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.3/v10.3-h3.glb"
+        }
+      ],
+      "approvedChecksums": {
+        "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
+        "path": "docs/v10.6e-production-models.sha256"
+      }
+    }
+  ]
+}

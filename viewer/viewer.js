@@ -1,6 +1,6 @@
 import { LoadingManager, Vector3 } from 'three';
 import { annotations, layers } from './architecture.js';
-import { defaultModel, modelCatalog } from './model-catalog.js';
+import { activeModelCatalog, archivedModelCatalog, archiveReleases, defaultModel } from './model-catalog.js';
 import { createStage, disposeScene } from './scene.js';
 import { daylight } from './stone-lighting.js';
 import { stonePresets } from './stone-materials.js';
@@ -12,6 +12,7 @@ const error = $('stage-error');
 const views = [...document.querySelectorAll('[data-view]')];
 const position = new Vector3();
 const projected = new Vector3();
+const modelCatalog = __ARCHIVE_REVIEW__ ? [...activeModelCatalog, ...archivedModelCatalog] : activeModelCatalog;
 const comparisonHeight = Math.max(...modelCatalog.map((model) => model.targetHeightM));
 const fractions = new Map([[0.25, '¼'], [0.375, '⅜'], [1.125, '1⅛'], [1.5, '1½'], [2, '2']]);
 let stage;
@@ -286,6 +287,32 @@ function loadVersion(version) {
   });
 }
 
+function populateArchive() {
+  for (const { version, assets, tag } of archiveReleases) {
+    const release = document.createElement('li');
+    const releaseLink = document.createElement('a');
+    releaseLink.href = new URL('../../tag/' + tag, assets[0].url).href;
+    releaseLink.textContent = version + ' release and source records';
+    release.append(releaseLink);
+
+    const downloads = document.createElement('ul');
+    for (const asset of assets) {
+      const item = document.createElement('li');
+      const download = document.createElement('a');
+      download.href = asset.url;
+      download.textContent = [
+        [version, asset.hypothesis].filter(Boolean).join(' '),
+        'GLB',
+        (asset.bytes / 1e6).toFixed(1) + ' MB',
+      ].join(' · ');
+      item.append(download);
+      downloads.append(item);
+    }
+    release.append(downloads);
+    $('archive-releases').append(release);
+  }
+}
+
 function initialize() {
   const preferCompressed = new URLSearchParams(window.location.search).get('stoneTextures') !== 'webp';
   stage = createStage(canvas, updateFrame, { preferCompressed });
@@ -392,6 +419,7 @@ function initialize() {
   else status.textContent = 'Open a local GLB to explore the model.';
 }
 
+populateArchive();
 try {
   initialize();
 } catch {
