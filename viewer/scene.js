@@ -30,13 +30,17 @@ export function disposeScene(root) {
   for (const resource of [...geometries, ...materials, ...textures]) resource.dispose();
 }
 
-function architectureGroups(source) {
+function architectureGroups(source, study = false) {
   const root = new THREE.Group();
   const groups = new Map();
   const repeats = new Map();
+  function record(batch, names) {
+    if (study) batch.userData.studySources = names;
+  }
   source.updateMatrixWorld(true);
   source.traverseVisible((mesh) => {
     if (!mesh.isMesh && !mesh.isLine && !mesh.isPoints) return;
+    const name = study ? mesh.userData.studyNodeName ?? mesh.name : mesh.name;
     const key = layerOf(mesh.name);
     if (!groups.has(key)) {
       const group = new THREE.Group();
@@ -49,6 +53,7 @@ function architectureGroups(source) {
       const copy = mesh.clone(false);
       copy.matrix.copy(mesh.matrixWorld);
       copy.matrixAutoUpdate = false;
+      record(copy, [name]);
       group.add(copy);
       return;
     }
@@ -56,26 +61,31 @@ function architectureGroups(source) {
     const batchable = mesh.isMesh && mesh.matrixWorld.determinant() > 0 && !mesh.isSkinnedMesh &&
       !mesh.morphTargetInfluences && !Array.isArray(mesh.material);
     if (batchable && repeats.has(id)) {
-      repeats.get(id).matrices.push(mesh.matrixWorld.clone());
+      const entry = repeats.get(id);
+      entry.matrices.push(mesh.matrixWorld.clone());
+      if (study) entry.names.push(name);
     } else if (batchable) {
-      repeats.set(id, { group, mesh, matrices: [mesh.matrixWorld.clone()] });
+      repeats.set(id, { group, mesh, matrices: [mesh.matrixWorld.clone()], names: study ? [name] : null });
     } else {
       const copy = mesh.clone(false);
       copy.matrix.copy(mesh.matrixWorld);
       copy.matrixAutoUpdate = false;
+      record(copy, [name]);
       group.add(copy);
     }
   });
-  for (const { group, mesh, matrices } of repeats.values()) {
+  for (const { group, mesh, matrices, names } of repeats.values()) {
     if (matrices.length === 1) {
       const copy = mesh.clone(false);
       copy.matrix.copy(matrices[0]);
       copy.matrixAutoUpdate = false;
+      record(copy, names);
       group.add(copy);
     } else {
       const instances = new THREE.InstancedMesh(mesh.geometry, mesh.material, matrices.length);
       matrices.forEach((matrix, index) => instances.setMatrixAt(index, matrix));
       instances.computeBoundingSphere();
+      record(instances, names);
       group.add(instances);
     }
   }
@@ -161,7 +171,11 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     if (frame !== null) return;
     frame = requestAnimationFrame(() => {
       if (model && controls.autoRotate) controls.update();
-      if (profileFrame) profileFrame(draw);
+      if (profileFrame) profileFrame(draw, {
+        root: model?.root, camera, pixels: canvas.height,
+        requiresOriginal: clipping || Boolean(comparisonHeight),
+        shadowDirty: updateShadow, textures: renderer.info.memory.textures,
+      });
       else draw();
       if (model) onFrame(camera, renderer.info.render, clipping ? clippingPlane : null);
       frame = null;
@@ -251,7 +265,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   }
 
   function setModel(source, canonical) {
-    const next = architectureGroups(source);
+    const next = architectureGroups(source, Boolean(profileFrame));
     const nextBounds = new THREE.Box3().setFromObject(next.root);
     if (nextBounds.isEmpty() || !Number.isFinite(nextBounds.getSize(new THREE.Vector3()).length())) {
       disposeScene(next.root);

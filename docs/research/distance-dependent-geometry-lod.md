@@ -2,6 +2,8 @@
 
 The first experiment for [issue #29](https://github.com/novastar53/bijamandal-reconstruction/issues/29) compares a separately generated H3 proxy with the approved v10.8d H3 GLB. The approved original is checked before and after. The proxy simplifies only repeated upper kūṭastambhas and jaṅghā details. A candidate mesh is kept in the experiment only if it reduces triangles and its local bounds match within 0.00001 m. The full H3 scene bounds and architecture layer list match on reload. The whole tower, cardinal panels, roof seats, wall shell and crown use their original meshes.
 
+The longer hardware-timed [shared mesh follow-up](distance-dependent-geometry-lod-followup.md) supersedes the initial mean orbit comparison. It records the 68.6 ms outlier, the unchanged frame interval, and the GPU timing, error and memory distributions.
+
 ## Measurements
 
 Local Chrome on Apple M3 Pro at 1280 × 900, DPR 1, used the viewer's Three.js stage and clay lighting. The two runs per variant used fresh browser contexts and reversed order in the second run. Loading includes local HTTP transfer, parsing and the first submitted frame. Orbit timing includes animation-frame scheduling and a graphics finish. Buffer counts track `bufferData` allocations and exclude textures and driver allocations.
