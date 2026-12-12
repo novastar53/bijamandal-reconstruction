@@ -233,7 +233,8 @@ test('production v10.6e loads three heights, independently toggles ornament and 
   const section = page.getByLabel('Cut plane');
   const calls = async () => Number((await page.locator('#stats').textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
   await expect(choice).toHaveValue('v10.6e-h1');
-  await expect(choice.locator('option[value^="v10."]')).toHaveCount(hasReviewModels ? 17 : 9);
+  const expectedModels = hasReviewModels ? 17 : existsSync('dist/generated/v10.8d-h1.glb') ? 12 : 9;
+  await expect(choice.locator('option[value^="v10."]')).toHaveCount(expectedModels);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
     if (await choice.inputValue() !== `v10.6e-${id}`) await choice.selectOption(`v10.6e-${id}`);
     await expect(mahanasi).toBeChecked();

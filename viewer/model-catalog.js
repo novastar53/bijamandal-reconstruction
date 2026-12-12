@@ -20,6 +20,7 @@ function releaseModels([version, description]) {
 }
 
 export const activeModelCatalog = releases.slice(0, 3).flatMap(releaseModels);
+export const v108dReviewCatalog = releaseModels(['v10.8d', 'first-bhūmi and summit review']);
 export const hypotheses = releases.filter(([version]) => ['v10.2', 'v10.3'].includes(version)).flatMap(releaseModels);
 export const archivedModelCatalog = [
   ...releases.slice(3).flatMap(releaseModels),
