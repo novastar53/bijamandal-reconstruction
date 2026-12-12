@@ -1,0 +1,4812 @@
+{
+  "asset": "full-v10.8d-h2.glb",
+  "temple_height_m": 85.7584228515625,
+  "crown_height_m": 18.15789794921875,
+  "vedi_diameter_m": 13.800000574083837,
+  "amalaka_diameter_m": 16.000000199547742,
+  "amalaka_ribs": 36,
+  "amalaka_groove_m": 0.5760001738416571,
+  "crown_joints": [
+    {
+      "lower": "vedi_skandha",
+      "upper": "griva",
+      "seam_elevation_m": 67.60052490234375,
+      "lower_area_m2": 149.570402125808,
+      "upper_area_m2": 149.5704021071871,
+      "supported_area_m2": 149.57040176855236,
+      "unsupported_area_m2": 3.386347601690694e-07,
+      "lower_only_area_m2": 3.2381287994779683e-07,
+      "upper_supported_fraction": 0.9999999977359507
+    },
+    {
+      "lower": "griva",
+      "upper": "amalaka",
+      "seam_elevation_m": 70.50579071044922,
+      "lower_area_m2": 138.5091307220787,
+      "upper_area_m2": 138.50913061613372,
+      "supported_area_m2": 138.50912891839747,
+      "unsupported_area_m2": 1.6977362446245094e-06,
+      "lower_only_area_m2": 1.9189572799067224e-06,
+      "upper_supported_fraction": 0.9999999877427846
+    },
+    {
+      "lower": "amalaka",
+      "upper": "cap_course_1",
+      "seam_elevation_m": 72.68473815917969,
+      "lower_area_m2": 138.50913061613372,
+      "upper_area_m2": 138.50913061613372,
+      "supported_area_m2": 138.50913061613372,
+      "unsupported_area_m2": 0.0,
+      "lower_only_area_m2": 0.0,
+      "upper_supported_fraction": 1.0
+    },
+    {
+      "lower": "cap_course_1",
+      "upper": "cap_course_2",
+      "seam_elevation_m": 74.13736724853516,
+      "lower_area_m2": 98.5186137551213,
+      "upper_area_m2": 98.5186137551213,
+      "supported_area_m2": 98.5186137551213,
+      "unsupported_area_m2": 0.0,
+      "lower_only_area_m2": 0.0,
+      "upper_supported_fraction": 1.0
+    },
+    {
+      "lower": "cap_course_2",
+      "upper": "cap_course_3",
+      "seam_elevation_m": 75.58999633789062,
+      "lower_area_m2": 65.32387348903237,
+      "upper_area_m2": 65.32387348903237,
+      "supported_area_m2": 65.32387348903237,
+      "unsupported_area_m2": 0.0,
+      "lower_only_area_m2": 0.0,
+      "upper_supported_fraction": 1.0
+    },
+    {
+      "lower": "cap_course_3",
+      "upper": "cap_course_4",
+      "seam_elevation_m": 77.04263305664062,
+      "lower_area_m2": 33.797916635048054,
+      "upper_area_m2": 33.797916635048054,
+      "supported_area_m2": 33.797916635048054,
+      "unsupported_area_m2": 0.0,
+      "lower_only_area_m2": 0.0,
+      "upper_supported_fraction": 1.0
+    },
+    {
+      "lower": "cap_course_4",
+      "upper": "kalasa",
+      "seam_elevation_m": 78.4952621459961,
+      "lower_area_m2": 11.580963711727183,
+      "upper_area_m2": 11.580963711727183,
+      "supported_area_m2": 11.580963711727183,
+      "unsupported_area_m2": 0.0,
+      "lower_only_area_m2": 0.0,
+      "upper_supported_fraction": 1.0
+    },
+    {
+      "lower": "kalasa",
+      "upper": "bijapuraka",
+      "seam_elevation_m": 82.85315704345703,
+      "lower_area_m2": 2.010583994992276,
+      "upper_area_m2": 2.010583994992276,
+      "supported_area_m2": 2.010583994992276,
+      "unsupported_area_m2": 0.0,
+      "lower_only_area_m2": 0.0,
+      "upper_supported_fraction": 1.0
+    }
+  ],
+  "canopy_and_backing_seats": {
+    "wall_to_canopy": {
+      "datum_m": 20.026842105263157,
+      "bearing_m2": 607.860979037873,
+      "smaller_seat_m2": 607.8611266324999
+    },
+    "canopy_to_first_bhumi_backing": {
+      "datum_m": 23.658421052631578,
+      "bearing_m2": 692.5331092304086,
+      "smaller_seat_m2": 692.5337212622371
+    },
+    "first_to_second_bhumi_backing": {
+      "datum_m": 27.29,
+      "bearing_m2": 647.0700313858265,
+      "smaller_seat_m2": 647.0700389841766
+    }
+  },
+  "roof_assemblies": {
+    "S1-2": {
+      "underside_m2": 3.21581453338206,
+      "lower_bearing_m2": 2.829010928335099,
+      "intentional_outward_overhang_m2": 0.3868036050469609,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558863581597602,
+      "upper_bearing_m2": 0.6558863581597602,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11634,
+          "visible_px": 11084,
+          "buried_px": 550,
+          "coverage": 0.952724772219357
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3427,
+          "visible_px": 3427,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705330007708749,
+        "gavaksha_recess": 0.034132548417844445,
+        "gavaksha_hood": 0.08704891148404659,
+        "gavaksha_archivolt": 0.006275663287886868,
+        "ratha_left_ashlar": 0.040924490504354795,
+        "ratha_left_roll_1": 0.004751057479944386,
+        "ratha_left_roll_2": 0.004751096064860778,
+        "ratha_right_ashlar": 0.046095938199897685,
+        "ratha_right_roll_1": 0.00475103583681672,
+        "ratha_right_roll_2": 0.004751127932894933,
+        "crest": 1.6738029078818892
+      }
+    },
+    "S1-3": {
+      "underside_m2": 3.215813406606911,
+      "lower_bearing_m2": 2.8290103517816214,
+      "intentional_outward_overhang_m2": 0.3868030548252902,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558860000389392,
+      "upper_bearing_m2": 0.6558860000389393,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11530,
+          "visible_px": 11031,
+          "buried_px": 499,
+          "coverage": 0.956721595836947
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3462,
+          "visible_px": 3462,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705331426118906,
+        "gavaksha_recess": 0.03413253649835255,
+        "gavaksha_hood": 0.08704920608685564,
+        "gavaksha_archivolt": 0.00627570301440516,
+        "ratha_left_ashlar": 0.04092445261094964,
+        "ratha_left_roll_1": 0.00475113395940746,
+        "ratha_left_roll_2": 0.004751132217190113,
+        "ratha_right_ashlar": 0.04609596675187168,
+        "ratha_right_roll_1": 0.004751048666860429,
+        "ratha_right_roll_2": 0.004751003471748934,
+        "crest": 1.6738028705519064
+      }
+    },
+    "S1-4": {
+      "underside_m2": 3.215813406595317,
+      "lower_bearing_m2": 2.8290097787544113,
+      "intentional_outward_overhang_m2": 0.3868036278409061,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558857267836191,
+      "upper_bearing_m2": 0.6558857267836193,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.552713678800501e-15,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11476,
+          "visible_px": 11045,
+          "buried_px": 431,
+          "coverage": 0.9624433600557686
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3461,
+          "visible_px": 3461,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705325803377484,
+        "gavaksha_recess": 0.03413277796368491,
+        "gavaksha_hood": 0.08704881849965448,
+        "gavaksha_archivolt": 0.006275707981243255,
+        "ratha_left_ashlar": 0.040924657793918705,
+        "ratha_left_roll_1": 0.004750889238253949,
+        "ratha_left_roll_2": 0.004751330224672205,
+        "ratha_right_ashlar": 0.04609602456184793,
+        "ratha_right_roll_1": 0.0047511901330004385,
+        "ratha_right_roll_2": 0.004751075830825868,
+        "crest": 1.6738029796730163
+      }
+    },
+    "S1-5": {
+      "underside_m2": 3.2158134066069155,
+      "lower_bearing_m2": 2.8290103517816165,
+      "intentional_outward_overhang_m2": 0.3868030548252993,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558859338950793,
+      "upper_bearing_m2": 0.6558859338950794,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11500,
+          "visible_px": 11030,
+          "buried_px": 470,
+          "coverage": 0.9591304347826087
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3443,
+          "visible_px": 3443,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705316998412069,
+        "gavaksha_recess": 0.03413244255639851,
+        "gavaksha_hood": 0.08704914858483614,
+        "gavaksha_archivolt": 0.006275636363360919,
+        "ratha_left_ashlar": 0.04092450674082583,
+        "ratha_left_roll_1": 0.004750930339322048,
+        "ratha_left_roll_2": 0.004751054711981444,
+        "ratha_right_ashlar": 0.046096107872198214,
+        "ratha_right_roll_1": 0.004751054851888488,
+        "ratha_right_roll_2": 0.004751069886601947,
+        "crest": 1.6738028054732992
+      }
+    },
+    "S1-6": {
+      "underside_m2": 3.215814533382059,
+      "lower_bearing_m2": 2.8290109283350864,
+      "intentional_outward_overhang_m2": 0.386803605046973,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558863066908204,
+      "upper_bearing_m2": 0.6558863066908205,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11428,
+          "visible_px": 11026,
+          "buried_px": 402,
+          "coverage": 0.9648232411620581
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3464,
+          "visible_px": 3464,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705348123305488,
+        "gavaksha_recess": 0.03413246202234884,
+        "gavaksha_hood": 0.0870491444448136,
+        "gavaksha_archivolt": 0.006275709194746678,
+        "ratha_left_ashlar": 0.04092449665121462,
+        "ratha_left_roll_1": 0.004751023569457379,
+        "ratha_left_roll_2": 0.004751019344845358,
+        "ratha_right_ashlar": 0.04609604404902714,
+        "ratha_right_roll_1": 0.004750982633908539,
+        "ratha_right_roll_2": 0.004751148751600751,
+        "crest": 1.6738029588466103
+      }
+    },
+    "S2-2": {
+      "underside_m2": 3.2158145333820594,
+      "lower_bearing_m2": 2.829010928335075,
+      "intentional_outward_overhang_m2": 0.3868036050469851,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558863560293401,
+      "upper_bearing_m2": 0.6558863560293399,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11634,
+          "visible_px": 11084,
+          "buried_px": 550,
+          "coverage": 0.952724772219357
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3427,
+          "visible_px": 3427,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.1170533000770877,
+        "gavaksha_recess": 0.034132567550784414,
+        "gavaksha_hood": 0.08704891148404661,
+        "gavaksha_archivolt": 0.00627566352829848,
+        "ratha_left_ashlar": 0.0409244905043548,
+        "ratha_left_roll_1": 0.004751057479944387,
+        "ratha_left_roll_2": 0.00475109606486076,
+        "ratha_right_ashlar": 0.04609593819989766,
+        "ratha_right_roll_1": 0.004751035836816736,
+        "ratha_right_roll_2": 0.004751127932894927,
+        "crest": 1.6738029078818897
+      }
+    },
+    "S2-3": {
+      "underside_m2": 3.2158134066069146,
+      "lower_bearing_m2": 2.8290103517816023,
+      "intentional_outward_overhang_m2": 0.3868030548253122,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558860000389392,
+      "upper_bearing_m2": 0.6558860000389392,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11530,
+          "visible_px": 11031,
+          "buried_px": 499,
+          "coverage": 0.956721595836947
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3462,
+          "visible_px": 3462,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705331426118912,
+        "gavaksha_recess": 0.03413253940063262,
+        "gavaksha_hood": 0.08704920569933561,
+        "gavaksha_archivolt": 0.00627570301440516,
+        "ratha_left_ashlar": 0.04092445261094965,
+        "ratha_left_roll_1": 0.004751133959407461,
+        "ratha_left_roll_2": 0.004751132217190122,
+        "ratha_right_ashlar": 0.04609596675187169,
+        "ratha_right_roll_1": 0.0047510486668604366,
+        "ratha_right_roll_2": 0.004751003471748933,
+        "crest": 1.673802870551907
+      }
+    },
+    "S2-4": {
+      "underside_m2": 3.2158134065953194,
+      "lower_bearing_m2": 2.829009778754397,
+      "intentional_outward_overhang_m2": 0.38680362784092187,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558857267836194,
+      "upper_bearing_m2": 0.6558857267836193,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.552713678800501e-15,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11486,
+          "visible_px": 11047,
+          "buried_px": 439,
+          "coverage": 0.9617795577224447
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3454,
+          "visible_px": 3454,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705325803377475,
+        "gavaksha_recess": 0.034132788353569414,
+        "gavaksha_hood": 0.08704881893869447,
+        "gavaksha_archivolt": 0.00627570722119487,
+        "ratha_left_ashlar": 0.04092465779391872,
+        "ratha_left_roll_1": 0.004750889238253951,
+        "ratha_left_roll_2": 0.004751330224672205,
+        "ratha_right_ashlar": 0.04609602456184793,
+        "ratha_right_roll_1": 0.004751190133000431,
+        "ratha_right_roll_2": 0.004751075830825868,
+        "crest": 1.6738029796730176
+      }
+    },
+    "S2-5": {
+      "underside_m2": 3.2158134066069137,
+      "lower_bearing_m2": 2.829010351781609,
+      "intentional_outward_overhang_m2": 0.38680305482530497,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558859235101593,
+      "upper_bearing_m2": 0.6558859235101593,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11500,
+          "visible_px": 11030,
+          "buried_px": 470,
+          "coverage": 0.9591304347826087
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3443,
+          "visible_px": 3443,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705316998412087,
+        "gavaksha_recess": 0.03413244341153849,
+        "gavaksha_hood": 0.0870491476216858,
+        "gavaksha_archivolt": 0.006275636363360921,
+        "ratha_left_ashlar": 0.04092450616831246,
+        "ratha_left_roll_1": 0.004750930339322047,
+        "ratha_left_roll_2": 0.004751054711981446,
+        "ratha_right_ashlar": 0.046096107872198214,
+        "ratha_right_roll_1": 0.004751049262348532,
+        "ratha_right_roll_2": 0.004751069886601952,
+        "crest": 1.6738028054732998
+      }
+    },
+    "S2-6": {
+      "underside_m2": 3.215814533382062,
+      "lower_bearing_m2": 2.8290109283350886,
+      "intentional_outward_overhang_m2": 0.3868036050469733,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558863396641204,
+      "upper_bearing_m2": 0.6558863396641201,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11428,
+          "visible_px": 11026,
+          "buried_px": 402,
+          "coverage": 0.9648232411620581
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3464,
+          "visible_px": 3464,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705348123305481,
+        "gavaksha_recess": 0.03413244327180278,
+        "gavaksha_hood": 0.08704914444481367,
+        "gavaksha_archivolt": 0.006275707414475772,
+        "ratha_left_ashlar": 0.040924496651214635,
+        "ratha_left_roll_1": 0.004751023569457394,
+        "ratha_left_roll_2": 0.004751019344845359,
+        "ratha_right_ashlar": 0.04609604404902712,
+        "ratha_right_roll_1": 0.004750982633908537,
+        "ratha_right_roll_2": 0.00475114875160075,
+        "crest": 1.673802958846611
+      }
+    },
+    "S3-2": {
+      "underside_m2": 3.215814533382061,
+      "lower_bearing_m2": 2.829010928335106,
+      "intentional_outward_overhang_m2": 0.3868036050469537,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558863580274802,
+      "upper_bearing_m2": 0.6558863580274801,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11634,
+          "visible_px": 11084,
+          "buried_px": 550,
+          "coverage": 0.952724772219357
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3427,
+          "visible_px": 3427,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705330007708749,
+        "gavaksha_recess": 0.03413254200678459,
+        "gavaksha_hood": 0.08704891148404659,
+        "gavaksha_archivolt": 0.006275663287886868,
+        "ratha_left_ashlar": 0.040924490504354795,
+        "ratha_left_roll_1": 0.004751057479944386,
+        "ratha_left_roll_2": 0.004751096064860778,
+        "ratha_right_ashlar": 0.046095938199897685,
+        "ratha_right_roll_1": 0.00475103583681672,
+        "ratha_right_roll_2": 0.004751127932894933,
+        "crest": 1.6738029078818892
+      }
+    },
+    "S3-3": {
+      "underside_m2": 3.2158134066069137,
+      "lower_bearing_m2": 2.8290103517816343,
+      "intentional_outward_overhang_m2": 0.38680305482527955,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558859980090591,
+      "upper_bearing_m2": 0.655885998009059,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11530,
+          "visible_px": 11031,
+          "buried_px": 499,
+          "coverage": 0.956721595836947
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3462,
+          "visible_px": 3462,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705331426118906,
+        "gavaksha_recess": 0.03413253649835255,
+        "gavaksha_hood": 0.0870492064804956,
+        "gavaksha_archivolt": 0.00627570301440516,
+        "ratha_left_ashlar": 0.04092446373868967,
+        "ratha_left_roll_1": 0.004751126205247507,
+        "ratha_left_roll_2": 0.004751128409608316,
+        "ratha_right_ashlar": 0.04609596675187168,
+        "ratha_right_roll_1": 0.004751048666860429,
+        "ratha_right_roll_2": 0.004751003471748934,
+        "crest": 1.6738028705519064
+      }
+    },
+    "S3-4": {
+      "underside_m2": 3.215813406595318,
+      "lower_bearing_m2": 2.8290097787544277,
+      "intentional_outward_overhang_m2": 0.3868036278408895,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558857267836192,
+      "upper_bearing_m2": 0.6558857267836192,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11497,
+          "visible_px": 11053,
+          "buried_px": 444,
+          "coverage": 0.9613812298860572
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3460,
+          "visible_px": 3460,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705325803377484,
+        "gavaksha_recess": 0.03413279387922495,
+        "gavaksha_hood": 0.0870488189386945,
+        "gavaksha_archivolt": 0.006275706103143267,
+        "ratha_left_ashlar": 0.040924657793918705,
+        "ratha_left_roll_1": 0.004750889238253949,
+        "ratha_left_roll_2": 0.004751330224672205,
+        "ratha_right_ashlar": 0.04609602456184793,
+        "ratha_right_roll_1": 0.0047511901330004385,
+        "ratha_right_roll_2": 0.004751080738605838,
+        "crest": 1.6738029796730163
+      }
+    },
+    "S3-5": {
+      "underside_m2": 3.2158134066069155,
+      "lower_bearing_m2": 2.8290103517816396,
+      "intentional_outward_overhang_m2": 0.3868030548252756,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558859203157993,
+      "upper_bearing_m2": 0.6558859203157993,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11500,
+          "visible_px": 11030,
+          "buried_px": 470,
+          "coverage": 0.9591304347826087
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3443,
+          "visible_px": 3443,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705316998412069,
+        "gavaksha_recess": 0.03413246079377856,
+        "gavaksha_hood": 0.08704914734092581,
+        "gavaksha_archivolt": 0.006275636363360919,
+        "ratha_left_ashlar": 0.04092450616831248,
+        "ratha_left_roll_1": 0.004750930339322048,
+        "ratha_left_roll_2": 0.004751054711981444,
+        "ratha_right_ashlar": 0.046096107872198214,
+        "ratha_right_roll_1": 0.004751049262348525,
+        "ratha_right_roll_2": 0.004751069886601947,
+        "crest": 1.6738028054732992
+      }
+    },
+    "S3-6": {
+      "underside_m2": 3.2158145333820585,
+      "lower_bearing_m2": 2.8290109283351175,
+      "intentional_outward_overhang_m2": 0.3868036050469423,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558863396090805,
+      "upper_bearing_m2": 0.6558863396090803,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11428,
+          "visible_px": 11026,
+          "buried_px": 402,
+          "coverage": 0.9648232411620581
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3464,
+          "visible_px": 3464,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705348123305488,
+        "gavaksha_recess": 0.03413244379084879,
+        "gavaksha_hood": 0.0870491387821936,
+        "gavaksha_archivolt": 0.006275708475158893,
+        "ratha_left_ashlar": 0.04092449665121462,
+        "ratha_left_roll_1": 0.004751023569457379,
+        "ratha_left_roll_2": 0.004751019344845358,
+        "ratha_right_ashlar": 0.04609601458880719,
+        "ratha_right_roll_1": 0.004750982633908539,
+        "ratha_right_roll_2": 0.004751148751600751,
+        "crest": 1.6738029588466103
+      }
+    },
+    "S4-2": {
+      "underside_m2": 3.2158145333820585,
+      "lower_bearing_m2": 2.8290109283351095,
+      "intentional_outward_overhang_m2": 0.38680360504694883,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558863580684802,
+      "upper_bearing_m2": 0.6558863580684801,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11634,
+          "visible_px": 11084,
+          "buried_px": 550,
+          "coverage": 0.952724772219357
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3427,
+          "visible_px": 3427,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.1170533000770877,
+        "gavaksha_recess": 0.0341325624107211,
+        "gavaksha_hood": 0.08704891564270661,
+        "gavaksha_archivolt": 0.00627566352829848,
+        "ratha_left_ashlar": 0.0409244905043548,
+        "ratha_left_roll_1": 0.004751057479944387,
+        "ratha_left_roll_2": 0.00475109606486076,
+        "ratha_right_ashlar": 0.04609593819989766,
+        "ratha_right_roll_1": 0.004751035836816736,
+        "ratha_right_roll_2": 0.004751127932894927,
+        "crest": 1.6738029078818897
+      }
+    },
+    "S4-3": {
+      "underside_m2": 3.2158134066069124,
+      "lower_bearing_m2": 2.8290103517816347,
+      "intentional_outward_overhang_m2": 0.38680305482527777,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558860011911792,
+      "upper_bearing_m2": 0.6558860011911792,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11530,
+          "visible_px": 11031,
+          "buried_px": 499,
+          "coverage": 0.956721595836947
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3462,
+          "visible_px": 3462,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705331426118912,
+        "gavaksha_recess": 0.034132529742505344,
+        "gavaksha_hood": 0.0870492060868556,
+        "gavaksha_archivolt": 0.00627570301440516,
+        "ratha_left_ashlar": 0.04092446373868968,
+        "ratha_left_roll_1": 0.004751126205247508,
+        "ratha_left_roll_2": 0.004751128409608326,
+        "ratha_right_ashlar": 0.04609596675187169,
+        "ratha_right_roll_1": 0.0047510486668604366,
+        "ratha_right_roll_2": 0.004751003471748933,
+        "crest": 1.673802870551907
+      }
+    },
+    "S4-4": {
+      "underside_m2": 3.2158134065953163,
+      "lower_bearing_m2": 2.8290097787544255,
+      "intentional_outward_overhang_m2": 0.38680362784089084,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558857267836192,
+      "upper_bearing_m2": 0.6558857267836193,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11523,
+          "visible_px": 11050,
+          "buried_px": 473,
+          "coverage": 0.9589516618936041
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3464,
+          "visible_px": 3464,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705325803377475,
+        "gavaksha_recess": 0.03413283135659652,
+        "gavaksha_hood": 0.08704881849965446,
+        "gavaksha_archivolt": 0.006275709099294859,
+        "ratha_left_ashlar": 0.04092465779391872,
+        "ratha_left_roll_1": 0.004750889238253951,
+        "ratha_left_roll_2": 0.004751330224672205,
+        "ratha_right_ashlar": 0.04609602456184793,
+        "ratha_right_roll_1": 0.004751190133000431,
+        "ratha_right_roll_2": 0.0047510807386058375,
+        "crest": 1.6738029796730176
+      }
+    },
+    "S4-5": {
+      "underside_m2": 3.2158134066069124,
+      "lower_bearing_m2": 2.8290103517816343,
+      "intentional_outward_overhang_m2": 0.3868030548252777,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558859218039393,
+      "upper_bearing_m2": 0.6558859218039395,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11500,
+          "visible_px": 11030,
+          "buried_px": 470,
+          "coverage": 0.9591304347826087
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3443,
+          "visible_px": 3443,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705316998412087,
+        "gavaksha_recess": 0.03413246664546306,
+        "gavaksha_hood": 0.08704914830407613,
+        "gavaksha_archivolt": 0.006275636363360921,
+        "ratha_left_ashlar": 0.04092450674082581,
+        "ratha_left_roll_1": 0.004750930339322047,
+        "ratha_left_roll_2": 0.004751054711981446,
+        "ratha_right_ashlar": 0.046096107872198214,
+        "ratha_right_roll_1": 0.004751054851888498,
+        "ratha_right_roll_2": 0.004751069886601952,
+        "crest": 1.6738028054732998
+      }
+    },
+    "S4-6": {
+      "underside_m2": 3.2158145333820585,
+      "lower_bearing_m2": 2.829010928335109,
+      "intentional_outward_overhang_m2": 0.3868036050469488,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.6558863395680804,
+      "upper_bearing_m2": 0.6558863395680804,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 8206,
+          "visible_px": 8206,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 10342,
+          "visible_px": 10342,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 2583,
+          "visible_px": 2583,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 9319,
+          "visible_px": 9319,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 529,
+          "visible_px": 529,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 9301,
+          "visible_px": 9301,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 528,
+          "visible_px": 528,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 527,
+          "visible_px": 527,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 7127,
+          "visible_px": 7127,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 11428,
+          "visible_px": 11026,
+          "buried_px": 402,
+          "coverage": 0.9648232411620581
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 3464,
+          "visible_px": 3464,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_ashlar": {
+          "expected_px": 11324,
+          "visible_px": 6717,
+          "buried_px": 4607,
+          "coverage": 0.5931649593783116
+        },
+        "ratha_left_roll_1": {
+          "expected_px": 189,
+          "visible_px": 189,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_left_roll_2": {
+          "expected_px": 220,
+          "visible_px": 220,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_ashlar": {
+          "expected_px": 16372,
+          "visible_px": 14898,
+          "buried_px": 1474,
+          "coverage": 0.9099682384559004
+        },
+        "ratha_right_roll_1": {
+          "expected_px": 872,
+          "visible_px": 872,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_right_roll_2": {
+          "expected_px": 894,
+          "visible_px": 894,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.11705348123305481,
+        "gavaksha_recess": 0.03413245221863065,
+        "gavaksha_hood": 0.08704914444481365,
+        "gavaksha_archivolt": 0.006275708539466841,
+        "ratha_left_ashlar": 0.040924496651214635,
+        "ratha_left_roll_1": 0.004751023569457394,
+        "ratha_left_roll_2": 0.004751019344845359,
+        "ratha_right_ashlar": 0.04609601458880717,
+        "ratha_right_roll_1": 0.004750982633908537,
+        "ratha_right_roll_2": 0.00475114875160075,
+        "crest": 1.673802958846611
+      }
+    },
+    "N1-1": {
+      "underside_m2": 0.6933221124722889,
+      "lower_bearing_m2": 0.693322112472289,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.1414022313477002,
+      "upper_bearing_m2": 0.1414022313477002,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.1236369935072616e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4623,
+          "visible_px": 4343,
+          "buried_px": 280,
+          "coverage": 0.9394332684404066
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1337,
+          "visible_px": 1337,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.0529854775152282,
+        "gavaksha_recess": 0.02368295867071235,
+        "gavaksha_hood": 0.0315522448760676,
+        "gavaksha_archivolt": 0.0023055159871258023,
+        "ratha_central_ashlar": 0.03036216253676443,
+        "ratha_central_roll_1": 0.004829075160233037,
+        "ratha_central_roll_2": 0.004829009958318283,
+        "crest": 0.3255500390733035
+      }
+    },
+    "N1-2": {
+      "underside_m2": 0.6933221922445223,
+      "lower_bearing_m2": 0.6933221922445224,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140207027478008,
+      "upper_bearing_m2": 0.1414020702747801,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        5.030537941763669e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4878,
+          "visible_px": 4429,
+          "buried_px": 449,
+          "coverage": 0.9079540795407954
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1345,
+          "visible_px": 1345,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298554269631165,
+        "gavaksha_recess": 0.023682891417128853,
+        "gavaksha_hood": 0.03155223949387444,
+        "gavaksha_archivolt": 0.0023055248426466133,
+        "ratha_central_ashlar": 0.03036225022812595,
+        "ratha_central_roll_1": 0.004829074893437712,
+        "ratha_central_roll_2": 0.004828938164980995,
+        "crest": 0.32555000880941654
+      }
+    },
+    "N1-3": {
+      "underside_m2": 0.6933221922445227,
+      "lower_bearing_m2": 0.6933221922445227,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140206180538015,
+      "upper_bearing_m2": 0.14140206180538023,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        6.193334307624809e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4796,
+          "visible_px": 4410,
+          "buried_px": 386,
+          "coverage": 0.9195162635529608
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1340,
+          "visible_px": 1340,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298561625733361,
+        "gavaksha_recess": 0.02368301425314766,
+        "gavaksha_hood": 0.031552236769191014,
+        "gavaksha_archivolt": 0.002305510839520693,
+        "ratha_central_ashlar": 0.030362125584884367,
+        "ratha_central_roll_1": 0.004829092837953368,
+        "ratha_central_roll_2": 0.004828954683593573,
+        "crest": 0.3255500560847943
+      }
+    },
+    "N1-4": {
+      "underside_m2": 0.6933221124722891,
+      "lower_bearing_m2": 0.6933221124722893,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140220960682018,
+      "upper_bearing_m2": 0.14140220960682018,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.6027312155795244e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 5062,
+          "visible_px": 4525,
+          "buried_px": 537,
+          "coverage": 0.893915448439352
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1349,
+          "visible_px": 1349,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298542031596519,
+        "gavaksha_recess": 0.023682933122336478,
+        "gavaksha_hood": 0.03155218103803513,
+        "gavaksha_archivolt": 0.00230550998569135,
+        "ratha_central_ashlar": 0.030362197008075846,
+        "ratha_central_roll_1": 0.004829066920884924,
+        "ratha_central_roll_2": 0.004828999946007214,
+        "crest": 0.3255500760472728
+      }
+    },
+    "N2-1": {
+      "underside_m2": 0.6933221124722891,
+      "lower_bearing_m2": 0.6933221124722891,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140223134770025,
+      "upper_bearing_m2": 0.1414022313477002,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.123636975743693e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4623,
+          "visible_px": 4343,
+          "buried_px": 280,
+          "coverage": 0.9394332684404066
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1337,
+          "visible_px": 1337,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.0529854775152282,
+        "gavaksha_recess": 0.023682960536440232,
+        "gavaksha_hood": 0.03155224487606757,
+        "gavaksha_archivolt": 0.0023055159871258023,
+        "ratha_central_ashlar": 0.03036216253676443,
+        "ratha_central_roll_1": 0.004829075160233041,
+        "ratha_central_roll_2": 0.004829009958318281,
+        "crest": 0.3255500390733036
+      }
+    },
+    "N2-2": {
+      "underside_m2": 0.6933221922445227,
+      "lower_bearing_m2": 0.6933221922445227,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.1414020702747201,
+      "upper_bearing_m2": 0.1414020702747201,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        5.0305379240001e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4878,
+          "visible_px": 4429,
+          "buried_px": 449,
+          "coverage": 0.9079540795407954
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1345,
+          "visible_px": 1345,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298554269631167,
+        "gavaksha_recess": 0.023682895279134964,
+        "gavaksha_hood": 0.03155223973049443,
+        "gavaksha_archivolt": 0.0023055248426466115,
+        "ratha_central_ashlar": 0.030362250228125942,
+        "ratha_central_roll_1": 0.0048290748934377075,
+        "ratha_central_roll_2": 0.004828938164980992,
+        "crest": 0.32555000880941637
+      }
+    },
+    "N2-3": {
+      "underside_m2": 0.6933221922445238,
+      "lower_bearing_m2": 0.6933221922445238,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.1414020789165802,
+      "upper_bearing_m2": 0.14140207891658024,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        6.193334272097673e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4796,
+          "visible_px": 4410,
+          "buried_px": 386,
+          "coverage": 0.9195162635529608
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1340,
+          "visible_px": 1340,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298561753940546,
+        "gavaksha_recess": 0.02368301153348923,
+        "gavaksha_hood": 0.03155223404761101,
+        "gavaksha_archivolt": 0.0023055108395206936,
+        "ratha_central_ashlar": 0.03036212558488436,
+        "ratha_central_roll_1": 0.004829086818033404,
+        "ratha_central_roll_2": 0.004828954683593572,
+        "crest": 0.3255500560847942
+      }
+    },
+    "N2-4": {
+      "underside_m2": 0.6933221124722886,
+      "lower_bearing_m2": 0.6933221124722886,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140220840930018,
+      "upper_bearing_m2": 0.14140220840930015,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.602731233343093e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 5062,
+          "visible_px": 4525,
+          "buried_px": 537,
+          "coverage": 0.893915448439352
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1349,
+          "visible_px": 1349,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298542031596521,
+        "gavaksha_recess": 0.02368293298460646,
+        "gavaksha_hood": 0.03155217931429516,
+        "gavaksha_archivolt": 0.0023055099856913517,
+        "ratha_central_ashlar": 0.030362197008075853,
+        "ratha_central_roll_1": 0.0048290669208849255,
+        "ratha_central_roll_2": 0.004828999946007215,
+        "crest": 0.3255500760472729
+      }
+    },
+    "N3-1": {
+      "underside_m2": 0.6933221124722888,
+      "lower_bearing_m2": 0.693322112472289,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140223107696023,
+      "upper_bearing_m2": 0.1414022310769602,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.1236369935072616e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4623,
+          "visible_px": 4343,
+          "buried_px": 280,
+          "coverage": 0.9394332684404066
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1337,
+          "visible_px": 1337,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.0529854775152282,
+        "gavaksha_recess": 0.023682960192572662,
+        "gavaksha_hood": 0.0315522448760676,
+        "gavaksha_archivolt": 0.0023055159871258023,
+        "ratha_central_ashlar": 0.03036216253676443,
+        "ratha_central_roll_1": 0.004829075160233037,
+        "ratha_central_roll_2": 0.004829009958318283,
+        "crest": 0.3255500390733035
+      }
+    },
+    "N3-2": {
+      "underside_m2": 0.6933221922445232,
+      "lower_bearing_m2": 0.6933221922445231,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140206959158014,
+      "upper_bearing_m2": 0.1414020695915801,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        5.0305379240001e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4878,
+          "visible_px": 4429,
+          "buried_px": 449,
+          "coverage": 0.9079540795407954
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1345,
+          "visible_px": 1345,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298554269631165,
+        "gavaksha_recess": 0.023682891882974996,
+        "gavaksha_hood": 0.03155223947250661,
+        "gavaksha_archivolt": 0.0023055248426466133,
+        "ratha_central_ashlar": 0.03036225022812595,
+        "ratha_central_roll_1": 0.004829074893437712,
+        "ratha_central_roll_2": 0.004828938164980995,
+        "crest": 0.32555000880941654
+      }
+    },
+    "N3-3": {
+      "underside_m2": 0.6933221922445227,
+      "lower_bearing_m2": 0.6933221922445227,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140208196636012,
+      "upper_bearing_m2": 0.14140208196636017,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        6.193334307624809e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4796,
+          "visible_px": 4410,
+          "buried_px": 386,
+          "coverage": 0.9195162635529608
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1340,
+          "visible_px": 1340,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298561625733361,
+        "gavaksha_recess": 0.023683010574489433,
+        "gavaksha_hood": 0.03155223373443101,
+        "gavaksha_archivolt": 0.002305510839520693,
+        "ratha_central_ashlar": 0.030362125584884367,
+        "ratha_central_roll_1": 0.004829086818033405,
+        "ratha_central_roll_2": 0.004828954683593573,
+        "crest": 0.3255500560847943
+      }
+    },
+    "N3-4": {
+      "underside_m2": 0.6933221124722891,
+      "lower_bearing_m2": 0.6933221124722893,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140220866192013,
+      "upper_bearing_m2": 0.14140220866192016,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.6027312155795244e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 5062,
+          "visible_px": 4525,
+          "buried_px": 537,
+          "coverage": 0.893915448439352
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1349,
+          "visible_px": 1349,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298542076343549,
+        "gavaksha_recess": 0.0236829359561765,
+        "gavaksha_hood": 0.03155217931429514,
+        "gavaksha_archivolt": 0.00230550998569135,
+        "ratha_central_ashlar": 0.030362197008075846,
+        "ratha_central_roll_1": 0.004829066920884924,
+        "ratha_central_roll_2": 0.004828999946007214,
+        "crest": 0.3255500760472728
+      }
+    },
+    "N4-1": {
+      "underside_m2": 0.6933221124722877,
+      "lower_bearing_m2": 0.6933221124722877,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140223134770022,
+      "upper_bearing_m2": 0.14140223134770022,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.123636975743693e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4623,
+          "visible_px": 4343,
+          "buried_px": 280,
+          "coverage": 0.9394332684404066
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1337,
+          "visible_px": 1337,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.0529854775152282,
+        "gavaksha_recess": 0.023682957035340218,
+        "gavaksha_hood": 0.03155224487606757,
+        "gavaksha_archivolt": 0.0023055159871258023,
+        "ratha_central_ashlar": 0.03036216253676443,
+        "ratha_central_roll_1": 0.004829075160233041,
+        "ratha_central_roll_2": 0.004829009958318281,
+        "crest": 0.3255500390733036
+      }
+    },
+    "N4-2": {
+      "underside_m2": 0.6933221922445227,
+      "lower_bearing_m2": 0.6933221922445227,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.14140205283562007,
+      "upper_bearing_m2": 0.14140205283562005,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        5.030537959527237e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4878,
+          "visible_px": 4429,
+          "buried_px": 449,
+          "coverage": 0.9079540795407954
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1345,
+          "visible_px": 1345,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298554269631167,
+        "gavaksha_recess": 0.023682894166832523,
+        "gavaksha_hood": 0.031552239235886605,
+        "gavaksha_archivolt": 0.0023055248426466115,
+        "ratha_central_ashlar": 0.030362250228125942,
+        "ratha_central_roll_1": 0.0048290748934377075,
+        "ratha_central_roll_2": 0.004828938164980992,
+        "crest": 0.32555000880941637
+      }
+    },
+    "N4-3": {
+      "underside_m2": 0.6933221922445227,
+      "lower_bearing_m2": 0.6933221922445227,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.1414020618164401,
+      "upper_bearing_m2": 0.14140206181644013,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        6.193334307624809e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4796,
+          "visible_px": 4410,
+          "buried_px": 386,
+          "coverage": 0.9195162635529608
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1340,
+          "visible_px": 1340,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298561753940546,
+        "gavaksha_recess": 0.02368301505425667,
+        "gavaksha_hood": 0.03155223645601102,
+        "gavaksha_archivolt": 0.0023055108395206936,
+        "ratha_central_ashlar": 0.03036212558488436,
+        "ratha_central_roll_1": 0.004829092837953367,
+        "ratha_central_roll_2": 0.004828954683593572,
+        "crest": 0.3255500560847942
+      }
+    },
+    "N4-4": {
+      "underside_m2": 0.6933221124722877,
+      "lower_bearing_m2": 0.6933221124722877,
+      "intentional_outward_overhang_m2": 0.0,
+      "unsupported_rear_m2": 0.0,
+      "upper_seat_m2": 0.1414021890669801,
+      "upper_bearing_m2": 0.1414021890669801,
+      "beyond_bare_body_local_xyz_m": [
+        0.0,
+        3.6027312155795244e-07,
+        0.0
+      ],
+      "front_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 3236,
+          "visible_px": 3236,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 4080,
+          "visible_px": 4080,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1055,
+          "visible_px": 1055,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 4102,
+          "visible_px": 4102,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 252,
+          "visible_px": 252,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 249,
+          "visible_px": 249,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "oblique_visibility": {
+        "gavaksha_recess": {
+          "expected_px": 2865,
+          "visible_px": 2865,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "gavaksha_hood": {
+          "expected_px": 5062,
+          "visible_px": 4525,
+          "buried_px": 537,
+          "coverage": 0.893915448439352
+        },
+        "gavaksha_archivolt": {
+          "expected_px": 1349,
+          "visible_px": 1349,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_ashlar": {
+          "expected_px": 5202,
+          "visible_px": 4518,
+          "buried_px": 684,
+          "coverage": 0.8685121107266436
+        },
+        "ratha_central_roll_1": {
+          "expected_px": 245,
+          "visible_px": 245,
+          "buried_px": 0,
+          "coverage": 1.0
+        },
+        "ratha_central_roll_2": {
+          "expected_px": 239,
+          "visible_px": 239,
+          "buried_px": 0,
+          "coverage": 1.0
+        }
+      },
+      "intended_part_contacts_m2": {
+        "gavaksha_gable_bed": 0.05298542031596521,
+        "gavaksha_recess": 0.023682936866518827,
+        "gavaksha_hood": 0.03155218103803514,
+        "gavaksha_archivolt": 0.0023055099856913517,
+        "ratha_central_ashlar": 0.030362197008075853,
+        "ratha_central_roll_1": 0.0048290669208849255,
+        "ratha_central_roll_2": 0.004828999946007215,
+        "crest": 0.3255500760472729
+      }
+    }
+  },
+  "evaluated_elevations_m": [
+    23.65854,
+    23.65854056274414,
+    23.658541052631577,
+    23.71171,
+    23.711949999999998,
+    23.76511,
+    23.765349999999998,
+    23.779585684210524,
+    23.785410000000002,
+    23.78565,
+    23.796300000000002,
+    23.79654,
+    23.81852,
+    23.818759999999997,
+    23.858040000000003,
+    23.85828,
+    23.87192,
+    23.872159999999997,
+    23.8762,
+    23.87644,
+    23.90063031578947,
+    23.925330000000002,
+    23.92557,
+    23.978740000000002,
+    23.97898,
+    23.98514,
+    23.98538,
+    23.999670000000002,
+    23.99991,
+    24.021674947368417,
+    24.032140000000002,
+    24.03238,
+    24.08554,
+    24.08578,
+    24.13041,
+    24.13065,
+    24.13895,
+    24.13919,
+    24.142719578947368,
+    24.19236,
+    24.1926,
+    24.23935,
+    24.23959,
+    24.24576,
+    24.246,
+    24.263764210526315,
+    24.28293,
+    24.28317,
+    24.29917,
+    24.299409999999998,
+    24.348300000000002,
+    24.34854,
+    24.35257,
+    24.352809999999998,
+    24.38480884210526,
+    24.399140000000003,
+    24.39938,
+    24.40598,
+    24.406219999999998,
+    24.459390000000003,
+    24.45963,
+    24.50585347368421,
+    24.511962727661132,
+    24.512790000000003,
+    24.51303,
+    24.529880000000002,
+    24.53012,
+    24.566200000000002,
+    24.56644,
+    24.619600000000002,
+    24.61984,
+    24.626898105263155,
+    24.650127247924804,
+    24.65797217285156,
+    24.66444762145996,
+    24.67301,
+    24.67325,
+    24.67519553100586,
+    24.67590125,
+    24.69976599609375,
+    24.72641,
+    24.72665,
+    24.747942736842106,
+    24.77982,
+    24.78006,
+    24.78162939941406,
+    24.82404613494873,
+    24.83322,
+    24.83346,
+    24.85672,
+    24.856959999999997,
+    24.8664628704834,
+    24.868987368421053,
+    24.88663,
+    24.88687,
+    24.939120292663574,
+    24.93912124633789,
+    24.94004,
+    24.940279999999998,
+    24.990032,
+    24.99344,
+    24.993679999999998,
+    25.00199,
+    25.002229999999997,
+    25.01308250427246,
+    25.046850000000003,
+    25.04709,
+    25.060518264770508,
+    25.06052017211914,
+    25.100250000000003,
+    25.10049,
+    25.111076631578946,
+    25.153660000000002,
+    25.1539,
+    25.161874771118164,
+    25.202341242675782,
+    25.207060000000002,
+    25.2073,
+    25.21988,
+    25.220119999999998,
+    25.220268412475587,
+    25.232121263157893,
+    25.26047,
+    25.26071,
+    25.311330632324218,
+    25.31387,
+    25.31411,
+    25.31442165374756,
+    25.35316589473684,
+    25.353747367858887,
+    25.36514,
+    25.36538,
+    25.36728,
+    25.36752,
+    25.376037760620118,
+    25.396164103393556,
+    25.42068,
+    25.42092,
+    25.421274348144532,
+    25.445840998535157,
+    25.47409,
+    25.474210526315787,
+    25.474210739135742,
+    25.47433,
+    25.5275,
+    25.527739999999998,
+    25.5809,
+    25.581139999999998,
+    25.58304,
+    25.58328,
+    25.595255157894737,
+    25.63431,
+    25.634549999999997,
+    25.659301920776368,
+    25.687710000000003,
+    25.68795,
+    25.716299789473684,
+    25.7283,
+    25.72854,
+    25.72854025756836,
+    25.741120000000002,
+    25.74136,
+    25.794520000000002,
+    25.79476,
+    25.83734442105263,
+    25.846900776977538,
+    25.84793,
+    25.84817,
+    25.865450859069824,
+    25.88400094116211,
+    25.90133,
+    25.90157,
+    25.9462,
+    25.94644,
+    25.95474,
+    25.95498,
+    25.958389052631578,
+    26.00815,
+    26.00839,
+    26.06155,
+    26.06179,
+    26.079395131225585,
+    26.079433684210525,
+    26.080683708190918,
+    26.09794521331787,
+    26.11496,
+    26.115199999999998,
+    26.116495295410157,
+    26.116880579833985,
+    26.12778,
+    26.12802,
+    26.16836,
+    26.168599999999998,
+    26.200478315789475,
+    26.22177,
+    26.222009999999997,
+    26.27517,
+    26.275409999999997,
+    26.309350000000002,
+    26.30959,
+    26.321522947368422,
+    26.328580000000002,
+    26.32882,
+    26.381980000000002,
+    26.38222,
+    26.432827158813478,
+    26.43539,
+    26.43563,
+    26.44256757894737,
+    26.454620000000002,
+    26.45486,
+    26.4888,
+    26.48904,
+    26.5422,
+    26.54244,
+    26.563612210526315,
+    26.59561,
+    26.59585,
+    26.599880000000002,
+    26.60012,
+    26.64901,
+    26.64925,
+    26.65459425842285,
+    26.672510000000003,
+    26.67275,
+    26.67978,
+    26.68002,
+    26.684656842105262,
+    26.70242,
+    26.702659999999998,
+    26.74514,
+    26.745379999999997,
+    26.75583,
+    26.756069999999998,
+    26.7633,
+    26.76354,
+    26.80570147368421,
+    26.80923,
+    26.809469999999997,
+    26.814263343811035,
+    26.819710731506348,
+    26.83593,
+    26.83617,
+    26.86263,
+    26.862869999999997,
+    26.86862,
+    26.868859999999998,
+    26.916040000000002,
+    26.91628,
+    26.926746105263156,
+    26.94488,
+    26.94512,
+    26.969450000000002,
+    26.96969,
+    26.97393242919922,
+    26.984827204589845,
+    27.00662,
+    27.00686,
+    27.022850000000002,
+    27.02309,
+    27.047790736842106,
+    27.07626,
+    27.0765,
+    27.1083,
+    27.108539999999998,
+    27.12966,
+    27.1299,
+    27.168835368421053,
+    27.18307,
+    27.18331,
+    27.23648,
+    27.23672,
+    27.28988,
+    27.289880915527345
+  ],
+  "body_backing_peak_overlap_m2": {
+    "S1-2": 1.0585394125629919,
+    "S1-3": 1.0585387901314183,
+    "S1-4": 1.058538172473825,
+    "S1-5": 1.0585387853322608,
+    "S1-6": 1.0585394001579693,
+    "S2-2": 1.0585394125629919,
+    "S2-3": 1.0585387901314183,
+    "S2-4": 1.0585381724738256,
+    "S2-5": 1.0585387853322608,
+    "S2-6": 1.058539400157969,
+    "S3-2": 1.0585394125629919,
+    "S3-3": 1.0585387901314183,
+    "S3-4": 1.058538172473825,
+    "S3-5": 1.0585387853322608,
+    "S3-6": 1.0585394001579693,
+    "S4-2": 1.0585394125629919,
+    "S4-3": 1.0585387901314183,
+    "S4-4": 1.0585381724738256,
+    "S4-5": 1.0585387853322608,
+    "S4-6": 1.058539400157969,
+    "N1-1": 0.926097421251967,
+    "N1-2": 0.9260979341083394,
+    "N1-3": 0.9260979374133902,
+    "N1-4": 0.9260974333079206,
+    "N2-1": 0.9260974212519666,
+    "N2-2": 0.9260979341083402,
+    "N2-3": 0.9260979374133904,
+    "N2-4": 0.92609743330792,
+    "N3-1": 0.926097421251967,
+    "N3-2": 0.9260979341083394,
+    "N3-3": 0.9260979374133902,
+    "N3-4": 0.9260974333079206,
+    "N4-1": 0.9260974212519666,
+    "N4-2": 0.9260979341083402,
+    "N4-3": 0.9260979374133904,
+    "N4-4": 0.92609743330792
+  },
+  "max_exposed_peer_overlap_m2": 0.0,
+  "minimum_sampled_peer_gap_m": 0.3870921883791392,
+  "retained_context_overlap_m2_and_elevation_m": {
+    "jangha": [
+      0.0,
+      null
+    ],
+    "bhadra": [
+      0.0,
+      null
+    ],
+    "mahanasi": [
+      0.0,
+      null
+    ],
+    "mahanasi_seat": [
+      0.0,
+      null
+    ],
+    "lata_spine": [
+      0.0,
+      null
+    ],
+    "lata_jala": [
+      0.0,
+      null
+    ],
+    "lata_rails": [
+      0.0,
+      null
+    ],
+    "second_bhumi": [
+      0.0,
+      null
+    ]
+  }
+}

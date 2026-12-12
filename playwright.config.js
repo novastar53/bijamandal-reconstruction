@@ -2,6 +2,7 @@ import { defineConfig } from '@playwright/test';
 
 const executablePath = process.env.BIJAMANDAL_CHROMIUM;
 const liveUrl = process.env.BIJAMANDAL_VIEWER_URL;
+const hardware = liveUrl || process.env.BIJAMANDAL_TEST_HARDWARE === '1';
 export default defineConfig({
   testDir: './tests',
   timeout: 90_000,
@@ -12,7 +13,7 @@ export default defineConfig({
     viewport: { width: 1280, height: 900 },
     launchOptions: {
       executablePath,
-      args: liveUrl ? ['--enable-gpu'] : ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
+      args: hardware ? ['--enable-gpu'] : ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
     },
   },
   webServer: liveUrl ? undefined : {
