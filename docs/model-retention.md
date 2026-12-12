@@ -49,10 +49,17 @@ If the public selector needs to return to seventeen models, revert the retention
 
 ## Future releases
 
-1. Register the newly approved architectural release at the top of the catalogue. The latest three entries populate the active selector, with the newest H1 as default. Persist a new approved checksum list when promoting new GLBs and keep the earlier lists.
+1. Register the newly approved architectural release at the top of the catalogue. The latest three entries populate the active selector, with the newest H1 as default. Pin the approved checksum list and the permanent source tar in the Pages workflow for each promotion. Keep the earlier lists and tars.
 2. Add the retiring release's version, hypotheses, dimensions, original byte lengths and SHA-256 values, source commit, tag, and research paths to the archive manifest. Derive the checksums from the previously approved assets. Keep the retiring GLBs in the durable rollback tar until the new releases have been verified.
-3. With `PAGES_MODEL_PUBLIC_APPROVED=true`, dispatch **Publish approved model archives** from `main` with the permanent Release tag containing the retiring bytes. It discovers all missing archives from the manifest, checks the supplied bytes, uploads to draft Releases, and publishes only after checking the file sizes and digests. Already published archives are verified and reused. It does not deploy anything.
-4. Restore a fresh copy from each newly published Release and compare it to the prior production checksums. Review the smaller candidate bundle and run the viewer regression tests. Only then dispatch Pages with models enabled. The gate and the archive preflight must pass before Pages can publish the smaller bundle.
+3. With `PAGES_MODEL_PUBLIC_APPROVED=true`, dispatch **Publish approved model archives** from `main` with the permanent Release tag containing the retiring bytes. It discovers all missing archives from the manifest, checks the supplied bytes, uploads to draft Releases, and publishes only after checking the file sizes and digests. The workflow downloads and verifies fresh copies of the newly published GLBs. Already published archives are verified and reused. It does not deploy anything.
+4. Check the workflow's verified-restoration result. Review the smaller candidate bundle and run the viewer regression tests. Only then dispatch Pages with models enabled. The gate and the archive preflight must pass before Pages can publish the smaller bundle.
+
+## Verification for this draft
+
+- All eight GLBs downloaded from their versioned Releases into an empty directory and matched the original sizes and SHA-256 checksums. A selective restore, repeat publish and corrupt-file rejection also passed.
+- The review build contained all seventeen original GLBs. Chrome loaded each of the eight restored archives in same-scale mode and reported its recorded height. The local-file build opened a restored GLB without an outbound request.
+- All nine applicable Chrome tests passed against the candidate. These covered all nine active selections, the keyboard-accessible archive, material presets, section controls and independent architectural layers. The software-rendered attempt timed out on a PBR canvas capture. The hardware-rendered run passed the capture and the other applicable checks.
+- The Pages deployment workflow was left idle during review. The active candidate was built locally from the permanent rollback tar using the same paths and checksums as Pages.
 
 ## Storage audit
 
@@ -60,7 +67,7 @@ Sizes are logical asset bytes, except the GitHub repository summary, which the A
 
 | Measure | Before archiving | After archiving or staged build |
 | --- | ---: | ---: |
-| GitHub repository summary | 29,360 KiB | 29,360 KiB at the Release-only checkpoint. The draft adds ordinary code and documentation. |
+| GitHub repository summary | 29,360 KiB | 29,360 KiB reported after the draft was opened. The draft adds ordinary code and documentation. |
 | Git LFS pointers reachable in this repository | 5 objects, 127,757,328 bytes | Same five objects and byte counts |
 | GLBs in Pages | 17, 394,595,268 bytes | 9, 259,297,540 bytes in the candidate |
 | Total built Pages payload | 400,861,886 bytes | About 265.6 MB in the candidate |

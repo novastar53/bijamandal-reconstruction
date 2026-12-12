@@ -171,8 +171,12 @@ async function publish(directory) {
         '',
         `[Pinned reconstruction source](${tree})`,
         '',
-        ...release.sourcePaths.map(path => `- [${path}](${tree}/${path})`),
       ];
+      for (const path of release.sourcePaths) {
+        const { stdout } = await exec('git', ['cat-file', '-t', release.sourceCommit + ':' + path]);
+        const urlType = stdout.trim() === 'tree' ? 'tree' : 'blob';
+        lines.push('- [' + path + '](' + repoUrl + '/' + urlType + '/' + release.sourceCommit + '/' + path + ')');
+      }
       await writeFile(notes, lines.join('\n') + '\n');
       if (!info) {
         await gh('release', 'create', release.tag, '--target', release.sourceCommit, '--draft',
