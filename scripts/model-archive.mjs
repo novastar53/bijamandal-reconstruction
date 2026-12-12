@@ -255,8 +255,19 @@ async function verifyCatalogueContinuity() {
     for (const asset of assets) recorded.set('generated/' + filename(asset), asset.sha256);
   }
   const docs = new URL('../docs/', import.meta.url);
-  const ledgers = (await readdir(docs)).filter(name => /^v\d+\.\d+[a-z]?-production-models\.sha256$/.test(name));
-  if (!ledgers.length) throw new Error('No historical production model ledgers found');
+  const ledgers = JSON.parse(await readFile(new URL('model-approval-ledgers.json', docs), 'utf8'));
+  const ledgerName = /^v\d+\.\d+[a-z]?-production-models\.sha256$/;
+  if (!Array.isArray(ledgers) || !ledgers.length || new Set(ledgers).size !== ledgers.length ||
+      ledgers.some(name => typeof name !== 'string' || !ledgerName.test(name))) {
+    throw new Error('Invalid historical production model ledger inventory');
+  }
+  const files = (await readdir(docs)).filter(name => ledgerName.test(name));
+  for (const ledger of ledgers) {
+    if (!files.includes(ledger)) throw new Error('Required production checksum ledger is missing: ' + ledger);
+  }
+  for (const ledger of files) {
+    if (!ledgers.includes(ledger)) throw new Error('Register the production checksum ledger in the inventory: ' + ledger);
+  }
   for (const ledger of ledgers) {
     const approvals = readChecksums(await readFile(new URL(ledger, docs), 'utf8'));
     for (const [asset, checksum] of approvals) {
