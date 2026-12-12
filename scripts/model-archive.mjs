@@ -1,7 +1,7 @@
 import { execFile } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { createReadStream, createWriteStream } from 'node:fs';
-import { link, mkdir, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
+import { link, mkdir, mkdtemp, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { basename, join, resolve } from 'node:path';
 import { Readable } from 'node:stream';
@@ -15,16 +15,22 @@ const { repository, releases } = manifest;
 const repoUrl = `https://github.com/${repository}`;
 const approval = 'PAGES_MODEL_PUBLIC_APPROVED';
 const sha256Pattern = /^[0-9a-f]{64}$/;
+const commitPattern = /^[0-9a-f]{40}$/;
 const filename = ({ url }) => basename(new URL(url).pathname);
 
 function validateManifest() {
   if (manifest.schemaVersion !== 1) throw new Error('Unsupported model archive manifest');
   const versions = new Set();
   const seen = new Set();
-  for (const { version, tag, sourceCommit, sourcePaths, assets } of releases) {
+  for (const { version, tag, sourceCommit, sourcePaths, approvedChecksums: approvalRecord, assets } of releases) {
     if (!/^v\d+\.\d+[a-z]?$/.test(version) || tag !== `archive-${version}` ||
-        !/^[0-9a-f]{40}$/.test(sourceCommit) || !sourcePaths.length || !assets.length || versions.has(version)) {
+        !commitPattern.test(sourceCommit) || !sourcePaths.length || !assets.length || versions.has(version)) {
       throw new Error(`Invalid archive release ${version}`);
+    }
+    if (!commitPattern.test(approvalRecord?.commit) ||
+        !/^docs\/[a-zA-Z0-9._/-]+\.sha256$/.test(approvalRecord?.path) ||
+        approvalRecord.path.split('/').includes('..')) {
+      throw new Error('Missing pinned approved checksums for ' + version);
     }
     versions.add(version);
     for (const asset of assets) {
@@ -148,6 +154,7 @@ async function publish(directory) {
   if (approved !== 'true') {
     throw new Error(`Archive publication requires ${approval}=true`);
   }
+  await verifyHistoricalApprovals();
   for (const release of releases) {
     const info = await releaseInfo(release.tag);
     if (info && !info.isDraft) {
@@ -206,24 +213,55 @@ async function publish(directory) {
   }
 }
 
-async function printActiveChecksums() {
-  const checksumFile = await readFile(new URL(approvedChecksums, import.meta.url), 'utf8');
-  const approved = new Map(checksumFile.trim().split(/\r?\n/).map(line => {
+function readChecksums(contents) {
+  return new Map(contents.trim().split(/\r?\n/).map(line => {
     const [hash, file] = line.trim().split(/\s+/);
     return [file, hash];
   }));
-  for (const asset of releases.flatMap(release => release.assets)) {
-    const file = 'generated/' + filename(asset);
-    if (approved.has(file) && approved.get(file) !== asset.sha256) {
-      throw new Error('Archive checksum differs from the approved checksum for ' + file);
+}
+
+async function verifyHistoricalApprovals() {
+  const manifests = new Map();
+  for (const release of releases) {
+    const { commit, path } = release.approvedChecksums;
+    const object = commit + ':' + path;
+    if (!manifests.has(object)) {
+      const { stdout } = await exec('git', ['show', object]);
+      manifests.set(object, readChecksums(stdout));
+    }
+    for (const asset of release.assets) {
+      const file = 'generated/' + filename(asset);
+      if (manifests.get(object).get(file) !== asset.sha256) {
+        throw new Error('Archive checksum differs from historically approved ' + file + ' at ' + object);
+      }
     }
   }
-  for (const { id } of activeModelCatalog) {
+}
+
+async function activeChecksums() {
+  const approved = readChecksums(await readFile(new URL(approvedChecksums, import.meta.url), 'utf8'));
+  return new Map(activeModelCatalog.map(({ id }) => {
     const file = 'generated/' + id + '.glb';
     const hash = approved.get(file);
     if (!sha256Pattern.test(hash ?? '')) throw new Error('Missing approved checksum for ' + file);
-    console.log(hash + '  ' + file);
+    return [file, hash];
+  }));
+}
+
+async function verifyDist(directory) {
+  const expected = await activeChecksums();
+  const entries = await readdir(join(directory, 'generated'), { withFileTypes: true });
+  const unexpected = entries.filter(entry => !entry.isFile() || !expected.has('generated/' + entry.name));
+  const names = new Set(entries.filter(entry => entry.isFile()).map(entry => 'generated/' + entry.name));
+  const missing = [...expected.keys()].filter(file => !names.has(file));
+  if (unexpected.length || missing.length) {
+    const extras = unexpected.map(entry => entry.name);
+    throw new Error('Unexpected active bundle contents. Extra: ' + extras.join(', ') + '. Missing: ' + missing.join(', '));
   }
+  for (const [file, hash] of expected) {
+    if (await digest(join(directory, file)) !== hash) throw new Error('Built model checksum mismatch for ' + file);
+  }
+  console.log('Verified exact contents and checksums for ' + expected.size + ' active GLBs');
 }
 
 async function printPendingPaths() {
@@ -239,17 +277,21 @@ try {
   validateManifest();
   const [command, directory, ...modelIds] = process.argv.slice(2);
   if (command === 'active-checksums') {
-    await printActiveChecksums();
+    for (const [file, hash] of await activeChecksums()) console.log(hash + '  ' + file);
+  } else if (command === 'verify-dist') {
+    await verifyDist(directory || 'dist');
   } else if (command === 'pending-paths') {
+    await verifyHistoricalApprovals();
     await printPendingPaths();
   } else if (command === 'verify') {
+    await verifyHistoricalApprovals();
     for (const release of releases) await verifyRelease(release);
   } else if (command === 'restore' && directory) {
     await restore(directory, modelIds);
   } else if (command === 'publish' && directory) {
     await publish(resolve(directory));
   } else {
-    throw new Error('Usage: node scripts/model-archive.mjs active-checksums | pending-paths | verify | restore DIRECTORY [MODEL_ID ...] | publish DIRECTORY');
+    throw new Error('Usage: node scripts/model-archive.mjs active-checksums | verify-dist [DIRECTORY] | pending-paths | verify | restore DIRECTORY [MODEL_ID ...] | publish DIRECTORY');
   }
 } catch (error) {
   console.error(error.message);

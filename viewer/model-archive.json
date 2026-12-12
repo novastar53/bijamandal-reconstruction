@@ -19,7 +19,11 @@
           "sha256": "622ddaceea5f9880504760c1e165d10a1bc37b82b91a8c989e679b26d4495573",
           "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.0/v10.0.glb"
         }
-      ]
+      ],
+      "approvedChecksums": {
+        "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
+        "path": "docs/v10.6e-production-models.sha256"
+      }
     },
     {
       "version": "v10.1",
@@ -39,7 +43,11 @@
           "sha256": "eadb1ab8f888066054817c932eac604e013feb213b672aec88b08c725a64f9b2",
           "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.1/v10.1.glb"
         }
-      ]
+      ],
+      "approvedChecksums": {
+        "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
+        "path": "docs/v10.6e-production-models.sha256"
+      }
     },
     {
       "version": "v10.2",
@@ -72,7 +80,11 @@
           "sha256": "d288991a296c94773baed1f17ccc4e11bf6099a3ed7ab5f7de0410243ea571c1",
           "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.2/v10.2-h3.glb"
         }
-      ]
+      ],
+      "approvedChecksums": {
+        "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
+        "path": "docs/v10.6e-production-models.sha256"
+      }
     },
     {
       "version": "v10.3",
@@ -108,7 +120,11 @@
           "sha256": "30bdf3dfb0d6360c68450ddb67b31e4d1df725a0c31af18e673512374cb6ab6a",
           "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.3/v10.3-h3.glb"
         }
-      ]
+      ],
+      "approvedChecksums": {
+        "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
+        "path": "docs/v10.6e-production-models.sha256"
+      }
     }
   ]
 }

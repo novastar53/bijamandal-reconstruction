@@ -9,7 +9,11 @@ The proposed Pages bundle contains v10.4c, v10.5d and v10.6e H1–H3. It opens o
 | [v10.2](https://github.com/novastar53/bijamandal-reconstruction/releases/tag/archive-v10.2) | `2249e7ee447b5a1d09d0377f57f2fda4ea3f4520` | H1–H3 verification and the [same-scale comparison with v10.1](figures/v10.2-elevations.png). |
 | [v10.3](https://github.com/novastar53/bijamandal-reconstruction/releases/tag/archive-v10.3) | `e6e92a4da879a0100d678afe6f25fff99616b52d` | Isolated and junction studies, integrated verification and [matched orthographic elevations](figures/v10.3-full-elevations.png). |
 
-The four archive tags were created at the historical source commits. The optimized files were copied from the approved production byte streams. Each Release links to its historical records and includes a per-version JSON manifest. GitHub Releases have no Actions artifact expiry. The repository's immutable-release setting is disabled. The Pages preflight checks the source tag, asset state, size and SHA-256 and stops if any of them differs. [Existing 17-model rollback archive](https://github.com/novastar53/bijamandal-reconstruction/releases/tag/v10.6e) · [GitHub Releases documentation](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+The four archive tags were created at the historical source commits. The optimized files were copied from the approved production byte streams. Each Release links to its historical records and includes a per-version JSON manifest. GitHub Releases have no Actions artifact expiry. The Pages preflight checks the historical approval record, source tag, asset state, size and SHA-256. After building, Pages verifies the exact file set and every checksum in `dist/generated/`. [Existing 17-model rollback archive](https://github.com/novastar53/bijamandal-reconstruction/releases/tag/v10.6e) · [GitHub Releases documentation](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+
+## Release immutability and independent backup
+
+GitHub's repository-wide **Enable release immutability** setting currently reports disabled. Enabling it applies to future publications and locks the release assets and tag. The existing upload-to-draft workflow is compatible because it verifies the attachments before publishing. Existing archives remain mutable under that setting. Keep a checksum-verified copy of the archive GLBs and manifest on storage independent of GitHub and the worktree. [GitHub release immutability settings](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/establish-provenance-and-integrity/prevent-release-changes) · [Release attestations](https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases)
 
 ## Restore a model
 
@@ -43,6 +47,7 @@ tar -xf "$staging/pages-models-v10.6e.tar" -C viewer -- "${members[@]}"
 (cd viewer && shasum -a 256 -c "$staging/checksums")
 npm ci
 npm run build:models
+node scripts/model-archive.mjs verify-dist dist
 ```
 
 If the public selector needs to return to seventeen models, revert the retention change on `main` in a reviewed PR and dispatch Pages with model publishing enabled. The previous workflow restores all seventeen from the intact v10.6e Release tar and checks their SHA-256 values. Leave the four versioned Releases in place. An architecture checkout is unnecessary for restoring the original optimized bytes.
@@ -50,7 +55,7 @@ If the public selector needs to return to seventeen models, revert the retention
 ## Future releases
 
 1. Register the newly approved architectural release at the top of the catalogue. The latest three entries populate the active selector, with the newest H1 as default. Pin the approved checksum list and the permanent source tar in the Pages workflow for each promotion. Keep the earlier lists and tars.
-2. Add the retiring release's version, hypotheses, dimensions, original byte lengths and SHA-256 values, source commit, tag, and research paths to the archive manifest. Derive the checksums from the previously approved assets. Keep the retiring GLBs in the durable rollback tar until the new releases have been verified.
+2. Add the retiring release's version, hypotheses, dimensions, original byte lengths and SHA-256 values, source commit, tag, and research paths to the archive manifest. Record the full Git commit and path of the historical checksum manifest in `approvedChecksums`. Publication and Pages verification compare the retiring bytes with that pinned manifest even after the active checksum list changes. Keep the retiring GLBs in the durable rollback tar until the new releases have been verified.
 3. With `PAGES_MODEL_PUBLIC_APPROVED=true`, dispatch **Publish approved model archives** from `main` with the permanent Release tag containing the retiring bytes. It discovers all missing archives from the manifest, checks the supplied bytes, uploads to draft Releases, and publishes only after checking the file sizes and digests. The workflow downloads and verifies fresh copies of the newly published GLBs. Already published archives are verified and reused. It does not deploy anything.
 4. Check the workflow's verified-restoration result. Review the smaller candidate bundle and run the viewer regression tests. Only then dispatch Pages with models enabled. The gate and the archive preflight must pass before Pages can publish the smaller bundle.
 
