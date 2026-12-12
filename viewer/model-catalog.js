@@ -1,28 +1,38 @@
 import study from '../geometry/bijamandal_v10_2_hypotheses.json' with { type: 'json' };
+import archive from './model-archive.json' with { type: 'json' };
 
-export const hypotheses = [
-  ...study.hypotheses.map((model) => ({
-    ...model, id: model.id.replace('v10.2', 'v10.3'), group: 'v10.3 refined kūṭastambhas',
-  })),
-  ...study.hypotheses.map((model) => ({ ...model, group: 'v10.2 elevation hypotheses' })),
+// Add each approved architectural release at the top. The older releases stay
+// registered so the review build can restore and compare them at the same scale.
+const releases = [
+  ['v10.6e', 'integrated jaṅghā'],
+  ['v10.5d', 'cardinal mahānāsīs'],
+  ['v10.4c', 'cardinal latās'],
+  ['v10.3', 'refined kūṭastambhas'],
+  ['v10.2', 'elevation hypotheses'],
 ];
-const lataModels = study.hypotheses.map((model) => ({
-  ...model, id: model.id.replace('v10.2', 'v10.4c'), group: 'v10.4c cardinal latās',
-}));
-const mahanasiModels = study.hypotheses.map((model) => ({
-  ...model, id: model.id.replace('v10.2', 'v10.5d'), group: 'v10.5d cardinal mahānāsīs',
-}));
-const janghaModels = study.hypotheses.map((model) => ({
-  ...model,
-  id: model.id.replace('v10.2', 'v10.6e'),
-  group: 'v10.6e integrated jaṅghā',
-}));
-export const defaultModel = janghaModels[0].id;
-export const modelCatalog = [
-  ...janghaModels,
-  ...mahanasiModels,
-  ...lataModels,
-  ...hypotheses,
+
+function releaseModels([version, description]) {
+  return study.hypotheses.map((model) => ({
+    ...model,
+    id: model.id.replace('v10.2', version),
+    group: version + ' ' + description,
+  }));
+}
+
+export const activeModelCatalog = releases.slice(0, 3).flatMap(releaseModels);
+export const hypotheses = releases.filter(([version]) => ['v10.2', 'v10.3'].includes(version)).flatMap(releaseModels);
+export const archivedModelCatalog = [
+  ...releases.slice(3).flatMap(releaseModels),
   { id: 'v10.1', label: 'v10.1 baseline', bhumis: 7, targetHeightM: 82.49 },
-  { id: 'v10.0', label: 'v10.0 archive', bhumis: 7, targetHeightM: 82.49 },
+  { id: 'v10.0', label: 'v10.0 baseline', bhumis: 7, targetHeightM: 82.49 },
 ];
+export const archiveReleases = archive.releases.toReversed();
+export const approvedChecksums = '../docs/v10.6e-production-models.sha256';
+export const defaultModel = activeModelCatalog[0].id;
+
+const archivedIds = new Set(archive.releases.flatMap(({ assets }) =>
+  assets.map(({ url }) => new URL(url).pathname.split('/').at(-1).replace(/\.glb$/, ''))));
+if (archivedIds.size !== archivedModelCatalog.length ||
+    archivedModelCatalog.some(({ id }) => !archivedIds.has(id))) {
+  throw new Error('The retired model catalogue must match the versioned archive manifest.');
+}
