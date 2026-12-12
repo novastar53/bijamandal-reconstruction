@@ -154,6 +154,7 @@ async function publish(directory) {
   if (approved !== 'true') {
     throw new Error(`Archive publication requires ${approval}=true`);
   }
+  await verifyCatalogueContinuity();
   await verifyHistoricalApprovals();
   for (const release of releases) {
     const info = await releaseInfo(release.tag);
@@ -248,6 +249,24 @@ async function activeChecksums() {
   }));
 }
 
+async function verifyCatalogueContinuity() {
+  const recorded = await activeChecksums();
+  for (const { assets } of releases) {
+    for (const asset of assets) recorded.set('generated/' + filename(asset), asset.sha256);
+  }
+  const docs = new URL('../docs/', import.meta.url);
+  const ledgers = (await readdir(docs)).filter(name => /^v\d+\.\d+[a-z]?-production-models\.sha256$/.test(name));
+  if (!ledgers.length) throw new Error('No historical production model ledgers found');
+  for (const ledger of ledgers) {
+    const approvals = readChecksums(await readFile(new URL(ledger, docs), 'utf8'));
+    for (const [asset, checksum] of approvals) {
+      if (!recorded.has(asset)) throw new Error('Previously published model is missing from active and archived catalogues: ' + asset);
+      if (recorded.get(asset) !== checksum) throw new Error('Previously published checksum differs in ' + ledger + ': ' + asset);
+    }
+  }
+  console.log('Production checksum continuity verified against ' + ledgers.length + ' ledgers');
+}
+
 async function verifyDist(directory) {
   const expected = await activeChecksums();
   const entries = await readdir(join(directory, 'generated'), { withFileTypes: true });
@@ -283,7 +302,10 @@ try {
   } else if (command === 'pending-paths') {
     await verifyHistoricalApprovals();
     await printPendingPaths();
+  } else if (command === 'continuity') {
+    await verifyCatalogueContinuity();
   } else if (command === 'verify') {
+    await verifyCatalogueContinuity();
     await verifyHistoricalApprovals();
     for (const release of releases) await verifyRelease(release);
   } else if (command === 'restore' && directory) {
@@ -291,7 +313,7 @@ try {
   } else if (command === 'publish' && directory) {
     await publish(resolve(directory));
   } else {
-    throw new Error('Usage: node scripts/model-archive.mjs active-checksums | verify-dist [DIRECTORY] | pending-paths | verify | restore DIRECTORY [MODEL_ID ...] | publish DIRECTORY');
+    throw new Error('Usage: node scripts/model-archive.mjs active-checksums | verify-dist [DIRECTORY] | pending-paths | continuity | verify | restore DIRECTORY [MODEL_ID ...] | publish DIRECTORY');
   }
 } catch (error) {
   console.error(error.message);
