@@ -22,3 +22,10 @@ The baseline deliberately separates the first-bhūmi loft, higher kūṭastambha
 - **Regional variation.** Joshi and Joshi identify rare roof alternatives in a wider Bhūmija corpus. Their abstract gives a reason to keep local forms and regional exceptions distinct. [Joshi and Joshi, 2026](https://doi.org/10.1080/02666030.2025.2609324)
 
 For the first comparison, pick eave edge, springing point, maximum width, crest seat and tip in one near-frontal and one oblique source per building. Record the scale and source for each, and use widths normalized to the appropriate shrine face. Then compare the release's profile against a retained-envelope alternative with a clearer eave-to-crest transition. Any future prototype should preserve all seats and tier bounds and repeat the attachment, clearance and concealed backing checks. This branch begins with research and leaves all sculpture, model assets and production configuration as released.
+
+## Independent review packages
+
+- [v10.8a first-bhūmi roof and quadrant](v10.8a-first-bhumi-roof.md)
+- [v10.8b summit crown and material alternatives](v10.8b-summit-crown.md)
+
+The studies have independent generators, verification files and matched plates. The v10.6e production models and viewer remain the reference for both reviews.
