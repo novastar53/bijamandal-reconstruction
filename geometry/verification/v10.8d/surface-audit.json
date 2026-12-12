@@ -1,0 +1,2042 @@
+{
+  "S4-2": {
+    "before": {
+      "gavaksha_recess": {
+        "expected_px": 56303,
+        "visible_px": 2084,
+        "buried_px": 54219,
+        "coverage": 0.03701401346287054
+      },
+      "gavaksha_hood": {
+        "expected_px": 99248,
+        "visible_px": 89739,
+        "buried_px": 9509,
+        "coverage": 0.904189505078188
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 93075,
+        "visible_px": 92876,
+        "buried_px": 199,
+        "coverage": 0.9978619392962664
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5015,
+        "visible_px": 5015,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 4261,
+        "visible_px": 4261,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 93619,
+        "visible_px": 93414,
+        "buried_px": 205,
+        "coverage": 0.9978102735555817
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 4887,
+        "visible_px": 4887,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 3838,
+        "visible_px": 3838,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "after": {
+      "gavaksha_recess": {
+        "expected_px": 80984,
+        "visible_px": 80984,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 102079,
+        "visible_px": 102079,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 92066,
+        "visible_px": 92066,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5198,
+        "visible_px": 5198,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 5087,
+        "visible_px": 5087,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 92056,
+        "visible_px": 92056,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 5201,
+        "visible_px": 5201,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 5086,
+        "visible_px": 5086,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "local_bounds_before_xyz_m": [
+      [
+        -1.4,
+        -1.2346440258945197,
+        0.0
+      ],
+      [
+        1.4,
+        1.2346440258945197,
+        3.6315789473684212
+      ]
+    ],
+    "local_bounds_after_xyz_m": [
+      [
+        -1.4000000000000004,
+        -1.2346440258945197,
+        0.0
+      ],
+      [
+        1.4000000000000004,
+        1.2346440258945233,
+        3.6315789473684212
+      ]
+    ],
+    "oblique_after": {
+      "gavaksha_recess": {
+        "expected_px": 70418,
+        "visible_px": 70418,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 113426,
+        "visible_px": 109022,
+        "buried_px": 4404,
+        "coverage": 0.961172923315642
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 34119,
+        "visible_px": 34119,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 111840,
+        "visible_px": 66341,
+        "buried_px": 45499,
+        "coverage": 0.5931777539341917
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 1910,
+        "visible_px": 1910,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 2128,
+        "visible_px": 2128,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 161732,
+        "visible_px": 147110,
+        "buried_px": 14622,
+        "coverage": 0.9095911755249425
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 8648,
+        "visible_px": 8648,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 8776,
+        "visible_px": 8776,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "triangle_ranges": {
+      "body": [
+        0,
+        3306
+      ],
+      "gavaksha_gable_bed": [
+        3306,
+        6062
+      ],
+      "gavaksha_recess": [
+        6062,
+        8610
+      ],
+      "gavaksha_hood": [
+        8610,
+        11934
+      ],
+      "gavaksha_archivolt": [
+        11934,
+        15142
+      ],
+      "ratha_left_ashlar": [
+        15142,
+        16542
+      ],
+      "ratha_left_roll_1": [
+        16542,
+        16698
+      ],
+      "ratha_left_roll_2": [
+        16698,
+        16846
+      ],
+      "ratha_right_ashlar": [
+        16846,
+        18318
+      ],
+      "ratha_right_roll_1": [
+        18318,
+        18474
+      ],
+      "ratha_right_roll_2": [
+        18474,
+        18614
+      ],
+      "crest": [
+        18614,
+        26966
+      ]
+    },
+    "bounds_xyz_m": [
+      [
+        3.624898691152001,
+        -15.66262486256412,
+        23.658421052631578
+      ],
+      [
+        6.421709799335646,
+        -13.015053021238446,
+        27.29
+      ]
+    ]
+  },
+  "N4-1": {
+    "before": {
+      "gavaksha_recess": {
+        "expected_px": 32065,
+        "visible_px": 0,
+        "buried_px": 32065,
+        "coverage": 0.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 41158,
+        "visible_px": 26538,
+        "buried_px": 14620,
+        "coverage": 0.6447835171777054
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 9105,
+        "visible_px": 9105,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 40957,
+        "visible_px": 13749,
+        "buried_px": 27208,
+        "coverage": 0.33569353224113097
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2360,
+        "visible_px": 877,
+        "buried_px": 1483,
+        "coverage": 0.3716101694915254
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 269,
+        "buried_px": 2089,
+        "coverage": 0.11407972858354538
+      }
+    },
+    "after": {
+      "gavaksha_recess": {
+        "expected_px": 32065,
+        "visible_px": 32065,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 40401,
+        "visible_px": 40401,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 10198,
+        "visible_px": 10198,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 40957,
+        "visible_px": 40957,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2360,
+        "visible_px": 2360,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 2358,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "local_bounds_before_xyz_m": [
+      [
+        -0.5049000000000003,
+        -0.7358453174275006,
+        0.0
+      ],
+      [
+        0.5049000000000003,
+        0.7358453174275006,
+        3.6315789473684212
+      ]
+    ],
+    "local_bounds_after_xyz_m": [
+      [
+        -0.5049000000000003,
+        -0.7358453174275006,
+        0.0
+      ],
+      [
+        0.5049000000000003,
+        0.7358453174275024,
+        3.6315789473684212
+      ]
+    ],
+    "oblique_after": {
+      "gavaksha_recess": {
+        "expected_px": 28285,
+        "visible_px": 28285,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 45462,
+        "visible_px": 42886,
+        "buried_px": 2576,
+        "coverage": 0.9433372926839998
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 13319,
+        "visible_px": 13319,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 51383,
+        "visible_px": 44648,
+        "buried_px": 6735,
+        "coverage": 0.8689255201136563
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2438,
+        "visible_px": 2438,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 2358,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "triangle_ranges": {
+      "body": [
+        0,
+        3192
+      ],
+      "gavaksha_gable_bed": [
+        3192,
+        4900
+      ],
+      "gavaksha_recess": [
+        4900,
+        6968
+      ],
+      "gavaksha_hood": [
+        6968,
+        9460
+      ],
+      "gavaksha_archivolt": [
+        9460,
+        12356
+      ],
+      "ratha_central_ashlar": [
+        12356,
+        13112
+      ],
+      "ratha_central_roll_1": [
+        13112,
+        13240
+      ],
+      "ratha_central_roll_2": [
+        13240,
+        13360
+      ],
+      "crest": [
+        13360,
+        21712
+      ]
+    },
+    "bounds_xyz_m": [
+      [
+        5.182477773184041,
+        -12.761124652661112,
+        23.658421052631578
+      ],
+      [
+        6.346155614109793,
+        -11.283823760717016,
+        27.29
+      ]
+    ]
+  },
+  "S4-3": {
+    "before": {
+      "gavaksha_recess": {
+        "expected_px": 56303,
+        "visible_px": 2084,
+        "buried_px": 54219,
+        "coverage": 0.03701401346287054
+      },
+      "gavaksha_hood": {
+        "expected_px": 99248,
+        "visible_px": 89739,
+        "buried_px": 9509,
+        "coverage": 0.904189505078188
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 93075,
+        "visible_px": 92876,
+        "buried_px": 199,
+        "coverage": 0.9978619392962664
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5015,
+        "visible_px": 5015,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 4261,
+        "visible_px": 4261,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 93619,
+        "visible_px": 93414,
+        "buried_px": 205,
+        "coverage": 0.9978102735555817
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 4887,
+        "visible_px": 4887,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 3838,
+        "visible_px": 3838,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "after": {
+      "gavaksha_recess": {
+        "expected_px": 80984,
+        "visible_px": 80984,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 102079,
+        "visible_px": 102079,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 92066,
+        "visible_px": 92066,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5198,
+        "visible_px": 5198,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 5087,
+        "visible_px": 5087,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 92056,
+        "visible_px": 92056,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 5201,
+        "visible_px": 5201,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 5086,
+        "visible_px": 5086,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "local_bounds_before_xyz_m": [
+      [
+        -1.4,
+        -1.2346440258945197,
+        0.0
+      ],
+      [
+        1.4,
+        1.2346440258945197,
+        3.6315789473684212
+      ]
+    ],
+    "local_bounds_after_xyz_m": [
+      [
+        -1.4,
+        -1.2346440258945197,
+        0.0
+      ],
+      [
+        1.4,
+        1.2346440258945197,
+        3.6315789473684212
+      ]
+    ],
+    "oblique_after": {
+      "gavaksha_recess": {
+        "expected_px": 70418,
+        "visible_px": 70418,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 113597,
+        "visible_px": 109270,
+        "buried_px": 4327,
+        "coverage": 0.9619092053487328
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 34192,
+        "visible_px": 34192,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 111840,
+        "visible_px": 66341,
+        "buried_px": 45499,
+        "coverage": 0.5931777539341917
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 1910,
+        "visible_px": 1910,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 2128,
+        "visible_px": 2128,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 161732,
+        "visible_px": 147110,
+        "buried_px": 14622,
+        "coverage": 0.9095911755249425
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 8648,
+        "visible_px": 8648,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 8776,
+        "visible_px": 8776,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "triangle_ranges": {
+      "body": [
+        0,
+        3306
+      ],
+      "gavaksha_gable_bed": [
+        3306,
+        6062
+      ],
+      "gavaksha_recess": [
+        6062,
+        8610
+      ],
+      "gavaksha_hood": [
+        8610,
+        11934
+      ],
+      "gavaksha_archivolt": [
+        11934,
+        15142
+      ],
+      "ratha_left_ashlar": [
+        15142,
+        16542
+      ],
+      "ratha_left_roll_1": [
+        16542,
+        16698
+      ],
+      "ratha_left_roll_2": [
+        16698,
+        16846
+      ],
+      "ratha_right_ashlar": [
+        16846,
+        18318
+      ],
+      "ratha_right_roll_1": [
+        18318,
+        18474
+      ],
+      "ratha_right_roll_2": [
+        18474,
+        18614
+      ],
+      "crest": [
+        18614,
+        26966
+      ]
+    },
+    "bounds_xyz_m": [
+      [
+        6.6711126021380345,
+        -14.104678587972826,
+        23.658421052631578
+      ],
+      [
+        9.401220511526324,
+        -11.438584651699879,
+        27.29
+      ]
+    ]
+  },
+  "N4-2": {
+    "before": {
+      "gavaksha_recess": {
+        "expected_px": 32065,
+        "visible_px": 0,
+        "buried_px": 32065,
+        "coverage": 0.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 41158,
+        "visible_px": 26538,
+        "buried_px": 14620,
+        "coverage": 0.6447835171777054
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 9105,
+        "visible_px": 9105,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 40957,
+        "visible_px": 13749,
+        "buried_px": 27208,
+        "coverage": 0.33569353224113097
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2360,
+        "visible_px": 877,
+        "buried_px": 1483,
+        "coverage": 0.3716101694915254
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 269,
+        "buried_px": 2089,
+        "coverage": 0.11407972858354538
+      }
+    },
+    "after": {
+      "gavaksha_recess": {
+        "expected_px": 32065,
+        "visible_px": 32065,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 40401,
+        "visible_px": 40401,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 10198,
+        "visible_px": 10198,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 40957,
+        "visible_px": 40957,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2360,
+        "visible_px": 2360,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 2358,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "local_bounds_before_xyz_m": [
+      [
+        -0.5049,
+        -0.735845317427497,
+        0.0
+      ],
+      [
+        0.5049,
+        0.735845317427497,
+        3.6315789473684212
+      ]
+    ],
+    "local_bounds_after_xyz_m": [
+      [
+        -0.5049,
+        -0.735845317427497,
+        0.0
+      ],
+      [
+        0.5049,
+        0.735845317427497,
+        3.6315789473684212
+      ]
+    ],
+    "oblique_after": {
+      "gavaksha_recess": {
+        "expected_px": 28285,
+        "visible_px": 28285,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 46246,
+        "visible_px": 43124,
+        "buried_px": 3122,
+        "coverage": 0.9324914587207542
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 13261,
+        "visible_px": 13261,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 51383,
+        "visible_px": 44648,
+        "buried_px": 6735,
+        "coverage": 0.8689255201136563
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2438,
+        "visible_px": 2438,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 2358,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "triangle_ranges": {
+      "body": [
+        0,
+        3192
+      ],
+      "gavaksha_gable_bed": [
+        3192,
+        4900
+      ],
+      "gavaksha_recess": [
+        4900,
+        6968
+      ],
+      "gavaksha_hood": [
+        6968,
+        9460
+      ],
+      "gavaksha_archivolt": [
+        9460,
+        12356
+      ],
+      "ratha_central_ashlar": [
+        12356,
+        13112
+      ],
+      "ratha_central_roll_1": [
+        13112,
+        13240
+      ],
+      "ratha_central_roll_2": [
+        13240,
+        13360
+      ],
+      "crest": [
+        13360,
+        21712
+      ]
+    },
+    "bounds_xyz_m": [
+      [
+        7.6336129665105625,
+        -11.102775003844929,
+        23.658421052631578
+      ],
+      [
+        8.909353414199261,
+        -9.701966930504442,
+        27.29
+      ]
+    ]
+  },
+  "S4-4": {
+    "before": {
+      "gavaksha_recess": {
+        "expected_px": 56303,
+        "visible_px": 2084,
+        "buried_px": 54219,
+        "coverage": 0.03701401346287054
+      },
+      "gavaksha_hood": {
+        "expected_px": 99248,
+        "visible_px": 89739,
+        "buried_px": 9509,
+        "coverage": 0.904189505078188
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 93075,
+        "visible_px": 92876,
+        "buried_px": 199,
+        "coverage": 0.9978619392962664
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5015,
+        "visible_px": 5015,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 4261,
+        "visible_px": 4261,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 93619,
+        "visible_px": 93414,
+        "buried_px": 205,
+        "coverage": 0.9978102735555817
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 4887,
+        "visible_px": 4887,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 3838,
+        "visible_px": 3838,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "after": {
+      "gavaksha_recess": {
+        "expected_px": 80984,
+        "visible_px": 80984,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 102079,
+        "visible_px": 102079,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 92066,
+        "visible_px": 92066,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5198,
+        "visible_px": 5198,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 5087,
+        "visible_px": 5087,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 92056,
+        "visible_px": 92056,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 5201,
+        "visible_px": 5201,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 5086,
+        "visible_px": 5086,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "local_bounds_before_xyz_m": [
+      [
+        -1.4000000000000008,
+        -1.2346440258945162,
+        0.0
+      ],
+      [
+        1.4000000000000008,
+        1.2346440258945162,
+        3.6315789473684212
+      ]
+    ],
+    "local_bounds_after_xyz_m": [
+      [
+        -1.4000000000000008,
+        -1.2346440258945162,
+        0.0
+      ],
+      [
+        1.4000000000000008,
+        1.2346440258945162,
+        3.6315789473684212
+      ]
+    ],
+    "oblique_after": {
+      "gavaksha_recess": {
+        "expected_px": 70418,
+        "visible_px": 70418,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 113932,
+        "visible_px": 109457,
+        "buried_px": 4475,
+        "coverage": 0.9607221851630797
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 33857,
+        "visible_px": 33857,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 111840,
+        "visible_px": 66341,
+        "buried_px": 45499,
+        "coverage": 0.5931777539341917
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 1910,
+        "visible_px": 1910,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 2128,
+        "visible_px": 2128,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 161732,
+        "visible_px": 147110,
+        "buried_px": 14622,
+        "coverage": 0.9095911755249425
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 8648,
+        "visible_px": 8648,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 8776,
+        "visible_px": 8776,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "triangle_ranges": {
+      "body": [
+        0,
+        3306
+      ],
+      "gavaksha_gable_bed": [
+        3306,
+        6062
+      ],
+      "gavaksha_recess": [
+        6062,
+        8610
+      ],
+      "gavaksha_hood": [
+        8610,
+        11934
+      ],
+      "gavaksha_archivolt": [
+        11934,
+        15142
+      ],
+      "ratha_left_ashlar": [
+        15142,
+        16542
+      ],
+      "ratha_left_roll_1": [
+        16542,
+        16698
+      ],
+      "ratha_left_roll_2": [
+        16698,
+        16846
+      ],
+      "ratha_right_ashlar": [
+        16846,
+        18318
+      ],
+      "ratha_right_roll_1": [
+        18318,
+        18474
+      ],
+      "ratha_right_roll_2": [
+        18474,
+        18614
+      ],
+      "crest": [
+        18614,
+        26966
+      ]
+    },
+    "bounds_xyz_m": [
+      [
+        9.287933617191129,
+        -12.008309720557056,
+        23.658421052631578
+      ],
+      [
+        12.008309720557053,
+        -9.287933617191134,
+        27.29
+      ]
+    ]
+  },
+  "N4-3": {
+    "before": {
+      "gavaksha_recess": {
+        "expected_px": 32065,
+        "visible_px": 0,
+        "buried_px": 32065,
+        "coverage": 0.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 41158,
+        "visible_px": 26538,
+        "buried_px": 14620,
+        "coverage": 0.6447835171777054
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 9105,
+        "visible_px": 9105,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 40957,
+        "visible_px": 13749,
+        "buried_px": 27208,
+        "coverage": 0.33569353224113097
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2360,
+        "visible_px": 877,
+        "buried_px": 1483,
+        "coverage": 0.3716101694915254
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 269,
+        "buried_px": 2089,
+        "coverage": 0.11407972858354538
+      }
+    },
+    "after": {
+      "gavaksha_recess": {
+        "expected_px": 32065,
+        "visible_px": 32065,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 40401,
+        "visible_px": 40401,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 10198,
+        "visible_px": 10198,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 40957,
+        "visible_px": 40957,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2360,
+        "visible_px": 2360,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 2358,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "local_bounds_before_xyz_m": [
+      [
+        -0.5049,
+        -0.7358453174275006,
+        0.0
+      ],
+      [
+        0.5049,
+        0.7358453174274988,
+        3.6315789473684212
+      ]
+    ],
+    "local_bounds_after_xyz_m": [
+      [
+        -0.5049,
+        -0.7358453174275006,
+        0.0
+      ],
+      [
+        0.5049,
+        0.7358453174275006,
+        3.6315789473684212
+      ]
+    ],
+    "oblique_after": {
+      "gavaksha_recess": {
+        "expected_px": 28285,
+        "visible_px": 28285,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 48308,
+        "visible_px": 43985,
+        "buried_px": 4323,
+        "coverage": 0.9105117164858822
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 13351,
+        "visible_px": 13351,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 51383,
+        "visible_px": 44648,
+        "buried_px": 6735,
+        "coverage": 0.8689255201136563
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2438,
+        "visible_px": 2438,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 2358,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "triangle_ranges": {
+      "body": [
+        0,
+        3192
+      ],
+      "gavaksha_gable_bed": [
+        3192,
+        4900
+      ],
+      "gavaksha_recess": [
+        4900,
+        6968
+      ],
+      "gavaksha_hood": [
+        6968,
+        9460
+      ],
+      "gavaksha_archivolt": [
+        9460,
+        12356
+      ],
+      "ratha_central_ashlar": [
+        12356,
+        13112
+      ],
+      "ratha_central_roll_1": [
+        13112,
+        13240
+      ],
+      "ratha_central_roll_2": [
+        13240,
+        13360
+      ],
+      "crest": [
+        13360,
+        21712
+      ]
+    },
+    "bounds_xyz_m": [
+      [
+        9.701966930504442,
+        -8.909353414199268,
+        23.658421052631578
+      ],
+      [
+        11.102775003844929,
+        -7.633612966510569,
+        27.29
+      ]
+    ]
+  },
+  "S4-5": {
+    "before": {
+      "gavaksha_recess": {
+        "expected_px": 56303,
+        "visible_px": 2084,
+        "buried_px": 54219,
+        "coverage": 0.03701401346287054
+      },
+      "gavaksha_hood": {
+        "expected_px": 99248,
+        "visible_px": 89739,
+        "buried_px": 9509,
+        "coverage": 0.904189505078188
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 93075,
+        "visible_px": 92876,
+        "buried_px": 199,
+        "coverage": 0.9978619392962664
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5015,
+        "visible_px": 5015,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 4261,
+        "visible_px": 4261,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 93619,
+        "visible_px": 93414,
+        "buried_px": 205,
+        "coverage": 0.9978102735555817
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 4887,
+        "visible_px": 4887,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 3838,
+        "visible_px": 3838,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "after": {
+      "gavaksha_recess": {
+        "expected_px": 80984,
+        "visible_px": 80984,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 102079,
+        "visible_px": 102079,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 92066,
+        "visible_px": 92066,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5198,
+        "visible_px": 5198,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 5087,
+        "visible_px": 5087,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 92056,
+        "visible_px": 92056,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 5201,
+        "visible_px": 5201,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 5086,
+        "visible_px": 5086,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "local_bounds_before_xyz_m": [
+      [
+        -1.4000000000000004,
+        -1.2346440258945197,
+        0.0
+      ],
+      [
+        1.4000000000000004,
+        1.234644025894518,
+        3.6315789473684212
+      ]
+    ],
+    "local_bounds_after_xyz_m": [
+      [
+        -1.4000000000000008,
+        -1.2346440258945197,
+        0.0
+      ],
+      [
+        1.4000000000000008,
+        1.234644025894518,
+        3.6315789473684212
+      ]
+    ],
+    "oblique_after": {
+      "gavaksha_recess": {
+        "expected_px": 70418,
+        "visible_px": 70418,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 114101,
+        "visible_px": 109146,
+        "buried_px": 4955,
+        "coverage": 0.9565735620196142
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 34240,
+        "visible_px": 34240,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 111840,
+        "visible_px": 66341,
+        "buried_px": 45499,
+        "coverage": 0.5931777539341917
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 1910,
+        "visible_px": 1910,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 2128,
+        "visible_px": 2128,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 161732,
+        "visible_px": 147110,
+        "buried_px": 14622,
+        "coverage": 0.9095911755249425
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 8648,
+        "visible_px": 8648,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 8776,
+        "visible_px": 8776,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "triangle_ranges": {
+      "body": [
+        0,
+        3306
+      ],
+      "gavaksha_gable_bed": [
+        3306,
+        6062
+      ],
+      "gavaksha_recess": [
+        6062,
+        8610
+      ],
+      "gavaksha_hood": [
+        8610,
+        11934
+      ],
+      "gavaksha_archivolt": [
+        11934,
+        15142
+      ],
+      "ratha_left_ashlar": [
+        15142,
+        16542
+      ],
+      "ratha_left_roll_1": [
+        16542,
+        16698
+      ],
+      "ratha_left_roll_2": [
+        16698,
+        16846
+      ],
+      "ratha_right_ashlar": [
+        16846,
+        18318
+      ],
+      "ratha_right_roll_1": [
+        18318,
+        18474
+      ],
+      "ratha_right_roll_2": [
+        18474,
+        18614
+      ],
+      "crest": [
+        18614,
+        26966
+      ]
+    },
+    "bounds_xyz_m": [
+      [
+        11.43858465169989,
+        -9.401220511526324,
+        23.658421052631578
+      ],
+      [
+        14.104678587972835,
+        -6.671112602138034,
+        27.29
+      ]
+    ]
+  },
+  "N4-4": {
+    "before": {
+      "gavaksha_recess": {
+        "expected_px": 32065,
+        "visible_px": 0,
+        "buried_px": 32065,
+        "coverage": 0.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 41158,
+        "visible_px": 26538,
+        "buried_px": 14620,
+        "coverage": 0.6447835171777054
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 9105,
+        "visible_px": 9105,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 40957,
+        "visible_px": 13749,
+        "buried_px": 27208,
+        "coverage": 0.33569353224113097
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2360,
+        "visible_px": 877,
+        "buried_px": 1483,
+        "coverage": 0.3716101694915254
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 269,
+        "buried_px": 2089,
+        "coverage": 0.11407972858354538
+      }
+    },
+    "after": {
+      "gavaksha_recess": {
+        "expected_px": 32065,
+        "visible_px": 32065,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 40401,
+        "visible_px": 40401,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 10198,
+        "visible_px": 10198,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 40957,
+        "visible_px": 40957,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2360,
+        "visible_px": 2360,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 2358,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "local_bounds_before_xyz_m": [
+      [
+        -0.5048999999999999,
+        -0.735845317427497,
+        0.0
+      ],
+      [
+        0.5048999999999999,
+        0.7358453174274988,
+        3.6315789473684212
+      ]
+    ],
+    "local_bounds_after_xyz_m": [
+      [
+        -0.5048999999999999,
+        -0.735845317427497,
+        0.0
+      ],
+      [
+        0.5048999999999999,
+        0.7358453174275006,
+        3.6315789473684212
+      ]
+    ],
+    "oblique_after": {
+      "gavaksha_recess": {
+        "expected_px": 28285,
+        "visible_px": 28285,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 47541,
+        "visible_px": 43894,
+        "buried_px": 3647,
+        "coverage": 0.9232872678319766
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 13266,
+        "visible_px": 13266,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_ashlar": {
+        "expected_px": 51383,
+        "visible_px": 44648,
+        "buried_px": 6735,
+        "coverage": 0.8689255201136563
+      },
+      "ratha_central_roll_1": {
+        "expected_px": 2438,
+        "visible_px": 2438,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_central_roll_2": {
+        "expected_px": 2358,
+        "visible_px": 2358,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "triangle_ranges": {
+      "body": [
+        0,
+        3192
+      ],
+      "gavaksha_gable_bed": [
+        3192,
+        4900
+      ],
+      "gavaksha_recess": [
+        4900,
+        6968
+      ],
+      "gavaksha_hood": [
+        6968,
+        9460
+      ],
+      "gavaksha_archivolt": [
+        9460,
+        12356
+      ],
+      "ratha_central_ashlar": [
+        12356,
+        13112
+      ],
+      "ratha_central_roll_1": [
+        13112,
+        13240
+      ],
+      "ratha_central_roll_2": [
+        13240,
+        13360
+      ],
+      "crest": [
+        13360,
+        21712
+      ]
+    },
+    "bounds_xyz_m": [
+      [
+        11.283823760717016,
+        -6.346155614109797,
+        23.658421052631578
+      ],
+      [
+        12.761124652661106,
+        -5.182477773184045,
+        27.29
+      ]
+    ]
+  },
+  "S4-6": {
+    "before": {
+      "gavaksha_recess": {
+        "expected_px": 56303,
+        "visible_px": 2084,
+        "buried_px": 54219,
+        "coverage": 0.03701401346287054
+      },
+      "gavaksha_hood": {
+        "expected_px": 99248,
+        "visible_px": 89739,
+        "buried_px": 9509,
+        "coverage": 0.904189505078188
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 93075,
+        "visible_px": 92876,
+        "buried_px": 199,
+        "coverage": 0.9978619392962664
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5015,
+        "visible_px": 5015,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 4261,
+        "visible_px": 4261,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 93619,
+        "visible_px": 93414,
+        "buried_px": 205,
+        "coverage": 0.9978102735555817
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 4887,
+        "visible_px": 4887,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 3838,
+        "visible_px": 3838,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "after": {
+      "gavaksha_recess": {
+        "expected_px": 80984,
+        "visible_px": 80984,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 102079,
+        "visible_px": 102079,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 25726,
+        "visible_px": 25726,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 92066,
+        "visible_px": 92066,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 5198,
+        "visible_px": 5198,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 5087,
+        "visible_px": 5087,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 92056,
+        "visible_px": 92056,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 5201,
+        "visible_px": 5201,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 5086,
+        "visible_px": 5086,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "local_bounds_before_xyz_m": [
+      [
+        -1.4000000000000004,
+        -1.234644025894518,
+        0.0
+      ],
+      [
+        1.4000000000000004,
+        1.234644025894518,
+        3.6315789473684212
+      ]
+    ],
+    "local_bounds_after_xyz_m": [
+      [
+        -1.4000000000000008,
+        -1.234644025894518,
+        0.0
+      ],
+      [
+        1.4000000000000008,
+        1.234644025894518,
+        3.6315789473684212
+      ]
+    ],
+    "oblique_after": {
+      "gavaksha_recess": {
+        "expected_px": 70418,
+        "visible_px": 70418,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "gavaksha_hood": {
+        "expected_px": 113808,
+        "visible_px": 109484,
+        "buried_px": 4324,
+        "coverage": 0.9620061858568818
+      },
+      "gavaksha_archivolt": {
+        "expected_px": 33939,
+        "visible_px": 33939,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_ashlar": {
+        "expected_px": 111840,
+        "visible_px": 66341,
+        "buried_px": 45499,
+        "coverage": 0.5931777539341917
+      },
+      "ratha_left_roll_1": {
+        "expected_px": 1910,
+        "visible_px": 1910,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_left_roll_2": {
+        "expected_px": 2128,
+        "visible_px": 2128,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_ashlar": {
+        "expected_px": 161732,
+        "visible_px": 147110,
+        "buried_px": 14622,
+        "coverage": 0.9095911755249425
+      },
+      "ratha_right_roll_1": {
+        "expected_px": 8648,
+        "visible_px": 8648,
+        "buried_px": 0,
+        "coverage": 1.0
+      },
+      "ratha_right_roll_2": {
+        "expected_px": 8776,
+        "visible_px": 8776,
+        "buried_px": 0,
+        "coverage": 1.0
+      }
+    },
+    "triangle_ranges": {
+      "body": [
+        0,
+        3306
+      ],
+      "gavaksha_gable_bed": [
+        3306,
+        6062
+      ],
+      "gavaksha_recess": [
+        6062,
+        8610
+      ],
+      "gavaksha_hood": [
+        8610,
+        11934
+      ],
+      "gavaksha_archivolt": [
+        11934,
+        15142
+      ],
+      "ratha_left_ashlar": [
+        15142,
+        16542
+      ],
+      "ratha_left_roll_1": [
+        16542,
+        16698
+      ],
+      "ratha_left_roll_2": [
+        16698,
+        16846
+      ],
+      "ratha_right_ashlar": [
+        16846,
+        18318
+      ],
+      "ratha_right_roll_1": [
+        18318,
+        18474
+      ],
+      "ratha_right_roll_2": [
+        18474,
+        18614
+      ],
+      "crest": [
+        18614,
+        26966
+      ]
+    },
+    "bounds_xyz_m": [
+      [
+        13.01505302123844,
+        -6.421709799335651,
+        23.658421052631578
+      ],
+      [
+        15.662624862564117,
+        -3.6248986911520076,
+        27.29
+      ]
+    ]
+  }
+}

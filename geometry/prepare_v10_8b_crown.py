@@ -14,6 +14,7 @@ from bijamandal_v9_4_first_bhumi import T, Ti, caploft
 from bijamandal_v9_8_crown import B, BANDS, DIAM, SHOULDER
 from render_kutastambha_v10_3 import FRONT, INK, LINE, MUTED, OBLIQUE, PAPER, font, render, title
 from study_v10_8b_crown import COURSE, METAL, ROOT, SHAPES, STONE, TOTAL
+from study_v10_8c_first_bhumi import exact_face
 
 COUNTS = (32, 36, 40, 48)
 DEPTH_M = .576
@@ -96,8 +97,8 @@ def build(count, seat):
 
 
 def bearing(lower_name, first, upper_name, second):
-    lower, z = rim(first,True)
-    upper, z_upper = rim(second,False)
+    lower, z = exact_face(first, True)
+    upper, z_upper = exact_face(second, False)
     unsupported = upper.difference(lower,grid_size=1e-7).area
     other = lower.difference(upper,grid_size=1e-7).area
     assert abs(z-z_upper) < 1e-5 and max(unsupported,other) < DUST_M2, (lower_name,upper_name,unsupported,other)
@@ -147,18 +148,33 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('baseline',type=Path)
     ap.add_argument('out',type=Path)
+    ap.add_argument('--web-seats',action='store_true',
+                    help='Fit the 36-rib crown to the retained decoded production seats.')
     ap.add_argument('--checks',type=Path,default=ROOT/'geometry/verification/v10.8b/crown-preparation.json')
     ap.add_argument('--plate',type=Path,default=ROOT/'docs/figures/v10.8b-crown-rib-assemblies.png')
     args=ap.parse_args()
     args.out.mkdir(parents=True,exist_ok=True)
     seats={}
     for model,height in ASSEMBLY_HEIGHTS.items():
-        archived=tm.load(args.baseline/f'full-v10.6e-{model}.glb',force='scene',process=False)
+        variant='decoded' if args.web_seats else 'full'
+        archived=tm.load(args.baseline/f'{variant}-v10.6e-{model}.glb',force='scene',process=False)
         vedi=world_node(archived,'crown_vedi_skandha')
         outline,z=rim(vedi,True)
         assert np.isclose(np.linalg.norm(np.asarray(outline.exterior.coords),axis=1).max()*2,SHOULDER,atol=1e-5,rtol=0)
         assert round(z+TOTAL,2)==height
         seats[model]=(vedi,outline,z,float(archived.bounds[1,1]))
+
+    if args.web_seats:
+        # The legacy decimator retained the maximum diameter but reduced the
+        # polygon at the seat. Fit the grīvā underside to that actual outline.
+        for model,(vedi,outline,z,_) in seats.items():
+            parts=build(36,outline)
+            for mesh in parts.values():
+                mesh.apply_translation([0,0,z])
+            reloaded=export({'retained_vedi':vedi,**parts},
+                            args.out/f'prepared-summit-{model}-stone-web.glb')
+            inspect(reloaded)
+        return
 
     trials={}
     report={'groove_depth_m':DEPTH_M,'crown_height_m':TOTAL,'max_amalaka_diameter_m':DIAM,

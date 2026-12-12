@@ -1,0 +1,15 @@
+{
+  "file": "full-v10.8d-h2.glb",
+  "bytes": 173366776,
+  "sha256": "0ef276663f6ef1c708eb1d4e417ec54703c0a6b9d223907b94d4e53a71e87590",
+  "baseline_sha256": "1ee702812ac71f1a930834d5f798ffdf192f5dfd3ee5728b534f6b0f7b4d82ff",
+  "retained_mesh_nodes": 1117,
+  "retained_vertex_bytes_and_oriented_triangles_unchanged": true,
+  "replacement_geometry_matches_templates": true,
+  "transform_max_delta": 2.220446049250313e-16,
+  "replacement_nodes": 45,
+  "principal_roofs": 20,
+  "nandi_roofs": 16,
+  "shared_roof_meshes": 9,
+  "crown_courses": 8
+}
