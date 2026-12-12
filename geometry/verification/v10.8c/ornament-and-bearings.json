@@ -1,0 +1,1290 @@
+{
+  "datum_m": [
+    20.026842105263157,
+    23.658421052631578,
+    27.29
+  ],
+  "module_proportions": [
+    5,
+    8,
+    3,
+    3
+  ],
+  "ornament_dimensions": {
+    "S4-2": {
+      "type": "principal kuta",
+      "gavaksha_trial_width_m": 0.94,
+      "gavaksha_trial_height_m": 1.0749473684210527,
+      "reference_gavaksha_nominal_width_m": 0.53,
+      "rathas": 2,
+      "rib_count_trial": 18
+    },
+    "N4-1": {
+      "type": "embedded nandi",
+      "gavaksha_trial_width_m": 0.51,
+      "gavaksha_trial_height_m": 0.784421052631579,
+      "reference_gavaksha_nominal_width_m": 0.36,
+      "rathas": 1,
+      "rib_count_trial": 12
+    },
+    "S4-3": {
+      "type": "principal kuta",
+      "gavaksha_trial_width_m": 0.94,
+      "gavaksha_trial_height_m": 1.0749473684210527,
+      "reference_gavaksha_nominal_width_m": 0.53,
+      "rathas": 2,
+      "rib_count_trial": 18
+    },
+    "N4-2": {
+      "type": "embedded nandi",
+      "gavaksha_trial_width_m": 0.51,
+      "gavaksha_trial_height_m": 0.784421052631579,
+      "reference_gavaksha_nominal_width_m": 0.36,
+      "rathas": 1,
+      "rib_count_trial": 12
+    },
+    "S4-4": {
+      "type": "principal kuta",
+      "gavaksha_trial_width_m": 0.94,
+      "gavaksha_trial_height_m": 1.0749473684210527,
+      "reference_gavaksha_nominal_width_m": 0.53,
+      "rathas": 2,
+      "rib_count_trial": 18
+    },
+    "N4-3": {
+      "type": "embedded nandi",
+      "gavaksha_trial_width_m": 0.51,
+      "gavaksha_trial_height_m": 0.784421052631579,
+      "reference_gavaksha_nominal_width_m": 0.36,
+      "rathas": 1,
+      "rib_count_trial": 12
+    },
+    "S4-5": {
+      "type": "principal kuta",
+      "gavaksha_trial_width_m": 0.94,
+      "gavaksha_trial_height_m": 1.0749473684210527,
+      "reference_gavaksha_nominal_width_m": 0.53,
+      "rathas": 2,
+      "rib_count_trial": 18
+    },
+    "N4-4": {
+      "type": "embedded nandi",
+      "gavaksha_trial_width_m": 0.51,
+      "gavaksha_trial_height_m": 0.784421052631579,
+      "reference_gavaksha_nominal_width_m": 0.36,
+      "rathas": 1,
+      "rib_count_trial": 12
+    },
+    "S4-6": {
+      "type": "principal kuta",
+      "gavaksha_trial_width_m": 0.94,
+      "gavaksha_trial_height_m": 1.0749473684210527,
+      "reference_gavaksha_nominal_width_m": 0.53,
+      "rathas": 2,
+      "rib_count_trial": 18
+    }
+  },
+  "exact_underside": {
+    "S4-2": {
+      "elevation_m": 23.65842114498741,
+      "complete_underside_m2": 3.215814336,
+      "supported_m2": 2.8290108475055673,
+      "outward_overhang_m2": 0.3868034884944328,
+      "supported_fraction": 0.8797183394065096,
+      "unsupported_back_of_centroid_m2": 0.001208082635377564,
+      "unsupported_in_buried_rear_third_m2": 0.0
+    },
+    "N4-1": {
+      "elevation_m": 23.65842114498741,
+      "complete_underside_m2": 0.6933220704000003,
+      "supported_m2": 0.6933220704000004,
+      "outward_overhang_m2": 0.0,
+      "supported_fraction": 1.0000000000000002,
+      "unsupported_back_of_centroid_m2": 0.0,
+      "unsupported_in_buried_rear_third_m2": 0.0
+    },
+    "S4-3": {
+      "elevation_m": 23.65842114498741,
+      "complete_underside_m2": 3.2158143359999984,
+      "supported_m2": 2.829011004134933,
+      "outward_overhang_m2": 0.3868033318650651,
+      "supported_fraction": 0.8797183881124828,
+      "unsupported_back_of_centroid_m2": 0.001208076914409468,
+      "unsupported_in_buried_rear_third_m2": 0.0
+    },
+    "N4-2": {
+      "elevation_m": 23.65842114498741,
+      "complete_underside_m2": 0.6933220704000003,
+      "supported_m2": 0.6933220704000002,
+      "outward_overhang_m2": 0.0,
+      "supported_fraction": 0.9999999999999999,
+      "unsupported_back_of_centroid_m2": 0.0,
+      "unsupported_in_buried_rear_third_m2": 0.0
+    },
+    "S4-4": {
+      "elevation_m": 23.65842114498741,
+      "complete_underside_m2": 3.2158143359999993,
+      "supported_m2": 2.8290108609188582,
+      "outward_overhang_m2": 0.3868034750811403,
+      "supported_fraction": 0.87971834357755,
+      "unsupported_back_of_centroid_m2": 0.0012080686160445071,
+      "unsupported_in_buried_rear_third_m2": 0.0
+    },
+    "N4-3": {
+      "elevation_m": 23.65842114498741,
+      "complete_underside_m2": 0.6933220703999998,
+      "supported_m2": 0.6933220704000002,
+      "outward_overhang_m2": 0.0,
+      "supported_fraction": 1.0000000000000004,
+      "unsupported_back_of_centroid_m2": 0.0,
+      "unsupported_in_buried_rear_third_m2": 0.0
+    },
+    "S4-5": {
+      "elevation_m": 23.65842114498741,
+      "complete_underside_m2": 3.2158143359999976,
+      "supported_m2": 2.8290110041349052,
+      "outward_overhang_m2": 0.3868033318650925,
+      "supported_fraction": 0.8797183881124745,
+      "unsupported_back_of_centroid_m2": 0.0012080769144104165,
+      "unsupported_in_buried_rear_third_m2": 0.0
+    },
+    "N4-4": {
+      "elevation_m": 23.65842114498741,
+      "complete_underside_m2": 0.6933220704000002,
+      "supported_m2": 0.6933220704,
+      "outward_overhang_m2": 0.0,
+      "supported_fraction": 0.9999999999999999,
+      "unsupported_back_of_centroid_m2": 0.0,
+      "unsupported_in_buried_rear_third_m2": 0.0
+    },
+    "S4-6": {
+      "elevation_m": 23.65842114498741,
+      "complete_underside_m2": 3.215814336,
+      "supported_m2": 2.8290108475055633,
+      "outward_overhang_m2": 0.3868034884944365,
+      "supported_fraction": 0.8797183394065083,
+      "unsupported_back_of_centroid_m2": 0.0012080826353773689,
+      "unsupported_in_buried_rear_third_m2": 0.0
+    }
+  },
+  "trial_checks": {
+    "collar": {
+      "sampled_elevations": 538,
+      "minimum_exposed_roof_gap_m": 0.38709206566184884,
+      "maximum_exposed_roof_overlap_m2": 0.0,
+      "minimum_body_backing_contact_m2": 0.13883988791271384,
+      "new_retained_contact_area_m2": {
+        "jangha": 0.0,
+        "cardinal_bhadra": 0.0,
+        "mahanasi": 0.0,
+        "mahanasi_seat": 0.0,
+        "lata_spine": 0.0,
+        "lata_jala": 0.0,
+        "lata_rails": 0.0,
+        "second_bhumi": 0.0,
+        "upper_backing": 0.0
+      },
+      "receiving_seats": [
+        {
+          "id": "S4-2",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559580101198211,
+          "baseline_overlap_m2": 0.6559138876579759,
+          "trial_overlap_m2": 0.6559138876579759,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "N4-1",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.14141767366811095,
+          "baseline_overlap_m2": 0.14141384070669458,
+          "trial_overlap_m2": 0.14141384070669458,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "S4-3",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559575764556878,
+          "baseline_overlap_m2": 0.6559133184604758,
+          "trial_overlap_m2": 0.6559133184604758,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "N4-2",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.1414175508010986,
+          "baseline_overlap_m2": 0.14141376534258612,
+          "trial_overlap_m2": 0.14141376534258612,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "S4-4",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559568827401888,
+          "baseline_overlap_m2": 0.6559128076287787,
+          "trial_overlap_m2": 0.6559128076287787,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "N4-3",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.14141756639624906,
+          "baseline_overlap_m2": 0.1414138175070547,
+          "trial_overlap_m2": 0.1414138175070547,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "S4-5",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559575318732472,
+          "baseline_overlap_m2": 0.6559133493699048,
+          "trial_overlap_m2": 0.6559133493699048,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "N4-4",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.14141765547114382,
+          "baseline_overlap_m2": 0.14141385244847268,
+          "trial_overlap_m2": 0.14141385244847268,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "S4-6",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559580111497487,
+          "baseline_overlap_m2": 0.655913820811964,
+          "trial_overlap_m2": 0.655913820811964,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "wall_to_canopy",
+          "elevation_m": 20.026842105263157,
+          "seat_area_m2": 607.8611251268248,
+          "trial_overlap_m2": 607.8611251268253
+        },
+        {
+          "id": "canopy_to_tier_backing",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 692.5327786465062,
+          "trial_overlap_m2": 692.5327786465062
+        },
+        {
+          "id": "canopy_to_S4-2",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.215814335823704,
+          "trial_overlap_m2": 2.8295041639205576
+        },
+        {
+          "id": "canopy_to_N4-1",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 0.6933301312896837,
+          "trial_overlap_m2": 0.6933301312896837
+        },
+        {
+          "id": "canopy_to_S4-3",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.2158143360693794,
+          "trial_overlap_m2": 2.829504320587871
+        },
+        {
+          "id": "canopy_to_N4-2",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 0.6933301311079636,
+          "trial_overlap_m2": 0.6933301311079634
+        },
+        {
+          "id": "canopy_to_S4-4",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.2158143365308534,
+          "trial_overlap_m2": 2.829504178859301
+        },
+        {
+          "id": "canopy_to_N4-3",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 0.6933301313870326,
+          "trial_overlap_m2": 0.6933301313870326
+        },
+        {
+          "id": "canopy_to_S4-5",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.215814336499604,
+          "trial_overlap_m2": 2.8295043210549937
+        },
+        {
+          "id": "canopy_to_N4-4",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 0.6933301307136611,
+          "trial_overlap_m2": 0.693330130713661
+        },
+        {
+          "id": "canopy_to_S4-6",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.2158143358503497,
+          "trial_overlap_m2": 2.82950416324187
+        },
+        {
+          "id": "backing_to_second_bhumi",
+          "elevation_m": 27.29,
+          "seat_area_m2": 647.0702555653531,
+          "trial_overlap_m2": 647.0702555653531
+        }
+      ],
+      "ornament_audit": {
+        "S4-2": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793100967602,
+            "gavaksha_recess": 0.01844607602776131,
+            "gavaksha_hood": 0.048482257196741846,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.012008727882697278,
+            "ratha_left_roll_1": 4.508904326365194e-07,
+            "ratha_left_roll_2": 0.00010976283654927236,
+            "ratha_right_ashlar": 0.012008727849155418,
+            "ratha_right_roll_1": 5.678407798865506e-06,
+            "ratha_right_roll_2": 0.00011110285627707471,
+            "crest": 1.6751356101281807
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.01693766392579283,
+            "gavaksha_recess": 0.002013380100628755,
+            "gavaksha_hood": 0.04559172896324567,
+            "gavaksha_archivolt": 0.019145268904965387,
+            "ratha_left_ashlar": 0.036158291358879324,
+            "ratha_left_roll_1": 0.009501687562013092,
+            "ratha_left_roll_2": 0.009392375752563586,
+            "ratha_right_ashlar": 0.03615829121105768,
+            "ratha_right_roll_1": 0.009501640404899168,
+            "ratha_right_roll_2": 0.009391756200136702,
+            "crest": 0.09104342061237962
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.0074902284518224985,
+            "gavaksha_recess + gavaksha_hood": 0.002013380100628755,
+            "gavaksha_gable_bed + gavaksha_hood": 0.013640365016954398,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.005165718842127806,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.005175927267284941,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.005392752460854173,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446742962763851
+          },
+          "body_connected_parts": 12
+        },
+        "N4-1": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.03120270344222118,
+            "gavaksha_recess": 0.0074488125802609426,
+            "gavaksha_hood": 0.023243210906323333,
+            "gavaksha_archivolt": 0.001434483564976817,
+            "ratha_central_ashlar": 0.03033545328454379,
+            "ratha_central_roll_1": 0.008577760576496726,
+            "ratha_central_roll_2": 0.008012350777786385,
+            "crest": 0.3255501002888492
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.004701679180731539,
+            "gavaksha_recess": 9.210414956637819e-06,
+            "gavaksha_hood": 0.016938982306361577,
+            "gavaksha_archivolt": 0.006897139387591417,
+            "ratha_central_ashlar": 0.003245643346822696,
+            "ratha_central_roll_1": 0.0065768506098963465,
+            "ratha_central_roll_2": 0.0016500476727473808,
+            "crest": 0.02444306971587562
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.0027011330333165497,
+            "gavaksha_gable_bed + gavaksha_hood": 0.004701679180731539,
+            "ratha_central_ashlar + ratha_central_roll_1": 0.0005415932266654008,
+            "ratha_central_ashlar + ratha_central_roll_2": 0.0008247339899668099
+          },
+          "body_connected_parts": 9
+        },
+        "S4-3": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793117617162,
+            "gavaksha_recess": 0.018446075957887137,
+            "gavaksha_hood": 0.04848225703883142,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.012008727829180933,
+            "ratha_left_roll_1": 4.508913804173172e-07,
+            "ratha_left_roll_2": 0.0001097628198174833,
+            "ratha_right_ashlar": 0.01200872781453006,
+            "ratha_right_roll_1": 5.678404139569538e-06,
+            "ratha_right_roll_2": 0.00011110287211031567,
+            "crest": 1.6751356102321269
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.016937663881299754,
+            "gavaksha_recess": 0.002013380093872234,
+            "gavaksha_hood": 0.045591729113434475,
+            "gavaksha_archivolt": 0.019145268898217636,
+            "ratha_left_ashlar": 0.036158291043277696,
+            "ratha_left_roll_1": 0.009501687798020868,
+            "ratha_left_roll_2": 0.009392375785479119,
+            "ratha_right_ashlar": 0.03615829140566238,
+            "ratha_right_roll_1": 0.009501640348966448,
+            "ratha_right_roll_2": 0.009391755952640034,
+            "crest": 0.09104342065894724
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.007490228484634501,
+            "gavaksha_recess + gavaksha_hood": 0.002013380093872234,
+            "gavaksha_gable_bed + gavaksha_hood": 0.013640364932479946,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.005165718880062434,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.005175927267606987,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.005392752527335085,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446743127730913
+          },
+          "body_connected_parts": 12
+        },
+        "N4-2": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.03120270311835041,
+            "gavaksha_recess": 0.007448812432064217,
+            "gavaksha_hood": 0.02324321095554208,
+            "gavaksha_archivolt": 0.0014344834963700742,
+            "ratha_central_ashlar": 0.03033545325858682,
+            "ratha_central_roll_1": 0.008577760520157343,
+            "ratha_central_roll_2": 0.008012350746602477,
+            "crest": 0.3255501004521274
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.004701679195187908,
+            "gavaksha_recess": 9.210420462767312e-06,
+            "gavaksha_hood": 0.016938982398338878,
+            "gavaksha_archivolt": 0.006897139394564838,
+            "ratha_central_ashlar": 0.0032456433546426407,
+            "ratha_central_roll_1": 0.006576850564808313,
+            "ratha_central_roll_2": 0.0016500476657633394,
+            "crest": 0.02444307001488853
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.002701133049074817,
+            "gavaksha_gable_bed + gavaksha_hood": 0.004701679195187908,
+            "ratha_central_ashlar + ratha_central_roll_1": 0.0005415931906580444,
+            "ratha_central_ashlar + ratha_central_roll_2": 0.0008247340110926466
+          },
+          "body_connected_parts": 9
+        },
+        "S4-4": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793114791987,
+            "gavaksha_recess": 0.018446075937602002,
+            "gavaksha_hood": 0.04848225715403676,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.012008727775059585,
+            "ratha_left_roll_1": 4.508911308227256e-07,
+            "ratha_left_roll_2": 0.00010976283549303215,
+            "ratha_right_ashlar": 0.012008727923899223,
+            "ratha_right_roll_1": 5.678406345720638e-06,
+            "ratha_right_roll_2": 0.00011110284673296931,
+            "crest": 1.6751356103766852
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.016937663911313433,
+            "gavaksha_recess": 0.002013380034033422,
+            "gavaksha_hood": 0.04559172908121567,
+            "gavaksha_archivolt": 0.01914526893853487,
+            "ratha_left_ashlar": 0.036158291513945985,
+            "ratha_left_roll_1": 0.00950168760100704,
+            "ratha_left_roll_2": 0.00939237581715615,
+            "ratha_right_ashlar": 0.036158291595148245,
+            "ratha_right_roll_1": 0.009501640300724387,
+            "ratha_right_roll_2": 0.009391756151845598,
+            "crest": 0.09104342024777481
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.00749022850721378,
+            "gavaksha_recess + gavaksha_hood": 0.002013380034033422,
+            "gavaksha_gable_bed + gavaksha_hood": 0.013640365018794662,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.0051657188321954615,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.0051759271929082366,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.0053927526490701325,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446742985446279
+          },
+          "body_connected_parts": 12
+        },
+        "N4-3": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.031202703328714845,
+            "gavaksha_recess": 0.007448812546408546,
+            "gavaksha_hood": 0.023243210970462974,
+            "gavaksha_archivolt": 0.0014344835564829785,
+            "ratha_central_ashlar": 0.03033545336039337,
+            "ratha_central_roll_1": 0.008577760569773397,
+            "ratha_central_roll_2": 0.008012350854649363,
+            "crest": 0.3255501003803023
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.004701679211523525,
+            "gavaksha_recess": 9.210412943171135e-06,
+            "gavaksha_hood": 0.016938982322043175,
+            "gavaksha_archivolt": 0.006897139433173913,
+            "ratha_central_ashlar": 0.0032456433786467714,
+            "ratha_central_roll_1": 0.0065768506261049,
+            "ratha_central_roll_2": 0.0016500476741818796,
+            "crest": 0.024443069779369036
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.002701133032568653,
+            "gavaksha_gable_bed + gavaksha_hood": 0.004701679211523525,
+            "ratha_central_ashlar + ratha_central_roll_1": 0.0005415932041624483,
+            "ratha_central_ashlar + ratha_central_roll_2": 0.0008247339986137408
+          },
+          "body_connected_parts": 9
+        },
+        "S4-5": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793099560986,
+            "gavaksha_recess": 0.01844607600347984,
+            "gavaksha_hood": 0.048482257093700756,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.012008727893508852,
+            "ratha_left_roll_1": 4.508910169894763e-07,
+            "ratha_left_roll_2": 0.00010976282551971118,
+            "ratha_right_ashlar": 0.012008727867737382,
+            "ratha_right_roll_1": 5.678409677528083e-06,
+            "ratha_right_roll_2": 0.00011110285622294473,
+            "crest": 1.675135610058424
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.016937663946397008,
+            "gavaksha_recess": 0.0020133800785350933,
+            "gavaksha_hood": 0.04559172915372432,
+            "gavaksha_archivolt": 0.019145268842650533,
+            "ratha_left_ashlar": 0.036158291353839404,
+            "ratha_left_roll_1": 0.009501687754858433,
+            "ratha_left_roll_2": 0.009392375871441063,
+            "ratha_right_ashlar": 0.036158291173548976,
+            "ratha_right_roll_1": 0.009501640468144458,
+            "ratha_right_roll_2": 0.009391756229647831,
+            "crest": 0.09104342053813658
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.0074902284715764765,
+            "gavaksha_recess + gavaksha_hood": 0.0020133800785350933,
+            "gavaksha_gable_bed + gavaksha_hood": 0.013640364970354295,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.00516571892401589,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.0051759273084555305,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.005392752644843849,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446743158447827
+          },
+          "body_connected_parts": 12
+        },
+        "N4-4": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.03120270309246178,
+            "gavaksha_recess": 0.007448812534825407,
+            "gavaksha_hood": 0.023243211022160443,
+            "gavaksha_archivolt": 0.0014344835662404205,
+            "ratha_central_ashlar": 0.030335453376822155,
+            "ratha_central_roll_1": 0.008577760582289913,
+            "ratha_central_roll_2": 0.008012350754049435,
+            "crest": 0.3255501003828037
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.00470167918532503,
+            "gavaksha_recess": 9.21042913041845e-06,
+            "gavaksha_hood": 0.01693898235757181,
+            "gavaksha_archivolt": 0.0068971394134609,
+            "ratha_central_ashlar": 0.0032456433700275293,
+            "ratha_central_roll_1": 0.006576850594279423,
+            "ratha_central_roll_2": 0.0016500476909402145,
+            "crest": 0.024443069654447435
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.002701133035804324,
+            "gavaksha_gable_bed + gavaksha_hood": 0.00470167918532503,
+            "ratha_central_ashlar + ratha_central_roll_1": 0.0005415931896443123,
+            "ratha_central_ashlar + ratha_central_roll_2": 0.0008247340041446165
+          },
+          "body_connected_parts": 9
+        },
+        "S4-6": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793133078992,
+            "gavaksha_recess": 0.018446075666335316,
+            "gavaksha_hood": 0.048482257264859684,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.01200872794749134,
+            "ratha_left_roll_1": 4.508911985769287e-07,
+            "ratha_left_roll_2": 0.0001097628311469422,
+            "ratha_right_ashlar": 0.01200872789599898,
+            "ratha_right_roll_1": 5.678408490310038e-06,
+            "ratha_right_roll_2": 0.00011110285466553368,
+            "crest": 1.675135610007627
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.016937663937918145,
+            "gavaksha_recess": 0.0020133801009071008,
+            "gavaksha_hood": 0.0455917289833357,
+            "gavaksha_archivolt": 0.019145268884452157,
+            "ratha_left_ashlar": 0.03615829114296144,
+            "ratha_left_roll_1": 0.009501687657535713,
+            "ratha_left_roll_2": 0.009392375917703115,
+            "ratha_right_ashlar": 0.03615829145017528,
+            "ratha_right_roll_1": 0.009501640518891262,
+            "ratha_right_roll_2": 0.009391756035948075,
+            "crest": 0.09104342060516739
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.007490228473880966,
+            "gavaksha_recess + gavaksha_hood": 0.0020133801009071008,
+            "gavaksha_gable_bed + gavaksha_hood": 0.01364036494195614,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.00516571879766005,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.005175927433608671,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.005392752643940669,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446743098079695
+          },
+          "body_connected_parts": 12
+        }
+      }
+    },
+    "ribbed": {
+      "sampled_elevations": 538,
+      "minimum_exposed_roof_gap_m": 0.38709206566184884,
+      "maximum_exposed_roof_overlap_m2": 0.0,
+      "minimum_body_backing_contact_m2": 0.13883988791271384,
+      "new_retained_contact_area_m2": {
+        "jangha": 0.0,
+        "cardinal_bhadra": 0.0,
+        "mahanasi": 0.0,
+        "mahanasi_seat": 0.0,
+        "lata_spine": 0.0,
+        "lata_jala": 0.0,
+        "lata_rails": 0.0,
+        "second_bhumi": 0.0,
+        "upper_backing": 0.0
+      },
+      "receiving_seats": [
+        {
+          "id": "S4-2",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559580101198211,
+          "baseline_overlap_m2": 0.6559138876579759,
+          "trial_overlap_m2": 0.6559138876579759,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "N4-1",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.14141767366811095,
+          "baseline_overlap_m2": 0.14141384070669458,
+          "trial_overlap_m2": 0.14141384070669458,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "S4-3",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559575764556878,
+          "baseline_overlap_m2": 0.6559133184604758,
+          "trial_overlap_m2": 0.6559133184604758,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "N4-2",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.1414175508010986,
+          "baseline_overlap_m2": 0.14141376534258612,
+          "trial_overlap_m2": 0.14141376534258612,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "S4-4",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559568827401888,
+          "baseline_overlap_m2": 0.6559128076287787,
+          "trial_overlap_m2": 0.6559128076287787,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "N4-3",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.14141756639624906,
+          "baseline_overlap_m2": 0.1414138175070547,
+          "trial_overlap_m2": 0.1414138175070547,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "S4-5",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559575318732472,
+          "baseline_overlap_m2": 0.6559133493699048,
+          "trial_overlap_m2": 0.6559133493699048,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "N4-4",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.14141765547114382,
+          "baseline_overlap_m2": 0.14141385244847268,
+          "trial_overlap_m2": 0.14141385244847268,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "S4-6",
+          "elevation_m": 27.29,
+          "seat_area_m2": 0.6559580111497487,
+          "baseline_overlap_m2": 0.655913820811964,
+          "trial_overlap_m2": 0.655913820811964,
+          "seat_profile_difference_m2": 0.0
+        },
+        {
+          "id": "wall_to_canopy",
+          "elevation_m": 20.026842105263157,
+          "seat_area_m2": 607.8611251268248,
+          "trial_overlap_m2": 607.8611251268253
+        },
+        {
+          "id": "canopy_to_tier_backing",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 692.5327786465062,
+          "trial_overlap_m2": 692.5327786465062
+        },
+        {
+          "id": "canopy_to_S4-2",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.215814335823704,
+          "trial_overlap_m2": 2.8295041639205576
+        },
+        {
+          "id": "canopy_to_N4-1",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 0.6933301312896837,
+          "trial_overlap_m2": 0.6933301312896837
+        },
+        {
+          "id": "canopy_to_S4-3",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.2158143360693794,
+          "trial_overlap_m2": 2.829504320587871
+        },
+        {
+          "id": "canopy_to_N4-2",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 0.6933301311079636,
+          "trial_overlap_m2": 0.6933301311079634
+        },
+        {
+          "id": "canopy_to_S4-4",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.2158143365308534,
+          "trial_overlap_m2": 2.829504178859301
+        },
+        {
+          "id": "canopy_to_N4-3",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 0.6933301313870326,
+          "trial_overlap_m2": 0.6933301313870326
+        },
+        {
+          "id": "canopy_to_S4-5",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.215814336499604,
+          "trial_overlap_m2": 2.8295043210549937
+        },
+        {
+          "id": "canopy_to_N4-4",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 0.6933301307136611,
+          "trial_overlap_m2": 0.693330130713661
+        },
+        {
+          "id": "canopy_to_S4-6",
+          "elevation_m": 23.658421052631578,
+          "seat_area_m2": 3.2158143358503497,
+          "trial_overlap_m2": 2.82950416324187
+        },
+        {
+          "id": "backing_to_second_bhumi",
+          "elevation_m": 27.29,
+          "seat_area_m2": 647.0702555653531,
+          "trial_overlap_m2": 647.0702555653531
+        }
+      ],
+      "ornament_audit": {
+        "S4-2": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793100967602,
+            "gavaksha_recess": 0.01844607602776131,
+            "gavaksha_hood": 0.048482257196741846,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.012008727882697278,
+            "ratha_left_roll_1": 4.508904326365194e-07,
+            "ratha_left_roll_2": 0.00010976283654927236,
+            "ratha_right_ashlar": 0.012008727849155418,
+            "ratha_right_roll_1": 5.678407798865506e-06,
+            "ratha_right_roll_2": 0.00011110285627707471,
+            "crest": 1.6735212107419937
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.01693766392579283,
+            "gavaksha_recess": 0.002013380100628755,
+            "gavaksha_hood": 0.04559172896324567,
+            "gavaksha_archivolt": 0.019145268904965387,
+            "ratha_left_ashlar": 0.036158291358879324,
+            "ratha_left_roll_1": 0.009501687562013092,
+            "ratha_left_roll_2": 0.009392375752563586,
+            "ratha_right_ashlar": 0.03615829121105768,
+            "ratha_right_roll_1": 0.009501640404899168,
+            "ratha_right_roll_2": 0.009391756200136702,
+            "crest": 0.0638419259121204
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.0074902284518224985,
+            "gavaksha_recess + gavaksha_hood": 0.002013380100628755,
+            "gavaksha_gable_bed + gavaksha_hood": 0.013640365016954398,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.005165718842127806,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.005175927267284941,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.005392752460854173,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446742962763851
+          },
+          "body_connected_parts": 12
+        },
+        "N4-1": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.03120270344222118,
+            "gavaksha_recess": 0.0074488125802609426,
+            "gavaksha_hood": 0.023243210906323333,
+            "gavaksha_archivolt": 0.001434483564976817,
+            "ratha_central_ashlar": 0.03033545328454379,
+            "ratha_central_roll_1": 0.008577760576496726,
+            "ratha_central_roll_2": 0.008012350777786385,
+            "crest": 0.32477896202874484
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.004701679180731539,
+            "gavaksha_recess": 9.210414956637819e-06,
+            "gavaksha_hood": 0.016938982306361577,
+            "gavaksha_archivolt": 0.006897139387591417,
+            "ratha_central_ashlar": 0.003245643346822696,
+            "ratha_central_roll_1": 0.0065768506098963465,
+            "ratha_central_roll_2": 0.0016500476727473808,
+            "crest": 0.01581507403684593
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.0027011330333165497,
+            "gavaksha_gable_bed + gavaksha_hood": 0.004701679180731539,
+            "ratha_central_ashlar + ratha_central_roll_1": 0.0005415932266654008,
+            "ratha_central_ashlar + ratha_central_roll_2": 0.0008247339899668099
+          },
+          "body_connected_parts": 9
+        },
+        "S4-3": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793117617162,
+            "gavaksha_recess": 0.018446075957887137,
+            "gavaksha_hood": 0.04848225703883142,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.012008727829180933,
+            "ratha_left_roll_1": 4.508913804173172e-07,
+            "ratha_left_roll_2": 0.0001097628198174833,
+            "ratha_right_ashlar": 0.01200872781453006,
+            "ratha_right_roll_1": 5.678404139569538e-06,
+            "ratha_right_roll_2": 0.00011110287211031567,
+            "crest": 1.6735212108284334
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.016937663881299754,
+            "gavaksha_recess": 0.002013380093872234,
+            "gavaksha_hood": 0.045591729113434475,
+            "gavaksha_archivolt": 0.019145268898217636,
+            "ratha_left_ashlar": 0.036158291043277696,
+            "ratha_left_roll_1": 0.009501687798020868,
+            "ratha_left_roll_2": 0.009392375785479119,
+            "ratha_right_ashlar": 0.03615829140566238,
+            "ratha_right_roll_1": 0.009501640348966448,
+            "ratha_right_roll_2": 0.009391755952640034,
+            "crest": 0.0638419258875411
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.007490228484634501,
+            "gavaksha_recess + gavaksha_hood": 0.002013380093872234,
+            "gavaksha_gable_bed + gavaksha_hood": 0.013640364932479946,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.005165718880062434,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.005175927267606987,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.005392752527335085,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446743127730913
+          },
+          "body_connected_parts": 12
+        },
+        "N4-2": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.03120270311835041,
+            "gavaksha_recess": 0.007448812432064217,
+            "gavaksha_hood": 0.02324321095554208,
+            "gavaksha_archivolt": 0.0014344834963700742,
+            "ratha_central_ashlar": 0.03033545325858682,
+            "ratha_central_roll_1": 0.008577760520157343,
+            "ratha_central_roll_2": 0.008012350746602477,
+            "crest": 0.324778962161689
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.004701679195187908,
+            "gavaksha_recess": 9.210420462767312e-06,
+            "gavaksha_hood": 0.016938982398338878,
+            "gavaksha_archivolt": 0.006897139394564838,
+            "ratha_central_ashlar": 0.0032456433546426407,
+            "ratha_central_roll_1": 0.006576850564808313,
+            "ratha_central_roll_2": 0.0016500476657633394,
+            "crest": 0.015815074354390182
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.002701133049074817,
+            "gavaksha_gable_bed + gavaksha_hood": 0.004701679195187908,
+            "ratha_central_ashlar + ratha_central_roll_1": 0.0005415931906580444,
+            "ratha_central_ashlar + ratha_central_roll_2": 0.0008247340110926466
+          },
+          "body_connected_parts": 9
+        },
+        "S4-4": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793114791987,
+            "gavaksha_recess": 0.018446075937602002,
+            "gavaksha_hood": 0.04848225715403676,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.012008727775059585,
+            "ratha_left_roll_1": 4.508911308227256e-07,
+            "ratha_left_roll_2": 0.00010976283549303215,
+            "ratha_right_ashlar": 0.012008727923899223,
+            "ratha_right_roll_1": 5.678406345720638e-06,
+            "ratha_right_roll_2": 0.00011110284673296931,
+            "crest": 1.6735212109815756
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.016937663911313433,
+            "gavaksha_recess": 0.002013380034033422,
+            "gavaksha_hood": 0.04559172908121567,
+            "gavaksha_archivolt": 0.01914526893853487,
+            "ratha_left_ashlar": 0.036158291513945985,
+            "ratha_left_roll_1": 0.00950168760100704,
+            "ratha_left_roll_2": 0.00939237581715615,
+            "ratha_right_ashlar": 0.036158291595148245,
+            "ratha_right_roll_1": 0.009501640300724387,
+            "ratha_right_roll_2": 0.009391756151845598,
+            "crest": 0.06384192559153105
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.00749022850721378,
+            "gavaksha_recess + gavaksha_hood": 0.002013380034033422,
+            "gavaksha_gable_bed + gavaksha_hood": 0.013640365018794662,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.0051657188321954615,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.0051759271929082366,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.0053927526490701325,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446742985446279
+          },
+          "body_connected_parts": 12
+        },
+        "N4-3": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.031202703328714845,
+            "gavaksha_recess": 0.007448812546408546,
+            "gavaksha_hood": 0.023243210970462974,
+            "gavaksha_archivolt": 0.0014344835564829785,
+            "ratha_central_ashlar": 0.03033545336039337,
+            "ratha_central_roll_1": 0.008577760569773397,
+            "ratha_central_roll_2": 0.008012350854649363,
+            "crest": 0.324778962104673
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.004701679211523525,
+            "gavaksha_recess": 9.210412943171135e-06,
+            "gavaksha_hood": 0.016938982322043175,
+            "gavaksha_archivolt": 0.006897139433173913,
+            "ratha_central_ashlar": 0.0032456433786467714,
+            "ratha_central_roll_1": 0.0065768506261049,
+            "ratha_central_roll_2": 0.0016500476741818796,
+            "crest": 0.015815074127030107
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.002701133032568653,
+            "gavaksha_gable_bed + gavaksha_hood": 0.004701679211523525,
+            "ratha_central_ashlar + ratha_central_roll_1": 0.0005415932041624483,
+            "ratha_central_ashlar + ratha_central_roll_2": 0.0008247339986137408
+          },
+          "body_connected_parts": 9
+        },
+        "S4-5": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793099560986,
+            "gavaksha_recess": 0.01844607600347984,
+            "gavaksha_hood": 0.048482257093700756,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.012008727893508852,
+            "ratha_left_roll_1": 4.508910169894763e-07,
+            "ratha_left_roll_2": 0.00010976282551971118,
+            "ratha_right_ashlar": 0.012008727867737382,
+            "ratha_right_roll_1": 5.678409677528083e-06,
+            "ratha_right_roll_2": 0.00011110285622294473,
+            "crest": 1.6735212106260509
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.016937663946397008,
+            "gavaksha_recess": 0.0020133800785350933,
+            "gavaksha_hood": 0.04559172915372432,
+            "gavaksha_archivolt": 0.019145268842650533,
+            "ratha_left_ashlar": 0.036158291353839404,
+            "ratha_left_roll_1": 0.009501687754858433,
+            "ratha_left_roll_2": 0.009392375871441063,
+            "ratha_right_ashlar": 0.036158291173548976,
+            "ratha_right_roll_1": 0.009501640468144458,
+            "ratha_right_roll_2": 0.009391756229647831,
+            "crest": 0.0638419257276092
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.0074902284715764765,
+            "gavaksha_recess + gavaksha_hood": 0.0020133800785350933,
+            "gavaksha_gable_bed + gavaksha_hood": 0.013640364970354295,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.00516571892401589,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.0051759273084555305,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.005392752644843849,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446743158447827
+          },
+          "body_connected_parts": 12
+        },
+        "N4-4": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.03120270309246178,
+            "gavaksha_recess": 0.007448812534825407,
+            "gavaksha_hood": 0.023243211022160443,
+            "gavaksha_archivolt": 0.0014344835662404205,
+            "ratha_central_ashlar": 0.030335453376822155,
+            "ratha_central_roll_1": 0.008577760582289913,
+            "ratha_central_roll_2": 0.008012350754049435,
+            "crest": 0.3247789621207297
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.00470167918532503,
+            "gavaksha_recess": 9.21042913041845e-06,
+            "gavaksha_hood": 0.01693898235757181,
+            "gavaksha_archivolt": 0.0068971394134609,
+            "ratha_central_ashlar": 0.0032456433700275293,
+            "ratha_central_roll_1": 0.006576850594279423,
+            "ratha_central_roll_2": 0.0016500476909402145,
+            "crest": 0.015815074004601606
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.002701133035804324,
+            "gavaksha_gable_bed + gavaksha_hood": 0.00470167918532503,
+            "ratha_central_ashlar + ratha_central_roll_1": 0.0005415931896443123,
+            "ratha_central_ashlar + ratha_central_roll_2": 0.0008247340041446165
+          },
+          "body_connected_parts": 9
+        },
+        "S4-6": {
+          "direct_body_overlap_m2": {
+            "gavaksha_gable_bed": 0.06813793133078992,
+            "gavaksha_recess": 0.018446075666335316,
+            "gavaksha_hood": 0.048482257264859684,
+            "gavaksha_archivolt": 0.0,
+            "ratha_left_ashlar": 0.01200872794749134,
+            "ratha_left_roll_1": 4.508911985769287e-07,
+            "ratha_left_roll_2": 0.0001097628311469422,
+            "ratha_right_ashlar": 0.01200872789599898,
+            "ratha_right_roll_1": 5.678408490310038e-06,
+            "ratha_right_roll_2": 0.00011110285466553368,
+            "crest": 1.6735212105918373
+          },
+          "peak_exposed_to_body_m2": {
+            "gavaksha_gable_bed": 0.016937663937918145,
+            "gavaksha_recess": 0.0020133801009071008,
+            "gavaksha_hood": 0.0455917289833357,
+            "gavaksha_archivolt": 0.019145268884452157,
+            "ratha_left_ashlar": 0.03615829114296144,
+            "ratha_left_roll_1": 0.009501687657535713,
+            "ratha_left_roll_2": 0.009392375917703115,
+            "ratha_right_ashlar": 0.03615829145017528,
+            "ratha_right_roll_1": 0.009501640518891262,
+            "ratha_right_roll_2": 0.009391756035948075,
+            "crest": 0.06384192612022374
+          },
+          "engaged_ornament_contacts_m2": {
+            "gavaksha_hood + gavaksha_archivolt": 0.007490228473880966,
+            "gavaksha_recess + gavaksha_hood": 0.0020133801009071008,
+            "gavaksha_gable_bed + gavaksha_hood": 0.01364036494195614,
+            "ratha_left_ashlar + ratha_left_roll_1": 0.00516571879766005,
+            "ratha_right_ashlar + ratha_right_roll_1": 0.005175927433608671,
+            "ratha_left_ashlar + ratha_left_roll_2": 0.005392752643940669,
+            "ratha_right_ashlar + ratha_right_roll_2": 0.005446743098079695
+          },
+          "body_connected_parts": 12
+        }
+      }
+    }
+  },
+  "exports": {
+    "principal-reference.glb": {
+      "mesh_nodes": 3,
+      "faces": 5686,
+      "bounds_m": [
+        [
+          -1.399999976158142,
+          -5.864394281433481e-17,
+          -1.2346440553665161
+        ],
+        [
+          1.399999976158142,
+          3.6315789222717285,
+          1.2346440553665161
+        ]
+      ],
+      "ornament_envelope_excess_y_up_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "nandi-reference.glb": {
+      "mesh_nodes": 3,
+      "faces": 5572,
+      "bounds_m": [
+        [
+          -0.5048999786376953,
+          -2.890760092395435e-17,
+          -0.7358453273773193
+        ],
+        [
+          0.5048999786376953,
+          3.6315789222717285,
+          0.7358453273773194
+        ]
+      ],
+      "ornament_envelope_excess_y_up_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "quadrant-reference.glb": {
+      "mesh_nodes": 84,
+      "faces": 1560929,
+      "bounds_m": [
+        [
+          -5.478685949356077e-09,
+          16.5,
+          -4.420206902299771e-15
+        ],
+        [
+          18.50000762939453,
+          32.5,
+          18.50000762939453
+        ]
+      ]
+    },
+    "principal-collar.glb": {
+      "mesh_nodes": 12,
+      "faces": 18114,
+      "bounds_m": [
+        [
+          -1.399999976158142,
+          -5.864394281433481e-17,
+          -1.2346440553665161
+        ],
+        [
+          1.399999976158142,
+          3.6315789222717285,
+          1.2346440553665161
+        ]
+      ],
+      "ornament_envelope_excess_y_up_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "nandi-collar.glb": {
+      "mesh_nodes": 9,
+      "faces": 17888,
+      "bounds_m": [
+        [
+          -0.5048999786376953,
+          -2.890760092395435e-17,
+          -0.7358453273773193
+        ],
+        [
+          0.5048999786376953,
+          3.6315789222717285,
+          0.7358453273773194
+        ]
+      ],
+      "ornament_envelope_excess_y_up_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "quadrant-collar.glb": {
+      "mesh_nodes": 84,
+      "faces": 1672333,
+      "bounds_m": [
+        [
+          -5.478685949356077e-09,
+          16.5,
+          -4.420206902299771e-15
+        ],
+        [
+          18.50000762939453,
+          32.5,
+          18.50000762939453
+        ]
+      ]
+    },
+    "principal-ribbed.glb": {
+      "mesh_nodes": 12,
+      "faces": 18114,
+      "bounds_m": [
+        [
+          -1.399999976158142,
+          -5.864394281433481e-17,
+          -1.2346440553665161
+        ],
+        [
+          1.399999976158142,
+          3.6315789222717285,
+          1.2346440553665161
+        ]
+      ],
+      "ornament_envelope_excess_y_up_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "nandi-ribbed.glb": {
+      "mesh_nodes": 9,
+      "faces": 17888,
+      "bounds_m": [
+        [
+          -0.5048999786376953,
+          -2.890760092395435e-17,
+          -0.7358453273773193
+        ],
+        [
+          0.5048999786376953,
+          3.6315789222717285,
+          0.7358453273773194
+        ]
+      ],
+      "ornament_envelope_excess_y_up_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "quadrant-ribbed.glb": {
+      "mesh_nodes": 84,
+      "faces": 1672333,
+      "bounds_m": [
+        [
+          -5.478685949356077e-09,
+          16.5,
+          -4.420206902299771e-15
+        ],
+        [
+          18.50000762939453,
+          32.5,
+          18.50000762939453
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "hypothesis": "H1",
+  "model_height_m": 82.48999939767938,
+  "interval_m": [
+    20.026842105263157,
+    23.658421052631578,
+    27.29
+  ],
+  "module_proportions": [
+    5,
+    8,
+    3,
+    3
+  ],
+  "roofs": [
+    "S4-2",
+    "N4-1",
+    "S4-3",
+    "N4-2",
+    "S4-4",
+    "N4-3",
+    "S4-5",
+    "N4-4",
+    "S4-6"
+  ],
+  "sampled_elevations": 227,
+  "minimum_peer_gap_m": 0.38709206566184884,
+  "maximum_peer_overlap_m2": 0.0,
+  "minimum_backing_overlap_m2": 0.13883988791271384,
+  "retained_maxima_m2": {
+    "jangha": {
+      "baseline_overlap_m2": 0.0,
+      "trial_overlap_m2": 0.0,
+      "trial_increase_m2": 0.0,
+      "outside_baseline_contact_m2": 0.0
+    },
+    "cardinal_bhadra": {
+      "baseline_overlap_m2": 27.185004777429967,
+      "trial_overlap_m2": 26.95011064794373,
+      "trial_increase_m2": 0.0,
+      "outside_baseline_contact_m2": 0.0
+    },
+    "mahanasi": {
+      "baseline_overlap_m2": 11.313603319181105,
+      "trial_overlap_m2": 11.313603319181105,
+      "trial_increase_m2": 0.0,
+      "outside_baseline_contact_m2": 0.0
+    },
+    "mahanasi_seat": {
+      "baseline_overlap_m2": 55.60124485465943,
+      "trial_overlap_m2": 55.60124485465943,
+      "trial_increase_m2": 0.0,
+      "outside_baseline_contact_m2": 0.0
+    },
+    "lata_spine": {
+      "baseline_overlap_m2": 0.0,
+      "trial_overlap_m2": 0.0,
+      "trial_increase_m2": 0.0,
+      "outside_baseline_contact_m2": 0.0
+    },
+    "lata_jala": {
+      "baseline_overlap_m2": 0.0,
+      "trial_overlap_m2": 0.0,
+      "trial_increase_m2": 0.0,
+      "outside_baseline_contact_m2": 0.0
+    },
+    "lata_rails": {
+      "baseline_overlap_m2": 0.0,
+      "trial_overlap_m2": 0.0,
+      "trial_increase_m2": 0.0,
+      "outside_baseline_contact_m2": 0.0
+    },
+    "second_bhumi": {
+      "baseline_overlap_m2": 0.0,
+      "trial_overlap_m2": 0.0,
+      "trial_increase_m2": 0.0,
+      "outside_baseline_contact_m2": 0.0
+    },
+    "upper_backing": {
+      "baseline_overlap_m2": 0.0,
+      "trial_overlap_m2": 0.0,
+      "trial_increase_m2": 0.0,
+      "outside_baseline_contact_m2": 0.0
+    }
+  },
+  "ornament_contacts_max_m2": {
+    "S4-2": [
+      0.02350512065154273,
+      0.025148896107376445,
+      0.012550770199668394
+    ],
+    "N4-1": [
+      0.013344495570625368,
+      0.01942320279113135,
+      0.00470040046023142
+    ],
+    "S4-3": [
+      0.023505120868361082,
+      0.02514889603593481,
+      0.012550770203677068
+    ],
+    "N4-2": [
+      0.013344495558890928,
+      0.01942320284883545,
+      0.004700400480082771
+    ],
+    "S4-4": [
+      0.023505120725381655,
+      0.025148896050163957,
+      0.012550770245512415
+    ],
+    "N4-3": [
+      0.013344495540367037,
+      0.019423202773964667,
+      0.004700400476631549
+    ],
+    "S4-5": [
+      0.023505120849108413,
+      0.025148896075748838,
+      0.012550770188540849
+    ],
+    "N4-4": [
+      0.013344495676094451,
+      0.019423202801576833,
+      0.004700400455393515
+    ],
+    "S4-6": [
+      0.023505120647062,
+      0.025148896020541562,
+      0.012550770205370642
+    ]
+  },
+  "lata_vertical_clearance_m": {
+    "lata_spine": 0.7984208679199227,
+    "lata_jala": 0.7984208679199227,
+    "lata_rails": 0.7984208679199227
+  },
+  "jangha_detail_vertical_clearance_m": 0.29052631578947086,
+  "seats": [
+    {
+      "id": "S4-2",
+      "elevation_m": 27.29,
+      "seat_area_m2": 0.6559580101198211,
+      "baseline_overlap_m2": 0.655923054062576,
+      "trial_overlap_m2": 0.6559138876579759,
+      "seat_profile_difference_m2": 6.050432445292575e-05
+    },
+    {
+      "id": "N4-1",
+      "elevation_m": 27.29,
+      "seat_area_m2": 0.14141767366811095,
+      "baseline_overlap_m2": 0.141413319050712,
+      "trial_overlap_m2": 0.14141384070669458,
+      "seat_profile_difference_m2": 1.565154329776831e-05
+    },
+    {
+      "id": "S4-3",
+      "elevation_m": 27.29,
+      "seat_area_m2": 0.6559575764556878,
+      "baseline_overlap_m2": 0.6559226490219248,
+      "trial_overlap_m2": 0.6559133184604758,
+      "seat_profile_difference_m2": 6.07197973783169e-05
+    },
+    {
+      "id": "N4-2",
+      "elevation_m": 27.29,
+      "seat_area_m2": 0.1414175508010986,
+      "baseline_overlap_m2": 0.14141323062996417,
+      "trial_overlap_m2": 0.14141376534258612,
+      "seat_profile_difference_m2": 1.5740258659899016e-05
+    },
+    {
+      "id": "S4-4",
+      "elevation_m": 27.29,
+      "seat_area_m2": 0.6559568827401888,
+      "baseline_overlap_m2": 0.6559219378280499,
+      "trial_overlap_m2": 0.6559128076287787,
+      "seat_profile_difference_m2": 6.043873496197616e-05
+    },
+    {
+      "id": "N4-3",
+      "elevation_m": 27.29,
+      "seat_area_m2": 0.14141756639624906,
+      "baseline_overlap_m2": 0.14141325678831518,
+      "trial_overlap_m2": 0.1414138175070547,
+      "seat_profile_difference_m2": 1.5739492868461148e-05
+    },
+    {
+      "id": "S4-5",
+      "elevation_m": 27.29,
+      "seat_area_m2": 0.6559575318732472,
+      "baseline_overlap_m2": 0.6559226353779948,
+      "trial_overlap_m2": 0.6559133493699048,
+      "seat_profile_difference_m2": 6.0719460821978544e-05
+    },
+    {
+      "id": "N4-4",
+      "elevation_m": 27.29,
+      "seat_area_m2": 0.14141765547114382,
+      "baseline_overlap_m2": 0.141413310407282,
+      "trial_overlap_m2": 0.14141385244847268,
+      "seat_profile_difference_m2": 1.5651664484775742e-05
+    },
+    {
+      "id": "S4-6",
+      "elevation_m": 27.29,
+      "seat_area_m2": 0.6559580111497487,
+      "baseline_overlap_m2": 0.6559230522704591,
+      "trial_overlap_m2": 0.655913820811964,
+      "seat_profile_difference_m2": 6.050395741619141e-05
+    },
+    {
+      "id": "wall_to_canopy",
+      "elevation_m": 20.026842105263157,
+      "seat_area_m2": 607.8611251268248,
+      "trial_overlap_m2": 607.8611251268253
+    },
+    {
+      "id": "canopy_to_tier_backing",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 692.5327786465062,
+      "trial_overlap_m2": 692.5327786465062
+    },
+    {
+      "id": "canopy_to_S4-2",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 3.215814335823704,
+      "trial_overlap_m2": 2.8295041639205576
+    },
+    {
+      "id": "canopy_to_N4-1",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 0.6933301312896837,
+      "trial_overlap_m2": 0.6933301312896837
+    },
+    {
+      "id": "canopy_to_S4-3",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 3.2158143360693794,
+      "trial_overlap_m2": 2.829504320587871
+    },
+    {
+      "id": "canopy_to_N4-2",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 0.6933301311079636,
+      "trial_overlap_m2": 0.6933301311079634
+    },
+    {
+      "id": "canopy_to_S4-4",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 3.2158143365308534,
+      "trial_overlap_m2": 2.829504178859301
+    },
+    {
+      "id": "canopy_to_N4-3",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 0.6933301313870326,
+      "trial_overlap_m2": 0.6933301313870326
+    },
+    {
+      "id": "canopy_to_S4-5",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 3.215814336499604,
+      "trial_overlap_m2": 2.8295043210549937
+    },
+    {
+      "id": "canopy_to_N4-4",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 0.6933301307136611,
+      "trial_overlap_m2": 0.693330130713661
+    },
+    {
+      "id": "canopy_to_S4-6",
+      "elevation_m": 23.658421052631578,
+      "seat_area_m2": 3.2158143358503497,
+      "trial_overlap_m2": 2.82950416324187
+    },
+    {
+      "id": "backing_to_second_bhumi",
+      "elevation_m": 27.29,
+      "seat_area_m2": 647.0702555653531,
+      "trial_overlap_m2": 647.0702555653531
+    }
+  ],
+  "closed_trial_parts": 28,
+  "exports": {
+    "first-bhumi-quadrant": {
+      "component_nodes": 84,
+      "faces": 1560929,
+      "bounds_y_up_m": [
+        [
+          -5.478685949356077e-09,
+          16.5,
+          -4.420206902299771e-15
+        ],
+        [
+          18.50000762939453,
+          32.5,
+          18.50000762939453
+        ]
+      ]
+    },
+    "first-bhumi-isolated": {
+      "component_nodes": 3,
+      "faces": 11338,
+      "bounds_y_up_m": [
+        [
+          -4.900000095367432,
+          -5.864394281433481e-17,
+          -1.2346440553665161
+        ],
+        [
+          4.800000190734863,
+          3.6315789222717285,
+          1.2346440553665161
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,612 @@
+{
+  "groove_depth_m": 0.576,
+  "crown_height_m": 18.157894736842103,
+  "max_amalaka_diameter_m": 16.0,
+  "default_ribs": 36,
+  "default_terminal": "stone",
+  "alternatives": {
+    "32": [
+      {
+        "lower": "griva",
+        "upper": "amalaka",
+        "seam_elevation_m": 2.9052631855010986,
+        "lower_area_m2": 138.5091305865781,
+        "upper_area_m2": 138.5091306161337,
+        "supported_area_m2": 138.5091287297191,
+        "unsupported_area_m2": 1.8864146044741346e-06,
+        "lower_only_area_m2": 1.881353279847314e-06,
+        "upper_supported_fraction": 0.9999999863805759
+      },
+      {
+        "lower": "amalaka",
+        "upper": "cap_course_1",
+        "seam_elevation_m": 5.084210395812988,
+        "lower_area_m2": 138.5091306161337,
+        "upper_area_m2": 138.5091306161337,
+        "supported_area_m2": 138.5091306161337,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_1",
+        "upper": "cap_course_2",
+        "seam_elevation_m": 6.536841869354248,
+        "lower_area_m2": 98.51861375512131,
+        "upper_area_m2": 98.51861375512131,
+        "supported_area_m2": 98.51861375512131,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_2",
+        "upper": "cap_course_3",
+        "seam_elevation_m": 7.989473819732666,
+        "lower_area_m2": 65.32387348903238,
+        "upper_area_m2": 65.32387348903238,
+        "supported_area_m2": 65.32387348903238,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_3",
+        "upper": "cap_course_4",
+        "seam_elevation_m": 9.442105293273926,
+        "lower_area_m2": 33.79791663504806,
+        "upper_area_m2": 33.79791663504806,
+        "supported_area_m2": 33.79791663504806,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_4",
+        "upper": "kalasa",
+        "seam_elevation_m": 10.894737243652344,
+        "lower_area_m2": 11.580963711727183,
+        "upper_area_m2": 11.580963711727183,
+        "supported_area_m2": 11.580963711727183,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "kalasa",
+        "upper": "bijapuraka",
+        "seam_elevation_m": 15.252631187438965,
+        "lower_area_m2": 2.0105839949922757,
+        "upper_area_m2": 2.0105839949922757,
+        "supported_area_m2": 2.0105839949922757,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      }
+    ],
+    "36": [
+      {
+        "lower": "griva",
+        "upper": "amalaka",
+        "seam_elevation_m": 2.9052631855010986,
+        "lower_area_m2": 138.5091305865781,
+        "upper_area_m2": 138.5091306161337,
+        "supported_area_m2": 138.5091287297191,
+        "unsupported_area_m2": 1.8864146044741346e-06,
+        "lower_only_area_m2": 1.881353279847314e-06,
+        "upper_supported_fraction": 0.9999999863805759
+      },
+      {
+        "lower": "amalaka",
+        "upper": "cap_course_1",
+        "seam_elevation_m": 5.084210395812988,
+        "lower_area_m2": 138.5091306161337,
+        "upper_area_m2": 138.5091306161337,
+        "supported_area_m2": 138.5091306161337,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_1",
+        "upper": "cap_course_2",
+        "seam_elevation_m": 6.536841869354248,
+        "lower_area_m2": 98.51861375512131,
+        "upper_area_m2": 98.51861375512131,
+        "supported_area_m2": 98.51861375512131,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_2",
+        "upper": "cap_course_3",
+        "seam_elevation_m": 7.989473819732666,
+        "lower_area_m2": 65.32387348903238,
+        "upper_area_m2": 65.32387348903238,
+        "supported_area_m2": 65.32387348903238,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_3",
+        "upper": "cap_course_4",
+        "seam_elevation_m": 9.442105293273926,
+        "lower_area_m2": 33.79791663504806,
+        "upper_area_m2": 33.79791663504806,
+        "supported_area_m2": 33.79791663504806,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_4",
+        "upper": "kalasa",
+        "seam_elevation_m": 10.894737243652344,
+        "lower_area_m2": 11.580963711727183,
+        "upper_area_m2": 11.580963711727183,
+        "supported_area_m2": 11.580963711727183,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "kalasa",
+        "upper": "bijapuraka",
+        "seam_elevation_m": 15.252631187438965,
+        "lower_area_m2": 2.0105839949922757,
+        "upper_area_m2": 2.0105839949922757,
+        "supported_area_m2": 2.0105839949922757,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      }
+    ],
+    "40": [
+      {
+        "lower": "griva",
+        "upper": "amalaka",
+        "seam_elevation_m": 2.9052631855010986,
+        "lower_area_m2": 138.5091305865781,
+        "upper_area_m2": 138.5091306161337,
+        "supported_area_m2": 138.5091287297191,
+        "unsupported_area_m2": 1.8864146044741346e-06,
+        "lower_only_area_m2": 1.881353279847314e-06,
+        "upper_supported_fraction": 0.9999999863805759
+      },
+      {
+        "lower": "amalaka",
+        "upper": "cap_course_1",
+        "seam_elevation_m": 5.084210395812988,
+        "lower_area_m2": 138.5091306161337,
+        "upper_area_m2": 138.5091306161337,
+        "supported_area_m2": 138.5091306161337,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_1",
+        "upper": "cap_course_2",
+        "seam_elevation_m": 6.536841869354248,
+        "lower_area_m2": 98.51861375512131,
+        "upper_area_m2": 98.51861375512131,
+        "supported_area_m2": 98.51861375512131,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_2",
+        "upper": "cap_course_3",
+        "seam_elevation_m": 7.989473819732666,
+        "lower_area_m2": 65.32387348903238,
+        "upper_area_m2": 65.32387348903238,
+        "supported_area_m2": 65.32387348903238,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_3",
+        "upper": "cap_course_4",
+        "seam_elevation_m": 9.442105293273926,
+        "lower_area_m2": 33.79791663504806,
+        "upper_area_m2": 33.79791663504806,
+        "supported_area_m2": 33.79791663504806,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_4",
+        "upper": "kalasa",
+        "seam_elevation_m": 10.894737243652344,
+        "lower_area_m2": 11.580963711727183,
+        "upper_area_m2": 11.580963711727183,
+        "supported_area_m2": 11.580963711727183,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "kalasa",
+        "upper": "bijapuraka",
+        "seam_elevation_m": 15.252631187438965,
+        "lower_area_m2": 2.0105839949922757,
+        "upper_area_m2": 2.0105839949922757,
+        "supported_area_m2": 2.0105839949922757,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      }
+    ],
+    "48": [
+      {
+        "lower": "griva",
+        "upper": "amalaka",
+        "seam_elevation_m": 2.9052631855010986,
+        "lower_area_m2": 138.5091305865781,
+        "upper_area_m2": 138.5091306161337,
+        "supported_area_m2": 138.5091287297191,
+        "unsupported_area_m2": 1.8864146044741346e-06,
+        "lower_only_area_m2": 1.881353279847314e-06,
+        "upper_supported_fraction": 0.9999999863805759
+      },
+      {
+        "lower": "amalaka",
+        "upper": "cap_course_1",
+        "seam_elevation_m": 5.084210395812988,
+        "lower_area_m2": 138.5091306161337,
+        "upper_area_m2": 138.5091306161337,
+        "supported_area_m2": 138.5091306161337,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_1",
+        "upper": "cap_course_2",
+        "seam_elevation_m": 6.536841869354248,
+        "lower_area_m2": 98.51861375512131,
+        "upper_area_m2": 98.51861375512131,
+        "supported_area_m2": 98.51861375512131,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_2",
+        "upper": "cap_course_3",
+        "seam_elevation_m": 7.989473819732666,
+        "lower_area_m2": 65.32387348903238,
+        "upper_area_m2": 65.32387348903238,
+        "supported_area_m2": 65.32387348903238,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_3",
+        "upper": "cap_course_4",
+        "seam_elevation_m": 9.442105293273926,
+        "lower_area_m2": 33.79791663504806,
+        "upper_area_m2": 33.79791663504806,
+        "supported_area_m2": 33.79791663504806,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "cap_course_4",
+        "upper": "kalasa",
+        "seam_elevation_m": 10.894737243652344,
+        "lower_area_m2": 11.580963711727183,
+        "upper_area_m2": 11.580963711727183,
+        "supported_area_m2": 11.580963711727183,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      },
+      {
+        "lower": "kalasa",
+        "upper": "bijapuraka",
+        "seam_elevation_m": 15.252631187438965,
+        "lower_area_m2": 2.0105839949922757,
+        "upper_area_m2": 2.0105839949922757,
+        "supported_area_m2": 2.0105839949922757,
+        "unsupported_area_m2": 0.0,
+        "lower_only_area_m2": 0.0,
+        "upper_supported_fraction": 1.0
+      }
+    ]
+  },
+  "interfaces": {
+    "h1": {
+      "original_summit_m": 82.48999939767938,
+      "prepared_summit_m": 82.49000549316406,
+      "vedi_datum_m": 64.33210754394531,
+      "bearings": [
+        {
+          "lower": "retained_vedi",
+          "upper": "griva",
+          "seam_elevation_m": 64.33210754394531,
+          "lower_area_m2": 149.5704019673185,
+          "upper_area_m2": 149.57040206268354,
+          "supported_area_m2": 149.57040168147503,
+          "unsupported_area_m2": 3.8120852014527064e-07,
+          "lower_only_area_m2": 2.6808011988773374e-07,
+          "upper_supported_fraction": 0.9999999974513104
+        },
+        {
+          "lower": "griva",
+          "upper": "amalaka",
+          "seam_elevation_m": 67.23737335205078,
+          "lower_area_m2": 138.5091305865781,
+          "upper_area_m2": 138.5091306161337,
+          "supported_area_m2": 138.5091287297191,
+          "unsupported_area_m2": 1.8864146044741346e-06,
+          "lower_only_area_m2": 1.881353279847314e-06,
+          "upper_supported_fraction": 0.9999999863805759
+        },
+        {
+          "lower": "amalaka",
+          "upper": "cap_course_1",
+          "seam_elevation_m": 69.41632080078125,
+          "lower_area_m2": 138.5091306161337,
+          "upper_area_m2": 138.5091306161337,
+          "supported_area_m2": 138.5091306161337,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_1",
+          "upper": "cap_course_2",
+          "seam_elevation_m": 70.86894989013672,
+          "lower_area_m2": 98.51861375512131,
+          "upper_area_m2": 98.51861375512131,
+          "supported_area_m2": 98.51861375512131,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_2",
+          "upper": "cap_course_3",
+          "seam_elevation_m": 72.32157897949219,
+          "lower_area_m2": 65.32387348903238,
+          "upper_area_m2": 65.32387348903238,
+          "supported_area_m2": 65.32387348903238,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_3",
+          "upper": "cap_course_4",
+          "seam_elevation_m": 73.77421569824219,
+          "lower_area_m2": 33.79791663504806,
+          "upper_area_m2": 33.79791663504806,
+          "supported_area_m2": 33.79791663504806,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_4",
+          "upper": "kalasa",
+          "seam_elevation_m": 75.22684478759766,
+          "lower_area_m2": 11.580963711727183,
+          "upper_area_m2": 11.580963711727183,
+          "supported_area_m2": 11.580963711727183,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "kalasa",
+          "upper": "bijapuraka",
+          "seam_elevation_m": 79.5847396850586,
+          "lower_area_m2": 2.0105839949922757,
+          "upper_area_m2": 2.0105839949922757,
+          "supported_area_m2": 2.0105839949922757,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        }
+      ]
+    },
+    "h2": {
+      "original_summit_m": 85.75842045031098,
+      "prepared_summit_m": 85.7584228515625,
+      "vedi_datum_m": 67.60052490234375,
+      "bearings": [
+        {
+          "lower": "retained_vedi",
+          "upper": "griva",
+          "seam_elevation_m": 67.60052490234375,
+          "lower_area_m2": 149.57040212580807,
+          "upper_area_m2": 149.570402107187,
+          "supported_area_m2": 149.57040176855224,
+          "unsupported_area_m2": 3.386347601690694e-07,
+          "lower_only_area_m2": 3.2381287994779683e-07,
+          "upper_supported_fraction": 0.9999999977359507
+        },
+        {
+          "lower": "griva",
+          "upper": "amalaka",
+          "seam_elevation_m": 70.50579071044922,
+          "lower_area_m2": 138.50913072207894,
+          "upper_area_m2": 138.5091306161337,
+          "supported_area_m2": 138.50912891839744,
+          "unsupported_area_m2": 1.6977362446245092e-06,
+          "lower_only_area_m2": 1.918957279906723e-06,
+          "upper_supported_fraction": 0.9999999877427846
+        },
+        {
+          "lower": "amalaka",
+          "upper": "cap_course_1",
+          "seam_elevation_m": 72.68473815917969,
+          "lower_area_m2": 138.5091306161337,
+          "upper_area_m2": 138.5091306161337,
+          "supported_area_m2": 138.5091306161337,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_1",
+          "upper": "cap_course_2",
+          "seam_elevation_m": 74.13736724853516,
+          "lower_area_m2": 98.51861375512131,
+          "upper_area_m2": 98.51861375512131,
+          "supported_area_m2": 98.51861375512131,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_2",
+          "upper": "cap_course_3",
+          "seam_elevation_m": 75.58999633789062,
+          "lower_area_m2": 65.32387348903238,
+          "upper_area_m2": 65.32387348903238,
+          "supported_area_m2": 65.32387348903238,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_3",
+          "upper": "cap_course_4",
+          "seam_elevation_m": 77.04263305664062,
+          "lower_area_m2": 33.79791663504806,
+          "upper_area_m2": 33.79791663504806,
+          "supported_area_m2": 33.79791663504806,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_4",
+          "upper": "kalasa",
+          "seam_elevation_m": 78.4952621459961,
+          "lower_area_m2": 11.580963711727183,
+          "upper_area_m2": 11.580963711727183,
+          "supported_area_m2": 11.580963711727183,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "kalasa",
+          "upper": "bijapuraka",
+          "seam_elevation_m": 82.85315704345703,
+          "lower_area_m2": 2.0105839949922757,
+          "upper_area_m2": 2.0105839949922757,
+          "supported_area_m2": 2.0105839949922757,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        }
+      ]
+    },
+    "h3": {
+      "original_summit_m": 96.2899993976794,
+      "prepared_summit_m": 96.29000091552734,
+      "vedi_datum_m": 78.1321029663086,
+      "bearings": [
+        {
+          "lower": "retained_vedi",
+          "upper": "griva",
+          "seam_elevation_m": 78.1321029663086,
+          "lower_area_m2": 149.5704017579938,
+          "upper_area_m2": 149.57040179873857,
+          "supported_area_m2": 149.57040143171307,
+          "unsupported_area_m2": 3.670255200600419e-07,
+          "lower_only_area_m2": 3.1471691986241485e-07,
+          "upper_supported_fraction": 0.9999999975461353
+        },
+        {
+          "lower": "griva",
+          "upper": "amalaka",
+          "seam_elevation_m": 81.03736877441406,
+          "lower_area_m2": 138.5091305514213,
+          "upper_area_m2": 138.5091306161337,
+          "supported_area_m2": 138.50912870834364,
+          "unsupported_area_m2": 1.9077900448116618e-06,
+          "lower_only_area_m2": 1.911874599764799e-06,
+          "upper_supported_fraction": 0.9999999862262506
+        },
+        {
+          "lower": "amalaka",
+          "upper": "cap_course_1",
+          "seam_elevation_m": 83.21631622314453,
+          "lower_area_m2": 138.5091306161337,
+          "upper_area_m2": 138.5091306161337,
+          "supported_area_m2": 138.5091306161337,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_1",
+          "upper": "cap_course_2",
+          "seam_elevation_m": 84.6689453125,
+          "lower_area_m2": 98.51861375512131,
+          "upper_area_m2": 98.51861375512131,
+          "supported_area_m2": 98.51861375512131,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_2",
+          "upper": "cap_course_3",
+          "seam_elevation_m": 86.12157440185547,
+          "lower_area_m2": 65.32387348903238,
+          "upper_area_m2": 65.32387348903238,
+          "supported_area_m2": 65.32387348903238,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_3",
+          "upper": "cap_course_4",
+          "seam_elevation_m": 87.57421112060547,
+          "lower_area_m2": 33.79791663504806,
+          "upper_area_m2": 33.79791663504806,
+          "supported_area_m2": 33.79791663504806,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "cap_course_4",
+          "upper": "kalasa",
+          "seam_elevation_m": 89.02684020996094,
+          "lower_area_m2": 11.580963711727183,
+          "upper_area_m2": 11.580963711727183,
+          "supported_area_m2": 11.580963711727183,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        },
+        {
+          "lower": "kalasa",
+          "upper": "bijapuraka",
+          "seam_elevation_m": 93.38473510742188,
+          "lower_area_m2": 2.0105839949922757,
+          "upper_area_m2": 2.0105839949922757,
+          "supported_area_m2": 2.0105839949922757,
+          "unsupported_area_m2": 0.0,
+          "lower_only_area_m2": 0.0,
+          "upper_supported_fraction": 1.0
+        }
+      ]
+    }
+  }
+}
