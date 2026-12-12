@@ -1,8 +1,12 @@
 import { existsSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
-const hasModels = Boolean(process.env.BIJAMANDAL_VIEWER_URL) || existsSync('dist/generated/v10.1.glb');
-const archive = 'viewer/models/bijamandal_v10_0_access.glb';
+import modelArchive from '../viewer/model-archive.json' with { type: 'json' };
+
+const live = Boolean(process.env.BIJAMANDAL_VIEWER_URL);
+const hasModels = live || existsSync('dist/generated/v10.6e-h1.glb');
+const hasReviewModels = !live && existsSync('dist/generated/v10.1.glb');
+const archive = process.env.BIJAMANDAL_ARCHIVE_GLB || 'viewer/models/bijamandal_v10_0_access.glb';
 
 test('interface loads under the Pages project path and rejects an invalid file', async ({ page }) => {
   const errors = [];
@@ -26,7 +30,7 @@ test('interface loads under the Pages project path and rejects an invalid file',
 });
 
 test('compares each refined hypothesis with its v10.2 baseline at the same orthographic scale', async ({ page }, info) => {
-  test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
+  test.skip(!hasReviewModels, 'Run npm run build:review with the restored archive.');
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   await page.goto('./');
@@ -77,7 +81,7 @@ test('compares each refined hypothesis with its v10.2 baseline at the same ortho
 });
 
 test('v10.1 renders, stops drawing when idle, and supports annotations, layers and cross-sections', async ({ page }, info) => {
-  test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
+  test.skip(!hasReviewModels, 'Run npm run build:review with the restored archive.');
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   page.on('console', (message) => {
@@ -149,14 +153,41 @@ test('opens the original archival GLB locally without network upload', async ({ 
   });
   await page.goto('./');
   await page.getByLabel('Open local GLB').setInputFiles(archive);
-  await expect(page.getByRole('heading', { name: 'bijamandal_v10_0_access.glb' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: archive.split('/').at(-1), exact: true })).toBeVisible();
   await expect(page.locator('#height')).toHaveText('82.49 m');
   await expect(page.locator('#annotation-panel')).toBeHidden();
   await expect(page.getByRole('alert')).toBeHidden();
   expect(outbound).toEqual([]);
 });
 
-test('archives v10.4c with its independent instanced gavākṣa jāla toggle', async ({ page }) => {
+test('archive links work from the keyboard and retired models are separate from the production picker', async ({ page }) => {
+  test.skip(hasReviewModels, 'The review build intentionally bundles restored archives.');
+  await page.goto('./');
+  const archivePanel = page.locator('#model-archive');
+  const summary = archivePanel.locator('summary');
+  await summary.focus();
+  await expect(summary).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(archivePanel).toHaveAttribute('open', '');
+  const manifestLink = archivePanel.getByRole('link', { name: 'Archive manifest and SHA-256 checksums' });
+  await expect(manifestLink).toBeVisible();
+  const response = await page.request.get(await manifestLink.getAttribute('href'));
+  expect(await response.json()).toEqual(modelArchive);
+  for (const release of modelArchive.releases) {
+    const records = archivePanel.getByRole('link', { name: release.version + ' release and source records' });
+    await expect(records).toHaveAttribute('href', 'https://github.com/' + modelArchive.repository + '/releases/tag/' + release.tag);
+    for (const asset of release.assets) {
+      await expect(archivePanel.locator('a').filter({ hasText: 'GLB' })
+        .and(archivePanel.locator('a[href="' + asset.url + '"]'))).toBeVisible();
+      const name = asset.url.split('/').at(-1);
+      await expect(page.getByLabel('Model version').locator('option[value="' + name.replace(/\.glb$/, '') + '"]')).toHaveCount(0);
+      const oldPath = await page.request.get('./generated/' + name);
+      expect(oldPath.status()).toBe(404);
+    }
+  }
+});
+
+test('renders v10.4c with its independent instanced gavākṣa jāla toggle', async ({ page }) => {
   test.skip(!hasModels, 'Run npm run build:models for the production viewer.');
   test.setTimeout(150_000);
   const errors = [];
@@ -167,11 +198,6 @@ test('archives v10.4c with its independent instanced gavākṣa jāla toggle', a
   const jala = page.getByLabel('Gavākṣa jāla', { exact: true });
   const spine = page.getByLabel('Mahānāsīs & latās', { exact: true });
   await expect(choice).toHaveValue('v10.6e-h1');
-  for (const release of ['v10.2', 'v10.3']) {
-    for (const hypothesis of ['h1', 'h2', 'h3']) {
-      await expect(choice.locator(`option[value="${release}-${hypothesis}"]`)).toHaveCount(1);
-    }
-  }
   await page.getByText('Display', { exact: true }).click();
   const drawCalls = async () => Number((await stats.textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
@@ -193,7 +219,7 @@ test('archives v10.4c with its independent instanced gavākṣa jāla toggle', a
   expect(errors).toEqual([]);
 });
 
-test('production v10.6e loads three heights, independently toggles ornament and opens the archives', async ({ page }) => {
+test('production v10.6e loads three heights, independently toggles ornament and opens all active models', async ({ page }) => {
   test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
   test.setTimeout(300_000);
   const errors = [];
@@ -207,7 +233,7 @@ test('production v10.6e loads three heights, independently toggles ornament and 
   const section = page.getByLabel('Cut plane');
   const calls = async () => Number((await page.locator('#stats').textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
   await expect(choice).toHaveValue('v10.6e-h1');
-  await expect(choice.locator('option[value^="v10."]')).toHaveCount(17);
+  await expect(choice.locator('option[value^="v10."]')).toHaveCount(hasReviewModels ? 17 : 9);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
     if (await choice.inputValue() !== `v10.6e-${id}`) await choice.selectOption(`v10.6e-${id}`);
     await expect(mahanasi).toBeChecked();
@@ -236,8 +262,7 @@ test('production v10.6e loads three heights, independently toggles ornament and 
     await section.selectOption('');
   }
   for (const [version, height] of [
-    ['v10.0', '82.49 m'], ['v10.1', '82.49 m'],
-    ...['v10.2', 'v10.3', 'v10.4c', 'v10.5d'].flatMap(release =>
+    ...['v10.4c', 'v10.5d'].flatMap(release =>
       [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']].map(([id, height]) => [`${release}-${id}`, height])),
   ]) {
     await choice.selectOption(version);

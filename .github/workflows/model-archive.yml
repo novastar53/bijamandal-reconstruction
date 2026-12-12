@@ -1,0 +1,53 @@
+name: Publish approved model archives
+
+on:
+  workflow_dispatch:
+    inputs:
+      approved_archive_tag:
+        description: Release tag whose Pages tar contains the retiring models
+        type: string
+        default: v10.6e
+        required: true
+
+concurrency:
+  group: model-archives
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Verify public-model approval
+        env:
+          PAGES_MODEL_PUBLIC_APPROVED: ${{ vars.PAGES_MODEL_PUBLIC_APPROVED }}
+        run: |
+          if [[ "$PAGES_MODEL_PUBLIC_APPROVED" != "true" ]]; then
+            echo "::error::Archive publication requires PAGES_MODEL_PUBLIC_APPROVED."
+            exit 1
+          fi
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Archive retiring models and verify all release copies
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PAGES_MODEL_PUBLIC_APPROVED: ${{ vars.PAGES_MODEL_PUBLIC_APPROVED }}
+          APPROVED_ARCHIVE_TAG: ${{ inputs.approved_archive_tag }}
+        run: |
+          [[ "$APPROVED_ARCHIVE_TAG" =~ ^v[0-9]+\.[0-9]+[a-z]?$ ]]
+          staging=$(mktemp -d)
+          node scripts/model-archive.mjs pending-paths > "$staging/pending"
+          if [[ -s "$staging/pending" ]]; then
+            mapfile -t members < "$staging/pending"
+            tarball="pages-models-$APPROVED_ARCHIVE_TAG.tar"
+            gh release download "$APPROVED_ARCHIVE_TAG" --pattern "$tarball" --dir "$staging"
+            tar -xf "$staging/$tarball" -C "$staging" -- "${members[@]}"
+          fi
+          node scripts/model-archive.mjs publish "$staging/generated"

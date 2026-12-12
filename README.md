@@ -25,7 +25,7 @@ npm run dev
 
 Open the local URL printed by Vite. The viewer starts on v10.6e H1 and loads other versions when selected. Drag to orbit, right-drag or Shift-drag to pan, and scroll or pinch to zoom. The model view also supports arrow keys, plus and minus, and R to reset. Choose **Entrance** or select an annotation for a closer look. Use **Cross-section** to cut along a cardinal axis or at a height, move the cut, and reverse the retained side. The clipping plane exposes the existing geometry and leaves intersected surfaces open.
 
-Choose H1, H2, or H3 under **v10.6e integrated jaṅghā**, or open an earlier release from the same catalogue. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use **Jaṅghā detail** to see the structural wall separately from its niche and pilaster trim. Use **Mahānāsī** and **Gavākṣa jāla** to inspect the superstructure carvings independently. The latā spine, rails and receiving seats have a separate control.
+Choose H1, H2, or H3 for v10.6e, v10.5d or v10.4c. Use **Archived models** to download an earlier release and inspect it with **Open local GLB**. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use **Jaṅghā detail** to see the structural wall separately from its niche and pilaster trim. Use **Mahānāsī** and **Gavākṣa jāla** to inspect the superstructure carvings independently. The latā spine, rails and receiving seats have a separate control.
 
 Use **Open local GLB** to open a self-contained model on your device. Bundled models include project-specific annotations and dimensions.
 
@@ -44,7 +44,7 @@ Use **Open local GLB** to open a self-contained model on your device. Bundled mo
 
 ```sh
 npm run build          # App and local-file picker
-npm run build:models   # App and all seventeen approved web GLBs
+npm run build:models   # App and the nine active approved web GLBs
 npm run preview
 ```
 
@@ -56,4 +56,4 @@ See the [v10.6e release verification](docs/v10.6e-release-verification.md) and t
 
 The workflow is manually dispatched from the default branch. On a Pages-eligible GitHub plan, select **GitHub Actions** under **Settings → Pages**, then run **Deploy viewer to Pages**. The default publishes the app with a local-file picker. It does not include the archived model, generated models, poster, or research material.
 
-To publish the derived GLBs publicly, first approve them for public distribution. Set the repository Actions variable `PAGES_MODEL_PUBLIC_APPROVED=true` and dispatch the workflow with **Include the approved web models and elevation hypotheses** selected. The workflow restores all seventeen approved GLBs from the [v10.6e release archive](https://github.com/novastar53/bijamandal-reconstruction/releases/tag/v10.6e) or an optional Pages run ID containing the same files. It verifies each file against the [production checksum manifest](docs/v10.6e-production-models.sha256) before uploading `dist/`. Use that same archive under `viewer/` to build the approved model bundle locally. GitHub Pages visibility is separate from repository visibility. [GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [GitHub Pages site visibility](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
+Publishing the derived GLBs requires `PAGES_MODEL_PUBLIC_APPROVED=true` and the Pages **Include the approved web models and elevation hypotheses** option. Pages verifies the permanent archives before restoring and checking the nine active GLBs. Use the retention guide for the local build, archive workflow and rollback procedure. [Model retention and restoration](docs/model-retention.md) · [Archive manifest](viewer/model-archive.json) · [GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
