@@ -52,15 +52,15 @@ def polygons(shape):
         item for item in shape.geoms if item.geom_type == 'Polygon']
 
 
-def split_outline(ring, guard, lower):
+def split_outline(ring, guard, lower, all_faces=False):
     raw = np.asarray(ring.coords)[:,:2]
-    limit = np.array([guard,-guard])
+    limits = ((guard,-guard),(guard,-guard)) if all_faces else ((guard,),(-guard,))
     vertices = []
     for a,b in pairwise(raw):
         vertices.append(a)
         change = b-a
-        for t in sorted({(limit[i]-a[i])/change[i] for i in range(2) if abs(change[i])>FIT
-                         and FIT < (limit[i]-a[i])/change[i] < 1-FIT}):
+        for t in sorted({(limit-a[i])/change[i] for i in range(2) if abs(change[i])>FIT
+                         for limit in limits[i] if FIT < (limit-a[i])/change[i] < 1-FIT}):
             vertices.append(a+t*change)
     faces = []
     for a,b in zip(vertices,np.roll(vertices,-1,axis=0)):
@@ -68,13 +68,14 @@ def split_outline(ring, guard, lower):
         assert length > FIT, (a,b)
         t = (b-a)/length
         midpoint = (a+b)/2
-        exterior = (midpoint[0] > guard-FIT and midpoint[1] < -guard+FIT
-                    and (lower or np.linalg.norm(midpoint) > 12.25))
+        guarded = np.min(np.abs(midpoint)) > guard-FIT if all_faces else (
+            midpoint[0] > guard-FIT and midpoint[1] < -guard+FIT)
+        exterior = guarded and (lower or np.linalg.norm(midpoint) > 12.25)
         faces.append(Face(a,b,t,np.array([-t[1],t[0]]),float(length),bool(exterior)))
     return faces
 
 
-def read_slabs(mesh, name):
+def read_slabs(mesh, name, all_faces=False):
     worker = Slice(mesh)
     levels = np.unique(np.round(mesh.vertices[:,2],7))
     levels = levels[np.r_[True,np.diff(levels)>FIT]]
@@ -85,7 +86,7 @@ def read_slabs(mesh, name):
         simple = [orient(poly.simplify(2.5e-6,preserve_topology=True),1)
                   for poly in polygons(plan)]
         assert all(poly.is_valid and not poly.interiors for poly in simple),(name,bottom)
-        outer = [split_outline(poly.exterior,guard,name=='jagati') for poly in simple]
+        outer = [split_outline(poly.exterior,guard,name=='jagati',all_faces) for poly in simple]
         result.append(Slab(bottom,top,plan,simple,outer))
     return result
 
@@ -233,7 +234,7 @@ def loft(slab,beds,joints):
     return parts,checks,z
 
 
-def audit_export(geometry,path):
+def audit_export(geometry,path,perimeter=None):
     exported = tm.load(path,force='scene',process=False)
     result = {}
     bearing_sections = {}
@@ -254,7 +255,8 @@ def audit_export(geometry,path):
                 result_shape,_ = stone_cut(worker,z)
                 assert not result_shape.is_empty and result_shape.is_valid,(name,z)
                 miss = expected.source.difference(result_shape.buffer(TOL))
-                guard = box(GUARDS['jagati'],-40,40,-GUARDS['jagati']) if name=='jagati' else protected
+                guard = (box(GUARDS['jagati'],-40,40,-GUARDS['jagati']) if name=='jagati' else protected
+                         ) if perimeter is None else perimeter(name)
                 forbidden = max(forbidden,miss.difference(guard.buffer(TOL)).area)
                 assert forbidden < 1e-8,(name,z,forbidden)
                 out = max(out,result_shape.difference(expected.source.buffer(TOL)).area)

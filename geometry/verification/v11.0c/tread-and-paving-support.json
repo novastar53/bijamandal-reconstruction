@@ -1,0 +1,163 @@
+{
+  "approved_source_sha256": "f59a693cc746cc46eeae2efcfcaf2c71d84196e6d3de57bdb4070536edc70f8f",
+  "stairs": {
+    "south": {
+      "node": "access_stair_0",
+      "closed_tread_and_landing_solids": 20,
+      "distinct_riser_and_landing_heights_m": [
+        0.0,
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14
+      ],
+      "bounds_m": [
+        [
+          -5.400000095367432,
+          -28.200000762939453,
+          0.0
+        ],
+        [
+          5.400000095367432,
+          -16.5,
+          5.139999866485596
+        ]
+      ],
+      "terminal_approach_datum_m": 5.139999866485596
+    },
+    "east": {
+      "node": "access_stair_1",
+      "closed_tread_and_landing_solids": 20,
+      "distinct_riser_and_landing_heights_m": [
+        0.0,
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14
+      ],
+      "bounds_m": [
+        [
+          16.500000000000004,
+          -5.4000000953674325,
+          3.547394536803911e-15
+        ],
+        [
+          28.20000076293946,
+          5.4000000953674325,
+          5.139999866485601
+        ]
+      ],
+      "terminal_approach_datum_m": 5.139999866485601
+    },
+    "north": {
+      "node": "access_stair_2",
+      "closed_tread_and_landing_solids": 20,
+      "distinct_riser_and_landing_heights_m": [
+        0.0,
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14
+      ],
+      "bounds_m": [
+        [
+          -5.400000095367431,
+          16.500000000000004,
+          6.317138353229467e-15
+        ],
+        [
+          5.400000095367438,
+          28.20000076293946,
+          5.139999866485605
+        ]
+      ],
+      "terminal_approach_datum_m": 5.139999866485605
+    },
+    "west": {
+      "node": "access_stair_3",
+      "closed_tread_and_landing_solids": 20,
+      "distinct_riser_and_landing_heights_m": [
+        0.0,
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14
+      ],
+      "bounds_m": [
+        [
+          -28.200000762939464,
+          -5.4000000953674325,
+          3.547394536803911e-15
+        ],
+        [
+          -16.500000000000004,
+          5.4000000953674325,
+          5.139999866485601
+        ]
+      ],
+      "terminal_approach_datum_m": 5.139999866485601
+    }
+  },
+  "terrace_datum_m": 1.43,
+  "platform_area_at_lower_section_m2": 1884.9596628612157,
+  "covered_area_at_upper_section_m2": 1198.7613144867073,
+  "exposed_rim_terrace_at_interface_m2": 686.1983483745089,
+  "flat_south_paving_study_zone_m2": 1.920104827800003,
+  "status": "Separate evidence and support-plane study. No tread or paving grooves in the complete base export."
+}
