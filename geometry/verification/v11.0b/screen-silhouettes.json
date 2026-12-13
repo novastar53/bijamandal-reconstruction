@@ -1,0 +1,128 @@
+[
+  {
+    "view": "ground",
+    "lighting": "diffuse",
+    "material": "clay",
+    "retained_pixels": 310520,
+    "trial_pixels": 310520,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "ground",
+    "lighting": "diffuse",
+    "material": "fresh",
+    "retained_pixels": 310520,
+    "trial_pixels": 310520,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "ground",
+    "lighting": "rake",
+    "material": "fresh",
+    "retained_pixels": 310520,
+    "trial_pixels": 310520,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "ground",
+    "lighting": "diffuse",
+    "material": "weathered",
+    "retained_pixels": 310520,
+    "trial_pixels": 310520,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "ground",
+    "lighting": "rake",
+    "material": "weathered",
+    "retained_pixels": 310520,
+    "trial_pixels": 310520,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "full",
+    "lighting": "diffuse",
+    "material": "clay",
+    "retained_pixels": 92209,
+    "trial_pixels": 92209,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "full",
+    "lighting": "diffuse",
+    "material": "fresh",
+    "retained_pixels": 92209,
+    "trial_pixels": 92209,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "full",
+    "lighting": "rake",
+    "material": "fresh",
+    "retained_pixels": 92209,
+    "trial_pixels": 92209,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "full",
+    "lighting": "diffuse",
+    "material": "weathered",
+    "retained_pixels": 92209,
+    "trial_pixels": 92209,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "full",
+    "lighting": "rake",
+    "material": "weathered",
+    "retained_pixels": 92209,
+    "trial_pixels": 92209,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "quadrant",
+    "lighting": "diffuse",
+    "material": "clay",
+    "retained_pixels": 224933,
+    "trial_pixels": 224933,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "quadrant",
+    "lighting": "diffuse",
+    "material": "fresh",
+    "retained_pixels": 224933,
+    "trial_pixels": 224933,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "quadrant",
+    "lighting": "diffuse",
+    "material": "weathered",
+    "retained_pixels": 224933,
+    "trial_pixels": 224933,
+    "silhouette_pixel_difference": 0,
+    "cross_iou": 1.0
+  },
+  {
+    "view": "corner",
+    "lighting": "rake",
+    "material": "weathered",
+    "retained_pixels": 638033,
+    "trial_pixels": 638034,
+    "silhouette_pixel_difference": 1,
+    "cross_iou": 0.9999984326854054
+  }
+]

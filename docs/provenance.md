@@ -210,3 +210,13 @@ The integrated study gives all four retained cardinal passages the approved v10.
 ### v10.9e primary architecture accepted
 
 The architectural review accepted the four matching cardinal entrances and devakoṣṭhas at `8a29d77`. v10.9e is the authoritative H1–H3 architecture. Its four functional entrances implement the adopted sarvatobhadra reconstruction hypothesis. The original sanctum layout remains archaeologically unresolved. The earlier orientation research, fixed site geometry, established dimensions and unfigured niches carry forward. New evidence is required to reopen a major architectural decision. [Frozen architectural baseline](research/primary-architecture-baseline.md) · [Production release and archives](v10.9e-production-release.md)
+
+### v11.0a isolated masonry study
+
+The v10.9e geometry is the source for the extracted jagatī and lower vedībandha faces. The Bijamaṇḍal platform photographs document visible bedding and block ends. The ASI conservation record identifies repaired platform fabric and restored southeast rathas, so specific photographed joints retain phase uncertainty. The study separates observed masonry from provisional block widths and joint dimensions. Shader grooves, shallow cuts and explicit block assemblies remain separate isolated trials. [Evidence register and masonry comparison](research/v11.0a-masonry-study.md) · [Issue #30](https://github.com/novastar53/bijamandal-reconstruction/issues/30)
+
+The subsequent V-joint sweep uses the same course profiles and the earlier stone-block observations. The 6 mm width and 4 mm depth are provisional review settings drawn from the matched visual tests. The shader and explicit-block prototypes remain documented alternatives. No calibrated measurements establish these dimensions for the original fabric. [V-joint refinement](research/v11.0a-v-joint-refinement.md)
+
+### v11.0b southeast base quadrant
+
+The approved H1 base supplies the geometry for the isolated southeast review. Proposed horizontal beds and staggered head joints follow the developed plain returns while the approved moulding stations, stair junctions and architectural bearings remain fixed. The recorded ASI repairs establish modern restoration in the lower platform and southeast fabric. Block dimensions and individual joint positions are provisional. [Quadrant study and evidence](research/v11.0b-masonry-quadrant.md) · [Editable layout record](../geometry/verification/v11.0b/quadrant-layout.json)
