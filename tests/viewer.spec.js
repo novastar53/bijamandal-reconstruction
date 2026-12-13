@@ -220,7 +220,7 @@ test('renders v10.4c with its independent instanced gavākṣa jāla toggle', as
   expect(errors).toEqual([]);
 });
 
-test('production v10.8d loads three heights, independently toggles ornament and opens all active models', async ({ page }) => {
+test('production loads three heights, independently toggles ornament and opens all active models', async ({ page }) => {
   test.skip(!hasModels, 'Run npm run build:models for the model-inclusive build.');
   test.setTimeout(300_000);
   const errors = [];
@@ -236,8 +236,10 @@ test('production v10.8d loads three heights, independently toggles ornament and 
   await expect(choice).toHaveValue(defaultModel);
   const expectedModels = activeModelCatalog.length + (hasReviewModels ? archivedModelCatalog.length : 0);
   await expect(choice.locator('option[value^="v10."]')).toHaveCount(expectedModels);
+  const currentRelease = defaultModel.slice(0, -3);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
-    if (await choice.inputValue() !== `v10.8d-${id}`) await choice.selectOption(`v10.8d-${id}`);
+    const version = currentRelease + '-' + id;
+    if (await choice.inputValue() !== version) await choice.selectOption(version);
     await expect(mahanasi).toBeChecked();
     await expect(page.locator('#height')).toHaveText(height);
     await page.getByRole('button', { name: 'Side', exact: true }).click();
@@ -263,10 +265,8 @@ test('production v10.8d loads three heights, independently toggles ornament and 
     await expect(page.locator('#section-value')).toHaveText('0.0 m');
     await section.selectOption('');
   }
-  for (const [version, height] of [
-    ...['v10.5d', 'v10.6e'].flatMap(release =>
-      [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']].map(([id, height]) => [`${release}-${id}`, height])),
-  ]) {
+  for (const { id: version, targetHeightM } of activeModelCatalog.slice(3)) {
+    const height = targetHeightM.toFixed(2) + ' m';
     await choice.selectOption(version);
     await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
     await expect(choice).toHaveValue(version);
@@ -338,7 +338,7 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
   expect(glbs).toHaveLength(1);
   await material.selectOption('basalt');
   await expect(page.locator('#surface-note')).toHaveText('Alternative visualisation. Basalt is not established for this reconstruction.');
-  await page.getByLabel('Model version').selectOption('v10.5d-h1');
+  await page.getByLabel('Model version').selectOption('v10.8d-h1');
   await expect(page.locator('#status')).toBeEmpty();
   await expect(material).toHaveValue('basalt');
   await expect(quality).toHaveValue('high');
@@ -385,7 +385,7 @@ test('stone release shares lazy maps across rapid surface changes and repeated m
     await material.selectOption('fresh');
     await expect(page.locator('#surface-note')).toBeHidden();
     expect((await canvas.screenshot()).equals(basalt)).toBe(false);
-    for (const [id, height] of [['v10.5d-h3', '96.29 m'], ['v10.6e-h1', '82.49 m'], ['v10.5d-h3', '96.29 m']]) {
+    for (const [id, height] of [['v10.8d-h3', '96.29 m'], ['v10.6e-h1', '82.49 m'], ['v10.8d-h3', '96.29 m']]) {
       await choice.selectOption(id);
       await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
       await expect(choice).toHaveValue(id);
@@ -461,7 +461,7 @@ test('stone release draws AO in both projections and regenerates shadows once on
   await page.goto('./');
   await expect(page.locator('#height')).toHaveText('82.49 m');
   const choice = page.getByLabel('Model version');
-  await choice.selectOption('v10.5d-h3');
+  await choice.selectOption('v10.8d-h3');
   await expect(page.locator('#height')).toHaveText('96.29 m');
   await page.getByLabel('Surface material').selectOption('fresh');
   await expect(page.locator('#stone-daylight')).toBeVisible();
@@ -567,9 +567,11 @@ test('production jaṅghā toggles separately from its structural wall on all th
   await expect(page.locator('#surface-note')).toContainText('Colour and patina informed by photographs');
   await expect(jangha).toBeChecked();
   await material.selectOption('clay');
-  await choice.selectOption('v10.5d-h1');
-  await expect(page.locator('#status')).toBeEmpty();
-  await expect(jangha).toHaveCount(0);
-  await expect(wall).toBeChecked();
+  if (hasReviewModels) {
+    await choice.selectOption('v10.5d-h1');
+    await expect(page.locator('#status')).toBeEmpty();
+    await expect(jangha).toHaveCount(0);
+    await expect(wall).toBeChecked();
+  }
   expect(errors).toEqual([]);
 });

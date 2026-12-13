@@ -56,8 +56,8 @@ jobs:
             [[ "$APPROVED_MODEL_ARCHIVE_RUN" =~ ^[0-9]+$ ]]
             gh run download "$APPROVED_MODEL_ARCHIVE_RUN" --name github-pages --dir "$archive"
           else
-            gh release download v10.8d --pattern 'pages-models-v10.8d.tar' --dir "$archive"
-            mv "$archive/pages-models-v10.8d.tar" "$archive/artifact.tar"
+            gh release download v10.9e --pattern 'pages-models-v10.9e.tar' --dir "$archive"
+            mv "$archive/pages-models-v10.9e.tar" "$archive/artifact.tar"
           fi
           checksums="$archive/active-models.sha256"
           node scripts/model-archive.mjs active-checksums > "$checksums"

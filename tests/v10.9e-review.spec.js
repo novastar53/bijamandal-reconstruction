@@ -1,7 +1,13 @@
+import { existsSync } from 'node:fs';
+import { basename, join } from 'node:path';
+import manifest from '../viewer/model-archive.json' with { type: 'json' };
 import { expect, test } from '@playwright/test';
 
 test('v10.9e review renders the four-entrance models with independent architectural controls', async ({ page }) => {
-  test.skip(process.env.BIJAMANDAL_V109E_CANDIDATE !== '1','Requires the separately staged v10.9e candidate viewer.');
+  const isLive = Boolean(process.env.BIJAMANDAL_VIEWER_URL);
+  test.skip(!isLive && !existsSync('dist/generated/v10.9e-h1.glb'),'Requires the v10.9e model bundle.');
+  test.skip(!isLive && existsSync('dist/generated/v10.0.glb'),'This check exercises the nine-model production selector.');
+  test.setTimeout(180_000);
   const errors=[];
   page.on('pageerror',error => errors.push(error.message));
   await page.goto('./');
@@ -66,5 +72,27 @@ test('v10.9e review renders the four-entrance models with independent architectu
   await openAnnotations();
   await annotations.getByRole('button',{name:'Cardinal portal',exact:true}).click();
   await expect(page.locator('#annotation-kind')).toHaveText('Conjecture');
+  expect(errors).toEqual([]);
+});
+
+
+test('all restored permanent archive GLBs render in the current viewer', async ({ page }) => {
+  const directory = process.env.BIJAMANDAL_ARCHIVE_RESTORE_DIR;
+  test.skip(!directory, 'Supply the directory of independently verified archive GLBs.');
+  test.setTimeout(240_000);
+  const assets = manifest.releases.flatMap(release => release.assets);
+  expect(assets).toHaveLength(14);
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto('./');
+  const fileInput = page.getByLabel('Open local GLB');
+  for (const asset of assets) {
+    const file = basename(new URL(asset.url).pathname);
+    await fileInput.setInputFiles(join(directory,file));
+    await expect(page.getByRole('heading',{name:file,exact:true})).toBeVisible();
+    await expect(page.locator('#height')).toHaveText(asset.heightM.toFixed(2)+' m');
+    await expect(page.locator('#stats')).toContainText('draw calls');
+    await expect(page.getByRole('alert')).toBeHidden();
+  }
   expect(errors).toEqual([]);
 });
