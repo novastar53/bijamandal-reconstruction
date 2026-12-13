@@ -1,0 +1,42 @@
+{
+  "source_patch_fine_line_energy": 5.592577217060993,
+  "patch_xyxy_px": [
+    420,
+    110,
+    895,
+    295
+  ],
+  "conditions": [
+    {
+      "condition": "coincident caps removed",
+      "mean_RGB_difference_from_stock": 1.0172009113311944,
+      "pixels_with_any_channel_shift_above_8": 49751,
+      "profile_patch_fine_line_energy": 3.2639579475342386
+    },
+    {
+      "condition": "tighter linear depth",
+      "mean_RGB_difference_from_stock": 1.3331952387594737,
+      "pixels_with_any_channel_shift_above_8": 63959,
+      "profile_patch_fine_line_energy": 2.4393060684656165
+    },
+    {
+      "condition": "3\u00d7 resolution",
+      "mean_RGB_difference_from_stock": 1.994615241549263,
+      "pixels_with_any_channel_shift_above_8": 65300,
+      "profile_patch_fine_line_energy": 3.025903608207199
+    },
+    {
+      "condition": "front faces only",
+      "mean_RGB_difference_from_stock": 0.27087320407309246,
+      "pixels_with_any_channel_shift_above_8": 13830,
+      "profile_patch_fine_line_energy": 5.035639624618963
+    },
+    {
+      "condition": "corrected lighting normals",
+      "mean_RGB_difference_from_stock": 10.877849072395033,
+      "pixels_with_any_channel_shift_above_8": 280395,
+      "profile_patch_fine_line_energy": 7.147286499952513
+    }
+  ],
+  "live_match": true
+}

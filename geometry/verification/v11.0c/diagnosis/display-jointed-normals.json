@@ -1,0 +1,43 @@
+{
+  "source": "f59a693cc746cc46eeae2efcfcaf2c71d84196e6d3de57bdb4070536edc70f8f",
+  "trial": "06d72ab8c6e4246a081a4cae34f76a6b66e405c14a115951a5c9d1c60f4f2423",
+  "display_sha256": "ad19c87f0c6afd76e68eb6b234f94fd35a11d72641d1804b34d01f32ffbbdf88",
+  "bands": {
+    "jagati": {
+      "profile_normals": 0,
+      "trimmed_internal_area_m2": 0.0
+    },
+    "jadyakumbha": {
+      "profile_normals": 53270,
+      "trimmed_internal_area_m2": 28820.59075323738
+    },
+    "karnaka": {
+      "profile_normals": 54971,
+      "trimmed_internal_area_m2": 31362.980866991125
+    },
+    "pattika": {
+      "profile_normals": 49084,
+      "trimmed_internal_area_m2": 26757.485257452525
+    },
+    "antarapatra": {
+      "profile_normals": 35994,
+      "trimmed_internal_area_m2": 15092.399338243358
+    },
+    "kapotali": {
+      "profile_normals": 39680,
+      "trimmed_internal_area_m2": 19986.93352536979
+    },
+    "khura": {
+      "profile_normals": 84065,
+      "trimmed_internal_area_m2": 28710.864510031683
+    },
+    "kumbha": {
+      "profile_normals": 86235,
+      "trimmed_internal_area_m2": 14716.551900564426
+    },
+    "kalasa": {
+      "profile_normals": 53765,
+      "trimmed_internal_area_m2": 9078.22586166363
+    }
+  }
+}
