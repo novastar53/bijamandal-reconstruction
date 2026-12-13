@@ -1,0 +1,70 @@
+import { expect, test } from '@playwright/test';
+
+test('v10.9e review renders the four-entrance models with independent architectural controls', async ({ page }) => {
+  test.skip(process.env.BIJAMANDAL_V109E_CANDIDATE !== '1','Requires the separately staged v10.9e candidate viewer.');
+  const errors=[];
+  page.on('pageerror',error => errors.push(error.message));
+  await page.goto('./');
+  const model=page.getByLabel('Model version');
+  const stats=page.locator('#stats');
+  const initial=['v10.9e','v10.8d','v10.6e'].flatMap(version =>
+    ['h1','h2','h3'].map(hypothesis => version+'-'+hypothesis));
+  await expect(model).toHaveValue('v10.9e-h1');
+  expect(await model.locator('option').evaluateAll(options => options.map(option => option.value))).toEqual(initial);
+
+  const controls=Object.fromEntries(['Wall & portals','Cardinal bhadras','Platform & stairs','Jaṅghā detail',
+    'Mahānāsī','Gavākṣa jāla','Crown'].map(name => [name,page.getByRole('checkbox',{name,exact:true})]));
+  const section=page.getByLabel('Cut plane');
+  for (const [id,height] of [['h1','82.49'],['h2','85.76'],['h3','96.29']]) {
+    if (await model.inputValue()!=='v10.9e-'+id) await model.selectOption('v10.9e-'+id);
+    await expect(page.locator('#status')).toBeEmpty({timeout:60_000});
+    await expect(page.locator('#height')).toHaveText(height+' m');
+    await expect(page.getByRole('alert')).toBeHidden();
+    await expect(stats).toContainText('draw calls');
+    await page.getByRole('button',{name:'Front',exact:true}).click();
+    for (const name of ['Wall & portals','Cardinal bhadras']) {
+      const before=await stats.textContent();
+      await controls[name].uncheck();
+      await expect(stats).not.toHaveText(before);
+      for (const [other, control] of Object.entries(controls)) {
+        if (other!==name) await expect(control).toBeChecked();
+      }
+      await controls[name].check();
+      await expect(stats).toHaveText(before);
+    }
+    for (const axis of ['x','z']) {
+      await section.selectOption(axis);
+      await expect(page.locator('#section-options')).toBeVisible();
+      await page.locator('#section-offset').press('ArrowRight');
+      await expect(page.locator('#section-value')).toContainText('m');
+    }
+    await section.selectOption('');
+  }
+  const annotations=page.locator('#annotations');
+  const panel=page.locator('#annotation-panel');
+  const openAnnotations=async () => {
+    if (await panel.getAttribute('open') === null) await panel.locator('summary').click();
+  };
+  await openAnnotations();
+  await annotations.getByRole('button',{name:'Cardinal portal',exact:true}).click();
+  await expect(page.locator('#annotation-kind')).toHaveText('Adopted reconstruction hypothesis');
+  await expect(page.locator('#annotation-text')).toContainText('original number of sanctum entrances remains uncertain');
+  await annotations.getByRole('button',{name:'Cardinal devakoṣṭha',exact:true}).click();
+  await expect(page.locator('#annotation-text')).toContainText('unfigured');
+
+  const materials=page.getByLabel('Surface material');
+  await expect(materials.getByRole('option')).toHaveCount(4);
+  for (const material of ['basalt','weathered','fresh','clay']) {
+    await materials.selectOption(material);
+    await expect(materials).toHaveValue(material);
+    await expect(page.locator('#height')).toHaveText('96.29 m');
+    await expect(page.getByRole('alert')).toBeHidden();
+  }
+  await model.selectOption('v10.8d-h1');
+  await expect(page.locator('#status')).toBeEmpty();
+  await expect(page.locator('#height')).toHaveText('82.49 m');
+  await openAnnotations();
+  await annotations.getByRole('button',{name:'Cardinal portal',exact:true}).click();
+  await expect(page.locator('#annotation-kind')).toHaveText('Conjecture');
+  expect(errors).toEqual([]);
+});
