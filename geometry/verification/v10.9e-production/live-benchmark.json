@@ -1,0 +1,320 @@
+{
+  "url": "https://novastar53.github.io/bijamandal-reconstruction/",
+  "browser": "158.0.8127.108",
+  "host": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "release": "25.2.0",
+    "cpu": "Apple M3 Pro"
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "rendererArgs": [
+    "--enable-gpu"
+  ],
+  "trials": 2,
+  "results": [
+    {
+      "model": "v10.8d-h1",
+      "trial": 1,
+      "requestMs": 3794.399999976158,
+      "transferBytes": 17627635,
+      "payloadBytes": 17627335,
+      "modelRequestToFirstFrameMs": 4215.5,
+      "initialPageToModelFrameMs": 5328.100000023842,
+      "trackedGlBufferBytes": 95528732,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "228 draw calls · 21,680,886 submitted triangles · 36.4 MB",
+      "heap": {
+        "usedSize": 5810020,
+        "totalSize": 6979584,
+        "embedderHeapUsedSize": 1355288,
+        "backingStorageSize": 103442363
+      },
+      "frameIntervalsMs": [
+        35.39999997615814,
+        1.3000000715255737,
+        11.899999976158142,
+        16.700000047683716,
+        17.299999952316284
+      ]
+    },
+    {
+      "model": "v10.8d-h1",
+      "trial": 2,
+      "requestMs": 1795.2999999523163,
+      "transferBytes": 17627635,
+      "payloadBytes": 17627335,
+      "modelRequestToFirstFrameMs": 1965.8999999761581,
+      "initialPageToModelFrameMs": 2109,
+      "trackedGlBufferBytes": 95528732,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "228 draw calls · 21,680,886 submitted triangles · 36.4 MB",
+      "heap": {
+        "usedSize": 5809892,
+        "totalSize": 6979584,
+        "embedderHeapUsedSize": 1264248,
+        "backingStorageSize": 103442363
+      },
+      "frameIntervalsMs": [
+        37,
+        1.2000000476837158,
+        11.399999976158142,
+        16.399999976158142,
+        15.800000071525574
+      ]
+    },
+    {
+      "model": "v10.9e-h1",
+      "trial": 1,
+      "requestMs": 3643.899999976158,
+      "transferBytes": 18209715,
+      "payloadBytes": 18209415,
+      "modelRequestToFirstFrameMs": 3830.2000000476837,
+      "initialPageToModelFrameMs": 4240.300000071526,
+      "trackedGlBufferBytes": 103590408,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "232 draw calls · 23,623,886 submitted triangles · 42.2 MB",
+      "heap": {
+        "usedSize": 5677672,
+        "totalSize": 6979584,
+        "embedderHeapUsedSize": 1297704,
+        "backingStorageSize": 105252630
+      },
+      "frameIntervalsMs": [
+        36.10000002384186,
+        1.399999976158142,
+        11.899999976158142,
+        16.600000023841858,
+        15.899999976158142
+      ]
+    },
+    {
+      "model": "v10.9e-h1",
+      "trial": 2,
+      "requestMs": 1628,
+      "transferBytes": 18209715,
+      "payloadBytes": 18209415,
+      "modelRequestToFirstFrameMs": 1810.6000000238419,
+      "initialPageToModelFrameMs": 2000.6000000238419,
+      "trackedGlBufferBytes": 103590408,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "232 draw calls · 23,623,886 submitted triangles · 42.2 MB",
+      "heap": {
+        "usedSize": 5677528,
+        "totalSize": 6717440,
+        "embedderHeapUsedSize": 1390024,
+        "backingStorageSize": 105252630
+      },
+      "frameIntervalsMs": [
+        36.89999997615814,
+        1.3000000715255737,
+        10.799999952316284,
+        16.300000071525574,
+        17.299999952316284
+      ]
+    },
+    {
+      "model": "v10.8d-h2",
+      "trial": 1,
+      "requestMs": 4125,
+      "transferBytes": 17724971,
+      "payloadBytes": 17724671,
+      "modelRequestToFirstFrameMs": 4308,
+      "initialPageToModelFrameMs": 4452.5,
+      "trackedGlBufferBytes": 96924268,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "228 draw calls · 21,947,710 submitted triangles · 36.7 MB",
+      "heap": {
+        "usedSize": 5807256,
+        "totalSize": 6979584,
+        "embedderHeapUsedSize": 1352016,
+        "backingStorageSize": 104837899
+      },
+      "frameIntervalsMs": [
+        37.39999997615814,
+        1.100000023841858,
+        11,
+        15.699999928474426,
+        16.200000047683716
+      ]
+    },
+    {
+      "model": "v10.8d-h2",
+      "trial": 2,
+      "requestMs": 1525.3000000715256,
+      "transferBytes": 17724971,
+      "payloadBytes": 17724671,
+      "modelRequestToFirstFrameMs": 1706.7000000476837,
+      "initialPageToModelFrameMs": 1862.3000000715256,
+      "trackedGlBufferBytes": 96924268,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "228 draw calls · 21,947,710 submitted triangles · 36.7 MB",
+      "heap": {
+        "usedSize": 5807300,
+        "totalSize": 7241728,
+        "embedderHeapUsedSize": 1489472,
+        "backingStorageSize": 104837899
+      },
+      "frameIntervalsMs": [
+        39.39999997615814,
+        1.2999999523162842,
+        8.800000071525574,
+        16.600000023841858,
+        16.5
+      ]
+    },
+    {
+      "model": "v10.9e-h2",
+      "trial": 1,
+      "requestMs": 3209.600000023842,
+      "transferBytes": 18318278,
+      "payloadBytes": 18317978,
+      "modelRequestToFirstFrameMs": 3387,
+      "initialPageToModelFrameMs": 3544.399999976158,
+      "trackedGlBufferBytes": 104985944,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "232 draw calls · 23,890,710 submitted triangles · 42.5 MB",
+      "heap": {
+        "usedSize": 5819952,
+        "totalSize": 6979584,
+        "embedderHeapUsedSize": 1179320,
+        "backingStorageSize": 106648275
+      },
+      "frameIntervalsMs": [
+        39.59999990463257,
+        1,
+        8.800000071525574,
+        17.399999976158142,
+        16.600000023841858
+      ]
+    },
+    {
+      "model": "v10.9e-h2",
+      "trial": 2,
+      "requestMs": 1489.6000000238419,
+      "transferBytes": 18318278,
+      "payloadBytes": 18317978,
+      "modelRequestToFirstFrameMs": 1735,
+      "initialPageToModelFrameMs": 1898.8999999761581,
+      "trackedGlBufferBytes": 104985944,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "232 draw calls · 23,890,710 submitted triangles · 42.5 MB",
+      "heap": {
+        "usedSize": 5820292,
+        "totalSize": 6717440,
+        "embedderHeapUsedSize": 1170984,
+        "backingStorageSize": 106648275
+      },
+      "frameIntervalsMs": [
+        48.299999952316284,
+        1,
+        17.800000071525574,
+        16.5,
+        16.5
+      ]
+    },
+    {
+      "model": "v10.8d-h3",
+      "trial": 1,
+      "requestMs": 3138.100000023842,
+      "transferBytes": 21164170,
+      "payloadBytes": 21163870,
+      "modelRequestToFirstFrameMs": 3341.5,
+      "initialPageToModelFrameMs": 3486,
+      "trackedGlBufferBytes": 115650604,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "246 draw calls · 26,488,366 submitted triangles · 42.6 MB",
+      "heap": {
+        "usedSize": 5934200,
+        "totalSize": 6979584,
+        "embedderHeapUsedSize": 1369384,
+        "backingStorageSize": 123564235
+      },
+      "frameIntervalsMs": [
+        42,
+        1.2999999523162842,
+        6.100000023841858,
+        16.399999976158142,
+        16.200000047683716
+      ]
+    },
+    {
+      "model": "v10.8d-h3",
+      "trial": 2,
+      "requestMs": 1929,
+      "transferBytes": 21164170,
+      "payloadBytes": 21163870,
+      "modelRequestToFirstFrameMs": 2105,
+      "initialPageToModelFrameMs": 2706.7000000476837,
+      "trackedGlBufferBytes": 115650604,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "246 draw calls · 26,488,366 submitted triangles · 42.6 MB",
+      "heap": {
+        "usedSize": 5933832,
+        "totalSize": 7241728,
+        "embedderHeapUsedSize": 1350528,
+        "backingStorageSize": 123564235
+      },
+      "frameIntervalsMs": [
+        36.59999990463257,
+        1.3000000715255737,
+        11.699999928474426,
+        16.5,
+        16.40000009536743
+      ]
+    },
+    {
+      "model": "v10.9e-h3",
+      "trial": 1,
+      "requestMs": 3212.1999999284744,
+      "transferBytes": 21668258,
+      "payloadBytes": 21667958,
+      "modelRequestToFirstFrameMs": 3645.100000023842,
+      "initialPageToModelFrameMs": 3800.7000000476837,
+      "trackedGlBufferBytes": 123712280,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "250 draw calls · 28,431,366 submitted triangles · 48.2 MB",
+      "heap": {
+        "usedSize": 5947584,
+        "totalSize": 6717440,
+        "embedderHeapUsedSize": 1356320,
+        "backingStorageSize": 125374611
+      },
+      "frameIntervalsMs": [
+        36.799999952316284,
+        1.2000000476837158,
+        10.899999976158142,
+        17,
+        16.800000071525574
+      ]
+    },
+    {
+      "model": "v10.9e-h3",
+      "trial": 2,
+      "requestMs": 2174.7000000476837,
+      "transferBytes": 21668258,
+      "payloadBytes": 21667958,
+      "modelRequestToFirstFrameMs": 2368.399999976158,
+      "initialPageToModelFrameMs": 2518.6999999284744,
+      "trackedGlBufferBytes": 123712280,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "firstFrameStats": "250 draw calls · 28,431,366 submitted triangles · 48.2 MB",
+      "heap": {
+        "usedSize": 5947480,
+        "totalSize": 7241728,
+        "embedderHeapUsedSize": 1193064,
+        "backingStorageSize": 125374611
+      },
+      "frameIntervalsMs": [
+        36.09999990463257,
+        1.4000000953674316,
+        12.299999952316284,
+        15.799999952316284,
+        17.5
+      ]
+    }
+  ]
+}
