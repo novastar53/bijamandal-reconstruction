@@ -58,3 +58,5 @@ python scripts/measure-h3-lod-surface.py /path/to/output
 BIJAMANDAL_CHROMIUM=/path/to/chrome node scripts/benchmark-h3-lod-followup.mjs /path/to/v10.8d-h3.glb /path/to/h3-far-proxy.glb /path/to/output
 python scripts/summarize-h3-lod-followup.py /path/to/output
 ```
+
+The study was repeated on the frozen production successor. [v10.9e H3 follow-up](distance-dependent-geometry-lod-v10.9e.md)

@@ -1,0 +1,15 @@
+{
+  "baseline": "v10.9e-h3",
+  "approvedSHA256": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a",
+  "previousBaselineSHA256": "7855e2bd1b51c808e5d21d10c970dfba120ab189977a281731656cd656453a59",
+  "retainedTemplates": 73,
+  "retainedTemplatePlacements": 376,
+  "exactAccessorTopologyAndPlacements": true,
+  "assetSHA256": {
+    "proxy-pack.glb": "b21460608f53e569b690e77658facd721c2aec2fc92e190dc53c86ec4abaf96e",
+    "full-samples.glb": "e53e08dc6ed8ec8837bfe5846932a31dedcd21f8625b9e2596795d73316992ee",
+    "proxy-samples.glb": "80b14da4bed9b2d6085f793bb47f08c032881288598c4c3e7dab01e0508fec21",
+    "surface-distance.json": "2cdd4696fa9196ece48ecedac650a8577a3e1d8b9bd585a92ac0fb8a45a27a4e"
+  },
+  "experimentalOnly": true
+}

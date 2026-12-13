@@ -7,7 +7,7 @@ import { chromium } from '@playwright/test';
 import { createServer } from 'vite';
 
 const [original,legacy,directory] = process.argv.slice(2);
-assert(original&&legacy&&directory,'Pass the approved H3 GLB, accepted legacy proxy GLB and follow-up output directory.');
+assert(original&&legacy&&directory,'Pass the approved H3 GLB, legacy proxy or - and follow-up output directory.');
 const count = Number(process.env.BIJAMANDAL_LOD_PAIRS??10);
 const frames = Number(process.env.BIJAMANDAL_LOD_FRAMES??180);
 const port = Number(process.env.BIJAMANDAL_LOD_PORT ?? 4199);
@@ -90,13 +90,16 @@ try {
   const originalInit=await call(page,'load');
   assert.equal(originalInit.mode,'original');
   const originalCensus=await call(page,'census');
-  const legacy=await pageFor(context);
-  const legacyInit=await call(legacy,'load','legacy');
-  assert.deepEqual(legacyInit.bounds,originalInit.bounds);
-  assert.deepEqual(legacyInit.groups,originalInit.groups);
-  const legacyCensus=await call(legacy,'census');
-  await legacy.close();
-  const cause=diffCensus(originalCensus,legacyCensus);
+  let legacyInit=null,legacyCensus=null,cause=null;
+  if (files.get('legacy')!=='-') {
+    const legacyPage=await pageFor(context);
+    legacyInit=await call(legacyPage,'load','legacy');
+    assert.deepEqual(legacyInit.bounds,originalInit.bounds);
+    assert.deepEqual(legacyInit.groups,originalInit.groups);
+    legacyCensus=await call(legacyPage,'census');
+    await legacyPage.close();
+    cause=diffCensus(originalCensus,legacyCensus);
+  }
 
   const assets=await call(page,'addProxy');
   const states={};
