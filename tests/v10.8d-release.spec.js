@@ -1,5 +1,6 @@
 import { existsSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
+import { defaultModel } from '../viewer/model-catalog.js';
 
 test('v10.8d renders all three hypotheses with independent layers and sections', async ({ page }) => {
   test.skip(!process.env.BIJAMANDAL_VIEWER_URL && !existsSync('dist/generated/v10.8d-h1.glb'),
@@ -9,7 +10,7 @@ test('v10.8d renders all three hypotheses with independent layers and sections',
   await page.goto('./');
   const choice = page.getByLabel('Model version');
   const stats = page.locator('#stats');
-  await expect(choice).toHaveValue('v10.8d-h1');
+  await expect(choice).toHaveValue(defaultModel);
   const canvas = page.locator('#canvas');
   const cut = page.getByLabel('Cut plane');
   const independent = ['Gavākṣa jāla', 'Mahānāsī', 'Jaṅghā detail', 'Wall & portals', 'Platform & stairs'];

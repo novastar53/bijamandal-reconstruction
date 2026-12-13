@@ -1,0 +1,51 @@
+{
+  "viewer": "https://novastar53.github.io/bijamandal-reconstruction/",
+  "active": [
+    {
+      "path": "generated/v10.9e-h1.glb",
+      "bytes": 42209096,
+      "sha256": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e"
+    },
+    {
+      "path": "generated/v10.9e-h2.glb",
+      "bytes": 42485892,
+      "sha256": "473f0f324e7770e571a38e525847886a3abbde0e421efc0dc62d4167aa8e4344"
+    },
+    {
+      "path": "generated/v10.9e-h3.glb",
+      "bytes": 48229908,
+      "sha256": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a"
+    },
+    {
+      "path": "generated/v10.8d-h1.glb",
+      "bytes": 36415788,
+      "sha256": "cba0f3ba93965a403c2c4c089c7fb8486e9e4e3cac0149e3ec784692cdb5c0b7"
+    },
+    {
+      "path": "generated/v10.8d-h2.glb",
+      "bytes": 36692196,
+      "sha256": "8d37232f213e782fdbb4d6176597800b535b69ce1d63fe99b83e28400ef937c5"
+    },
+    {
+      "path": "generated/v10.8d-h3.glb",
+      "bytes": 42604196,
+      "sha256": "7855e2bd1b51c808e5d21d10c970dfba120ab189977a281731656cd656453a59"
+    },
+    {
+      "path": "generated/v10.6e-h1.glb",
+      "bytes": 28408248,
+      "sha256": "aed606b5ff0b57a3d6a2b3c2271000569650849b011dc00a4b5aaff91c6fb07d"
+    },
+    {
+      "path": "generated/v10.6e-h2.glb",
+      "bytes": 28647980,
+      "sha256": "41704d2ae26e80abb514b2b78e6dfaa80ff1bb910845c869f6632c6b5fa39ea3"
+    },
+    {
+      "path": "generated/v10.6e-h3.glb",
+      "bytes": 34761504,
+      "sha256": "d7abb8f442508a29f5ddbaaf1ad677ecc348a802622a355d4768164350318ea3"
+    }
+  ],
+  "archivedLinks": 14
+}

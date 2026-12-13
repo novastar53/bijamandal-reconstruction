@@ -59,3 +59,25 @@ export const annotations = [
     description: 'A ribbed stone disc crowns the tower above the upper platform and neck, beneath the finial.',
   },
 ];
+
+export function annotationsFor(version) {
+  if (!version?.startsWith('v10.9e-')) return annotations;
+  return annotations.map(note => {
+    if (note.id === 'portal') {
+      return {
+        ...note,
+        kind: 'Adopted reconstruction hypothesis',
+        description: 'The sarvatobhadra study gives all four cardinal entrances working passages and matching carved surrounds. The original number of sanctum entrances remains uncertain.',
+      };
+    }
+    if (note.id === 'bhadra') {
+      return {
+        ...note,
+        label: 'Cardinal devakoṣṭha',
+        kind: 'Comparative reconstruction',
+        description: 'An unfigured devakoṣṭha, its pedestal and layered mouldings form the wall shrine above each doorway, below the retained mahānāsī.',
+      };
+    }
+    return note;
+  });
+}

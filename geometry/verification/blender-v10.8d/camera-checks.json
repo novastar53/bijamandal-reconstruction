@@ -1,0 +1,67 @@
+{
+  "source_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+  "landmark_count": 7,
+  "comparison": {
+    "elevation-clay": {
+      "max_landmark_projection_error_px": 8.419118020963623e-05
+    },
+    "elevation-weathered": {
+      "max_landmark_projection_error_px": 8.419118020963623e-05
+    },
+    "elevation-fresh": {
+      "max_landmark_projection_error_px": 8.419118020963623e-05
+    },
+    "elevation-basalt": {
+      "max_landmark_projection_error_px": 8.419118020963623e-05
+    },
+    "ground-oblique-clay": {
+      "max_landmark_projection_error_px": 0.00016605721383511352
+    },
+    "ground-oblique-weathered": {
+      "max_landmark_projection_error_px": 0.00016605721383511352
+    },
+    "ground-oblique-fresh": {
+      "max_landmark_projection_error_px": 0.00016605721383511352
+    },
+    "ground-oblique-basalt": {
+      "max_landmark_projection_error_px": 0.00016605721383511352
+    },
+    "mahanasi-clay": {
+      "max_landmark_projection_error_px": 0.002450796790718357
+    },
+    "mahanasi-weathered": {
+      "max_landmark_projection_error_px": 0.002450796790718357
+    },
+    "mahanasi-fresh": {
+      "max_landmark_projection_error_px": 0.002450796790718357
+    },
+    "mahanasi-basalt": {
+      "max_landmark_projection_error_px": 0.002450796790718357
+    },
+    "kutastambha-clay": {
+      "max_landmark_projection_error_px": 0.0012729829576763052
+    },
+    "kutastambha-weathered": {
+      "max_landmark_projection_error_px": 0.0012729829576763052
+    },
+    "kutastambha-fresh": {
+      "max_landmark_projection_error_px": 0.0012729829576763052
+    },
+    "kutastambha-basalt": {
+      "max_landmark_projection_error_px": 0.0012729829576763052
+    },
+    "jangha-clay": {
+      "max_landmark_projection_error_px": 0.0010958004429384438
+    },
+    "jangha-weathered": {
+      "max_landmark_projection_error_px": 0.0010958004429384438
+    },
+    "jangha-fresh": {
+      "max_landmark_projection_error_px": 0.0010958004429384438
+    },
+    "jangha-basalt": {
+      "max_landmark_projection_error_px": 0.0010958004429384438
+    }
+  },
+  "max_projection_error_px": 0.002450796790718357
+}

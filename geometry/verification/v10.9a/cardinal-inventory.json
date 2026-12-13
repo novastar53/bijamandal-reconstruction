@@ -1,0 +1,3079 @@
+{
+  "source_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+  "units": "metres",
+  "crop_xyz_m": [
+    [
+      -3.35,
+      -28.2,
+      0.0
+    ],
+    [
+      3.35,
+      -13.95,
+      29.2
+    ]
+  ],
+  "study_axes": "X transverse, native \u2212Y outward, +Z up",
+  "faces": {
+    "south_entrance": {
+      "cornice": {
+        "component": "cornice",
+        "source_bounds_m": [
+          [
+            -18.500008,
+            -18.500008,
+            20.026842
+          ],
+          [
+            18.500008,
+            18.500008,
+            23.658421
+          ]
+        ],
+        "preview_visible": true
+      },
+      "mahanasi_v10_5d_south": {
+        "component": "mahanasi_v10_5d_south",
+        "source_bounds_m": [
+          [
+            -2.496774,
+            -18.218475,
+            23.538422
+          ],
+          [
+            2.496774,
+            -15.642367,
+            28.438421
+          ]
+        ],
+        "preview_visible": true
+      },
+      "upper_backing": {
+        "component": "upper_backing",
+        "source_bounds_m": [
+          [
+            -16.754736,
+            -16.754736,
+            27.290001
+          ],
+          [
+            16.754736,
+            16.754736,
+            62.697895
+          ]
+        ],
+        "preview_visible": true
+      },
+      "tier_backing": {
+        "component": "tier_backing",
+        "source_bounds_m": [
+          [
+            -17.074738,
+            -17.074738,
+            23.658421
+          ],
+          [
+            17.074738,
+            17.074738,
+            27.29
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_09": {
+        "component": "portal_0_lintel_09",
+        "source_bounds_m": [
+          [
+            -2.82,
+            -19.41,
+            12.55
+          ],
+          [
+            2.82,
+            -17.07,
+            12.64
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_08": {
+        "component": "portal_0_lintel_08",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -19.545,
+            12.475
+          ],
+          [
+            2.85,
+            -17.07,
+            12.55
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_07": {
+        "component": "portal_0_lintel_07",
+        "source_bounds_m": [
+          [
+            -2.8125,
+            -19.41,
+            12.4
+          ],
+          [
+            2.8125,
+            -17.07,
+            12.475
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_06": {
+        "component": "portal_0_lintel_06",
+        "source_bounds_m": [
+          [
+            -2.7675,
+            -19.014,
+            11.9725
+          ],
+          [
+            2.7675,
+            -17.07,
+            12.4
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_05": {
+        "component": "portal_0_lintel_05",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -19.5,
+            11.905
+          ],
+          [
+            2.85,
+            -17.07,
+            11.9725
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_04": {
+        "component": "portal_0_lintel_04",
+        "source_bounds_m": [
+          [
+            -2.805,
+            -19.41,
+            11.83
+          ],
+          [
+            2.805,
+            -17.07,
+            11.905
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_03": {
+        "component": "portal_0_lintel_03",
+        "source_bounds_m": [
+          [
+            -2.7525,
+            -18.924,
+            11.41
+          ],
+          [
+            2.7525,
+            -17.07,
+            11.83
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_02": {
+        "component": "portal_0_lintel_02",
+        "source_bounds_m": [
+          [
+            -2.8125,
+            -19.41,
+            11.305
+          ],
+          [
+            2.8125,
+            -17.07,
+            11.41
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_01": {
+        "component": "portal_0_lintel_01",
+        "source_bounds_m": [
+          [
+            -2.76,
+            -19.356,
+            11.23
+          ],
+          [
+            2.76,
+            -17.07,
+            11.305
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_lintel_00": {
+        "component": "portal_0_lintel_00",
+        "source_bounds_m": [
+          [
+            -2.715,
+            -19.23,
+            11.14
+          ],
+          [
+            2.715,
+            -17.07,
+            11.23
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_5_stone": {
+        "component": "portal_0_jamb_5_stone",
+        "source_bounds_m": [
+          [
+            -2.55,
+            -18.825,
+            5.4025
+          ],
+          [
+            2.55,
+            -18.42,
+            11.0494
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_5_spiral_foliage": {
+        "component": "portal_0_jamb_5_spiral_foliage",
+        "source_bounds_m": [
+          [
+            -2.496958,
+            -18.951,
+            6.287463
+          ],
+          [
+            2.496958,
+            -18.825,
+            11.017405
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_5_lower_panels": {
+        "component": "portal_0_jamb_5_lower_panels",
+        "source_bounds_m": [
+          [
+            -2.52261,
+            -18.96,
+            5.47
+          ],
+          [
+            2.52261,
+            -18.825,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_5_fillet_1": {
+        "component": "portal_0_jamb_5_fillet_1",
+        "source_bounds_m": [
+          [
+            -2.5395,
+            -18.924,
+            5.4025
+          ],
+          [
+            2.5395,
+            -18.825,
+            11.04745
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_5_fillet_0": {
+        "component": "portal_0_jamb_5_fillet_0",
+        "source_bounds_m": [
+          [
+            -2.3355,
+            -18.924,
+            5.4025
+          ],
+          [
+            2.3355,
+            -18.825,
+            10.92097
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_4_stone": {
+        "component": "portal_0_jamb_4_stone",
+        "source_bounds_m": [
+          [
+            -2.301,
+            -19.005,
+            5.4025
+          ],
+          [
+            2.301,
+            -18.6,
+            10.89502
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_4_lower_panels": {
+        "component": "portal_0_jamb_4_lower_panels",
+        "source_bounds_m": [
+          [
+            -2.27361,
+            -19.14,
+            5.47
+          ],
+          [
+            2.27361,
+            -19.005,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_4_lintel_flowers": {
+        "component": "portal_0_jamb_4_lintel_flowers",
+        "source_bounds_m": [
+          [
+            -2.028543,
+            -19.086555,
+            10.766287
+          ],
+          [
+            1.958943,
+            -19.049445,
+            10.869373
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_4_fillet_1": {
+        "component": "portal_0_jamb_4_fillet_1",
+        "source_bounds_m": [
+          [
+            -2.2905,
+            -19.104,
+            5.4025
+          ],
+          [
+            2.2905,
+            -19.005,
+            10.89307
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_4_fillet_0": {
+        "component": "portal_0_jamb_4_fillet_0",
+        "source_bounds_m": [
+          [
+            -2.0865,
+            -19.104,
+            5.4025
+          ],
+          [
+            2.0865,
+            -19.005,
+            10.76659
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_4_figure_frames": {
+        "component": "portal_0_jamb_4_figure_frames",
+        "source_bounds_m": [
+          [
+            -2.26614,
+            -19.095,
+            6.41809
+          ],
+          [
+            2.26614,
+            -19.005,
+            10.57141
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_3_stone": {
+        "component": "portal_0_jamb_3_stone",
+        "source_bounds_m": [
+          [
+            -2.052,
+            -19.185,
+            5.4025
+          ],
+          [
+            2.052,
+            -18.78,
+            10.74064
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_3_spiral_foliage": {
+        "component": "portal_0_jamb_3_spiral_foliage",
+        "source_bounds_m": [
+          [
+            -1.998958,
+            -19.311,
+            6.287463
+          ],
+          [
+            1.998958,
+            -19.185,
+            10.708645
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_3_lower_panels": {
+        "component": "portal_0_jamb_3_lower_panels",
+        "source_bounds_m": [
+          [
+            -2.02461,
+            -19.32,
+            5.47
+          ],
+          [
+            2.02461,
+            -19.185,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_3_fillet_1": {
+        "component": "portal_0_jamb_3_fillet_1",
+        "source_bounds_m": [
+          [
+            -2.0415,
+            -19.284,
+            5.4025
+          ],
+          [
+            2.0415,
+            -19.185,
+            10.73869
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_3_fillet_0": {
+        "component": "portal_0_jamb_3_fillet_0",
+        "source_bounds_m": [
+          [
+            -1.8375,
+            -19.284,
+            5.4025
+          ],
+          [
+            1.8375,
+            -19.185,
+            10.61221
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_2_stone": {
+        "component": "portal_0_jamb_2_stone",
+        "source_bounds_m": [
+          [
+            -1.803,
+            -19.365,
+            5.4025
+          ],
+          [
+            1.803,
+            -18.96,
+            10.58626
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_2_lower_panels": {
+        "component": "portal_0_jamb_2_lower_panels",
+        "source_bounds_m": [
+          [
+            -1.77561,
+            -19.5,
+            5.47
+          ],
+          [
+            1.77561,
+            -19.365,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_2_lintel_flowers": {
+        "component": "portal_0_jamb_2_lintel_flowers",
+        "source_bounds_m": [
+          [
+            -1.530543,
+            -19.446555,
+            10.457527
+          ],
+          [
+            1.485843,
+            -19.409445,
+            10.560613
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_2_fillet_1": {
+        "component": "portal_0_jamb_2_fillet_1",
+        "source_bounds_m": [
+          [
+            -1.7925,
+            -19.464,
+            5.4025
+          ],
+          [
+            1.7925,
+            -19.365,
+            10.58431
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_2_fillet_0": {
+        "component": "portal_0_jamb_2_fillet_0",
+        "source_bounds_m": [
+          [
+            -1.5885,
+            -19.464,
+            5.4025
+          ],
+          [
+            1.5885,
+            -19.365,
+            10.45783
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_2_figure_frames": {
+        "component": "portal_0_jamb_2_figure_frames",
+        "source_bounds_m": [
+          [
+            -1.76814,
+            -19.455,
+            6.41809
+          ],
+          [
+            1.76814,
+            -19.365,
+            10.18546
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_1_stone": {
+        "component": "portal_0_jamb_1_stone",
+        "source_bounds_m": [
+          [
+            -1.554,
+            -19.545,
+            5.4025
+          ],
+          [
+            1.554,
+            -19.14,
+            10.43188
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_1_spiral_foliage": {
+        "component": "portal_0_jamb_1_spiral_foliage",
+        "source_bounds_m": [
+          [
+            -1.500958,
+            -19.671,
+            6.287463
+          ],
+          [
+            1.500958,
+            -19.545,
+            10.399885
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_1_lower_panels": {
+        "component": "portal_0_jamb_1_lower_panels",
+        "source_bounds_m": [
+          [
+            -1.52661,
+            -19.68,
+            5.47
+          ],
+          [
+            1.52661,
+            -19.545,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_1_fillet_1": {
+        "component": "portal_0_jamb_1_fillet_1",
+        "source_bounds_m": [
+          [
+            -1.5435,
+            -19.644,
+            5.4025
+          ],
+          [
+            1.5435,
+            -19.545,
+            10.42993
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_jamb_1_fillet_0": {
+        "component": "portal_0_jamb_1_fillet_0",
+        "source_bounds_m": [
+          [
+            -1.3395,
+            -19.644,
+            5.4025
+          ],
+          [
+            1.3395,
+            -19.545,
+            10.30345
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_figures_lintel_row_1": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -2.2395,
+            -19.185,
+            12.0325
+          ],
+          [
+            2.2395,
+            -19.023,
+            12.295
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_0_figures_lintel_row_0": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -2.469833,
+            -19.185,
+            11.47
+          ],
+          [
+            2.469833,
+            -19.023,
+            11.7325
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_0_figures_jamb_4": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -2.232077,
+            -19.118665,
+            6.441596
+          ],
+          [
+            2.232077,
+            -19.062335,
+            10.524399
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_0_figures_jamb_2": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -1.734077,
+            -19.478665,
+            6.441596
+          ],
+          [
+            1.734077,
+            -19.422335,
+            10.138449
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_0_figures_guardian_1": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            1.7475,
+            -19.689,
+            5.4175
+          ],
+          [
+            2.0925,
+            -19.5,
+            6.13
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_0_figures_guardian_-1": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -2.0925,
+            -19.689,
+            5.4175
+          ],
+          [
+            -1.7475,
+            -19.5,
+            6.13
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_0_08_floral_fascia": {
+        "component": "portal_0_08_floral_fascia",
+        "source_bounds_m": [
+          [
+            -2.61075,
+            -19.43187,
+            11.20675
+          ],
+          [
+            2.61075,
+            -19.38813,
+            12.56575
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_07_lalatabimba_recess": {
+        "component": "portal_0_07_lalatabimba_recess",
+        "source_bounds_m": [
+          [
+            -0.24,
+            -19.608,
+            10.4575
+          ],
+          [
+            0.24,
+            -19.59,
+            10.855
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_06_lalatabimba_frame": {
+        "component": "portal_0_06_lalatabimba_frame",
+        "source_bounds_m": [
+          [
+            -0.3675,
+            -19.797,
+            10.3525
+          ],
+          [
+            0.3675,
+            -19.554,
+            10.96
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_05_niche_architrave_1": {
+        "component": "portal_0_05_niche_architrave_1",
+        "source_bounds_m": [
+          [
+            -2.355,
+            -19.293,
+            12.01
+          ],
+          [
+            2.355,
+            -19.059,
+            12.3475
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_05_niche_architrave_0": {
+        "component": "portal_0_05_niche_architrave_0",
+        "source_bounds_m": [
+          [
+            -2.583333,
+            -19.293,
+            11.4475
+          ],
+          [
+            2.583333,
+            -19.059,
+            11.785
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_04_spiral_shaft_carving": {
+        "component": "portal_0_04_spiral_shaft_carving",
+        "source_bounds_m": [
+          [
+            -2.769358,
+            -19.005,
+            6.023137
+          ],
+          [
+            2.769358,
+            -18.879,
+            10.346858
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_03_outer_stambhas": {
+        "component": "portal_0_03_outer_stambhas",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -19.122,
+            5.4025
+          ],
+          [
+            2.85,
+            -18.06,
+            10.975
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_02_threshold_2": {
+        "component": "portal_0_02_threshold_2",
+        "source_bounds_m": [
+          [
+            -2.6625,
+            -19.32,
+            5.2975
+          ],
+          [
+            2.6625,
+            -17.07,
+            5.4025
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_02_threshold_1": {
+        "component": "portal_0_02_threshold_1",
+        "source_bounds_m": [
+          [
+            -2.775,
+            -19.59,
+            5.23
+          ],
+          [
+            2.775,
+            -17.07,
+            5.2975
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_02_threshold_0": {
+        "component": "portal_0_02_threshold_0",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -19.5,
+            5.14
+          ],
+          [
+            2.85,
+            -17.07,
+            5.23
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_0_01_structural_stone_frame": {
+        "component": "portal_0_01_structural_stone_frame",
+        "source_bounds_m": [
+          [
+            -2.64,
+            -18.42,
+            5.4025
+          ],
+          [
+            2.64,
+            -17.07,
+            11.815
+          ]
+        ],
+        "preview_visible": true
+      },
+      "mahanasi_seat_3": {
+        "component": "mahanasi_seat_3",
+        "source_bounds_m": [
+          [
+            -2.525,
+            -17.204737,
+            23.53842
+          ],
+          [
+            2.525,
+            -11.255484,
+            28.438422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "lata_spine_3": {
+        "component": "lata_spine_3",
+        "source_bounds_m": [
+          [
+            -1.771523,
+            -16.72192,
+            28.088421
+          ],
+          [
+            1.771523,
+            -6.107038,
+            62.697895
+          ]
+        ],
+        "preview_visible": true
+      },
+      "gavaksha_jala_south": {
+        "component": "gavaksha_jala_south",
+        "source_bounds_m": [
+          [
+            -1.357336,
+            -16.771992,
+            28.088421
+          ],
+          [
+            1.357336,
+            -9.00476,
+            62.697895
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_transition_course_3_0": {
+        "component": "bhadra_transition_course_3_0",
+        "source_bounds_m": [
+          [
+            -2.525,
+            -17.694736,
+            23.22842
+          ],
+          [
+            2.525,
+            -15.25,
+            23.628422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_transition_course_2_0": {
+        "component": "bhadra_transition_course_2_0",
+        "source_bounds_m": [
+          [
+            -2.58,
+            -17.84,
+            22.948421
+          ],
+          [
+            2.58,
+            -15.25,
+            23.22842
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_transition_course_1_0": {
+        "component": "bhadra_transition_course_1_0",
+        "source_bounds_m": [
+          [
+            -2.71,
+            -18.23,
+            22.64842
+          ],
+          [
+            2.71,
+            -15.25,
+            22.948421
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_sill_courses_0": {
+        "component": "bhadra_sill_courses_0",
+        "source_bounds_m": [
+          [
+            -2.56,
+            -18.110001,
+            14.28
+          ],
+          [
+            2.56,
+            -15.25,
+            15.76
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_right_pilaster_base_0": {
+        "component": "bhadra_right_pilaster_base_0",
+        "source_bounds_m": [
+          [
+            1.715,
+            -18.389999,
+            14.38
+          ],
+          [
+            2.485,
+            -17.450001,
+            14.8
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_right_pilaster_0": {
+        "component": "bhadra_right_pilaster_0",
+        "source_bounds_m": [
+          [
+            1.89,
+            -18.209999,
+            14.44
+          ],
+          [
+            2.31,
+            -17.450001,
+            22.708422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_right_capital_0": {
+        "component": "bhadra_right_capital_0",
+        "source_bounds_m": [
+          [
+            1.73,
+            -18.360001,
+            22.178421
+          ],
+          [
+            2.47,
+            -17.450001,
+            22.708422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_portal_cap_0": {
+        "component": "bhadra_portal_cap_0",
+        "source_bounds_m": [
+          [
+            -2.86,
+            -18.549999,
+            14.08
+          ],
+          [
+            2.86,
+            -15.25,
+            14.34
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_niche_backing_0": {
+        "component": "bhadra_niche_backing_0",
+        "source_bounds_m": [
+          [
+            -2.44,
+            -17.549999,
+            15.7
+          ],
+          [
+            2.44,
+            -15.25,
+            22.788422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_left_pilaster_base_0": {
+        "component": "bhadra_left_pilaster_base_0",
+        "source_bounds_m": [
+          [
+            -2.485,
+            -18.389999,
+            14.38
+          ],
+          [
+            -1.715,
+            -17.450001,
+            14.8
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_left_pilaster_0": {
+        "component": "bhadra_left_pilaster_0",
+        "source_bounds_m": [
+          [
+            -2.31,
+            -18.209999,
+            14.44
+          ],
+          [
+            -1.89,
+            -17.450001,
+            22.708422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_left_capital_0": {
+        "component": "bhadra_left_capital_0",
+        "source_bounds_m": [
+          [
+            -2.47,
+            -18.360001,
+            22.178421
+          ],
+          [
+            -1.73,
+            -17.450001,
+            22.708422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_gavaksha_field_0": {
+        "component": "bhadra_gavaksha_field_0",
+        "source_bounds_m": [
+          [
+            -1.758838,
+            -18.040001,
+            16.071926
+          ],
+          [
+            1.758838,
+            -17.48,
+            19.906841
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_gavaksha_borders_0": {
+        "component": "bhadra_gavaksha_borders_0",
+        "source_bounds_m": [
+          [
+            -1.758838,
+            -18.200001,
+            16.071926
+          ],
+          [
+            1.758838,
+            -18.0,
+            19.906841
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_gavaksha_archivolt_0": {
+        "component": "bhadra_gavaksha_archivolt_0",
+        "source_bounds_m": [
+          [
+            -1.157185,
+            -18.280001,
+            16.071926
+          ],
+          [
+            1.157185,
+            -18.0,
+            19.11377
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_wall_shell_openings": {
+        "component": "access_wall_shell_openings",
+        "source_bounds_m": [
+          [
+            -18.036842,
+            -18.036842,
+            10.342631
+          ],
+          [
+            18.036842,
+            18.036842,
+            20.026842
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_stair_0": {
+        "component": "access_stair_0",
+        "source_bounds_m": [
+          [
+            -5.4,
+            -28.200001,
+            0.0
+          ],
+          [
+            5.4,
+            -16.5,
+            5.14
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_facade_0": {
+        "component": "access_facade_0",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -18.42,
+            5.14
+          ],
+          [
+            2.85,
+            -15.9,
+            14.14
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_cheek_0": {
+        "component": "access_cheek_0",
+        "source_bounds_m": [
+          [
+            -2.55,
+            -24.799999,
+            0.0
+          ],
+          [
+            2.55,
+            -20.120001,
+            5.46
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_pattika": {
+        "component": "access_base_pattika",
+        "source_bounds_m": [
+          [
+            -19.326498,
+            -19.326498,
+            2.757239
+          ],
+          [
+            19.326498,
+            19.326498,
+            3.436535
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_kumbha": {
+        "component": "access_base_kumbha",
+        "source_bounds_m": [
+          [
+            -16.985264,
+            -16.985264,
+            5.14
+          ],
+          [
+            16.985264,
+            16.985264,
+            8.469685
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_khura": {
+        "component": "access_base_khura",
+        "source_bounds_m": [
+          [
+            -18.441441,
+            -18.441441,
+            4.293493
+          ],
+          [
+            18.441441,
+            18.441441,
+            5.14
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_karnaka": {
+        "component": "access_base_karnaka",
+        "source_bounds_m": [
+          [
+            -19.652395,
+            -19.652395,
+            2.057042
+          ],
+          [
+            19.652395,
+            19.652395,
+            2.757239
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_kapotali": {
+        "component": "access_base_kapotali",
+        "source_bounds_m": [
+          [
+            -19.225348,
+            -19.225348,
+            3.760507
+          ],
+          [
+            19.225348,
+            19.225348,
+            4.293493
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_kalasa": {
+        "component": "access_base_kalasa",
+        "source_bounds_m": [
+          [
+            -17.025263,
+            -17.025263,
+            8.469685
+          ],
+          [
+            17.025263,
+            17.025263,
+            10.342631
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_jagati": {
+        "component": "access_base_jagati",
+        "source_bounds_m": [
+          [
+            -25.5,
+            -25.5,
+            0.0
+          ],
+          [
+            25.5,
+            25.5,
+            1.43
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_jadyakumbha": {
+        "component": "access_base_jadyakumbha",
+        "source_bounds_m": [
+          [
+            -20.236841,
+            -20.236841,
+            1.43
+          ],
+          [
+            20.236841,
+            20.236841,
+            2.057042
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_antarapatra": {
+        "component": "access_base_antarapatra",
+        "source_bounds_m": [
+          [
+            -18.789692,
+            -18.789692,
+            3.436535
+          ],
+          [
+            18.789692,
+            18.789692,
+            3.760507
+          ]
+        ],
+        "preview_visible": true
+      }
+    },
+    "west": {
+      "cornice": {
+        "component": "cornice",
+        "source_bounds_m": [
+          [
+            -18.500008,
+            -18.500008,
+            20.026842
+          ],
+          [
+            18.500008,
+            18.500008,
+            23.658421
+          ]
+        ],
+        "preview_visible": true
+      },
+      "mahanasi_v10_5d_west": {
+        "component": "mahanasi_v10_5d_west",
+        "source_bounds_m": [
+          [
+            -2.496774,
+            -18.218475,
+            23.538422
+          ],
+          [
+            2.496774,
+            -15.642367,
+            28.438421
+          ]
+        ],
+        "preview_visible": true
+      },
+      "upper_backing": {
+        "component": "upper_backing",
+        "source_bounds_m": [
+          [
+            -16.754736,
+            -16.754736,
+            27.290001
+          ],
+          [
+            16.754736,
+            16.754736,
+            62.697895
+          ]
+        ],
+        "preview_visible": true
+      },
+      "tier_backing": {
+        "component": "tier_backing",
+        "source_bounds_m": [
+          [
+            -17.074738,
+            -17.074738,
+            23.658421
+          ],
+          [
+            17.074738,
+            17.074738,
+            27.29
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_09": {
+        "component": "portal_3_lintel_09",
+        "source_bounds_m": [
+          [
+            -2.82,
+            -19.41,
+            12.55
+          ],
+          [
+            2.82,
+            -17.07,
+            12.64
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_08": {
+        "component": "portal_3_lintel_08",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -19.545,
+            12.475
+          ],
+          [
+            2.85,
+            -17.07,
+            12.55
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_07": {
+        "component": "portal_3_lintel_07",
+        "source_bounds_m": [
+          [
+            -2.8125,
+            -19.41,
+            12.4
+          ],
+          [
+            2.8125,
+            -17.07,
+            12.475
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_06": {
+        "component": "portal_3_lintel_06",
+        "source_bounds_m": [
+          [
+            -2.7675,
+            -19.014,
+            11.9725
+          ],
+          [
+            2.7675,
+            -17.07,
+            12.4
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_05": {
+        "component": "portal_3_lintel_05",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -19.5,
+            11.905
+          ],
+          [
+            2.85,
+            -17.07,
+            11.9725
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_04": {
+        "component": "portal_3_lintel_04",
+        "source_bounds_m": [
+          [
+            -2.805,
+            -19.41,
+            11.83
+          ],
+          [
+            2.805,
+            -17.07,
+            11.905
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_03": {
+        "component": "portal_3_lintel_03",
+        "source_bounds_m": [
+          [
+            -2.7525,
+            -18.924,
+            11.41
+          ],
+          [
+            2.7525,
+            -17.07,
+            11.83
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_02": {
+        "component": "portal_3_lintel_02",
+        "source_bounds_m": [
+          [
+            -2.8125,
+            -19.41,
+            11.305
+          ],
+          [
+            2.8125,
+            -17.07,
+            11.41
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_01": {
+        "component": "portal_3_lintel_01",
+        "source_bounds_m": [
+          [
+            -2.76,
+            -19.356,
+            11.23
+          ],
+          [
+            2.76,
+            -17.07,
+            11.305
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_lintel_00": {
+        "component": "portal_3_lintel_00",
+        "source_bounds_m": [
+          [
+            -2.715,
+            -19.23,
+            11.14
+          ],
+          [
+            2.715,
+            -17.07,
+            11.23
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_5_stone": {
+        "component": "portal_3_jamb_5_stone",
+        "source_bounds_m": [
+          [
+            -2.55,
+            -18.825,
+            5.4025
+          ],
+          [
+            2.55,
+            -18.42,
+            11.0494
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_5_spiral_foliage": {
+        "component": "portal_3_jamb_5_spiral_foliage",
+        "source_bounds_m": [
+          [
+            -2.496958,
+            -18.951,
+            6.287463
+          ],
+          [
+            2.496958,
+            -18.825,
+            11.017405
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_5_lower_panels": {
+        "component": "portal_3_jamb_5_lower_panels",
+        "source_bounds_m": [
+          [
+            -2.52261,
+            -18.96,
+            5.47
+          ],
+          [
+            2.52261,
+            -18.825,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_5_fillet_1": {
+        "component": "portal_3_jamb_5_fillet_1",
+        "source_bounds_m": [
+          [
+            -2.5395,
+            -18.924,
+            5.4025
+          ],
+          [
+            2.5395,
+            -18.825,
+            11.04745
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_5_fillet_0": {
+        "component": "portal_3_jamb_5_fillet_0",
+        "source_bounds_m": [
+          [
+            -2.3355,
+            -18.924,
+            5.4025
+          ],
+          [
+            2.3355,
+            -18.825,
+            10.92097
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_4_stone": {
+        "component": "portal_3_jamb_4_stone",
+        "source_bounds_m": [
+          [
+            -2.301,
+            -19.005,
+            5.4025
+          ],
+          [
+            2.301,
+            -18.6,
+            10.89502
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_4_lower_panels": {
+        "component": "portal_3_jamb_4_lower_panels",
+        "source_bounds_m": [
+          [
+            -2.27361,
+            -19.14,
+            5.47
+          ],
+          [
+            2.27361,
+            -19.005,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_4_lintel_flowers": {
+        "component": "portal_3_jamb_4_lintel_flowers",
+        "source_bounds_m": [
+          [
+            -2.028543,
+            -19.086555,
+            10.766287
+          ],
+          [
+            1.958943,
+            -19.049445,
+            10.869373
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_4_fillet_1": {
+        "component": "portal_3_jamb_4_fillet_1",
+        "source_bounds_m": [
+          [
+            -2.2905,
+            -19.104,
+            5.4025
+          ],
+          [
+            2.2905,
+            -19.005,
+            10.89307
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_4_fillet_0": {
+        "component": "portal_3_jamb_4_fillet_0",
+        "source_bounds_m": [
+          [
+            -2.0865,
+            -19.104,
+            5.4025
+          ],
+          [
+            2.0865,
+            -19.005,
+            10.76659
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_4_figure_frames": {
+        "component": "portal_3_jamb_4_figure_frames",
+        "source_bounds_m": [
+          [
+            -2.26614,
+            -19.095,
+            6.41809
+          ],
+          [
+            2.26614,
+            -19.005,
+            10.57141
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_3_stone": {
+        "component": "portal_3_jamb_3_stone",
+        "source_bounds_m": [
+          [
+            -2.052,
+            -19.185,
+            5.4025
+          ],
+          [
+            2.052,
+            -18.78,
+            10.74064
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_3_spiral_foliage": {
+        "component": "portal_3_jamb_3_spiral_foliage",
+        "source_bounds_m": [
+          [
+            -1.998958,
+            -19.311,
+            6.287463
+          ],
+          [
+            1.998958,
+            -19.185,
+            10.708645
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_3_lower_panels": {
+        "component": "portal_3_jamb_3_lower_panels",
+        "source_bounds_m": [
+          [
+            -2.02461,
+            -19.32,
+            5.47
+          ],
+          [
+            2.02461,
+            -19.185,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_3_fillet_1": {
+        "component": "portal_3_jamb_3_fillet_1",
+        "source_bounds_m": [
+          [
+            -2.0415,
+            -19.284,
+            5.4025
+          ],
+          [
+            2.0415,
+            -19.185,
+            10.73869
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_3_fillet_0": {
+        "component": "portal_3_jamb_3_fillet_0",
+        "source_bounds_m": [
+          [
+            -1.8375,
+            -19.284,
+            5.4025
+          ],
+          [
+            1.8375,
+            -19.185,
+            10.61221
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_2_stone": {
+        "component": "portal_3_jamb_2_stone",
+        "source_bounds_m": [
+          [
+            -1.803,
+            -19.365,
+            5.4025
+          ],
+          [
+            1.803,
+            -18.96,
+            10.58626
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_2_lower_panels": {
+        "component": "portal_3_jamb_2_lower_panels",
+        "source_bounds_m": [
+          [
+            -1.77561,
+            -19.5,
+            5.47
+          ],
+          [
+            1.77561,
+            -19.365,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_2_lintel_flowers": {
+        "component": "portal_3_jamb_2_lintel_flowers",
+        "source_bounds_m": [
+          [
+            -1.530543,
+            -19.446555,
+            10.457527
+          ],
+          [
+            1.485843,
+            -19.409445,
+            10.560613
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_2_fillet_1": {
+        "component": "portal_3_jamb_2_fillet_1",
+        "source_bounds_m": [
+          [
+            -1.7925,
+            -19.464,
+            5.4025
+          ],
+          [
+            1.7925,
+            -19.365,
+            10.58431
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_2_fillet_0": {
+        "component": "portal_3_jamb_2_fillet_0",
+        "source_bounds_m": [
+          [
+            -1.5885,
+            -19.464,
+            5.4025
+          ],
+          [
+            1.5885,
+            -19.365,
+            10.45783
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_2_figure_frames": {
+        "component": "portal_3_jamb_2_figure_frames",
+        "source_bounds_m": [
+          [
+            -1.76814,
+            -19.455,
+            6.41809
+          ],
+          [
+            1.76814,
+            -19.365,
+            10.18546
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_1_stone": {
+        "component": "portal_3_jamb_1_stone",
+        "source_bounds_m": [
+          [
+            -1.554,
+            -19.545,
+            5.4025
+          ],
+          [
+            1.554,
+            -19.14,
+            10.43188
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_1_spiral_foliage": {
+        "component": "portal_3_jamb_1_spiral_foliage",
+        "source_bounds_m": [
+          [
+            -1.500958,
+            -19.671,
+            6.287463
+          ],
+          [
+            1.500958,
+            -19.545,
+            10.399885
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_1_lower_panels": {
+        "component": "portal_3_jamb_1_lower_panels",
+        "source_bounds_m": [
+          [
+            -1.52661,
+            -19.68,
+            5.47
+          ],
+          [
+            1.52661,
+            -19.545,
+            6.2275
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_1_fillet_1": {
+        "component": "portal_3_jamb_1_fillet_1",
+        "source_bounds_m": [
+          [
+            -1.5435,
+            -19.644,
+            5.4025
+          ],
+          [
+            1.5435,
+            -19.545,
+            10.42993
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_jamb_1_fillet_0": {
+        "component": "portal_3_jamb_1_fillet_0",
+        "source_bounds_m": [
+          [
+            -1.3395,
+            -19.644,
+            5.4025
+          ],
+          [
+            1.3395,
+            -19.545,
+            10.30345
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_figures_lintel_row_1": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -2.2395,
+            -19.185,
+            12.0325
+          ],
+          [
+            2.2395,
+            -19.023,
+            12.295
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_3_figures_lintel_row_0": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -2.469833,
+            -19.185,
+            11.47
+          ],
+          [
+            2.469833,
+            -19.023,
+            11.7325
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_3_figures_jamb_4": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -2.232077,
+            -19.118665,
+            6.441596
+          ],
+          [
+            2.232077,
+            -19.062335,
+            10.524399
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_3_figures_jamb_2": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -1.734077,
+            -19.478665,
+            6.441596
+          ],
+          [
+            1.734077,
+            -19.422335,
+            10.138449
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_3_figures_guardian_1": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            1.7475,
+            -19.689,
+            5.4175
+          ],
+          [
+            2.0925,
+            -19.5,
+            6.13
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_3_figures_guardian_-1": {
+        "component": "inherited figurative doorway relief",
+        "source_bounds_m": [
+          [
+            -2.0925,
+            -19.689,
+            5.4175
+          ],
+          [
+            -1.7475,
+            -19.5,
+            6.13
+          ]
+        ],
+        "preview_visible": false
+      },
+      "portal_3_08_floral_fascia": {
+        "component": "portal_3_08_floral_fascia",
+        "source_bounds_m": [
+          [
+            -2.61075,
+            -19.43187,
+            11.20675
+          ],
+          [
+            2.61075,
+            -19.38813,
+            12.56575
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_07_lalatabimba_recess": {
+        "component": "portal_3_07_lalatabimba_recess",
+        "source_bounds_m": [
+          [
+            -0.24,
+            -19.608,
+            10.4575
+          ],
+          [
+            0.24,
+            -19.59,
+            10.855
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_06_lalatabimba_frame": {
+        "component": "portal_3_06_lalatabimba_frame",
+        "source_bounds_m": [
+          [
+            -0.3675,
+            -19.797,
+            10.3525
+          ],
+          [
+            0.3675,
+            -19.554,
+            10.96
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_05_niche_architrave_1": {
+        "component": "portal_3_05_niche_architrave_1",
+        "source_bounds_m": [
+          [
+            -2.355,
+            -19.293,
+            12.01
+          ],
+          [
+            2.355,
+            -19.059,
+            12.3475
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_05_niche_architrave_0": {
+        "component": "portal_3_05_niche_architrave_0",
+        "source_bounds_m": [
+          [
+            -2.583333,
+            -19.293,
+            11.4475
+          ],
+          [
+            2.583333,
+            -19.059,
+            11.785
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_04_spiral_shaft_carving": {
+        "component": "portal_3_04_spiral_shaft_carving",
+        "source_bounds_m": [
+          [
+            -2.769358,
+            -19.005,
+            6.023137
+          ],
+          [
+            2.769358,
+            -18.879,
+            10.346858
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_03_outer_stambhas": {
+        "component": "portal_3_03_outer_stambhas",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -19.122,
+            5.4025
+          ],
+          [
+            2.85,
+            -18.06,
+            10.975
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_02_threshold_2": {
+        "component": "portal_3_02_threshold_2",
+        "source_bounds_m": [
+          [
+            -2.6625,
+            -19.32,
+            5.2975
+          ],
+          [
+            2.6625,
+            -17.07,
+            5.4025
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_02_threshold_1": {
+        "component": "portal_3_02_threshold_1",
+        "source_bounds_m": [
+          [
+            -2.775,
+            -19.59,
+            5.23
+          ],
+          [
+            2.775,
+            -17.07,
+            5.2975
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_02_threshold_0": {
+        "component": "portal_3_02_threshold_0",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -19.5,
+            5.14
+          ],
+          [
+            2.85,
+            -17.07,
+            5.23
+          ]
+        ],
+        "preview_visible": true
+      },
+      "portal_3_01_structural_stone_frame": {
+        "component": "portal_3_01_structural_stone_frame",
+        "source_bounds_m": [
+          [
+            -2.64,
+            -18.42,
+            5.4025
+          ],
+          [
+            2.64,
+            -17.07,
+            11.815
+          ]
+        ],
+        "preview_visible": true
+      },
+      "mahanasi_seat_2": {
+        "component": "mahanasi_seat_2",
+        "source_bounds_m": [
+          [
+            -2.525,
+            -17.204737,
+            23.53842
+          ],
+          [
+            2.525,
+            -11.255484,
+            28.438422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "lata_spine_2": {
+        "component": "lata_spine_2",
+        "source_bounds_m": [
+          [
+            -1.771523,
+            -16.72192,
+            28.088421
+          ],
+          [
+            1.771523,
+            -6.107038,
+            62.697895
+          ]
+        ],
+        "preview_visible": true
+      },
+      "gavaksha_jala_west": {
+        "component": "gavaksha_jala_west",
+        "source_bounds_m": [
+          [
+            -1.357336,
+            -16.771992,
+            28.088421
+          ],
+          [
+            1.357336,
+            -9.00476,
+            62.697895
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_transition_course_3_3": {
+        "component": "bhadra_transition_course_3_3",
+        "source_bounds_m": [
+          [
+            -2.525,
+            -17.694736,
+            23.22842
+          ],
+          [
+            2.525,
+            -15.25,
+            23.628422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_transition_course_2_3": {
+        "component": "bhadra_transition_course_2_3",
+        "source_bounds_m": [
+          [
+            -2.58,
+            -17.84,
+            22.948421
+          ],
+          [
+            2.58,
+            -15.25,
+            23.22842
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_transition_course_1_3": {
+        "component": "bhadra_transition_course_1_3",
+        "source_bounds_m": [
+          [
+            -2.71,
+            -18.23,
+            22.64842
+          ],
+          [
+            2.71,
+            -15.25,
+            22.948421
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_sill_courses_3": {
+        "component": "bhadra_sill_courses_3",
+        "source_bounds_m": [
+          [
+            -2.56,
+            -18.110001,
+            14.28
+          ],
+          [
+            2.56,
+            -15.25,
+            15.76
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_right_pilaster_base_3": {
+        "component": "bhadra_right_pilaster_base_3",
+        "source_bounds_m": [
+          [
+            1.715,
+            -18.389999,
+            14.38
+          ],
+          [
+            2.485,
+            -17.450001,
+            14.8
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_right_pilaster_3": {
+        "component": "bhadra_right_pilaster_3",
+        "source_bounds_m": [
+          [
+            1.89,
+            -18.209999,
+            14.44
+          ],
+          [
+            2.31,
+            -17.450001,
+            22.708422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_right_capital_3": {
+        "component": "bhadra_right_capital_3",
+        "source_bounds_m": [
+          [
+            1.73,
+            -18.360001,
+            22.178421
+          ],
+          [
+            2.47,
+            -17.450001,
+            22.708422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_portal_cap_3": {
+        "component": "bhadra_portal_cap_3",
+        "source_bounds_m": [
+          [
+            -2.86,
+            -18.549999,
+            14.08
+          ],
+          [
+            2.86,
+            -15.25,
+            14.34
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_niche_backing_3": {
+        "component": "bhadra_niche_backing_3",
+        "source_bounds_m": [
+          [
+            -2.44,
+            -17.549999,
+            15.7
+          ],
+          [
+            2.44,
+            -15.25,
+            22.788422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_left_pilaster_base_3": {
+        "component": "bhadra_left_pilaster_base_3",
+        "source_bounds_m": [
+          [
+            -2.485,
+            -18.389999,
+            14.38
+          ],
+          [
+            -1.715,
+            -17.450001,
+            14.8
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_left_pilaster_3": {
+        "component": "bhadra_left_pilaster_3",
+        "source_bounds_m": [
+          [
+            -2.31,
+            -18.209999,
+            14.44
+          ],
+          [
+            -1.89,
+            -17.450001,
+            22.708422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_left_capital_3": {
+        "component": "bhadra_left_capital_3",
+        "source_bounds_m": [
+          [
+            -2.47,
+            -18.360001,
+            22.178421
+          ],
+          [
+            -1.73,
+            -17.450001,
+            22.708422
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_gavaksha_field_3": {
+        "component": "bhadra_gavaksha_field_3",
+        "source_bounds_m": [
+          [
+            -1.758838,
+            -18.040001,
+            16.071926
+          ],
+          [
+            1.758838,
+            -17.48,
+            19.906841
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_gavaksha_borders_3": {
+        "component": "bhadra_gavaksha_borders_3",
+        "source_bounds_m": [
+          [
+            -1.758838,
+            -18.200001,
+            16.071926
+          ],
+          [
+            1.758838,
+            -18.0,
+            19.906841
+          ]
+        ],
+        "preview_visible": true
+      },
+      "bhadra_gavaksha_archivolt_3": {
+        "component": "bhadra_gavaksha_archivolt_3",
+        "source_bounds_m": [
+          [
+            -1.157185,
+            -18.280001,
+            16.071926
+          ],
+          [
+            1.157185,
+            -18.0,
+            19.11377
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_wall_shell_openings": {
+        "component": "access_wall_shell_openings",
+        "source_bounds_m": [
+          [
+            -18.036842,
+            -18.036842,
+            10.342631
+          ],
+          [
+            18.036842,
+            18.036842,
+            20.026842
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_stair_3": {
+        "component": "access_stair_3",
+        "source_bounds_m": [
+          [
+            -5.4,
+            -28.200001,
+            0.0
+          ],
+          [
+            5.4,
+            -16.5,
+            5.14
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_facade_3": {
+        "component": "access_facade_3",
+        "source_bounds_m": [
+          [
+            -2.85,
+            -18.42,
+            5.14
+          ],
+          [
+            2.85,
+            -15.9,
+            14.14
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_cheek_3": {
+        "component": "access_cheek_3",
+        "source_bounds_m": [
+          [
+            -2.55,
+            -24.799999,
+            0.0
+          ],
+          [
+            2.55,
+            -20.120001,
+            5.46
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_pattika": {
+        "component": "access_base_pattika",
+        "source_bounds_m": [
+          [
+            -19.326498,
+            -19.326498,
+            2.757239
+          ],
+          [
+            19.326498,
+            19.326498,
+            3.436535
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_kumbha": {
+        "component": "access_base_kumbha",
+        "source_bounds_m": [
+          [
+            -16.985264,
+            -16.985264,
+            5.14
+          ],
+          [
+            16.985264,
+            16.985264,
+            8.469685
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_khura": {
+        "component": "access_base_khura",
+        "source_bounds_m": [
+          [
+            -18.441441,
+            -18.441441,
+            4.293493
+          ],
+          [
+            18.441441,
+            18.441441,
+            5.14
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_karnaka": {
+        "component": "access_base_karnaka",
+        "source_bounds_m": [
+          [
+            -19.652395,
+            -19.652395,
+            2.057042
+          ],
+          [
+            19.652395,
+            19.652395,
+            2.757239
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_kapotali": {
+        "component": "access_base_kapotali",
+        "source_bounds_m": [
+          [
+            -19.225348,
+            -19.225348,
+            3.760507
+          ],
+          [
+            19.225348,
+            19.225348,
+            4.293493
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_kalasa": {
+        "component": "access_base_kalasa",
+        "source_bounds_m": [
+          [
+            -17.025263,
+            -17.025263,
+            8.469685
+          ],
+          [
+            17.025263,
+            17.025263,
+            10.342631
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_jagati": {
+        "component": "access_base_jagati",
+        "source_bounds_m": [
+          [
+            -25.5,
+            -25.5,
+            0.0
+          ],
+          [
+            25.5,
+            25.5,
+            1.43
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_jadyakumbha": {
+        "component": "access_base_jadyakumbha",
+        "source_bounds_m": [
+          [
+            -20.236841,
+            -20.236841,
+            1.43
+          ],
+          [
+            20.236841,
+            20.236841,
+            2.057042
+          ]
+        ],
+        "preview_visible": true
+      },
+      "access_base_antarapatra": {
+        "component": "access_base_antarapatra",
+        "source_bounds_m": [
+          [
+            -18.789692,
+            -18.789692,
+            3.436535
+          ],
+          [
+            18.789692,
+            18.789692,
+            3.760507
+          ]
+        ],
+        "preview_visible": true
+      }
+    }
+  },
+  "revision_bounds_xyz_m": [
+    [
+      -1.758838,
+      -18.280001,
+      16.071926
+    ],
+    [
+      1.758838,
+      -17.48,
+      19.906841
+    ]
+  ],
+  "alternatives": {
+    "A \u00b7 Continuous storey": {
+      "proposed_bounds_xyz_m": [
+        [
+          -1.758838,
+          -18.2,
+          16.071926
+        ],
+        [
+          1.758838,
+          -17.48,
+          19.906841
+        ]
+      ],
+      "preserved_mesh_names": [
+        "access_base_antarapatra",
+        "access_base_jadyakumbha",
+        "access_base_jagati",
+        "access_base_kalasa",
+        "access_base_kapotali",
+        "access_base_karnaka",
+        "access_base_khura",
+        "access_base_kumbha",
+        "access_base_pattika",
+        "access_cheek_3",
+        "access_facade_3",
+        "access_stair_3",
+        "access_wall_shell_openings",
+        "bhadra_left_capital_3",
+        "bhadra_left_pilaster_3",
+        "bhadra_left_pilaster_base_3",
+        "bhadra_niche_backing_3",
+        "bhadra_portal_cap_3",
+        "bhadra_right_capital_3",
+        "bhadra_right_pilaster_3",
+        "bhadra_right_pilaster_base_3",
+        "bhadra_sill_courses_3",
+        "bhadra_transition_course_1_3",
+        "bhadra_transition_course_2_3",
+        "bhadra_transition_course_3_3",
+        "cornice",
+        "gavaksha_jala_west",
+        "lata_spine_2",
+        "mahanasi_seat_2",
+        "mahanasi_v10_5d_west",
+        "portal_3_01_structural_stone_frame",
+        "portal_3_02_threshold_0",
+        "portal_3_02_threshold_1",
+        "portal_3_02_threshold_2",
+        "portal_3_03_outer_stambhas",
+        "portal_3_04_spiral_shaft_carving",
+        "portal_3_05_niche_architrave_0",
+        "portal_3_05_niche_architrave_1",
+        "portal_3_06_lalatabimba_frame",
+        "portal_3_07_lalatabimba_recess",
+        "portal_3_08_floral_fascia",
+        "portal_3_jamb_1_fillet_0",
+        "portal_3_jamb_1_fillet_1",
+        "portal_3_jamb_1_lower_panels",
+        "portal_3_jamb_1_spiral_foliage",
+        "portal_3_jamb_1_stone",
+        "portal_3_jamb_2_figure_frames",
+        "portal_3_jamb_2_fillet_0",
+        "portal_3_jamb_2_fillet_1",
+        "portal_3_jamb_2_lintel_flowers",
+        "portal_3_jamb_2_lower_panels",
+        "portal_3_jamb_2_stone",
+        "portal_3_jamb_3_fillet_0",
+        "portal_3_jamb_3_fillet_1",
+        "portal_3_jamb_3_lower_panels",
+        "portal_3_jamb_3_spiral_foliage",
+        "portal_3_jamb_3_stone",
+        "portal_3_jamb_4_figure_frames",
+        "portal_3_jamb_4_fillet_0",
+        "portal_3_jamb_4_fillet_1",
+        "portal_3_jamb_4_lintel_flowers",
+        "portal_3_jamb_4_lower_panels",
+        "portal_3_jamb_4_stone",
+        "portal_3_jamb_5_fillet_0",
+        "portal_3_jamb_5_fillet_1",
+        "portal_3_jamb_5_lower_panels",
+        "portal_3_jamb_5_spiral_foliage",
+        "portal_3_jamb_5_stone",
+        "portal_3_lintel_00",
+        "portal_3_lintel_01",
+        "portal_3_lintel_02",
+        "portal_3_lintel_03",
+        "portal_3_lintel_04",
+        "portal_3_lintel_05",
+        "portal_3_lintel_06",
+        "portal_3_lintel_07",
+        "portal_3_lintel_08",
+        "portal_3_lintel_09",
+        "tier_backing",
+        "upper_backing"
+      ],
+      "replacement_solids": 10
+    },
+    "B \u00b7 Embedded wall pavilion": {
+      "proposed_bounds_xyz_m": [
+        [
+          -1.758838,
+          -18.280001,
+          16.071926
+        ],
+        [
+          1.758838,
+          -17.48,
+          19.906841
+        ]
+      ],
+      "preserved_mesh_names": [
+        "access_base_antarapatra",
+        "access_base_jadyakumbha",
+        "access_base_jagati",
+        "access_base_kalasa",
+        "access_base_kapotali",
+        "access_base_karnaka",
+        "access_base_khura",
+        "access_base_kumbha",
+        "access_base_pattika",
+        "access_cheek_3",
+        "access_facade_3",
+        "access_stair_3",
+        "access_wall_shell_openings",
+        "bhadra_left_capital_3",
+        "bhadra_left_pilaster_3",
+        "bhadra_left_pilaster_base_3",
+        "bhadra_niche_backing_3",
+        "bhadra_portal_cap_3",
+        "bhadra_right_capital_3",
+        "bhadra_right_pilaster_3",
+        "bhadra_right_pilaster_base_3",
+        "bhadra_sill_courses_3",
+        "bhadra_transition_course_1_3",
+        "bhadra_transition_course_2_3",
+        "bhadra_transition_course_3_3",
+        "cornice",
+        "gavaksha_jala_west",
+        "lata_spine_2",
+        "mahanasi_seat_2",
+        "mahanasi_v10_5d_west",
+        "portal_3_01_structural_stone_frame",
+        "portal_3_02_threshold_0",
+        "portal_3_02_threshold_1",
+        "portal_3_02_threshold_2",
+        "portal_3_03_outer_stambhas",
+        "portal_3_04_spiral_shaft_carving",
+        "portal_3_05_niche_architrave_0",
+        "portal_3_05_niche_architrave_1",
+        "portal_3_06_lalatabimba_frame",
+        "portal_3_07_lalatabimba_recess",
+        "portal_3_08_floral_fascia",
+        "portal_3_jamb_1_fillet_0",
+        "portal_3_jamb_1_fillet_1",
+        "portal_3_jamb_1_lower_panels",
+        "portal_3_jamb_1_spiral_foliage",
+        "portal_3_jamb_1_stone",
+        "portal_3_jamb_2_figure_frames",
+        "portal_3_jamb_2_fillet_0",
+        "portal_3_jamb_2_fillet_1",
+        "portal_3_jamb_2_lintel_flowers",
+        "portal_3_jamb_2_lower_panels",
+        "portal_3_jamb_2_stone",
+        "portal_3_jamb_3_fillet_0",
+        "portal_3_jamb_3_fillet_1",
+        "portal_3_jamb_3_lower_panels",
+        "portal_3_jamb_3_spiral_foliage",
+        "portal_3_jamb_3_stone",
+        "portal_3_jamb_4_figure_frames",
+        "portal_3_jamb_4_fillet_0",
+        "portal_3_jamb_4_fillet_1",
+        "portal_3_jamb_4_lintel_flowers",
+        "portal_3_jamb_4_lower_panels",
+        "portal_3_jamb_4_stone",
+        "portal_3_jamb_5_fillet_0",
+        "portal_3_jamb_5_fillet_1",
+        "portal_3_jamb_5_lower_panels",
+        "portal_3_jamb_5_spiral_foliage",
+        "portal_3_jamb_5_stone",
+        "portal_3_lintel_00",
+        "portal_3_lintel_01",
+        "portal_3_lintel_02",
+        "portal_3_lintel_03",
+        "portal_3_lintel_04",
+        "portal_3_lintel_05",
+        "portal_3_lintel_06",
+        "portal_3_lintel_07",
+        "portal_3_lintel_08",
+        "portal_3_lintel_09",
+        "tier_backing",
+        "upper_backing"
+      ],
+      "replacement_solids": 8
+    }
+  }
+}

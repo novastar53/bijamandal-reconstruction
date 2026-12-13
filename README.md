@@ -40,6 +40,10 @@ Use **Open local GLB** to open a self-contained model on your device. Bundled mo
 - `geometry/bijamandal_v10_5d_integration.py components` builds the accepted carving and the two local aperture archives. `node scripts/prepare-mahanasi-integration.mjs --no-audit-copy` produces the three v10.5d web models from the v10.4c web exports.
 - `geometry/build.py` retains the full plan-to-temple pipeline. It generates a fresh baseline and adds v10.1 in `viewer/generated/`. The pipeline also regenerates historical intermediate checks and previews in `geometry/`, so run it in a disposable copy when comparing results against the checked-in files. Satellite registration is a separate research step requiring the original private imagery.
 
+## Offline visualization
+
+Blender Cycles renders offline presentation stills and animation from approved full-detail exports. The Python generators define the architecture, and Three.js serves the interactive models. [Reproducible H1 comparison and render setup](docs/research/blender-cycles-v10.8d.md) · [v12.0 presentation plan](docs/research/v12.0-presentation-plan.md)
+
 ## Static build and checks
 
 ```sh

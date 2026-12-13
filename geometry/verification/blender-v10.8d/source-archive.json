@@ -1,0 +1,23 @@
+{
+  "source": {
+    "file": "full-v10.8d-h1.glb",
+    "bytes": 171995428,
+    "sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871"
+  },
+  "architectural_source_commit": "7fa6e15b5848f94dfb243b93e890696ba9e1659e",
+  "reviewed_cycles_commit": "737c2390d0f7633f6fdae404cee27b52ec0f42c9",
+  "archive_tag": "v10.8d-full-h1",
+  "archive_type": "immutable GitHub Release in a private repository",
+  "independent_download": {
+    "byte_identical_to_review_source": true,
+    "sha256_verified": true,
+    "reimport_audit_matched_review": true,
+    "mesh_placements": 1162,
+    "unique_oriented_triangles": 8902876
+  },
+  "local_packed_project": {
+    "file": "cycles-v10.8d-h1.blend",
+    "bytes": 187256365,
+    "sha256": "c090f172ad4e77bc184092226b014b343c77d50c2845a2bb3403d6701b2748cd"
+  }
+}

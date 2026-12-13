@@ -1,0 +1,5634 @@
+{
+  "placements": [
+    {
+      "hypothesis": "H1",
+      "face": "south",
+      "tested_glb_sha256": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+      "measured_model_height_m": 82.49000549316408,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "a8a86c8247df62ca31c6e4dde5d4ecc2aa6ae826ee83b502d9a558fe3e4de620",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378906,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923339844,
+        "mahanasi_v10_5d_south": 3.6315803527831996,
+        "mahanasi_seat_3": 3.631579027677841,
+        "gavaksha_jala_south": 8.181579589843754,
+        "lata_spine_3": 8.181579589843757
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_0",
+        "access_cheek_0",
+        "access_facade_0",
+        "bhadra_portal_cap_0",
+        "bhadra_sill_courses_0",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H2",
+      "face": "south",
+      "tested_glb_sha256": "473f0f324e7770e571a38e525847886a3abbde0e421efc0dc62d4167aa8e4344",
+      "measured_model_height_m": 85.75842285156251,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "a8a86c8247df62ca31c6e4dde5d4ecc2aa6ae826ee83b502d9a558fe3e4de620",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378906,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923339844,
+        "mahanasi_v10_5d_south": 3.6315803527831996,
+        "mahanasi_seat_3": 3.631579027677841,
+        "gavaksha_jala_south": 8.181579589843754,
+        "lata_spine_3": 8.181579589843757
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_0",
+        "access_cheek_0",
+        "access_facade_0",
+        "bhadra_portal_cap_0",
+        "bhadra_sill_courses_0",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H3",
+      "face": "south",
+      "tested_glb_sha256": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a",
+      "measured_model_height_m": 96.29000091552737,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "a8a86c8247df62ca31c6e4dde5d4ecc2aa6ae826ee83b502d9a558fe3e4de620",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378906,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923339844,
+        "mahanasi_v10_5d_south": 3.6315803527831996,
+        "mahanasi_seat_3": 3.631579027677841,
+        "gavaksha_jala_south": 8.181579589843754,
+        "lata_spine_3": 8.181579589843757
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_0",
+        "access_cheek_0",
+        "access_facade_0",
+        "bhadra_portal_cap_0",
+        "bhadra_sill_courses_0",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H1",
+      "face": "east",
+      "tested_glb_sha256": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+      "measured_model_height_m": 82.49000549316408,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "b6e34f7ca57ad110c323f1d01cf2fc804386d32c4549e60af3e2d45ff2fe2592",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378906,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923339133,
+        "mahanasi_v10_5d_east": 3.631580352783196,
+        "mahanasi_seat_0": 3.6315790276778337,
+        "gavaksha_jala_east": 8.181579589843743,
+        "lata_spine_0": 8.181579589843743
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_1",
+        "access_cheek_1",
+        "access_facade_1",
+        "bhadra_portal_cap_1",
+        "bhadra_sill_courses_1",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H2",
+      "face": "east",
+      "tested_glb_sha256": "473f0f324e7770e571a38e525847886a3abbde0e421efc0dc62d4167aa8e4344",
+      "measured_model_height_m": 85.75842285156251,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "b6e34f7ca57ad110c323f1d01cf2fc804386d32c4549e60af3e2d45ff2fe2592",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378906,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923339133,
+        "mahanasi_v10_5d_east": 3.631580352783196,
+        "mahanasi_seat_0": 3.6315790276778337,
+        "gavaksha_jala_east": 8.181579589843743,
+        "lata_spine_0": 8.181579589843743
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_1",
+        "access_cheek_1",
+        "access_facade_1",
+        "bhadra_portal_cap_1",
+        "bhadra_sill_courses_1",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H3",
+      "face": "east",
+      "tested_glb_sha256": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a",
+      "measured_model_height_m": 96.29000091552737,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "b6e34f7ca57ad110c323f1d01cf2fc804386d32c4549e60af3e2d45ff2fe2592",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378906,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923339133,
+        "mahanasi_v10_5d_east": 3.631580352783196,
+        "mahanasi_seat_0": 3.6315790276778337,
+        "gavaksha_jala_east": 8.181579589843743,
+        "lata_spine_0": 8.181579589843743
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_1",
+        "access_cheek_1",
+        "access_facade_1",
+        "bhadra_portal_cap_1",
+        "bhadra_sill_courses_1",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H1",
+      "face": "north",
+      "tested_glb_sha256": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+      "measured_model_height_m": 82.49000549316408,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "9315a521c7d241f4378678b31ab5022251e671313893e9e6dc189b96028c2a27",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378995,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923338778,
+        "mahanasi_v10_5d_north": 3.631580352783196,
+        "mahanasi_seat_1": 3.63157902767783,
+        "gavaksha_jala_north": 8.181579589843743,
+        "lata_spine_1": 8.181579589843743
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_2",
+        "access_cheek_2",
+        "access_facade_2",
+        "bhadra_portal_cap_2",
+        "bhadra_sill_courses_2",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H2",
+      "face": "north",
+      "tested_glb_sha256": "473f0f324e7770e571a38e525847886a3abbde0e421efc0dc62d4167aa8e4344",
+      "measured_model_height_m": 85.75842285156251,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "9315a521c7d241f4378678b31ab5022251e671313893e9e6dc189b96028c2a27",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378995,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923338778,
+        "mahanasi_v10_5d_north": 3.631580352783196,
+        "mahanasi_seat_1": 3.63157902767783,
+        "gavaksha_jala_north": 8.181579589843743,
+        "lata_spine_1": 8.181579589843743
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_2",
+        "access_cheek_2",
+        "access_facade_2",
+        "bhadra_portal_cap_2",
+        "bhadra_sill_courses_2",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H3",
+      "face": "north",
+      "tested_glb_sha256": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a",
+      "measured_model_height_m": 96.29000091552737,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "9315a521c7d241f4378678b31ab5022251e671313893e9e6dc189b96028c2a27",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378995,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923338778,
+        "mahanasi_v10_5d_north": 3.631580352783196,
+        "mahanasi_seat_1": 3.63157902767783,
+        "gavaksha_jala_north": 8.181579589843743,
+        "lata_spine_1": 8.181579589843743
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_2",
+        "access_cheek_2",
+        "access_facade_2",
+        "bhadra_portal_cap_2",
+        "bhadra_sill_courses_2",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H1",
+      "face": "west",
+      "tested_glb_sha256": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+      "measured_model_height_m": 82.49000549316408,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "59da3feccef3b8bbbabb36c44c9a476bf7161fcc379dd813f4963a5f18a1c48a",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378906,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923339133,
+        "mahanasi_v10_5d_west": 3.6315803527831996,
+        "mahanasi_seat_2": 3.6315790276778337,
+        "gavaksha_jala_west": 8.18157958984375,
+        "lata_spine_2": 8.18157958984375
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_3",
+        "access_cheek_3",
+        "access_facade_3",
+        "bhadra_portal_cap_3",
+        "bhadra_sill_courses_3",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H2",
+      "face": "west",
+      "tested_glb_sha256": "473f0f324e7770e571a38e525847886a3abbde0e421efc0dc62d4167aa8e4344",
+      "measured_model_height_m": 85.75842285156251,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "59da3feccef3b8bbbabb36c44c9a476bf7161fcc379dd813f4963a5f18a1c48a",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378906,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923339133,
+        "mahanasi_v10_5d_west": 3.6315803527831996,
+        "mahanasi_seat_2": 3.6315790276778337,
+        "gavaksha_jala_west": 8.18157958984375,
+        "lata_spine_2": 8.18157958984375
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_3",
+        "access_cheek_3",
+        "access_facade_3",
+        "bhadra_portal_cap_3",
+        "bhadra_sill_courses_3",
+        "access_wall_shell_openings"
+      ]
+    },
+    {
+      "hypothesis": "H3",
+      "face": "west",
+      "tested_glb_sha256": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a",
+      "measured_model_height_m": 96.29000091552737,
+      "cardinal_part_count": 29,
+      "exact_context_sha256": "59da3feccef3b8bbbabb36c44c9a476bf7161fcc379dd813f4963a5f18a1c48a",
+      "contact_and_clearance_repeated_in": "H1",
+      "portal_to_niche_vertical_gap_m": 1.9889259338378906,
+      "upper_interface_vertical_gaps_m": {
+        "cornice": 0.12000083923339133,
+        "mahanasi_v10_5d_west": 3.6315803527831996,
+        "mahanasi_seat_2": 3.6315790276778337,
+        "gavaksha_jala_west": 8.18157958984375,
+        "lata_spine_2": 8.18157958984375
+      },
+      "stair_body_count": 20,
+      "stair_top_levels_m": [
+        0.286,
+        0.572,
+        0.858,
+        1.144,
+        1.43,
+        1.43,
+        1.71538,
+        2.00077,
+        2.28615,
+        2.57154,
+        2.85692,
+        3.14231,
+        3.42769,
+        3.71308,
+        3.99846,
+        4.28385,
+        4.56923,
+        4.85462,
+        5.14,
+        5.14
+      ],
+      "flights_risers": [
+        5,
+        13
+      ],
+      "landing_tread_run_m": 0.7000007629394531,
+      "retained_structural_nodes": [
+        "access_stair_3",
+        "access_cheek_3",
+        "access_facade_3",
+        "bhadra_portal_cap_3",
+        "bhadra_sill_courses_3",
+        "access_wall_shell_openings"
+      ]
+    }
+  ],
+  "audited_contexts": {
+    "a8a86c8247df62ca31c6e4dde5d4ecc2aa6ae826ee83b502d9a558fe3e4de620": {
+      "evaluated_in": "H1",
+      "doorway_contact_cuts": 401769,
+      "doorway_classified_contacts": [
+        {
+          "insert": "south_complete_band_1",
+          "contact_with": "portal_0_jamb_1_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.042265587152999315,
+          "sampled_contact_volume_m3": 0.022399700275982218,
+          "peak_z_m_and_xy_bounds_m": [
+            10.305158070800001,
+            -1.509500027,
+            -19.545,
+            1.509500027,
+            -19.531000137
+          ],
+          "observed_height_range_m": [
+            6.243000242599921,
+            10.403731008000001
+          ]
+        },
+        {
+          "insert": "south_complete_band_2",
+          "contact_with": "portal_0_jamb_2_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.049238484785994865,
+          "sampled_contact_volume_m3": 0.023783384894360913,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4615732846,
+            -1.75849998,
+            -19.36499997,
+            1.75849998,
+            -19.350999832
+          ],
+          "observed_height_range_m": [
+            6.243006215699921,
+            10.558111008000001
+          ]
+        },
+        {
+          "insert": "south_complete_band_3",
+          "contact_with": "portal_0_jamb_3_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.05621192933893581,
+          "sampled_contact_volume_m3": 0.025167244288533033,
+          "peak_z_m_and_xy_bounds_m": [
+            10.615124999999999,
+            -2.007499933,
+            -19.185000008,
+            2.007499933,
+            -19.170999527
+          ],
+          "observed_height_range_m": [
+            6.243003510899921,
+            10.712490909164398
+          ]
+        },
+        {
+          "insert": "south_complete_band_4",
+          "contact_with": "portal_0_jamb_4_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.06318541650901624,
+          "sampled_contact_volume_m3": 0.026551073656831667,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7682800388,
+            -2.256500006,
+            -19.004999979,
+            2.256500006,
+            -18.990999222
+          ],
+          "observed_height_range_m": [
+            6.243008920499921,
+            10.86687077133612
+          ]
+        },
+        {
+          "insert": "south_complete_band_5",
+          "contact_with": "portal_0_jamb_5_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.06793248047112078,
+          "sampled_contact_volume_m3": 0.022577762968759872,
+          "peak_z_m_and_xy_bounds_m": [
+            10.9271152482,
+            -2.426300049,
+            -18.825000016,
+            2.426300049,
+            -18.811000824
+          ],
+          "observed_height_range_m": [
+            6.243006328399921,
+            10.972448790276488
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000205200005,
+          "sampled_contact_volume_m3": 0.0013894713743142536,
+          "peak_z_m_and_xy_bounds_m": [
+            10.8739482212,
+            -0.360000014,
+            -19.103999978,
+            0.360000014,
+            -19.004999979
+          ],
+          "observed_height_range_m": [
+            10.8691197007,
+            10.889838839000001
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000205200005,
+          "sampled_contact_volume_m3": 0.0014294815907670165,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7499105,
+            -0.360000014,
+            -19.103999978,
+            0.360000014,
+            -19.004999979
+          ],
+          "observed_height_range_m": [
+            10.742639700700002,
+            10.766501530500001
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.02304029321601255,
+          "sampled_contact_volume_m3": 0.0029981269371480504,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7545938163,
+            -0.360000014,
+            -19.004999979,
+            0.360000014,
+            -18.972999573
+          ],
+          "observed_height_range_m": [
+            10.752359592800001,
+            10.8833294362
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001524683683783648,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7192868093,
+            -0.360000014,
+            -19.284000008,
+            0.360000014,
+            -19.185000008
+          ],
+          "observed_height_range_m": [
+            10.7147397007,
+            10.73818285
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001459748028175134,
+          "peak_z_m_and_xy_bounds_m": [
+            10.594282,
+            -0.360000014,
+            -19.284000008,
+            0.360000014,
+            -19.185000008
+          ],
+          "observed_height_range_m": [
+            10.588259700700002,
+            10.6118400059
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.03178224483597445,
+          "sampled_contact_volume_m3": 0.003148961482369038,
+          "peak_z_m_and_xy_bounds_m": [
+            10.727742926500001,
+            -0.360000014,
+            -19.185000008,
+            0.360000014,
+            -19.140858003
+          ],
+          "observed_height_range_m": [
+            10.5977725,
+            10.730506
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.0015246702696660023,
+          "peak_z_m_and_xy_bounds_m": [
+            10.565282213,
+            -0.360000014,
+            -19.46399997,
+            0.360000014,
+            -19.36499997
+          ],
+          "observed_height_range_m": [
+            10.5603597007,
+            10.584137557893177
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001336574939801041,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4447752801,
+            -0.360000014,
+            -19.46399997,
+            0.360000014,
+            -19.36499997
+          ],
+          "observed_height_range_m": [
+            10.434489500000002,
+            10.457322714541071
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.038903497992912726,
+          "sampled_contact_volume_m3": 0.00279565580378843,
+          "peak_z_m_and_xy_bounds_m": [
+            10.5730814019,
+            -0.360000014,
+            -19.36499997,
+            0.360000014,
+            -19.310967336
+          ],
+          "observed_height_range_m": [
+            10.444477,
+            10.5769807199
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_1_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.0712800510120009,
+          "sampled_contact_volume_m3": 0.0015246833141921957,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4107003673,
+            -0.360000014,
+            -19.644000067,
+            0.360000014,
+            -19.545
+          ],
+          "observed_height_range_m": [
+            10.405970910099999,
+            10.429476005534253
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_1_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.033212227531586584,
+          "sampled_contact_volume_m3": 0.0011688737857781727,
+          "peak_z_m_and_xy_bounds_m": [
+            10.419156597199999,
+            -0.360000014,
+            -19.544510747,
+            0.360000014,
+            -19.498382655
+          ],
+          "observed_height_range_m": [
+            10.354736801134742,
+            10.422634
+          ]
+        },
+        {
+          "insert": "south_complete_frieze_1",
+          "contact_with": "portal_0_lintel_03",
+          "class": "rebated lintel fascia",
+          "peak_contact_section_m2": 0.08383512315220917,
+          "sampled_contact_volume_m3": 0.03227651857593311,
+          "peak_z_m_and_xy_bounds_m": [
+            11.443042,
+            -2.619999886,
+            -18.924000016,
+            2.619999886,
+            -18.908000946
+          ],
+          "observed_height_range_m": [
+            11.42820536711737,
+            11.8107947862
+          ]
+        },
+        {
+          "insert": "south_complete_frieze_2",
+          "contact_with": "portal_0_lintel_06",
+          "class": "rebated lintel fascia",
+          "peak_contact_section_m2": 0.08384421979180275,
+          "sampled_contact_volume_m3": 0.03290884987147628,
+          "peak_z_m_and_xy_bounds_m": [
+            11.99072869601737,
+            -2.619999886,
+            -19.013999997,
+            2.619999886,
+            -18.997999191
+          ],
+          "observed_height_range_m": [
+            11.99072869601737,
+            12.380771317521752
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "bhadra_portal_cap_0",
+          "class": "concealed upper bearing beneath the retained cap",
+          "peak_contact_section_m2": 0.6193803319440073,
+          "sampled_contact_volume_m3": 0.001858140995832092,
+          "peak_z_m_and_xy_bounds_m": [
+            14.0803381,
+            -2.789999962,
+            -18.504999161,
+            2.789999962,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            14.0803381,
+            14.0826619
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "access_facade_0",
+          "class": "shallow rear bed in the retained portal fascia",
+          "peak_contact_section_m2": 0.1450854441039392,
+          "sampled_contact_volume_m3": 0.20376221037468806,
+          "peak_z_m_and_xy_bounds_m": [
+            14.041296899999999,
+            -2.789999962,
+            -18.420000076,
+            2.789999962,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            12.628705158786772,
+            14.0777031
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "portal_0_lintel_09",
+          "class": "lower bearing on the retained lintel",
+          "peak_contact_section_m2": 3.7190272084543845,
+          "sampled_contact_volume_m3": 0.024534753756381,
+          "peak_z_m_and_xy_bounds_m": [
+            12.627578158786774,
+            -2.767788869,
+            -19.065839942,
+            2.767788869,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            12.627578158786774,
+            12.633000202178955
+          ]
+        },
+        {
+          "insert": "south_complete_threshold_left",
+          "contact_with": "portal_0_02_threshold_2",
+          "class": "retained sill flank below the tread",
+          "peak_contact_section_m2": 0.017479463743024965,
+          "sampled_contact_volume_m3": 0.0012204033159992885,
+          "peak_z_m_and_xy_bounds_m": [
+            5.323577800000001,
+            -2.539999962,
+            -19.320000013,
+            -1.620000005,
+            -19.301000595
+          ],
+          "observed_height_range_m": [
+            5.31357065,
+            5.3841968
+          ]
+        },
+        {
+          "insert": "south_complete_threshold_right",
+          "contact_with": "portal_0_02_threshold_2",
+          "class": "retained sill flank below the tread",
+          "peak_contact_section_m2": 0.017479463743024965,
+          "sampled_contact_volume_m3": 0.0012204033159992885,
+          "peak_z_m_and_xy_bounds_m": [
+            5.323577800000001,
+            1.620000005,
+            -19.320000013,
+            2.539999962,
+            -19.301000595
+          ],
+          "observed_height_range_m": [
+            5.31357065,
+            5.3841968
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_1",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.03179307729263034,
+          "sampled_contact_volume_m3": 0.0012764699522164558,
+          "peak_z_m_and_xy_bounds_m": [
+            10.399378010200001,
+            -0.360000014,
+            -19.585322491,
+            0.360000014,
+            -19.531000137
+          ],
+          "observed_height_range_m": [
+            10.354077844234741,
+            10.4037790182
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_2",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.0489028480805623,
+          "sampled_contact_volume_m3": 0.0029512915355202804,
+          "peak_z_m_and_xy_bounds_m": [
+            10.5437641917,
+            -0.360000014,
+            -19.444602942,
+            0.360000014,
+            -19.350999832
+          ],
+          "observed_height_range_m": [
+            10.4595230817,
+            10.5584405428
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_3",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.03155079056177933,
+          "sampled_contact_volume_m3": 0.002550953009724736,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7079644522,
+            -0.360000014,
+            -19.233698324,
+            0.360000014,
+            -19.170999527
+          ],
+          "observed_height_range_m": [
+            10.6139139009,
+            10.712490909164398
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_4",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.04858931345098125,
+          "sampled_contact_volume_m3": 0.0029519816997460413,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7831403163,
+            -0.360000014,
+            -19.084345456,
+            0.360000014,
+            -18.990999222
+          ],
+          "observed_height_range_m": [
+            10.7682800388,
+            10.867026635436119
+          ]
+        }
+      ],
+      "doorway_course_bearings": [
+        {
+          "host": "portal_0_lintel_09",
+          "section_m": 12.628,
+          "projected_new_stone_m2": 3.722035237176813,
+          "overlap_m2": 3.7220352371768124,
+          "coverage": 0.9999999999999999
+        },
+        {
+          "host": "bhadra_portal_cap_0",
+          "section_m": 14.081,
+          "projected_new_stone_m2": 0.6193803319440073,
+          "overlap_m2": 0.6193803319440073,
+          "coverage": 1.0
+        }
+      ],
+      "feet_classified_contacts": [
+        {
+          "insert": "south_jamb_4_right_foot",
+          "host": "portal_0_jamb_4_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029692137526027233,
+          "contact_volume_m3": 0.00222668670967696,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_4_left_foot",
+          "host": "portal_0_jamb_4_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029692137526027233,
+          "contact_volume_m3": 0.00222668670967696,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_3_right_foot",
+          "host": "portal_0_jamb_3_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.00296916606581651,
+          "contact_volume_m3": 0.0022266509481784864,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_3_left_foot",
+          "host": "portal_0_jamb_3_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.00296916606581651,
+          "contact_volume_m3": 0.0022266509481784864,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_2_right_foot",
+          "host": "portal_0_jamb_2_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029691116472897196,
+          "contact_volume_m3": 0.00222661013838153,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_2_left_foot",
+          "host": "portal_0_jamb_2_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029691116472897196,
+          "contact_volume_m3": 0.00222661013838153,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_1_right_foot",
+          "host": "portal_0_jamb_1_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029690662854790686,
+          "contact_volume_m3": 0.002226576120439637,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_1_left_foot",
+          "host": "portal_0_jamb_1_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029690662854790686,
+          "contact_volume_m3": 0.002226576120439637,
+          "peak_contact_height_m": 5.4776931538696285
+        }
+      ],
+      "passage": {
+        "first_carved_head_contact_bracket_m": [
+          10.277500000000014,
+          10.278000000000015
+        ],
+        "structural_wall_slot_top_bracket_m": [
+          11.3049,
+          11.3051
+        ],
+        "minimum_centred_width_m": 2.6099998999999996,
+        "verified_clear_strip_width_m": 2.6,
+        "tested_radial_extent_to_sanctum_axis_m": [
+          0.0,
+          20.12
+        ],
+        "clear_horizontal_sections": 129,
+        "maximum_occupied_area_below_head_in_test_strip_m2": 0.0
+      },
+      "devakostha": {
+        "internal_contacts": [
+          {
+            "a": "right-fluted-facing",
+            "b": "right-pilaster",
+            "class": "carved facing bed",
+            "max_m2": 0.007474097126848682,
+            "integrated_m3": 0.015305818452673443,
+            "sampled_height_m": [
+              16.860926,
+              18.996840999999996
+            ],
+            "peak_section": {
+              "height_m": 16.865232499999998,
+              "xy_bounds_m": [
+                1.399999976,
+                -18.172930681,
+                1.613999963,
+                -18.138000488
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "right-jamb",
+            "class": "side rebate",
+            "max_m2": 0.08832998254197601,
+            "integrated_m3": 0.062073407579683715,
+            "sampled_height_m": [
+              16.517925262451172,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.243999481,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.26879848564199016,
+            "integrated_m3": 0.0005377992263948849,
+            "sampled_height_m": [
+              19.413841247558594,
+              19.415841999999998
+            ],
+            "peak_section": {
+              "height_m": 19.414841623779296,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.218467251,
+                1.639489129,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "lining",
+            "class": "rear pilaster return",
+            "max_m2": 0.06905795075598789,
+            "integrated_m3": 0.07678020904837429,
+            "sampled_height_m": [
+              16.517925262451172,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.33703456601778603,
+            "integrated_m3": 0.009437553462512873,
+            "sampled_height_m": [
+              16.517925262451172,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531926131225585,
+              "xy_bounds_m": [
+                1.28369069,
+                -18.235637125,
+                1.730309279,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.224170592838065,
+            "integrated_m3": 0.006052701782637879,
+            "sampled_height_m": [
+              19.413841247558594,
+              19.440841674804688
+            ],
+            "peak_section": {
+              "height_m": 19.42734146118164,
+              "xy_bounds_m": [
+                1.065614889,
+                -18.224300474,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "lining",
+            "class": "rear reveal return",
+            "max_m2": 0.16365788785996713,
+            "integrated_m3": 0.47387809924558794,
+            "sampled_height_m": [
+              16.516926,
+              19.438840866088867
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                1.049999952,
+                -18.013000488,
+                1.396000028,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.21966929203868424,
+            "integrated_m3": 0.006370629138413309,
+            "sampled_height_m": [
+              16.516926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531426500000002,
+              "xy_bounds_m": [
+                1.079565439,
+                -18.243999481,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-fluted-facing",
+            "b": "left-pilaster",
+            "class": "carved facing bed",
+            "max_m2": 0.007474097126388931,
+            "integrated_m3": 0.015305818452674973,
+            "sampled_height_m": [
+              16.860926,
+              18.996840999999996
+            ],
+            "peak_section": {
+              "height_m": 16.865232499999998,
+              "xy_bounds_m": [
+                -1.613999963,
+                -18.172930681,
+                -1.399999976,
+                -18.138000488
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "left-jamb",
+            "class": "side rebate",
+            "max_m2": 0.08832998254197601,
+            "integrated_m3": 0.062073407579683715,
+            "sampled_height_m": [
+              16.517925262451172,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.243999481,
+                -1.274999976,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.26879848564199016,
+            "integrated_m3": 0.0005377992263948849,
+            "sampled_height_m": [
+              19.413841247558594,
+              19.415841999999998
+            ],
+            "peak_section": {
+              "height_m": 19.414841623779296,
+              "xy_bounds_m": [
+                -1.639489129,
+                -18.218467251,
+                -1.274999976,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "lining",
+            "class": "rear pilaster return",
+            "max_m2": 0.06905795075598789,
+            "integrated_m3": 0.07678020904837429,
+            "sampled_height_m": [
+              16.517925262451172,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                -1.274999976,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.33703456601778603,
+            "integrated_m3": 0.009437553462512873,
+            "sampled_height_m": [
+              16.517925262451172,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531926131225585,
+              "xy_bounds_m": [
+                -1.730309279,
+                -18.235637125,
+                -1.28369069,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.22377381724938022,
+            "integrated_m3": 0.006041988672222569,
+            "sampled_height_m": [
+              19.413841247558594,
+              19.440841674804688
+            ],
+            "peak_section": {
+              "height_m": 19.42734146118164,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.224300474,
+                -1.065614889,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "lining",
+            "class": "rear reveal return",
+            "max_m2": 0.16365788785996713,
+            "integrated_m3": 0.47387809924558794,
+            "sampled_height_m": [
+              16.516926,
+              19.438840866088867
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.013000488,
+                -1.049999952,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.22035669181839262,
+            "integrated_m3": 0.006390564419424629,
+            "sampled_height_m": [
+              16.516926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531426500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.243999481,
+                -1.079565439,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "receiving-frieze",
+            "b": "receiving-courses",
+            "class": "applied carving bed",
+            "max_m2": 0.11545352851540716,
+            "integrated_m3": 0.011990599192507802,
+            "sampled_height_m": [
+              19.599842071533203,
+              19.709840774536133
+            ],
+            "peak_section": {
+              "height_m": 19.661188,
+              "xy_bounds_m": [
+                -1.549999952,
+                -18.225999832,
+                1.549999952,
+                -18.187000275
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "lining",
+            "class": "rebated stone bed",
+            "max_m2": 1.344264787407994,
+            "integrated_m3": 0.033606106888878974,
+            "sampled_height_m": [
+              19.413841247558594,
+              19.438840866088867
+            ],
+            "peak_section": {
+              "height_m": 19.42634105682373,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 1.3442647874079938,
+            "integrated_m3": 0.04301781746183986,
+            "sampled_height_m": [
+              16.513926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.529926500000002,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          }
+        ],
+        "retained_host_contacts": [
+          {
+            "a": "right-pilaster",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.03201522747102163,
+            "integrated_m3": 0.0567921060947206,
+            "sampled_height_m": [
+              16.517925262451172,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -17.549999237,
+                1.738999963,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.012455759843946689,
+            "integrated_m3": 0.03608986591899488,
+            "sampled_height_m": [
+              16.516926,
+              19.440841674804688
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                1.049999952,
+                -17.549999237,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.0038571724796889304,
+            "integrated_m3": 0.00041645016062427697,
+            "sampled_height_m": [
+              19.232737,
+              19.440841674804688
+            ],
+            "peak_section": {
+              "height_m": 19.2490715,
+              "xy_bounds_m": [
+                1.049391072,
+                -17.769737244,
+                1.064473629,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.03201522747102163,
+            "integrated_m3": 0.0567921060947206,
+            "sampled_height_m": [
+              16.517925262451172,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.738999963,
+                -17.549999237,
+                -1.274999976,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.012455759843946687,
+            "integrated_m3": 0.03608986591899488,
+            "sampled_height_m": [
+              16.516926,
+              19.440841674804688
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -17.549999237,
+                -1.049999952,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.0038571724796889304,
+            "integrated_m3": 0.00041645016062427697,
+            "sampled_height_m": [
+              19.232737,
+              19.440841674804688
+            ],
+            "peak_section": {
+              "height_m": 19.2490715,
+              "xy_bounds_m": [
+                -1.064473629,
+                -17.769737244,
+                -1.049391072,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.23763027304199008,
+            "integrated_m3": 0.1141554071783655,
+            "sampled_height_m": [
+              19.413841247558594,
+              19.906841
+            ],
+            "peak_section": {
+              "height_m": 19.874341,
+              "xy_bounds_m": [
+                -1.722000003,
+                -17.549999237,
+                1.722000003,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.859459211073148,
+            "integrated_m3": 0.3392190329751181,
+            "sampled_height_m": [
+              19.413841247558594,
+              19.906841
+            ],
+            "peak_section": {
+              "height_m": 19.8374995,
+              "xy_bounds_m": [
+                -1.089473724,
+                -18.036842346,
+                1.089473724,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.028415228361989966,
+            "integrated_m3": 0.08311212385929442,
+            "sampled_height_m": [
+              16.513925999999998,
+              19.438840866088867
+            ],
+            "peak_section": {
+              "height_m": 17.976383433044433,
+              "xy_bounds_m": [
+                -1.421000004,
+                -17.549999237,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.6528362857807508,
+            "integrated_m3": 1.0736576239516737,
+            "sampled_height_m": [
+              16.513926,
+              19.438840866088867
+            ],
+            "peak_section": {
+              "height_m": 19.335788933044434,
+              "xy_bounds_m": [
+                -1.064473629,
+                -18.011842728,
+                1.064473629,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "pedestal",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.23935523105300005,
+            "integrated_m3": 0.11043128291476428,
+            "sampled_height_m": [
+              16.07192611694336,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.174426,
+              "xy_bounds_m": [
+                -1.7345,
+                -17.549999237,
+                1.7345,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "pedestal",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.4379721080937481,
+            "integrated_m3": 0.20759916599061454,
+            "sampled_height_m": [
+              16.07192611694336,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.399926,
+              "xy_bounds_m": [
+                -0.949473679,
+                -17.896842957,
+                0.949473679,
+                -17.4810009
+              ]
+            }
+          }
+        ],
+        "pedestal_footprint_m2": 1.707956157178442,
+        "pedestal_bearing_m2": 0.5357512296507831,
+        "intentional_pedestal_overhang_m2": 1.172204927527659,
+        "rear_bearing_width_m": 3.28,
+        "air": {
+          "opening_z_m": [
+            16.545926116943367,
+            19.41384127807618
+          ],
+          "clear_height_m": 2.8679151611328138,
+          "mouth_reference_outward_m": 18.224,
+          "mouth_width_range_m": [
+            2.3474135482196044,
+            2.4225921205979546
+          ],
+          "axis_depth_range_m": [
+            0.2109995100000006,
+            0.2109995100000006
+          ],
+          "connected_air_volume_m3": 1.3574252444150776,
+          "coarser_integral_m3": 1.3574254716787384,
+          "volume_resolution_delta_m3": 2.272636607791867e-07,
+          "clear_prism_xyz_m": [
+            2.07,
+            0.189,
+            2.8679151611328138
+          ],
+          "maximum_test_prism_obstruction_m2": 0.0,
+          "sections_checked": 861
+        }
+      }
+    },
+    "b6e34f7ca57ad110c323f1d01cf2fc804386d32c4549e60af3e2d45ff2fe2592": {
+      "evaluated_in": "H1",
+      "doorway_contact_cuts": 401769,
+      "doorway_classified_contacts": [
+        {
+          "insert": "south_complete_band_1",
+          "contact_with": "portal_0_jamb_1_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.042265587152999315,
+          "sampled_contact_volume_m3": 0.022399700275982194,
+          "peak_z_m_and_xy_bounds_m": [
+            10.305158070800001,
+            -1.509500027,
+            -19.545,
+            1.509500027,
+            -19.531000137
+          ],
+          "observed_height_range_m": [
+            6.243000242599925,
+            10.403731008000001
+          ]
+        },
+        {
+          "insert": "south_complete_band_2",
+          "contact_with": "portal_0_jamb_2_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.049238484785994865,
+          "sampled_contact_volume_m3": 0.023783384894360885,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4615732846,
+            -1.75849998,
+            -19.36499997,
+            1.75849998,
+            -19.350999832
+          ],
+          "observed_height_range_m": [
+            6.243006215699925,
+            10.558111008000001
+          ]
+        },
+        {
+          "insert": "south_complete_band_3",
+          "contact_with": "portal_0_jamb_3_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.05621192933893581,
+          "sampled_contact_volume_m3": 0.025167244288533407,
+          "peak_z_m_and_xy_bounds_m": [
+            10.615124999999999,
+            -2.007499933,
+            -19.185000008,
+            2.007499933,
+            -19.170999527
+          ],
+          "observed_height_range_m": [
+            6.243003510899925,
+            10.712490909164403
+          ]
+        },
+        {
+          "insert": "south_complete_band_4",
+          "contact_with": "portal_0_jamb_4_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.06318541650901624,
+          "sampled_contact_volume_m3": 0.02655107365683209,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7682800388,
+            -2.256500006,
+            -19.004999979,
+            2.256500006,
+            -18.990999222
+          ],
+          "observed_height_range_m": [
+            6.243008920499925,
+            10.866870771336128
+          ]
+        },
+        {
+          "insert": "south_complete_band_5",
+          "contact_with": "portal_0_jamb_5_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.06793248047112078,
+          "sampled_contact_volume_m3": 0.022577762968760337,
+          "peak_z_m_and_xy_bounds_m": [
+            10.9271152482,
+            -2.426300049,
+            -18.825000016,
+            2.426300049,
+            -18.811000824
+          ],
+          "observed_height_range_m": [
+            6.243006328399925,
+            10.972448790276495
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000205200005,
+          "sampled_contact_volume_m3": 0.0013894713743142536,
+          "peak_z_m_and_xy_bounds_m": [
+            10.8739482212,
+            -0.360000014,
+            -19.103999978,
+            0.360000014,
+            -19.004999979
+          ],
+          "observed_height_range_m": [
+            10.8691197007,
+            10.889838839000001
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000205200005,
+          "sampled_contact_volume_m3": 0.0014294815907670165,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7499105,
+            -0.360000014,
+            -19.103999978,
+            0.360000014,
+            -19.004999979
+          ],
+          "observed_height_range_m": [
+            10.742639700700002,
+            10.766501530500001
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.02304029321601255,
+          "sampled_contact_volume_m3": 0.0029981269371480504,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7545938163,
+            -0.360000014,
+            -19.004999979,
+            0.360000014,
+            -18.972999573
+          ],
+          "observed_height_range_m": [
+            10.752359592800001,
+            10.8833294362
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001524683683783648,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7192868093,
+            -0.360000014,
+            -19.284000008,
+            0.360000014,
+            -19.185000008
+          ],
+          "observed_height_range_m": [
+            10.7147397007,
+            10.73818285
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001459748028175134,
+          "peak_z_m_and_xy_bounds_m": [
+            10.594282,
+            -0.360000014,
+            -19.284000008,
+            0.360000014,
+            -19.185000008
+          ],
+          "observed_height_range_m": [
+            10.588259700700002,
+            10.6118400059
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.03178224483597445,
+          "sampled_contact_volume_m3": 0.003148961482369038,
+          "peak_z_m_and_xy_bounds_m": [
+            10.727742926500001,
+            -0.360000014,
+            -19.185000008,
+            0.360000014,
+            -19.140858003
+          ],
+          "observed_height_range_m": [
+            10.5977725,
+            10.730506
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.0015246702696660023,
+          "peak_z_m_and_xy_bounds_m": [
+            10.565282213,
+            -0.360000014,
+            -19.46399997,
+            0.360000014,
+            -19.36499997
+          ],
+          "observed_height_range_m": [
+            10.5603597007,
+            10.584137557893177
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001336574939801041,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4447752801,
+            -0.360000014,
+            -19.46399997,
+            0.360000014,
+            -19.36499997
+          ],
+          "observed_height_range_m": [
+            10.434489500000002,
+            10.457322714541071
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.038903497992912726,
+          "sampled_contact_volume_m3": 0.00279565580378843,
+          "peak_z_m_and_xy_bounds_m": [
+            10.5730814019,
+            -0.360000014,
+            -19.36499997,
+            0.360000014,
+            -19.310967336
+          ],
+          "observed_height_range_m": [
+            10.444477,
+            10.5769807199
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_1_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.0712800510120009,
+          "sampled_contact_volume_m3": 0.0015246833141921957,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4107003673,
+            -0.360000014,
+            -19.644000067,
+            0.360000014,
+            -19.545
+          ],
+          "observed_height_range_m": [
+            10.405970910099999,
+            10.429476005534253
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_1_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.033212227531586584,
+          "sampled_contact_volume_m3": 0.0011688737857780596,
+          "peak_z_m_and_xy_bounds_m": [
+            10.419156597199999,
+            -0.360000014,
+            -19.544510747,
+            0.360000014,
+            -19.498382655
+          ],
+          "observed_height_range_m": [
+            10.354736801134747,
+            10.422634
+          ]
+        },
+        {
+          "insert": "south_complete_frieze_1",
+          "contact_with": "portal_0_lintel_03",
+          "class": "rebated lintel fascia",
+          "peak_contact_section_m2": 0.08383512315220917,
+          "sampled_contact_volume_m3": 0.032276518575932514,
+          "peak_z_m_and_xy_bounds_m": [
+            11.443042,
+            -2.619999886,
+            -18.924000016,
+            2.619999886,
+            -18.908000946
+          ],
+          "observed_height_range_m": [
+            11.428205367117377,
+            11.8107947862
+          ]
+        },
+        {
+          "insert": "south_complete_frieze_2",
+          "contact_with": "portal_0_lintel_06",
+          "class": "rebated lintel fascia",
+          "peak_contact_section_m2": 0.08384421979180275,
+          "sampled_contact_volume_m3": 0.032908849871476284,
+          "peak_z_m_and_xy_bounds_m": [
+            11.990728696017378,
+            -2.619999886,
+            -19.013999997,
+            2.619999886,
+            -18.997999191
+          ],
+          "observed_height_range_m": [
+            11.990728696017378,
+            12.38077131752176
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "bhadra_portal_cap_0",
+          "class": "concealed upper bearing beneath the retained cap",
+          "peak_contact_section_m2": 0.6193803319440073,
+          "sampled_contact_volume_m3": 0.001858140995832092,
+          "peak_z_m_and_xy_bounds_m": [
+            14.0803381,
+            -2.789999962,
+            -18.504999161,
+            2.789999962,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            14.0803381,
+            14.0826619
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "access_facade_0",
+          "class": "shallow rear bed in the retained portal fascia",
+          "peak_contact_section_m2": 0.1450854441039392,
+          "sampled_contact_volume_m3": 0.2037622103746873,
+          "peak_z_m_and_xy_bounds_m": [
+            14.041296899999999,
+            -2.789999962,
+            -18.420000076,
+            2.789999962,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            12.628705158786778,
+            14.0777031
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "portal_0_lintel_09",
+          "class": "lower bearing on the retained lintel",
+          "peak_contact_section_m2": 3.7190272084543845,
+          "sampled_contact_volume_m3": 0.02453475375637166,
+          "peak_z_m_and_xy_bounds_m": [
+            12.627578158786779,
+            -2.767788869,
+            -19.065839942,
+            2.767788869,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            12.627578158786779,
+            12.633000202178959
+          ]
+        },
+        {
+          "insert": "south_complete_threshold_left",
+          "contact_with": "portal_0_02_threshold_2",
+          "class": "retained sill flank below the tread",
+          "peak_contact_section_m2": 0.017479463743024965,
+          "sampled_contact_volume_m3": 0.0012204033159992885,
+          "peak_z_m_and_xy_bounds_m": [
+            5.323577800000001,
+            -2.539999962,
+            -19.320000013,
+            -1.620000005,
+            -19.301000595
+          ],
+          "observed_height_range_m": [
+            5.31357065,
+            5.3841968
+          ]
+        },
+        {
+          "insert": "south_complete_threshold_right",
+          "contact_with": "portal_0_02_threshold_2",
+          "class": "retained sill flank below the tread",
+          "peak_contact_section_m2": 0.017479463743024965,
+          "sampled_contact_volume_m3": 0.0012204033159992885,
+          "peak_z_m_and_xy_bounds_m": [
+            5.323577800000001,
+            1.620000005,
+            -19.320000013,
+            2.539999962,
+            -19.301000595
+          ],
+          "observed_height_range_m": [
+            5.31357065,
+            5.3841968
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_1",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.03179307729263034,
+          "sampled_contact_volume_m3": 0.0012764699522162736,
+          "peak_z_m_and_xy_bounds_m": [
+            10.399378010200001,
+            -0.360000014,
+            -19.585322491,
+            0.360000014,
+            -19.531000137
+          ],
+          "observed_height_range_m": [
+            10.354077844234746,
+            10.4037790182
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_2",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.0489028480805623,
+          "sampled_contact_volume_m3": 0.0029512915355202804,
+          "peak_z_m_and_xy_bounds_m": [
+            10.5437641917,
+            -0.360000014,
+            -19.444602942,
+            0.360000014,
+            -19.350999832
+          ],
+          "observed_height_range_m": [
+            10.4595230817,
+            10.5584405428
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_3",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.03155079056177933,
+          "sampled_contact_volume_m3": 0.0025509530097289888,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7079644522,
+            -0.360000014,
+            -19.233698324,
+            0.360000014,
+            -19.170999527
+          ],
+          "observed_height_range_m": [
+            10.6139139009,
+            10.712490909164403
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_4",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.04858931345098125,
+          "sampled_contact_volume_m3": 0.002951981699746245,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7831403163,
+            -0.360000014,
+            -19.084345456,
+            0.360000014,
+            -18.990999222
+          ],
+          "observed_height_range_m": [
+            10.7682800388,
+            10.867026635436126
+          ]
+        }
+      ],
+      "doorway_course_bearings": [
+        {
+          "host": "portal_0_lintel_09",
+          "section_m": 12.628,
+          "projected_new_stone_m2": 3.722035237176813,
+          "overlap_m2": 3.7220352371768124,
+          "coverage": 0.9999999999999999
+        },
+        {
+          "host": "bhadra_portal_cap_0",
+          "section_m": 14.081,
+          "projected_new_stone_m2": 0.6193803319440073,
+          "overlap_m2": 0.6193803319440073,
+          "coverage": 1.0
+        }
+      ],
+      "feet_classified_contacts": [
+        {
+          "insert": "south_jamb_4_right_foot",
+          "host": "portal_0_jamb_4_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029692137526027233,
+          "contact_volume_m3": 0.002226686709676944,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_4_left_foot",
+          "host": "portal_0_jamb_4_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029692137526027233,
+          "contact_volume_m3": 0.002226686709676944,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_3_right_foot",
+          "host": "portal_0_jamb_3_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.00296916606581651,
+          "contact_volume_m3": 0.002226650948178471,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_3_left_foot",
+          "host": "portal_0_jamb_3_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.00296916606581651,
+          "contact_volume_m3": 0.002226650948178471,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_2_right_foot",
+          "host": "portal_0_jamb_2_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029691116472897196,
+          "contact_volume_m3": 0.002226610138381514,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_2_left_foot",
+          "host": "portal_0_jamb_2_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029691116472897196,
+          "contact_volume_m3": 0.002226610138381514,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_1_right_foot",
+          "host": "portal_0_jamb_1_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029690662854790686,
+          "contact_volume_m3": 0.002226576120439621,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_1_left_foot",
+          "host": "portal_0_jamb_1_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029690662854790686,
+          "contact_volume_m3": 0.002226576120439621,
+          "peak_contact_height_m": 5.477693153869632
+        }
+      ],
+      "passage": {
+        "first_carved_head_contact_bracket_m": [
+          10.277500000000014,
+          10.278000000000015
+        ],
+        "structural_wall_slot_top_bracket_m": [
+          11.3049,
+          11.3051
+        ],
+        "minimum_centred_width_m": 2.6099998999999996,
+        "verified_clear_strip_width_m": 2.6,
+        "tested_radial_extent_to_sanctum_axis_m": [
+          0.0,
+          20.12
+        ],
+        "clear_horizontal_sections": 129,
+        "maximum_occupied_area_below_head_in_test_strip_m2": 0.0
+      },
+      "devakostha": {
+        "internal_contacts": [
+          {
+            "a": "right-fluted-facing",
+            "b": "right-pilaster",
+            "class": "carved facing bed",
+            "max_m2": 0.007474097126848682,
+            "integrated_m3": 0.015305818452673443,
+            "sampled_height_m": [
+              16.860926,
+              18.996840999999996
+            ],
+            "peak_section": {
+              "height_m": 16.865232499999998,
+              "xy_bounds_m": [
+                1.399999976,
+                -18.172930681,
+                1.613999963,
+                -18.138000488
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "right-jamb",
+            "class": "side rebate",
+            "max_m2": 0.08832998254197601,
+            "integrated_m3": 0.06207340757968312,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.243999481,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.26879848564199016,
+            "integrated_m3": 0.0005377992263929749,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.415842000000005
+            ],
+            "peak_section": {
+              "height_m": 19.414841623779303,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.218467251,
+                1.639489129,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "lining",
+            "class": "rear pilaster return",
+            "max_m2": 0.06905795075598789,
+            "integrated_m3": 0.07678020904837382,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.33703456601778603,
+            "integrated_m3": 0.00943755346251048,
+            "sampled_height_m": [
+              16.51792526245118,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.53192613122559,
+              "xy_bounds_m": [
+                1.28369069,
+                -18.235637125,
+                1.730309279,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.224170592838065,
+            "integrated_m3": 0.006052701782637879,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 19.427341461181648,
+              "xy_bounds_m": [
+                1.065614889,
+                -18.224300474,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "lining",
+            "class": "rear reveal return",
+            "max_m2": 0.16365788785996713,
+            "integrated_m3": 0.47387809924558905,
+            "sampled_height_m": [
+              16.516926,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                1.049999952,
+                -18.013000488,
+                1.396000028,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.21966929203868424,
+            "integrated_m3": 0.006370629138413309,
+            "sampled_height_m": [
+              16.516926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531426500000002,
+              "xy_bounds_m": [
+                1.079565439,
+                -18.243999481,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-fluted-facing",
+            "b": "left-pilaster",
+            "class": "carved facing bed",
+            "max_m2": 0.007474097126388931,
+            "integrated_m3": 0.015305818452674973,
+            "sampled_height_m": [
+              16.860926,
+              18.996840999999996
+            ],
+            "peak_section": {
+              "height_m": 16.865232499999998,
+              "xy_bounds_m": [
+                -1.613999963,
+                -18.172930681,
+                -1.399999976,
+                -18.138000488
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "left-jamb",
+            "class": "side rebate",
+            "max_m2": 0.08832998254197601,
+            "integrated_m3": 0.06207340757968312,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.243999481,
+                -1.274999976,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.26879848564199016,
+            "integrated_m3": 0.0005377992263929749,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.415842000000005
+            ],
+            "peak_section": {
+              "height_m": 19.414841623779303,
+              "xy_bounds_m": [
+                -1.639489129,
+                -18.218467251,
+                -1.274999976,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "lining",
+            "class": "rear pilaster return",
+            "max_m2": 0.06905795075598789,
+            "integrated_m3": 0.07678020904837382,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                -1.274999976,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.33703456601778603,
+            "integrated_m3": 0.00943755346251048,
+            "sampled_height_m": [
+              16.51792526245118,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.53192613122559,
+              "xy_bounds_m": [
+                -1.730309279,
+                -18.235637125,
+                -1.28369069,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.22377381724938022,
+            "integrated_m3": 0.006041988672222569,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 19.427341461181648,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.224300474,
+                -1.065614889,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "lining",
+            "class": "rear reveal return",
+            "max_m2": 0.16365788785996713,
+            "integrated_m3": 0.47387809924558905,
+            "sampled_height_m": [
+              16.516926,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.013000488,
+                -1.049999952,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.22035669181839262,
+            "integrated_m3": 0.006390564419424629,
+            "sampled_height_m": [
+              16.516926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531426500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.243999481,
+                -1.079565439,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "receiving-frieze",
+            "b": "receiving-courses",
+            "class": "applied carving bed",
+            "max_m2": 0.11545352851540716,
+            "integrated_m3": 0.011990599192507804,
+            "sampled_height_m": [
+              19.59984207153321,
+              19.70984077453614
+            ],
+            "peak_section": {
+              "height_m": 19.661188,
+              "xy_bounds_m": [
+                -1.549999952,
+                -18.225999832,
+                1.549999952,
+                -18.187000275
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "lining",
+            "class": "rebated stone bed",
+            "max_m2": 1.344264787407994,
+            "integrated_m3": 0.033606106888878974,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 19.426341056823738,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 1.3442647874079938,
+            "integrated_m3": 0.04301781746183986,
+            "sampled_height_m": [
+              16.513926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.529926500000002,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          }
+        ],
+        "retained_host_contacts": [
+          {
+            "a": "right-pilaster",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.03201522747102163,
+            "integrated_m3": 0.05679210609472038,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -17.549999237,
+                1.738999963,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.012455759843946689,
+            "integrated_m3": 0.03608986591899497,
+            "sampled_height_m": [
+              16.516926,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                1.049999952,
+                -17.549999237,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.0038571724796889304,
+            "integrated_m3": 0.0004164501606242888,
+            "sampled_height_m": [
+              19.232737,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 19.2490715,
+              "xy_bounds_m": [
+                1.049391072,
+                -17.769737244,
+                1.064473629,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.03201522747102163,
+            "integrated_m3": 0.05679210609472038,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.738999963,
+                -17.549999237,
+                -1.274999976,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.012455759843946687,
+            "integrated_m3": 0.03608986591899497,
+            "sampled_height_m": [
+              16.516926,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -17.549999237,
+                -1.049999952,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.0038571724796889304,
+            "integrated_m3": 0.0004164501606242888,
+            "sampled_height_m": [
+              19.232737,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 19.2490715,
+              "xy_bounds_m": [
+                -1.064473629,
+                -17.769737244,
+                -1.049391072,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.23763027304199008,
+            "integrated_m3": 0.1141554071783639,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.906841
+            ],
+            "peak_section": {
+              "height_m": 19.874341,
+              "xy_bounds_m": [
+                -1.722000003,
+                -17.549999237,
+                1.722000003,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.859459211073148,
+            "integrated_m3": 0.3392190329751125,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.906841
+            ],
+            "peak_section": {
+              "height_m": 19.8374995,
+              "xy_bounds_m": [
+                -1.089473724,
+                -18.036842346,
+                1.089473724,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.028415228361989966,
+            "integrated_m3": 0.08311212385929463,
+            "sampled_height_m": [
+              16.513926000000005,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 17.97638343304444,
+              "xy_bounds_m": [
+                -1.421000004,
+                -17.549999237,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.6528362857807508,
+            "integrated_m3": 1.0736576239516786,
+            "sampled_height_m": [
+              16.513926,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 19.335788933044437,
+              "xy_bounds_m": [
+                -1.064473629,
+                -18.011842728,
+                1.064473629,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "pedestal",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.23935523105300005,
+            "integrated_m3": 0.11043128291476262,
+            "sampled_height_m": [
+              16.071926116943366,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.174426,
+              "xy_bounds_m": [
+                -1.7345,
+                -17.549999237,
+                1.7345,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "pedestal",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.4379721080937481,
+            "integrated_m3": 0.20759916599061143,
+            "sampled_height_m": [
+              16.071926116943366,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.399926,
+              "xy_bounds_m": [
+                -0.949473679,
+                -17.896842957,
+                0.949473679,
+                -17.4810009
+              ]
+            }
+          }
+        ],
+        "pedestal_footprint_m2": 1.707956157178442,
+        "pedestal_bearing_m2": 0.5357512296507831,
+        "intentional_pedestal_overhang_m2": 1.172204927527659,
+        "rear_bearing_width_m": 3.28,
+        "air": {
+          "opening_z_m": [
+            16.545926116943367,
+            19.41384127807618
+          ],
+          "clear_height_m": 2.8679151611328138,
+          "mouth_reference_outward_m": 18.224,
+          "mouth_width_range_m": [
+            2.3474135482196044,
+            2.4225921205979546
+          ],
+          "axis_depth_range_m": [
+            0.2109995100000006,
+            0.2109995100000006
+          ],
+          "connected_air_volume_m3": 1.3574252444150776,
+          "coarser_integral_m3": 1.3574254716787384,
+          "volume_resolution_delta_m3": 2.272636607791867e-07,
+          "clear_prism_xyz_m": [
+            2.07,
+            0.189,
+            2.8679151611328138
+          ],
+          "maximum_test_prism_obstruction_m2": 0.0,
+          "sections_checked": 861
+        }
+      }
+    },
+    "9315a521c7d241f4378678b31ab5022251e671313893e9e6dc189b96028c2a27": {
+      "evaluated_in": "H1",
+      "doorway_contact_cuts": 401769,
+      "doorway_classified_contacts": [
+        {
+          "insert": "south_complete_band_1",
+          "contact_with": "portal_0_jamb_1_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.042265587152999315,
+          "sampled_contact_volume_m3": 0.022399700275982218,
+          "peak_z_m_and_xy_bounds_m": [
+            10.305158070800001,
+            -1.509500027,
+            -19.545,
+            1.509500027,
+            -19.531000137
+          ],
+          "observed_height_range_m": [
+            6.243000242599921,
+            10.403731008000001
+          ]
+        },
+        {
+          "insert": "south_complete_band_2",
+          "contact_with": "portal_0_jamb_2_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.049238484785994865,
+          "sampled_contact_volume_m3": 0.023783384894360913,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4615732846,
+            -1.75849998,
+            -19.36499997,
+            1.75849998,
+            -19.350999832
+          ],
+          "observed_height_range_m": [
+            6.243006215699921,
+            10.558111008000001
+          ]
+        },
+        {
+          "insert": "south_complete_band_3",
+          "contact_with": "portal_0_jamb_3_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.05621192933893581,
+          "sampled_contact_volume_m3": 0.025167244288533133,
+          "peak_z_m_and_xy_bounds_m": [
+            10.615124999999999,
+            -2.007499933,
+            -19.185000008,
+            2.007499933,
+            -19.170999527
+          ],
+          "observed_height_range_m": [
+            6.243003510899921,
+            10.7124909091644
+          ]
+        },
+        {
+          "insert": "south_complete_band_4",
+          "contact_with": "portal_0_jamb_4_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.06318541650901624,
+          "sampled_contact_volume_m3": 0.026551073656831778,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7682800388,
+            -2.256500006,
+            -19.004999979,
+            2.256500006,
+            -18.990999222
+          ],
+          "observed_height_range_m": [
+            6.243008920499921,
+            10.866870771336123
+          ]
+        },
+        {
+          "insert": "south_complete_band_5",
+          "contact_with": "portal_0_jamb_5_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.06793248047112078,
+          "sampled_contact_volume_m3": 0.022577762968759997,
+          "peak_z_m_and_xy_bounds_m": [
+            10.9271152482,
+            -2.426300049,
+            -18.825000016,
+            2.426300049,
+            -18.811000824
+          ],
+          "observed_height_range_m": [
+            6.243006328399921,
+            10.972448790276491
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000205200005,
+          "sampled_contact_volume_m3": 0.0013894713743142536,
+          "peak_z_m_and_xy_bounds_m": [
+            10.8739482212,
+            -0.360000014,
+            -19.103999978,
+            0.360000014,
+            -19.004999979
+          ],
+          "observed_height_range_m": [
+            10.8691197007,
+            10.889838839000001
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000205200005,
+          "sampled_contact_volume_m3": 0.0014294815907670165,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7499105,
+            -0.360000014,
+            -19.103999978,
+            0.360000014,
+            -19.004999979
+          ],
+          "observed_height_range_m": [
+            10.742639700700002,
+            10.766501530500001
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.02304029321601255,
+          "sampled_contact_volume_m3": 0.0029981269371480504,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7545938163,
+            -0.360000014,
+            -19.004999979,
+            0.360000014,
+            -18.972999573
+          ],
+          "observed_height_range_m": [
+            10.752359592800001,
+            10.8833294362
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001524683683783648,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7192868093,
+            -0.360000014,
+            -19.284000008,
+            0.360000014,
+            -19.185000008
+          ],
+          "observed_height_range_m": [
+            10.7147397007,
+            10.73818285
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001459748028175134,
+          "peak_z_m_and_xy_bounds_m": [
+            10.594282,
+            -0.360000014,
+            -19.284000008,
+            0.360000014,
+            -19.185000008
+          ],
+          "observed_height_range_m": [
+            10.588259700700002,
+            10.6118400059
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.03178224483597445,
+          "sampled_contact_volume_m3": 0.003148961482369038,
+          "peak_z_m_and_xy_bounds_m": [
+            10.727742926500001,
+            -0.360000014,
+            -19.185000008,
+            0.360000014,
+            -19.140858003
+          ],
+          "observed_height_range_m": [
+            10.5977725,
+            10.730506
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.0015246702696660023,
+          "peak_z_m_and_xy_bounds_m": [
+            10.565282213,
+            -0.360000014,
+            -19.46399997,
+            0.360000014,
+            -19.36499997
+          ],
+          "observed_height_range_m": [
+            10.5603597007,
+            10.584137557893177
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001336574939801041,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4447752801,
+            -0.360000014,
+            -19.46399997,
+            0.360000014,
+            -19.36499997
+          ],
+          "observed_height_range_m": [
+            10.434489500000002,
+            10.457322714541071
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.038903497992912726,
+          "sampled_contact_volume_m3": 0.00279565580378843,
+          "peak_z_m_and_xy_bounds_m": [
+            10.5730814019,
+            -0.360000014,
+            -19.36499997,
+            0.360000014,
+            -19.310967336
+          ],
+          "observed_height_range_m": [
+            10.444477,
+            10.5769807199
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_1_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.0712800510120009,
+          "sampled_contact_volume_m3": 0.0015246833141921957,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4107003673,
+            -0.360000014,
+            -19.644000067,
+            0.360000014,
+            -19.545
+          ],
+          "observed_height_range_m": [
+            10.405970910099999,
+            10.429476005534253
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_1_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.033212227531586584,
+          "sampled_contact_volume_m3": 0.0011688737857781443,
+          "peak_z_m_and_xy_bounds_m": [
+            10.419156597199999,
+            -0.360000014,
+            -19.544510747,
+            0.360000014,
+            -19.498382655
+          ],
+          "observed_height_range_m": [
+            10.354736801134742,
+            10.422634
+          ]
+        },
+        {
+          "insert": "south_complete_frieze_1",
+          "contact_with": "portal_0_lintel_03",
+          "class": "rebated lintel fascia",
+          "peak_contact_section_m2": 0.08383512315220917,
+          "sampled_contact_volume_m3": 0.032276518575932965,
+          "peak_z_m_and_xy_bounds_m": [
+            11.443042,
+            -2.619999886,
+            -18.924000016,
+            2.619999886,
+            -18.908000946
+          ],
+          "observed_height_range_m": [
+            11.428205367117371,
+            11.8107947862
+          ]
+        },
+        {
+          "insert": "south_complete_frieze_2",
+          "contact_with": "portal_0_lintel_06",
+          "class": "rebated lintel fascia",
+          "peak_contact_section_m2": 0.08384421979180275,
+          "sampled_contact_volume_m3": 0.032908849871476284,
+          "peak_z_m_and_xy_bounds_m": [
+            11.990728696017372,
+            -2.619999886,
+            -19.013999997,
+            2.619999886,
+            -18.997999191
+          ],
+          "observed_height_range_m": [
+            11.990728696017372,
+            12.380771317521756
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "bhadra_portal_cap_0",
+          "class": "concealed upper bearing beneath the retained cap",
+          "peak_contact_section_m2": 0.6193803319440073,
+          "sampled_contact_volume_m3": 0.001858140995832092,
+          "peak_z_m_and_xy_bounds_m": [
+            14.0803381,
+            -2.789999962,
+            -18.504999161,
+            2.789999962,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            14.0803381,
+            14.0826619
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "access_facade_0",
+          "class": "shallow rear bed in the retained portal fascia",
+          "peak_contact_section_m2": 0.1450854441039392,
+          "sampled_contact_volume_m3": 0.2037622103746878,
+          "peak_z_m_and_xy_bounds_m": [
+            14.041296899999999,
+            -2.789999962,
+            -18.420000076,
+            2.789999962,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            12.628705158786776,
+            14.0777031
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "portal_0_lintel_09",
+          "class": "lower bearing on the retained lintel",
+          "peak_contact_section_m2": 3.7190272084543845,
+          "sampled_contact_volume_m3": 0.024534753756377887,
+          "peak_z_m_and_xy_bounds_m": [
+            12.627578158786774,
+            -2.767788869,
+            -19.065839942,
+            2.767788869,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            12.627578158786774,
+            12.633000202178955
+          ]
+        },
+        {
+          "insert": "south_complete_threshold_left",
+          "contact_with": "portal_0_02_threshold_2",
+          "class": "retained sill flank below the tread",
+          "peak_contact_section_m2": 0.017479463743024965,
+          "sampled_contact_volume_m3": 0.0012204033159992885,
+          "peak_z_m_and_xy_bounds_m": [
+            5.323577800000001,
+            -2.539999962,
+            -19.320000013,
+            -1.620000005,
+            -19.301000595
+          ],
+          "observed_height_range_m": [
+            5.31357065,
+            5.3841968
+          ]
+        },
+        {
+          "insert": "south_complete_threshold_right",
+          "contact_with": "portal_0_02_threshold_2",
+          "class": "retained sill flank below the tread",
+          "peak_contact_section_m2": 0.017479463743024965,
+          "sampled_contact_volume_m3": 0.0012204033159992885,
+          "peak_z_m_and_xy_bounds_m": [
+            5.323577800000001,
+            1.620000005,
+            -19.320000013,
+            2.539999962,
+            -19.301000595
+          ],
+          "observed_height_range_m": [
+            5.31357065,
+            5.3841968
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_1",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.03179307729263034,
+          "sampled_contact_volume_m3": 0.0012764699522164102,
+          "peak_z_m_and_xy_bounds_m": [
+            10.399378010200001,
+            -0.360000014,
+            -19.585322491,
+            0.360000014,
+            -19.531000137
+          ],
+          "observed_height_range_m": [
+            10.354077844234743,
+            10.4037790182
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_2",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.0489028480805623,
+          "sampled_contact_volume_m3": 0.0029512915355202804,
+          "peak_z_m_and_xy_bounds_m": [
+            10.5437641917,
+            -0.360000014,
+            -19.444602942,
+            0.360000014,
+            -19.350999832
+          ],
+          "observed_height_range_m": [
+            10.4595230817,
+            10.5584405428
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_3",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.03155079056177933,
+          "sampled_contact_volume_m3": 0.0025509530097247842,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7079644522,
+            -0.360000014,
+            -19.233698324,
+            0.360000014,
+            -19.170999527
+          ],
+          "observed_height_range_m": [
+            10.6139139009,
+            10.7124909091644
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_4",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.04858931345098125,
+          "sampled_contact_volume_m3": 0.002951981699746093,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7831403163,
+            -0.360000014,
+            -19.084345456,
+            0.360000014,
+            -18.990999222
+          ],
+          "observed_height_range_m": [
+            10.7682800388,
+            10.867026635436122
+          ]
+        }
+      ],
+      "doorway_course_bearings": [
+        {
+          "host": "portal_0_lintel_09",
+          "section_m": 12.628,
+          "projected_new_stone_m2": 3.722035237176813,
+          "overlap_m2": 3.7220352371768124,
+          "coverage": 0.9999999999999999
+        },
+        {
+          "host": "bhadra_portal_cap_0",
+          "section_m": 14.081,
+          "projected_new_stone_m2": 0.6193803319440073,
+          "overlap_m2": 0.6193803319440073,
+          "coverage": 1.0
+        }
+      ],
+      "feet_classified_contacts": [
+        {
+          "insert": "south_jamb_4_right_foot",
+          "host": "portal_0_jamb_4_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029692137526027233,
+          "contact_volume_m3": 0.00222668670967696,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_4_left_foot",
+          "host": "portal_0_jamb_4_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029692137526027233,
+          "contact_volume_m3": 0.00222668670967696,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_3_right_foot",
+          "host": "portal_0_jamb_3_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.00296916606581651,
+          "contact_volume_m3": 0.0022266509481784864,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_3_left_foot",
+          "host": "portal_0_jamb_3_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.00296916606581651,
+          "contact_volume_m3": 0.0022266509481784864,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_2_right_foot",
+          "host": "portal_0_jamb_2_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029691116472897196,
+          "contact_volume_m3": 0.00222661013838153,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_2_left_foot",
+          "host": "portal_0_jamb_2_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029691116472897196,
+          "contact_volume_m3": 0.00222661013838153,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_1_right_foot",
+          "host": "portal_0_jamb_1_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029690662854790686,
+          "contact_volume_m3": 0.002226576120439637,
+          "peak_contact_height_m": 5.4776931538696285
+        },
+        {
+          "insert": "south_jamb_1_left_foot",
+          "host": "portal_0_jamb_1_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029690662854790686,
+          "contact_volume_m3": 0.002226576120439637,
+          "peak_contact_height_m": 5.4776931538696285
+        }
+      ],
+      "passage": {
+        "first_carved_head_contact_bracket_m": [
+          10.277500000000014,
+          10.278000000000015
+        ],
+        "structural_wall_slot_top_bracket_m": [
+          11.3049,
+          11.3051
+        ],
+        "minimum_centred_width_m": 2.6099998999999996,
+        "verified_clear_strip_width_m": 2.6,
+        "tested_radial_extent_to_sanctum_axis_m": [
+          0.0,
+          20.12
+        ],
+        "clear_horizontal_sections": 129,
+        "maximum_occupied_area_below_head_in_test_strip_m2": 0.0
+      },
+      "devakostha": {
+        "internal_contacts": [
+          {
+            "a": "right-fluted-facing",
+            "b": "right-pilaster",
+            "class": "carved facing bed",
+            "max_m2": 0.007474097126848682,
+            "integrated_m3": 0.015305818452673443,
+            "sampled_height_m": [
+              16.860926,
+              18.996840999999996
+            ],
+            "peak_section": {
+              "height_m": 16.865232499999998,
+              "xy_bounds_m": [
+                1.399999976,
+                -18.172930681,
+                1.613999963,
+                -18.138000488
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "right-jamb",
+            "class": "side rebate",
+            "max_m2": 0.08832998254197601,
+            "integrated_m3": 0.06207340757968281,
+            "sampled_height_m": [
+              16.517925262451183,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.243999481,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.26879848564199016,
+            "integrated_m3": 0.00053779922639202,
+            "sampled_height_m": [
+              19.413841247558604,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.414841623779303,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.218467251,
+                1.639489129,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "lining",
+            "class": "rear pilaster return",
+            "max_m2": 0.06905795075598789,
+            "integrated_m3": 0.07678020904837358,
+            "sampled_height_m": [
+              16.517925262451183,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.33703456601778603,
+            "integrated_m3": 0.009437553462509282,
+            "sampled_height_m": [
+              16.51792526245118,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.53192613122559,
+              "xy_bounds_m": [
+                1.28369069,
+                -18.235637125,
+                1.730309279,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.224170592838065,
+            "integrated_m3": 0.006052701782637879,
+            "sampled_height_m": [
+              19.413841247558604,
+              19.440841674804698
+            ],
+            "peak_section": {
+              "height_m": 19.42734146118165,
+              "xy_bounds_m": [
+                1.065614889,
+                -18.224300474,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "lining",
+            "class": "rear reveal return",
+            "max_m2": 0.16365788785996713,
+            "integrated_m3": 0.4738780992455896,
+            "sampled_height_m": [
+              16.516926,
+              19.43884086608888
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                1.049999952,
+                -18.013000488,
+                1.396000028,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.21966929203868424,
+            "integrated_m3": 0.006370629138413309,
+            "sampled_height_m": [
+              16.516926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531426500000002,
+              "xy_bounds_m": [
+                1.079565439,
+                -18.243999481,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-fluted-facing",
+            "b": "left-pilaster",
+            "class": "carved facing bed",
+            "max_m2": 0.007474097126388931,
+            "integrated_m3": 0.015305818452674973,
+            "sampled_height_m": [
+              16.860926,
+              18.996840999999996
+            ],
+            "peak_section": {
+              "height_m": 16.865232499999998,
+              "xy_bounds_m": [
+                -1.613999963,
+                -18.172930681,
+                -1.399999976,
+                -18.138000488
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "left-jamb",
+            "class": "side rebate",
+            "max_m2": 0.08832998254197601,
+            "integrated_m3": 0.06207340757968281,
+            "sampled_height_m": [
+              16.517925262451183,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.243999481,
+                -1.274999976,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.26879848564199016,
+            "integrated_m3": 0.00053779922639202,
+            "sampled_height_m": [
+              19.413841247558604,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.414841623779303,
+              "xy_bounds_m": [
+                -1.639489129,
+                -18.218467251,
+                -1.274999976,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "lining",
+            "class": "rear pilaster return",
+            "max_m2": 0.06905795075598789,
+            "integrated_m3": 0.07678020904837358,
+            "sampled_height_m": [
+              16.517925262451183,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                -1.274999976,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.33703456601778603,
+            "integrated_m3": 0.009437553462509282,
+            "sampled_height_m": [
+              16.51792526245118,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.53192613122559,
+              "xy_bounds_m": [
+                -1.730309279,
+                -18.235637125,
+                -1.28369069,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.22377381724938022,
+            "integrated_m3": 0.006041988672222569,
+            "sampled_height_m": [
+              19.413841247558604,
+              19.440841674804698
+            ],
+            "peak_section": {
+              "height_m": 19.42734146118165,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.224300474,
+                -1.065614889,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "lining",
+            "class": "rear reveal return",
+            "max_m2": 0.16365788785996713,
+            "integrated_m3": 0.4738780992455896,
+            "sampled_height_m": [
+              16.516926,
+              19.43884086608888
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.013000488,
+                -1.049999952,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.22035669181839262,
+            "integrated_m3": 0.006390564419424629,
+            "sampled_height_m": [
+              16.516926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531426500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.243999481,
+                -1.079565439,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "receiving-frieze",
+            "b": "receiving-courses",
+            "class": "applied carving bed",
+            "max_m2": 0.11545352851540716,
+            "integrated_m3": 0.011990599192503053,
+            "sampled_height_m": [
+              19.599842071533217,
+              19.70984077453614
+            ],
+            "peak_section": {
+              "height_m": 19.661188,
+              "xy_bounds_m": [
+                -1.549999952,
+                -18.225999832,
+                1.549999952,
+                -18.187000275
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "lining",
+            "class": "rebated stone bed",
+            "max_m2": 1.344264787407994,
+            "integrated_m3": 0.033606106888878974,
+            "sampled_height_m": [
+              19.413841247558604,
+              19.438840866088878
+            ],
+            "peak_section": {
+              "height_m": 19.42634105682374,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 1.3442647874079938,
+            "integrated_m3": 0.04301781746183986,
+            "sampled_height_m": [
+              16.513926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.529926500000002,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          }
+        ],
+        "retained_host_contacts": [
+          {
+            "a": "right-pilaster",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.03201522747102163,
+            "integrated_m3": 0.05679210609472027,
+            "sampled_height_m": [
+              16.517925262451183,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -17.549999237,
+                1.738999963,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.012455759843946689,
+            "integrated_m3": 0.03608986591899501,
+            "sampled_height_m": [
+              16.516926,
+              19.4408416748047
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                1.049999952,
+                -17.549999237,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.0038571724796889304,
+            "integrated_m3": 0.00041645016062429464,
+            "sampled_height_m": [
+              19.232737,
+              19.4408416748047
+            ],
+            "peak_section": {
+              "height_m": 19.2490715,
+              "xy_bounds_m": [
+                1.049391072,
+                -17.769737244,
+                1.064473629,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.03201522747102163,
+            "integrated_m3": 0.05679210609472027,
+            "sampled_height_m": [
+              16.517925262451183,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.738999963,
+                -17.549999237,
+                -1.274999976,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.012455759843946687,
+            "integrated_m3": 0.03608986591899501,
+            "sampled_height_m": [
+              16.516926,
+              19.4408416748047
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -17.549999237,
+                -1.049999952,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.0038571724796889304,
+            "integrated_m3": 0.00041645016062429464,
+            "sampled_height_m": [
+              19.232737,
+              19.4408416748047
+            ],
+            "peak_section": {
+              "height_m": 19.2490715,
+              "xy_bounds_m": [
+                -1.064473629,
+                -17.769737244,
+                -1.049391072,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.23763027304199008,
+            "integrated_m3": 0.11415540717836307,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.906841
+            ],
+            "peak_section": {
+              "height_m": 19.874341,
+              "xy_bounds_m": [
+                -1.722000003,
+                -17.549999237,
+                1.722000003,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.859459211073148,
+            "integrated_m3": 0.33921903297510975,
+            "sampled_height_m": [
+              19.413841247558604,
+              19.906841
+            ],
+            "peak_section": {
+              "height_m": 19.8374995,
+              "xy_bounds_m": [
+                -1.089473724,
+                -18.036842346,
+                1.089473724,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.028415228361989966,
+            "integrated_m3": 0.08311212385929473,
+            "sampled_height_m": [
+              16.513926,
+              19.438840866088878
+            ],
+            "peak_section": {
+              "height_m": 17.97638343304444,
+              "xy_bounds_m": [
+                -1.421000004,
+                -17.549999237,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.6528362857807508,
+            "integrated_m3": 1.0736576239516809,
+            "sampled_height_m": [
+              16.513926,
+              19.43884086608888
+            ],
+            "peak_section": {
+              "height_m": 19.33578893304444,
+              "xy_bounds_m": [
+                -1.064473629,
+                -18.011842728,
+                1.064473629,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "pedestal",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.23935523105300005,
+            "integrated_m3": 0.11043128291476179,
+            "sampled_height_m": [
+              16.071926116943374,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.174426,
+              "xy_bounds_m": [
+                -1.7345,
+                -17.549999237,
+                1.7345,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "pedestal",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.4379721080937481,
+            "integrated_m3": 0.20759916599060985,
+            "sampled_height_m": [
+              16.071926116943374,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.399926,
+              "xy_bounds_m": [
+                -0.949473679,
+                -17.896842957,
+                0.949473679,
+                -17.4810009
+              ]
+            }
+          }
+        ],
+        "pedestal_footprint_m2": 1.707956157178442,
+        "pedestal_bearing_m2": 0.5357512296507831,
+        "intentional_pedestal_overhang_m2": 1.172204927527659,
+        "rear_bearing_width_m": 3.28,
+        "air": {
+          "opening_z_m": [
+            16.545926116943367,
+            19.41384127807618
+          ],
+          "clear_height_m": 2.8679151611328138,
+          "mouth_reference_outward_m": 18.224,
+          "mouth_width_range_m": [
+            2.3474135482196044,
+            2.4225921205979546
+          ],
+          "axis_depth_range_m": [
+            0.2109995100000006,
+            0.2109995100000006
+          ],
+          "connected_air_volume_m3": 1.3574252444150776,
+          "coarser_integral_m3": 1.3574254716787384,
+          "volume_resolution_delta_m3": 2.272636607791867e-07,
+          "clear_prism_xyz_m": [
+            2.07,
+            0.189,
+            2.8679151611328138
+          ],
+          "maximum_test_prism_obstruction_m2": 0.0,
+          "sections_checked": 861
+        }
+      }
+    },
+    "59da3feccef3b8bbbabb36c44c9a476bf7161fcc379dd813f4963a5f18a1c48a": {
+      "evaluated_in": "H1",
+      "doorway_contact_cuts": 401769,
+      "doorway_classified_contacts": [
+        {
+          "insert": "south_complete_band_1",
+          "contact_with": "portal_0_jamb_1_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.042265587152999315,
+          "sampled_contact_volume_m3": 0.022399700275982194,
+          "peak_z_m_and_xy_bounds_m": [
+            10.305158070800001,
+            -1.509500027,
+            -19.545,
+            1.509500027,
+            -19.531000137
+          ],
+          "observed_height_range_m": [
+            6.243000242599925,
+            10.403731008000001
+          ]
+        },
+        {
+          "insert": "south_complete_band_2",
+          "contact_with": "portal_0_jamb_2_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.049238484785994865,
+          "sampled_contact_volume_m3": 0.023783384894360885,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4615732846,
+            -1.75849998,
+            -19.36499997,
+            1.75849998,
+            -19.350999832
+          ],
+          "observed_height_range_m": [
+            6.243006215699925,
+            10.558111008000001
+          ]
+        },
+        {
+          "insert": "south_complete_band_3",
+          "contact_with": "portal_0_jamb_3_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.05621192933893581,
+          "sampled_contact_volume_m3": 0.025167244288533407,
+          "peak_z_m_and_xy_bounds_m": [
+            10.615124999999999,
+            -2.007499933,
+            -19.185000008,
+            2.007499933,
+            -19.170999527
+          ],
+          "observed_height_range_m": [
+            6.243003510899925,
+            10.712490909164403
+          ]
+        },
+        {
+          "insert": "south_complete_band_4",
+          "contact_with": "portal_0_jamb_4_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.06318541650901624,
+          "sampled_contact_volume_m3": 0.02655107365683209,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7682800388,
+            -2.256500006,
+            -19.004999979,
+            2.256500006,
+            -18.990999222
+          ],
+          "observed_height_range_m": [
+            6.243008920499925,
+            10.866870771336128
+          ]
+        },
+        {
+          "insert": "south_complete_band_5",
+          "contact_with": "portal_0_jamb_5_stone",
+          "class": "mitred facing bed",
+          "peak_contact_section_m2": 0.06793248047112078,
+          "sampled_contact_volume_m3": 0.022577762968760337,
+          "peak_z_m_and_xy_bounds_m": [
+            10.9271152482,
+            -2.426300049,
+            -18.825000016,
+            2.426300049,
+            -18.811000824
+          ],
+          "observed_height_range_m": [
+            6.243006328399925,
+            10.972448790276495
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000205200005,
+          "sampled_contact_volume_m3": 0.0013894713743142536,
+          "peak_z_m_and_xy_bounds_m": [
+            10.8739482212,
+            -0.360000014,
+            -19.103999978,
+            0.360000014,
+            -19.004999979
+          ],
+          "observed_height_range_m": [
+            10.8691197007,
+            10.889838839000001
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000205200005,
+          "sampled_contact_volume_m3": 0.0014294815907670165,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7499105,
+            -0.360000014,
+            -19.103999978,
+            0.360000014,
+            -19.004999979
+          ],
+          "observed_height_range_m": [
+            10.742639700700002,
+            10.766501530500001
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_4_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.02304029321601255,
+          "sampled_contact_volume_m3": 0.0029981269371480504,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7545938163,
+            -0.360000014,
+            -19.004999979,
+            0.360000014,
+            -18.972999573
+          ],
+          "observed_height_range_m": [
+            10.752359592800001,
+            10.8833294362
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001524683683783648,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7192868093,
+            -0.360000014,
+            -19.284000008,
+            0.360000014,
+            -19.185000008
+          ],
+          "observed_height_range_m": [
+            10.7147397007,
+            10.73818285
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001459748028175134,
+          "peak_z_m_and_xy_bounds_m": [
+            10.594282,
+            -0.360000014,
+            -19.284000008,
+            0.360000014,
+            -19.185000008
+          ],
+          "observed_height_range_m": [
+            10.588259700700002,
+            10.6118400059
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_3_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.03178224483597445,
+          "sampled_contact_volume_m3": 0.003148961482369038,
+          "peak_z_m_and_xy_bounds_m": [
+            10.727742926500001,
+            -0.360000014,
+            -19.185000008,
+            0.360000014,
+            -19.140858003
+          ],
+          "observed_height_range_m": [
+            10.5977725,
+            10.730506
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.0015246702696660023,
+          "peak_z_m_and_xy_bounds_m": [
+            10.565282213,
+            -0.360000014,
+            -19.46399997,
+            0.360000014,
+            -19.36499997
+          ],
+          "observed_height_range_m": [
+            10.5603597007,
+            10.584137557893177
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_fillet_0",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.07128000277200014,
+          "sampled_contact_volume_m3": 0.001336574939801041,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4447752801,
+            -0.360000014,
+            -19.46399997,
+            0.360000014,
+            -19.36499997
+          ],
+          "observed_height_range_m": [
+            10.434489500000002,
+            10.457322714541071
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_2_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.038903497992912726,
+          "sampled_contact_volume_m3": 0.00279565580378843,
+          "peak_z_m_and_xy_bounds_m": [
+            10.5730814019,
+            -0.360000014,
+            -19.36499997,
+            0.360000014,
+            -19.310967336
+          ],
+          "observed_height_range_m": [
+            10.444477,
+            10.5769807199
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_1_fillet_1",
+          "class": "concealed fillet behind centre frame",
+          "peak_contact_section_m2": 0.0712800510120009,
+          "sampled_contact_volume_m3": 0.0015246833141921957,
+          "peak_z_m_and_xy_bounds_m": [
+            10.4107003673,
+            -0.360000014,
+            -19.644000067,
+            0.360000014,
+            -19.545
+          ],
+          "observed_height_range_m": [
+            10.405970910099999,
+            10.429476005534253
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "portal_0_jamb_1_stone",
+          "class": "stepped blank-field backing",
+          "peak_contact_section_m2": 0.033212227531586584,
+          "sampled_contact_volume_m3": 0.0011688737857780596,
+          "peak_z_m_and_xy_bounds_m": [
+            10.419156597199999,
+            -0.360000014,
+            -19.544510747,
+            0.360000014,
+            -19.498382655
+          ],
+          "observed_height_range_m": [
+            10.354736801134747,
+            10.422634
+          ]
+        },
+        {
+          "insert": "south_complete_frieze_1",
+          "contact_with": "portal_0_lintel_03",
+          "class": "rebated lintel fascia",
+          "peak_contact_section_m2": 0.08383512315220917,
+          "sampled_contact_volume_m3": 0.032276518575932514,
+          "peak_z_m_and_xy_bounds_m": [
+            11.443042,
+            -2.619999886,
+            -18.924000016,
+            2.619999886,
+            -18.908000946
+          ],
+          "observed_height_range_m": [
+            11.428205367117377,
+            11.8107947862
+          ]
+        },
+        {
+          "insert": "south_complete_frieze_2",
+          "contact_with": "portal_0_lintel_06",
+          "class": "rebated lintel fascia",
+          "peak_contact_section_m2": 0.08384421979180275,
+          "sampled_contact_volume_m3": 0.032908849871476284,
+          "peak_z_m_and_xy_bounds_m": [
+            11.990728696017378,
+            -2.619999886,
+            -19.013999997,
+            2.619999886,
+            -18.997999191
+          ],
+          "observed_height_range_m": [
+            11.990728696017378,
+            12.38077131752176
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "bhadra_portal_cap_0",
+          "class": "concealed upper bearing beneath the retained cap",
+          "peak_contact_section_m2": 0.6193803319440073,
+          "sampled_contact_volume_m3": 0.001858140995832092,
+          "peak_z_m_and_xy_bounds_m": [
+            14.0803381,
+            -2.789999962,
+            -18.504999161,
+            2.789999962,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            14.0803381,
+            14.0826619
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "access_facade_0",
+          "class": "shallow rear bed in the retained portal fascia",
+          "peak_contact_section_m2": 0.1450854441039392,
+          "sampled_contact_volume_m3": 0.2037622103746873,
+          "peak_z_m_and_xy_bounds_m": [
+            14.041296899999999,
+            -2.789999962,
+            -18.420000076,
+            2.789999962,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            12.628705158786778,
+            14.0777031
+          ]
+        },
+        {
+          "insert": "south_complete_receiving_courses",
+          "contact_with": "portal_0_lintel_09",
+          "class": "lower bearing on the retained lintel",
+          "peak_contact_section_m2": 3.7190272084543845,
+          "sampled_contact_volume_m3": 0.02453475375637166,
+          "peak_z_m_and_xy_bounds_m": [
+            12.627578158786779,
+            -2.767788869,
+            -19.065839942,
+            2.767788869,
+            -18.3939991
+          ],
+          "observed_height_range_m": [
+            12.627578158786779,
+            12.633000202178959
+          ]
+        },
+        {
+          "insert": "south_complete_threshold_left",
+          "contact_with": "portal_0_02_threshold_2",
+          "class": "retained sill flank below the tread",
+          "peak_contact_section_m2": 0.017479463743024965,
+          "sampled_contact_volume_m3": 0.0012204033159992885,
+          "peak_z_m_and_xy_bounds_m": [
+            5.323577800000001,
+            -2.539999962,
+            -19.320000013,
+            -1.620000005,
+            -19.301000595
+          ],
+          "observed_height_range_m": [
+            5.31357065,
+            5.3841968
+          ]
+        },
+        {
+          "insert": "south_complete_threshold_right",
+          "contact_with": "portal_0_02_threshold_2",
+          "class": "retained sill flank below the tread",
+          "peak_contact_section_m2": 0.017479463743024965,
+          "sampled_contact_volume_m3": 0.0012204033159992885,
+          "peak_z_m_and_xy_bounds_m": [
+            5.323577800000001,
+            1.620000005,
+            -19.320000013,
+            2.539999962,
+            -19.301000595
+          ],
+          "observed_height_range_m": [
+            5.31357065,
+            5.3841968
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_1",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.03179307729263034,
+          "sampled_contact_volume_m3": 0.0012764699522162736,
+          "peak_z_m_and_xy_bounds_m": [
+            10.399378010200001,
+            -0.360000014,
+            -19.585322491,
+            0.360000014,
+            -19.531000137
+          ],
+          "observed_height_range_m": [
+            10.354077844234746,
+            10.4037790182
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_2",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.0489028480805623,
+          "sampled_contact_volume_m3": 0.0029512915355202804,
+          "peak_z_m_and_xy_bounds_m": [
+            10.5437641917,
+            -0.360000014,
+            -19.444602942,
+            0.360000014,
+            -19.350999832
+          ],
+          "observed_height_range_m": [
+            10.4595230817,
+            10.5584405428
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_3",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.03155079056177933,
+          "sampled_contact_volume_m3": 0.0025509530097289888,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7079644522,
+            -0.360000014,
+            -19.233698324,
+            0.360000014,
+            -19.170999527
+          ],
+          "observed_height_range_m": [
+            10.6139139009,
+            10.712490909164403
+          ]
+        },
+        {
+          "insert": "south_complete_lalatabimba",
+          "contact_with": "south_complete_band_4",
+          "class": "concealed ornament behind centre frame",
+          "peak_contact_section_m2": 0.04858931345098125,
+          "sampled_contact_volume_m3": 0.002951981699746245,
+          "peak_z_m_and_xy_bounds_m": [
+            10.7831403163,
+            -0.360000014,
+            -19.084345456,
+            0.360000014,
+            -18.990999222
+          ],
+          "observed_height_range_m": [
+            10.7682800388,
+            10.867026635436126
+          ]
+        }
+      ],
+      "doorway_course_bearings": [
+        {
+          "host": "portal_0_lintel_09",
+          "section_m": 12.628,
+          "projected_new_stone_m2": 3.722035237176813,
+          "overlap_m2": 3.7220352371768124,
+          "coverage": 0.9999999999999999
+        },
+        {
+          "host": "bhadra_portal_cap_0",
+          "section_m": 14.081,
+          "projected_new_stone_m2": 0.6193803319440073,
+          "overlap_m2": 0.6193803319440073,
+          "coverage": 1.0
+        }
+      ],
+      "feet_classified_contacts": [
+        {
+          "insert": "south_jamb_4_right_foot",
+          "host": "portal_0_jamb_4_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029692137526027233,
+          "contact_volume_m3": 0.002226686709676944,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_4_left_foot",
+          "host": "portal_0_jamb_4_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029692137526027233,
+          "contact_volume_m3": 0.002226686709676944,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_3_right_foot",
+          "host": "portal_0_jamb_3_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.00296916606581651,
+          "contact_volume_m3": 0.002226650948178471,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_3_left_foot",
+          "host": "portal_0_jamb_3_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.00296916606581651,
+          "contact_volume_m3": 0.002226650948178471,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_2_right_foot",
+          "host": "portal_0_jamb_2_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029691116472897196,
+          "contact_volume_m3": 0.002226610138381514,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_2_left_foot",
+          "host": "portal_0_jamb_2_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029691116472897196,
+          "contact_volume_m3": 0.002226610138381514,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_1_right_foot",
+          "host": "portal_0_jamb_1_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029690662854790686,
+          "contact_volume_m3": 0.002226576120439621,
+          "peak_contact_height_m": 5.477693153869632
+        },
+        {
+          "insert": "south_jamb_1_left_foot",
+          "host": "portal_0_jamb_1_stone",
+          "class": "shallow rear facing bed",
+          "max_contact_section_m2": 0.0029690662854790686,
+          "contact_volume_m3": 0.002226576120439621,
+          "peak_contact_height_m": 5.477693153869632
+        }
+      ],
+      "passage": {
+        "first_carved_head_contact_bracket_m": [
+          10.277500000000014,
+          10.278000000000015
+        ],
+        "structural_wall_slot_top_bracket_m": [
+          11.3049,
+          11.3051
+        ],
+        "minimum_centred_width_m": 2.6099998999999996,
+        "verified_clear_strip_width_m": 2.6,
+        "tested_radial_extent_to_sanctum_axis_m": [
+          0.0,
+          20.12
+        ],
+        "clear_horizontal_sections": 129,
+        "maximum_occupied_area_below_head_in_test_strip_m2": 0.0
+      },
+      "devakostha": {
+        "internal_contacts": [
+          {
+            "a": "right-fluted-facing",
+            "b": "right-pilaster",
+            "class": "carved facing bed",
+            "max_m2": 0.007474097126848682,
+            "integrated_m3": 0.015305818452673443,
+            "sampled_height_m": [
+              16.860926,
+              18.996840999999996
+            ],
+            "peak_section": {
+              "height_m": 16.865232499999998,
+              "xy_bounds_m": [
+                1.399999976,
+                -18.172930681,
+                1.613999963,
+                -18.138000488
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "right-jamb",
+            "class": "side rebate",
+            "max_m2": 0.08832998254197601,
+            "integrated_m3": 0.06207340757968312,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.243999481,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.26879848564199016,
+            "integrated_m3": 0.0005377992263929749,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.415842000000005
+            ],
+            "peak_section": {
+              "height_m": 19.414841623779303,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.218467251,
+                1.639489129,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "lining",
+            "class": "rear pilaster return",
+            "max_m2": 0.06905795075598789,
+            "integrated_m3": 0.07678020904837382,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "right-pilaster",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.33703456601778603,
+            "integrated_m3": 0.00943755346251048,
+            "sampled_height_m": [
+              16.51792526245118,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.53192613122559,
+              "xy_bounds_m": [
+                1.28369069,
+                -18.235637125,
+                1.730309279,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.224170592838065,
+            "integrated_m3": 0.006052701782637879,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 19.427341461181648,
+              "xy_bounds_m": [
+                1.065614889,
+                -18.224300474,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "lining",
+            "class": "rear reveal return",
+            "max_m2": 0.16365788785996713,
+            "integrated_m3": 0.47387809924558905,
+            "sampled_height_m": [
+              16.516926,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                1.049999952,
+                -18.013000488,
+                1.396000028,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.21966929203868424,
+            "integrated_m3": 0.006370629138413309,
+            "sampled_height_m": [
+              16.516926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531426500000002,
+              "xy_bounds_m": [
+                1.079565439,
+                -18.243999481,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-fluted-facing",
+            "b": "left-pilaster",
+            "class": "carved facing bed",
+            "max_m2": 0.007474097126388931,
+            "integrated_m3": 0.015305818452674973,
+            "sampled_height_m": [
+              16.860926,
+              18.996840999999996
+            ],
+            "peak_section": {
+              "height_m": 16.865232499999998,
+              "xy_bounds_m": [
+                -1.613999963,
+                -18.172930681,
+                -1.399999976,
+                -18.138000488
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "left-jamb",
+            "class": "side rebate",
+            "max_m2": 0.08832998254197601,
+            "integrated_m3": 0.06207340757968312,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.243999481,
+                -1.274999976,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.26879848564199016,
+            "integrated_m3": 0.0005377992263929749,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.415842000000005
+            ],
+            "peak_section": {
+              "height_m": 19.414841623779303,
+              "xy_bounds_m": [
+                -1.639489129,
+                -18.218467251,
+                -1.274999976,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "lining",
+            "class": "rear pilaster return",
+            "max_m2": 0.06905795075598789,
+            "integrated_m3": 0.07678020904837382,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                -1.274999976,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.33703456601778603,
+            "integrated_m3": 0.00943755346251048,
+            "sampled_height_m": [
+              16.51792526245118,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.53192613122559,
+              "xy_bounds_m": [
+                -1.730309279,
+                -18.235637125,
+                -1.28369069,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "receiving-courses",
+            "class": "rebated stone bed",
+            "max_m2": 0.22377381724938022,
+            "integrated_m3": 0.006041988672222569,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 19.427341461181648,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.224300474,
+                -1.065614889,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "lining",
+            "class": "rear reveal return",
+            "max_m2": 0.16365788785996713,
+            "integrated_m3": 0.47387809924558905,
+            "sampled_height_m": [
+              16.516926,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.013000488,
+                -1.049999952,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 0.22035669181839262,
+            "integrated_m3": 0.006390564419424629,
+            "sampled_height_m": [
+              16.516926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.531426500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -18.243999481,
+                -1.079565439,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "receiving-frieze",
+            "b": "receiving-courses",
+            "class": "applied carving bed",
+            "max_m2": 0.11545352851540716,
+            "integrated_m3": 0.011990599192507804,
+            "sampled_height_m": [
+              19.59984207153321,
+              19.70984077453614
+            ],
+            "peak_section": {
+              "height_m": 19.661188,
+              "xy_bounds_m": [
+                -1.549999952,
+                -18.225999832,
+                1.549999952,
+                -18.187000275
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "lining",
+            "class": "rebated stone bed",
+            "max_m2": 1.344264787407994,
+            "integrated_m3": 0.033606106888878974,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 19.426341056823738,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "pedestal",
+            "class": "rebated stone bed",
+            "max_m2": 1.3442647874079938,
+            "integrated_m3": 0.04301781746183986,
+            "sampled_height_m": [
+              16.513926000000005,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.529926500000002,
+              "xy_bounds_m": [
+                -1.421000004,
+                -18.013000488,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          }
+        ],
+        "retained_host_contacts": [
+          {
+            "a": "right-pilaster",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.03201522747102163,
+            "integrated_m3": 0.05679210609472038,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                1.274999976,
+                -17.549999237,
+                1.738999963,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.012455759843946689,
+            "integrated_m3": 0.03608986591899497,
+            "sampled_height_m": [
+              16.516926,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                1.049999952,
+                -17.549999237,
+                1.396000028,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "right-jamb",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.0038571724796889304,
+            "integrated_m3": 0.0004164501606242888,
+            "sampled_height_m": [
+              19.232737,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 19.2490715,
+              "xy_bounds_m": [
+                1.049391072,
+                -17.769737244,
+                1.064473629,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-pilaster",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.03201522747102163,
+            "integrated_m3": 0.05679210609472038,
+            "sampled_height_m": [
+              16.51792526245118,
+              19.415842
+            ],
+            "peak_section": {
+              "height_m": 19.3803415,
+              "xy_bounds_m": [
+                -1.738999963,
+                -17.549999237,
+                -1.274999976,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.012455759843946687,
+            "integrated_m3": 0.03608986591899497,
+            "sampled_height_m": [
+              16.516926,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 17.978883500000002,
+              "xy_bounds_m": [
+                -1.396000028,
+                -17.549999237,
+                -1.049999952,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "left-jamb",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.0038571724796889304,
+            "integrated_m3": 0.0004164501606242888,
+            "sampled_height_m": [
+              19.232737,
+              19.440841674804695
+            ],
+            "peak_section": {
+              "height_m": 19.2490715,
+              "xy_bounds_m": [
+                -1.064473629,
+                -17.769737244,
+                -1.049391072,
+                -17.513999939
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.23763027304199008,
+            "integrated_m3": 0.1141554071783639,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.906841
+            ],
+            "peak_section": {
+              "height_m": 19.874341,
+              "xy_bounds_m": [
+                -1.722000003,
+                -17.549999237,
+                1.722000003,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "receiving-courses",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.859459211073148,
+            "integrated_m3": 0.3392190329751125,
+            "sampled_height_m": [
+              19.4138412475586,
+              19.906841
+            ],
+            "peak_section": {
+              "height_m": 19.8374995,
+              "xy_bounds_m": [
+                -1.089473724,
+                -18.036842346,
+                1.089473724,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.028415228361989966,
+            "integrated_m3": 0.08311212385929463,
+            "sampled_height_m": [
+              16.513926000000005,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 17.97638343304444,
+              "xy_bounds_m": [
+                -1.421000004,
+                -17.549999237,
+                1.421000004,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "lining",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.6528362857807508,
+            "integrated_m3": 1.0736576239516786,
+            "sampled_height_m": [
+              16.513926,
+              19.438840866088874
+            ],
+            "peak_section": {
+              "height_m": 19.335788933044437,
+              "xy_bounds_m": [
+                -1.064473629,
+                -18.011842728,
+                1.064473629,
+                -17.540000916
+              ]
+            }
+          },
+          {
+            "a": "pedestal",
+            "b": "bhadra_niche_backing_3",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.23935523105300005,
+            "integrated_m3": 0.11043128291476262,
+            "sampled_height_m": [
+              16.071926116943366,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.174426,
+              "xy_bounds_m": [
+                -1.7345,
+                -17.549999237,
+                1.7345,
+                -17.4810009
+              ]
+            }
+          },
+          {
+            "a": "pedestal",
+            "b": "access_wall_shell_openings",
+            "class": "rear bearing in retained field",
+            "max_m2": 0.4379721080937481,
+            "integrated_m3": 0.20759916599061143,
+            "sampled_height_m": [
+              16.071926116943366,
+              16.545927
+            ],
+            "peak_section": {
+              "height_m": 16.399926,
+              "xy_bounds_m": [
+                -0.949473679,
+                -17.896842957,
+                0.949473679,
+                -17.4810009
+              ]
+            }
+          }
+        ],
+        "pedestal_footprint_m2": 1.707956157178442,
+        "pedestal_bearing_m2": 0.5357512296507831,
+        "intentional_pedestal_overhang_m2": 1.172204927527659,
+        "rear_bearing_width_m": 3.28,
+        "air": {
+          "opening_z_m": [
+            16.545926116943367,
+            19.41384127807618
+          ],
+          "clear_height_m": 2.8679151611328138,
+          "mouth_reference_outward_m": 18.224,
+          "mouth_width_range_m": [
+            2.3474135482196044,
+            2.4225921205979546
+          ],
+          "axis_depth_range_m": [
+            0.2109995100000006,
+            0.2109995100000006
+          ],
+          "connected_air_volume_m3": 1.3574252444150776,
+          "coarser_integral_m3": 1.3574254716787384,
+          "volume_resolution_delta_m3": 2.272636607791867e-07,
+          "clear_prism_xyz_m": [
+            2.07,
+            0.189,
+            2.8679151611328138
+          ],
+          "maximum_test_prism_obstruction_m2": 0.0,
+          "sections_checked": 861
+        }
+      }
+    }
+  }
+}
