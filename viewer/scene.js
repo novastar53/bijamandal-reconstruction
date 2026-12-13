@@ -131,6 +131,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   let bounds;
   let radius;
   let frame = null;
+  let contextLost = false;
   let aspect = 1;
   let orthoHalfHeight = 1;
   let comparisonHeight = 0;
@@ -168,7 +169,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   }
 
   function invalidate() {
-    if (frame !== null) return;
+    if (frame !== null || contextLost) return;
     frame = requestAnimationFrame(() => {
       if (model && controls.autoRotate) controls.update();
       const frameState = {
@@ -326,6 +327,19 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     invalidate();
   }
 
+  if (geometryLOD) {
+    canvas.addEventListener('webglcontextlost', () => {
+      contextLost = true;
+      if (frame !== null) cancelAnimationFrame(frame);
+      frame = null;
+      geometryLOD.onContextLost();
+    });
+    canvas.addEventListener('webglcontextrestored', () => {
+      contextLost = false;
+      updateShadow();
+      invalidate();
+    });
+  }
   controls.addEventListener('change', invalidate);
   new ResizeObserver(resize).observe(canvas);
   resize();

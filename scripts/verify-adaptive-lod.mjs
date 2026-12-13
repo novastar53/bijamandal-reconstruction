@@ -8,8 +8,9 @@ import { chromium } from '@playwright/test';
 const directory = process.argv[2];
 assert(directory, 'Usage: node scripts/verify-adaptive-lod.mjs OUTPUT_DIRECTORY');
 await mkdir(directory, {recursive:true});
-const server = spawn(process.execPath,['tests/serve.mjs'],{stdio:['ignore','ignore','inherit']});
-const url = 'http://localhost:4173/bijamandal-reconstruction/';
+const live = process.env.BIJAMANDAL_VIEWER_URL;
+const server = live ? undefined : spawn(process.execPath,['tests/serve.mjs'],{stdio:['ignore','ignore','inherit']});
+const url = live ?? 'http://localhost:4173/bijamandal-reconstruction/';
 const tracker = (await readFile('viewer/studies/lod-measurement.js','utf8')).replaceAll('export function','function');
 const init = tracker + `
   const track = bufferTracker();
@@ -20,7 +21,7 @@ const init = tracker + `
       track.attach(gl);
       const debug = gl.getExtension('WEBGL_debug_renderer_info');
       const renderer = debug ? gl.getParameter(debug.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
-      window.lodGPU = {track,renderer};
+      window.lodGPU = {track,renderer,gl};
     }
     return gl;
   };
@@ -54,6 +55,9 @@ try {
   }
   browser = await chromium.launch({executablePath:process.env.BIJAMANDAL_CHROMIUM,args:['--enable-gpu']});
   const page = await browser.newPage({viewport:{width:1280,height:900},deviceScaleFactor:1});
+  const cdp=await page.context().newCDPSession(page);
+  await cdp.send('Network.enable');
+  await cdp.send('Network.setCacheDisabled',{cacheDisabled:true});
   await page.addInitScript({content:init});
   const pageErrors = [];
   const requests = [];
@@ -90,8 +94,14 @@ try {
     await mode(page,'original');
     assert.equal(requests.length,requestCount,'No proxy request in the entrance close-up.');
     await page.locator('[data-view=orbit]').click();
+    const requestStart = await page.evaluate(()=>performance.now());
     await zoomOut(page);
     await mode(page,'proxy');
+    const network = await page.evaluate(model => performance.getEntriesByType('resource')
+      .filter(item=>item.name.endsWith('/'+model+'.glb') || item.name.endsWith('/'+model+'.json'))
+      .map(item=>({path:new URL(item.name).pathname,ms:item.duration,transferBytes:item.transferSize,
+        encodedBytes:item.encodedBodySize,decodedBytes:item.decodedBodySize})),model);
+    const activationMs = await page.evaluate(start=>performance.now()-start,requestStart);
     const reduced = await stats();
     assert.equal(requests.length,requestCount+1);
     assert(reduced.triangles<disabled.triangles && reduced.calls<=disabled.calls);
@@ -130,7 +140,7 @@ try {
     const restored = await stats();
     assert.equal(restored.triangles,disabled.triangles);
     assert(restored.memory.bufferBytes <= disabled.memory.bufferBytes+65536);
-    rows.push({model,disabled,reduced,restored,transitions,requests:requests.length-requestCount});
+    rows.push({model,disabled,reduced,restored,transitions,network,activationMs,requests:requests.length-requestCount});
   }
 
   // Two independent failures. A later opt-in retries from the approved geometry.
@@ -198,18 +208,71 @@ try {
   await settle();
   assert.equal((await stats()).triangles,beforeLayer.triangles);
   await mode(page,'proxy');
-  await page.locator('#version').selectOption('v10.8d-h1');
-  await waitModel(page,'v10.8d-h1','82.49 m');
-  assert(await page.locator('#adaptive-lod-control').isHidden());
+  console.log('Testing real WebGL loss and restore');
+  const loss = await page.evaluate(async () => {
+    const {gl}=window.lodGPU;
+    const extension=gl.getExtension('WEBGL_lose_context');
+    if (!extension) return {available:false};
+    const canvas=gl.canvas;
+    const next=event=>new Promise((resolve,reject)=>{
+      const failure=setTimeout(()=>reject(new Error('Missing '+event)),10000);
+      canvas.addEventListener(event,()=>{clearTimeout(failure);resolve();},{once:true});
+    });
+    const lost=next('webglcontextlost');
+    extension.loseContext();
+    await lost;
+    const checkboxOnAfterLoss=document.querySelector('#adaptive-lod').checked;
+    const restored=next('webglcontextrestored');
+    // Chrome makes the lost context restorable after dispatch and reset.
+    await new Promise(resolve=>setTimeout(resolve,400));
+    extension.restoreContext();
+    await restored;
+    return {available:true,checkboxOnAfterLoss};
+  });
+  assert(loss.available && !loss.checkboxOnAfterLoss);
+  await settle();
+  await mode(page,'original');
+  assert.equal((await stats()).triangles,rows[2].disabled.triangles);
+  await checkbox.check();
+  await mode(page,'proxy');
+  console.log('Testing six active fallback selections');
+  const remaining=[['v10.8d-h1','82.49 m'],['v10.8d-h2','85.76 m'],['v10.8d-h3','96.29 m'],
+    ['v10.6e-h1','82.49 m'],['v10.6e-h2','85.76 m'],['v10.6e-h3','96.29 m']];
+  const beforeArchive = requests.length;
+  for (const [id,height] of remaining) {
+    await page.locator('#version').selectOption(id);
+    await waitModel(page,id,height);
+    assert(await page.locator('#adaptive-lod-control').isHidden());
+  }
+  assert.equal(requests.length,beforeArchive);
+  console.log('Testing without GPU timer queries');
+  const noTimer = await browser.newPage({viewport:{width:1280,height:900}});
+  await noTimer.addInitScript({content: init + `
+    const available=WebGL2RenderingContext.prototype.getExtension;
+    WebGL2RenderingContext.prototype.getExtension=function(name) {
+      return name==='EXT_disjoint_timer_query_webgl2'?null:available.call(this,name);
+    };
+  `});
+  await noTimer.goto(url);
+  await waitModel(noTimer,'v10.9e-h1','82.49 m');
+  assert(await noTimer.evaluate(()=>window.lodGPU.gl.getExtension('EXT_disjoint_timer_query_webgl2')===null));
+  await open(noTimer,'display-panel');
+  await zoomOut(noTimer);
+  await noTimer.locator('#adaptive-lod').check();
+  await mode(noTimer,'proxy');
+  await noTimer.locator('#adaptive-lod').uncheck();
+  await mode(noTimer,'original');
+  await noTimer.close();
   assert.deepEqual(pageErrors,[]);
   const renderer = await page.evaluate(()=>window.lodGPU.renderer);
   await writeFile(join(directory,'adaptive-lod-browser.json'),JSON.stringify({
     browser:browser.version(),renderer,rows,failures,retryRecovered:true,lateReplyIgnored:true,
     sectionOriginal:true,comparisonOriginal:true,bothProjections:true,layerAndShadows:true,
-    historicalModelControlHidden:true,physicalMobileTested:false,
+    historicalModelControlHidden:true,physicalMobileTested:false,contextLoss:loss,
+    modelHeightChecks:9,optionalGPUTimingUnavailablePassed:true,url,
   },null,2)+'\n');
   console.log('Verified all three optional LOD model routes, 15 repeated swaps and failure recovery.');
 } finally {
   await browser?.close();
-  server.kill();
+  server?.kill();
 }

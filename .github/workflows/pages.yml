@@ -44,6 +44,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/model-archive.mjs verify
+      - name: Restore the verified adaptive LOD proxy archive
+        if: inputs.include_models
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir -p viewer/generated/adaptive-lod
+          gh release download adaptive-lod-v10.9e --pattern 'v10.9e-h*.glb' --pattern 'v10.9e-h*.json' --dir viewer/generated/adaptive-lod
+          node scripts/verify-adaptive-lod-assets.mjs viewer/generated/adaptive-lod
       - name: Restore and verify the active approved web models
         if: inputs.include_models
         env:
@@ -67,10 +76,12 @@ jobs:
           done < "$checksums"
           tar -xf "$archive/artifact.tar" -C viewer -- "${members[@]}"
           (cd viewer && sha256sum --check "$checksums")
-          npm run build:models
+          npm run build -- --mode reconstruction-lod
       - name: Verify exact compiled active GLBs
         if: inputs.include_models
-        run: node scripts/model-archive.mjs verify-dist dist
+        run: |
+          node scripts/model-archive.mjs verify-dist dist
+          node scripts/verify-adaptive-lod-assets.mjs dist/adaptive-lod
       - name: Build the local-file viewer
         if: '!inputs.include_models'
         run: npm run build

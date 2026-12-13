@@ -30,8 +30,9 @@ const lodMessages = {
   proxy: 'Reduced detail at distance',
   unavailable: 'Distance detail unavailable. Full detail is active.',
 };
-const geometryLOD = __LOD_REVIEW__ ? createAdaptiveLOD({
+const geometryLOD = __ADAPTIVE_LOD__ ? createAdaptiveLOD({
   load: loadAdaptiveProxy,
+  resetControl: () => { $('adaptive-lod').checked = false; },
   invalidate: () => stage.invalidate(),
   report(mode) {
     const message = $('adaptive-lod-status');
@@ -292,7 +293,7 @@ async function loadModel(name, version, getBuffer) {
       return;
     }
     const distanceSpec = approvedDistance && digest === approvedDistance.approvedSHA256
-      ? {...approvedDistance, url: './generated/adaptive-lod/' + version }
+      ? {...approvedDistance, url: './adaptive-lod/' + version }
       : undefined;
     if (distanceSpec) gltf.scene.traverse(mesh => {
       const index = gltf.parser.associations.get(mesh)?.nodes;

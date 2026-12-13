@@ -66,7 +66,7 @@ function projectedError(camera, pixels, error, corners, scratch) {
 }
 
 /** Switch geometry on existing draws and retain the original CPU arrays for immediate return. */
-export function createAdaptiveLOD({load, invalidate, report}) {
+export function createAdaptiveLOD({load, invalidate, report, resetControl}) {
   let enabled = false;
   let source;
   let lastStatus = '';
@@ -174,6 +174,17 @@ export function createAdaptiveLOD({load, invalidate, report}) {
   return {
     setSource,
     render,
+    onContextLost() {
+      enabled = false;
+      if (source) {
+        cancel(source);
+        restore(source);
+        disposeProxy(source);
+        source.failed = false;
+      }
+      resetControl();
+      announce('original');
+    },
     setEnabled(value) {
       enabled = value;
       if (!enabled && source) {

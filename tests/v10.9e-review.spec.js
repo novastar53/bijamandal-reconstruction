@@ -92,6 +92,7 @@ test('all restored permanent archive GLBs render in the current viewer', async (
     await expect(page.getByRole('heading',{name:file,exact:true})).toBeVisible();
     await expect(page.locator('#height')).toHaveText(asset.heightM.toFixed(2)+' m');
     await expect(page.locator('#stats')).toContainText('draw calls');
+    await expect(page.locator('#adaptive-lod-control')).toBeHidden();
     await expect(page.getByRole('alert')).toBeHidden();
   }
   expect(errors).toEqual([]);
