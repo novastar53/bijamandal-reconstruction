@@ -1,0 +1,324 @@
+{
+  "baseline_full_h1_sha256": "f59a693cc746cc46eeae2efcfcaf2c71d84196e6d3de57bdb4070536edc70f8f",
+  "derivative_base_sha256": "c06d6277a0bc99fb62c3c4fbded7bd28ec82a0cb7e0bdf66b2d3b169619516aa",
+  "derivative_bytes": 4946860,
+  "tolerance_m": 1.5e-05,
+  "bands": {
+    "jagati": {
+      "original_triangles": 1760,
+      "original_node": "access_base_jagati",
+      "slabs": 16,
+      "individually_closed_solids": 16,
+      "bed_joint_count": 3,
+      "joined_bed_corners": 21,
+      "head_joint_count": 120,
+      "maximum_inward_mitre_m": 0.005656854249493013,
+      "exported_triangles": 13952,
+      "closed_on_reload": true,
+      "reloaded_section_count": 66,
+      "max_planned_section_area_removed_m2": 0.15949209179437807,
+      "max_outward_area_m2_beyond_tolerance": 0.0,
+      "max_change_m2_in_protected_stair_and_other_quadrants": 0.0,
+      "native_bounding_box_m": [
+        [
+          -25.5,
+          -25.5,
+          0.0
+        ],
+        [
+          25.5,
+          25.5,
+          1.4299999475479126
+        ]
+      ]
+    },
+    "jadyakumbha": {
+      "original_triangles": 15876,
+      "original_node": "access_base_jadyakumbha",
+      "slabs": 27,
+      "individually_closed_solids": 27,
+      "bed_joint_count": 1,
+      "joined_bed_corners": 33,
+      "head_joint_count": 22,
+      "maximum_inward_mitre_m": 0.007518343918198314,
+      "exported_triangles": 28072,
+      "closed_on_reload": true,
+      "reloaded_section_count": 87,
+      "max_planned_section_area_removed_m2": 0.15551897595964576,
+      "max_outward_area_m2_beyond_tolerance": 0.0,
+      "max_change_m2_in_protected_stair_and_other_quadrants": 0.0,
+      "native_bounding_box_m": [
+        [
+          -20.236841201782227,
+          -20.236841201782227,
+          1.4299999475479126
+        ],
+        [
+          20.236841201782227,
+          20.236841201782227,
+          2.057042360305786
+        ]
+      ]
+    },
+    "karnaka": {
+      "original_triangles": 19404,
+      "original_node": "access_base_karnaka",
+      "slabs": 33,
+      "individually_closed_solids": 33,
+      "bed_joint_count": 1,
+      "joined_bed_corners": 29,
+      "head_joint_count": 1,
+      "maximum_inward_mitre_m": 0.007518341798880423,
+      "exported_triangles": 28920,
+      "closed_on_reload": true,
+      "reloaded_section_count": 105,
+      "max_planned_section_area_removed_m2": 0.14656335826192085,
+      "max_outward_area_m2_beyond_tolerance": 0.0,
+      "max_change_m2_in_protected_stair_and_other_quadrants": 0.0,
+      "native_bounding_box_m": [
+        [
+          -19.652395248413086,
+          -19.652395248413086,
+          2.057042360305786
+        ],
+        [
+          19.652395248413086,
+          19.652395248413086,
+          2.75723934173584
+        ]
+      ]
+    },
+    "pattika": {
+      "original_triangles": 17052,
+      "original_node": "access_base_pattika",
+      "slabs": 29,
+      "individually_closed_solids": 29,
+      "bed_joint_count": 2,
+      "joined_bed_corners": 54,
+      "head_joint_count": 24,
+      "maximum_inward_mitre_m": 0.007518343076893504,
+      "exported_triangles": 30294,
+      "closed_on_reload": true,
+      "reloaded_section_count": 99,
+      "max_planned_section_area_removed_m2": 0.14498588310648228,
+      "max_outward_area_m2_beyond_tolerance": 0.0,
+      "max_change_m2_in_protected_stair_and_other_quadrants": 0.0,
+      "native_bounding_box_m": [
+        [
+          -19.32649803161621,
+          -19.32649803161621,
+          2.75723934173584
+        ],
+        [
+          19.32649803161621,
+          19.32649803161621,
+          3.436535120010376
+        ]
+      ]
+    },
+    "antarapatra": {
+      "original_triangles": 10584,
+      "original_node": "access_base_antarapatra",
+      "slabs": 18,
+      "individually_closed_solids": 18,
+      "bed_joint_count": 0,
+      "joined_bed_corners": 0,
+      "head_joint_count": 16,
+      "maximum_inward_mitre_m": 0.0040000000000009715,
+      "exported_triangles": 18088,
+      "closed_on_reload": true,
+      "reloaded_section_count": 54,
+      "max_planned_section_area_removed_m2": 0.000193639699055903,
+      "max_outward_area_m2_beyond_tolerance": 0.0,
+      "max_change_m2_in_protected_stair_and_other_quadrants": 0.0,
+      "native_bounding_box_m": [
+        [
+          -18.789691925048828,
+          -18.789691925048828,
+          3.436535120010376
+        ],
+        [
+          18.789691925048828,
+          18.789691925048828,
+          3.760507106781006
+        ]
+      ]
+    },
+    "kapotali": {
+      "original_triangles": 12968,
+      "original_node": "access_base_kapotali",
+      "slabs": 22,
+      "individually_closed_solids": 22,
+      "bed_joint_count": 1,
+      "joined_bed_corners": 29,
+      "head_joint_count": 11,
+      "maximum_inward_mitre_m": 0.007518342168552731,
+      "exported_triangles": 21294,
+      "closed_on_reload": true,
+      "reloaded_section_count": 72,
+      "max_planned_section_area_removed_m2": 0.14352984883261044,
+      "max_outward_area_m2_beyond_tolerance": 0.0,
+      "max_change_m2_in_protected_stair_and_other_quadrants": 0.0,
+      "native_bounding_box_m": [
+        [
+          -19.2253475189209,
+          -19.2253475189209,
+          3.760507106781006
+        ],
+        [
+          19.2253475189209,
+          19.2253475189209,
+          4.293492794036865
+        ]
+      ]
+    },
+    "khura": {
+      "original_triangles": 21124,
+      "original_node": "access_base_khura",
+      "slabs": 35,
+      "individually_closed_solids": 35,
+      "bed_joint_count": 2,
+      "joined_bed_corners": 52,
+      "head_joint_count": 59,
+      "maximum_inward_mitre_m": 0.007518343091434991,
+      "exported_triangles": 41890,
+      "closed_on_reload": true,
+      "reloaded_section_count": 117,
+      "max_planned_section_area_removed_m2": 0.13094986384137575,
+      "max_outward_area_m2_beyond_tolerance": 0.0,
+      "max_change_m2_in_protected_stair_and_other_quadrants": 0.0,
+      "native_bounding_box_m": [
+        [
+          -18.44144058227539,
+          -18.44144058227539,
+          4.293492794036865
+        ],
+        [
+          18.44144058227539,
+          18.44144058227539,
+          5.139999866485596
+        ]
+      ]
+    },
+    "kumbha": {
+      "original_triangles": 16192,
+      "original_node": "access_base_kumbha",
+      "slabs": 32,
+      "individually_closed_solids": 128,
+      "bed_joint_count": 6,
+      "joined_bed_corners": 138,
+      "head_joint_count": 102,
+      "maximum_inward_mitre_m": 0.009800000000000413,
+      "exported_triangles": 39592,
+      "closed_on_reload": true,
+      "reloaded_section_count": 132,
+      "max_planned_section_area_removed_m2": 0.12871826111564819,
+      "max_outward_area_m2_beyond_tolerance": 0.0,
+      "max_change_m2_in_protected_stair_and_other_quadrants": 0.0,
+      "native_bounding_box_m": [
+        [
+          -16.98526382446289,
+          -16.98526382446289,
+          5.139999866485596
+        ],
+        [
+          16.98526382446289,
+          16.98526382446289,
+          8.469684600830078
+        ]
+      ]
+    },
+    "kalasa": {
+      "original_triangles": 10304,
+      "original_node": "access_base_kalasa",
+      "slabs": 20,
+      "individually_closed_solids": 80,
+      "bed_joint_count": 3,
+      "joined_bed_corners": 69,
+      "head_joint_count": 63,
+      "maximum_inward_mitre_m": 0.009800000000000086,
+      "exported_triangles": 24216,
+      "closed_on_reload": true,
+      "reloaded_section_count": 78,
+      "max_planned_section_area_removed_m2": 0.13002159902886748,
+      "max_outward_area_m2_beyond_tolerance": 0.0,
+      "max_change_m2_in_protected_stair_and_other_quadrants": 0.0,
+      "native_bounding_box_m": [
+        [
+          -17.0252628326416,
+          -17.0252628326416,
+          8.469684600830078
+        ],
+        [
+          17.0252628326416,
+          17.0252628326416,
+          10.342631340026855
+        ]
+      ]
+    }
+  },
+  "bearing_interfaces": {
+    "jagati / jadyakumbha": {
+      "joint_m": 1.4299999,
+      "approved_overlap_m2": 1198.7613144793268,
+      "revised_overlap_m2": 1198.7613133460275,
+      "overlap_lost_m2_beyond_tolerance": 0.0
+    },
+    "jadyakumbha / karnaka": {
+      "joint_m": 2.0570424,
+      "approved_overlap_m2": 936.9016486742457,
+      "revised_overlap_m2": 936.9016476188514,
+      "overlap_lost_m2_beyond_tolerance": 0.0
+    },
+    "karnaka / pattika": {
+      "joint_m": 2.7572393,
+      "approved_overlap_m2": 886.6845055050193,
+      "revised_overlap_m2": 886.6845051687466,
+      "overlap_lost_m2_beyond_tolerance": 0.0
+    },
+    "pattika / antarapatra": {
+      "joint_m": 3.4365351,
+      "approved_overlap_m2": 890.3861800174,
+      "revised_overlap_m2": 890.3861789056172,
+      "overlap_lost_m2_beyond_tolerance": 0.0
+    },
+    "antarapatra / kapotali": {
+      "joint_m": 3.7605071,
+      "approved_overlap_m2": 907.0873262650659,
+      "revised_overlap_m2": 907.0873260951124,
+      "overlap_lost_m2_beyond_tolerance": 0.0
+    },
+    "kapotali / khura": {
+      "joint_m": 4.2934928,
+      "approved_overlap_m2": 845.1308640200785,
+      "revised_overlap_m2": 845.1308640329034,
+      "overlap_lost_m2_beyond_tolerance": 8.331163658484635e-08
+    },
+    "khura / kumbha": {
+      "joint_m": 5.1399999,
+      "approved_overlap_m2": 486.6228339196462,
+      "revised_overlap_m2": 486.6228340016115,
+      "overlap_lost_m2_beyond_tolerance": 0.0
+    },
+    "kumbha / kalasa": {
+      "joint_m": 8.4696846,
+      "approved_overlap_m2": 477.49957533709977,
+      "revised_overlap_m2": 477.49957528810785,
+      "overlap_lost_m2_beyond_tolerance": 0.0
+    }
+  },
+  "render_only_cropped_quadrant": {
+    "retained": {
+      "sha256": "3011a816a84656395987404ab3ce0a77f80448e5bb24816d1b2c62ce5bfded3c",
+      "bytes": 972876,
+      "draw_nodes": 13,
+      "triangles": 39153
+    },
+    "jointed": {
+      "sha256": "1133943ea343f0f150b94de134626f890f9c266e2b3841238234df3093512724",
+      "bytes": 3148212,
+      "draw_nodes": 13,
+      "triangles": 147534
+    }
+  }
+}
