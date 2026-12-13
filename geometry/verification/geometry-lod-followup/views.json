@@ -1,0 +1,54 @@
+{
+  "orthographic_span_m": 145,
+  "silhouette_background_cutoff": 248,
+  "matched": {
+    "clay-front": {
+      "silhouette_iou": 1.0,
+      "peak_rgb_difference": 29,
+      "mean_abs_rgb_difference": 0.03751563151313047,
+      "pixel_fraction_max_channel_over_12": 0.0008932293217412017
+    },
+    "clay-oblique": {
+      "silhouette_iou": 1.0,
+      "peak_rgb_difference": 57,
+      "mean_abs_rgb_difference": 0.04404482927539686,
+      "pixel_fraction_max_channel_over_12": 0.0009333915875600747
+    },
+    "weathered-front": {
+      "silhouette_iou": 1.0,
+      "peak_rgb_difference": 57,
+      "mean_abs_rgb_difference": 0.053838570303764134,
+      "pixel_fraction_max_channel_over_12": 0.0014291669147859227
+    },
+    "weathered-oblique": {
+      "silhouette_iou": 1.0,
+      "peak_rgb_difference": 55,
+      "mean_abs_rgb_difference": 0.05444122280917769,
+      "pixel_fraction_max_channel_over_12": 0.0014596655677801167
+    },
+    "fresh-front": {
+      "silhouette_iou": 1.0,
+      "peak_rgb_difference": 75,
+      "mean_abs_rgb_difference": 0.06644633676730384,
+      "pixel_fraction_max_channel_over_12": 0.001518489846960043
+    },
+    "fresh-oblique": {
+      "silhouette_iou": 1.0,
+      "peak_rgb_difference": 76,
+      "mean_abs_rgb_difference": 0.06978260581747892,
+      "pixel_fraction_max_channel_over_12": 0.0017079080112801367
+    },
+    "basalt-front": {
+      "silhouette_iou": 1.0,
+      "peak_rgb_difference": 42,
+      "mean_abs_rgb_difference": 0.04819799254980581,
+      "pixel_fraction_max_channel_over_12": 0.0012604458206792513
+    },
+    "basalt-oblique": {
+      "silhouette_iou": 1.0,
+      "peak_rgb_difference": 44,
+      "mean_abs_rgb_difference": 0.04886404257854391,
+      "pixel_fraction_max_channel_over_12": 0.0012710013107201017
+    }
+  }
+}

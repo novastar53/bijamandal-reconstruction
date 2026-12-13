@@ -1,0 +1,776 @@
+{
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "browser": "158.0.8127.108",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+  "seed": 17939,
+  "pairs": [
+    {
+      "index": 1,
+      "modes": [
+        "original",
+        "proxy"
+      ],
+      "direction": -1,
+      "startAngle": 1.1380806541759663
+    },
+    {
+      "index": 2,
+      "modes": [
+        "proxy",
+        "original"
+      ],
+      "direction": 1,
+      "startAngle": 3.3148421591328203
+    },
+    {
+      "index": 3,
+      "modes": [
+        "proxy",
+        "original"
+      ],
+      "direction": 1,
+      "startAngle": 6.0258996633883735
+    },
+    {
+      "index": 4,
+      "modes": [
+        "original",
+        "proxy"
+      ],
+      "direction": 1,
+      "startAngle": 0.8868529219668011
+    },
+    {
+      "index": 5,
+      "modes": [
+        "proxy",
+        "original"
+      ],
+      "direction": 1,
+      "startAngle": 4.311594660092499
+    },
+    {
+      "index": 6,
+      "modes": [
+        "original",
+        "proxy"
+      ],
+      "direction": 1,
+      "startAngle": 5.8701882166501775
+    },
+    {
+      "index": 7,
+      "modes": [
+        "original",
+        "proxy"
+      ],
+      "direction": -1,
+      "startAngle": 4.426974172215158
+    },
+    {
+      "index": 8,
+      "modes": [
+        "original",
+        "proxy"
+      ],
+      "direction": 1,
+      "startAngle": 0.06369411606416768
+    },
+    {
+      "index": 9,
+      "modes": [
+        "proxy",
+        "original"
+      ],
+      "direction": 1,
+      "startAngle": 1.9511250434354055
+    },
+    {
+      "index": 10,
+      "modes": [
+        "proxy",
+        "original"
+      ],
+      "direction": -1,
+      "startAngle": 2.554916770058668
+    }
+  ],
+  "frames": 180,
+  "pooled": {
+    "original": {
+      "frameMs": {
+        "median": 16.665000021457672,
+        "p95": 17.73524990081787,
+        "p99": 18.420049957036973
+      },
+      "gpuMs": {
+        "median": 13.952562,
+        "p95": 17.43409375,
+        "p99": 19.13468901
+      },
+      "submitMs": {
+        "median": 1.2299999594688416,
+        "p95": 2.0454999566078182,
+        "p99": 2.640100103616714
+      },
+      "samples": 1800,
+      "gpuSamples": 1800
+    },
+    "proxy": {
+      "frameMs": {
+        "median": 16.664999961853027,
+        "p95": 17.895499980449674,
+        "p99": 18.440100055932998
+      },
+      "gpuMs": {
+        "median": 12.117062,
+        "p95": 15.3279833,
+        "p99": 16.55934625
+      },
+      "submitMs": {
+        "median": 1.1449999809265137,
+        "p95": 1.885249990224838,
+        "p99": 2.1750499534606935
+      },
+      "samples": 1800,
+      "gpuSamples": 1800
+    }
+  },
+  "trials": [
+    {
+      "pair": 1,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.639999985694885,
+          "p95": 18.04699996113777,
+          "p99": 18.474649955034256
+        },
+        "gpuMs": {
+          "median": 13.559666,
+          "p95": 15.90477915,
+          "p99": 18.268299140000007
+        },
+        "submitMs": {
+          "median": 1.1699999570846558,
+          "p95": 1.656000083684921,
+          "p99": 2.07014998316765
+        }
+      }
+    },
+    {
+      "pair": 2,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.65750002861023,
+          "p95": 17.676749956607818,
+          "p99": 18.024150002002717
+        },
+        "gpuMs": {
+          "median": 13.924437000000001,
+          "p95": 16.8396413,
+          "p99": 17.804488000000003
+        },
+        "submitMs": {
+          "median": 1.2299999594688416,
+          "p95": 1.8605000138282775,
+          "p99": 1.9410500311851502
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.657499969005585,
+          "p95": 18.296249961853025,
+          "p99": 18.89129998445511
+        },
+        "gpuMs": {
+          "median": 14.0772495,
+          "p95": 17.80329135,
+          "p99": 19.990811610000012
+        },
+        "submitMs": {
+          "median": 1.5,
+          "p95": 2.687500059604644,
+          "p99": 3.113100036382676
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.682499945163727,
+          "p95": 17.54800007343292,
+          "p99": 17.97514995455742
+        },
+        "gpuMs": {
+          "median": 13.804104,
+          "p95": 16.6845851,
+          "p99": 17.939394250000007
+        },
+        "submitMs": {
+          "median": 1.2299999594688416,
+          "p95": 1.8802499949932097,
+          "p99": 2.059999967813492
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.622500002384186,
+          "p95": 18.080500036478043,
+          "p99": 18.80359997391701
+        },
+        "gpuMs": {
+          "median": 14.5267285,
+          "p95": 19.4878125,
+          "p99": 21.55148282
+        },
+        "submitMs": {
+          "median": 1.5774999856948853,
+          "p95": 2.4720000267028803,
+          "p99": 2.8375500357151044
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.74500000476837,
+          "p95": 17.346000027656554,
+          "p99": 17.87864999651909
+        },
+        "gpuMs": {
+          "median": 13.653978500000001,
+          "p95": 16.9694812,
+          "p99": 18.333642750000003
+        },
+        "submitMs": {
+          "median": 1.1200000047683716,
+          "p95": 1.6099999010562898,
+          "p99": 1.8817999935150154
+        }
+      }
+    },
+    {
+      "pair": 7,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.68999993801117,
+          "p95": 17.42599995136261,
+          "p99": 17.728150020837784
+        },
+        "gpuMs": {
+          "median": 14.3007495,
+          "p95": 17.6900913,
+          "p99": 19.049079210000002
+        },
+        "submitMs": {
+          "median": 1.2300000190734863,
+          "p95": 1.7155000269412992,
+          "p99": 1.9294499480724339
+        }
+      }
+    },
+    {
+      "pair": 8,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.605000019073486,
+          "p95": 17.810499942302705,
+          "p99": 18.260850039720538
+        },
+        "gpuMs": {
+          "median": 14.006333,
+          "p95": 16.93718125,
+          "p99": 17.8629915
+        },
+        "submitMs": {
+          "median": 1.2299999594688416,
+          "p95": 1.9455000460147855,
+          "p99": 2.380200020074845
+        }
+      }
+    },
+    {
+      "pair": 9,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.7224999666214,
+          "p95": 17.628750002384184,
+          "p99": 18.21854996085167
+        },
+        "gpuMs": {
+          "median": 14.0830615,
+          "p95": 17.64157645,
+          "p99": 18.57083932
+        },
+        "submitMs": {
+          "median": 1.2050000429153442,
+          "p95": 1.839000034332274,
+          "p99": 2.0964999580383314
+        }
+      }
+    },
+    {
+      "pair": 10,
+      "mode": "original",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 115650604,
+        "imageBytes": 6990636,
+        "trackedBytes": 122641240,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.667500019073486,
+          "p95": 17.601500022411347,
+          "p99": 17.75
+        },
+        "gpuMs": {
+          "median": 13.713853499999999,
+          "p95": 16.9865937,
+          "p99": 17.939115500000003
+        },
+        "submitMs": {
+          "median": 1.0549999475479126,
+          "p95": 1.7707499802112576,
+          "p99": 1.9346000182628653
+        }
+      }
+    },
+    {
+      "pair": 1,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.6875,
+          "p95": 18.041999965906143,
+          "p99": 18.521750004291537
+        },
+        "gpuMs": {
+          "median": 12.1003535,
+          "p95": 14.871865999999997,
+          "p99": 15.732899930000002
+        },
+        "submitMs": {
+          "median": 1.2300000190734863,
+          "p95": 2.020499980449676,
+          "p99": 2.3191499590873725
+        }
+      }
+    },
+    {
+      "pair": 2,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.634999990463257,
+          "p95": 18.193249940872192,
+          "p99": 18.615500034093856
+        },
+        "gpuMs": {
+          "median": 12.391041000000001,
+          "p95": 15.4158125,
+          "p99": 16.560614680000004
+        },
+        "submitMs": {
+          "median": 1.1200000047683716,
+          "p95": 1.9409999430179592,
+          "p99": 2.055250066518784
+        }
+      }
+    },
+    {
+      "pair": 3,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.617500007152557,
+          "p95": 17.711500036716462,
+          "p99": 18.023050009012227
+        },
+        "gpuMs": {
+          "median": 12.6322285,
+          "p95": 16.109942799999995,
+          "p99": 17.34343725
+        },
+        "submitMs": {
+          "median": 1.1324999928474426,
+          "p95": 1.9107500851154324,
+          "p99": 2.154399996995927
+        }
+      }
+    },
+    {
+      "pair": 4,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.664999961853027,
+          "p95": 17.606500017642976,
+          "p99": 17.855700043439867
+        },
+        "gpuMs": {
+          "median": 12.1467495,
+          "p95": 16.41533955,
+          "p99": 17.165604180000003
+        },
+        "submitMs": {
+          "median": 1.0024999976158142,
+          "p95": 1.461750036478042,
+          "p99": 1.8470999324321749
+        }
+      }
+    },
+    {
+      "pair": 5,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.6700000166893,
+          "p95": 17.641249984502792,
+          "p99": 17.847350026369096
+        },
+        "gpuMs": {
+          "median": 12.1955205,
+          "p95": 15.19812195,
+          "p99": 16.033075320000002
+        },
+        "submitMs": {
+          "median": 0.9725000262260437,
+          "p95": 1.6562500834465022,
+          "p99": 1.855250018835068
+        }
+      }
+    },
+    {
+      "pair": 6,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.647499978542328,
+          "p95": 17.750499999523164,
+          "p99": 18.086050037145615
+        },
+        "gpuMs": {
+          "median": 12.020020500000001,
+          "p95": 14.9380285,
+          "p99": 16.268782500000004
+        },
+        "submitMs": {
+          "median": 1.1649999618530273,
+          "p95": 1.821250051259994,
+          "p99": 2.0381499886512757
+        }
+      }
+    },
+    {
+      "pair": 7,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.61250001192093,
+          "p95": 17.97200002670288,
+          "p99": 18.345200053453446
+        },
+        "gpuMs": {
+          "median": 11.93225,
+          "p95": 14.828415699999999,
+          "p99": 15.622955360000004
+        },
+        "submitMs": {
+          "median": 1.2475000023841858,
+          "p95": 1.8949999809265137,
+          "p99": 2.152849998474122
+        }
+      }
+    },
+    {
+      "pair": 8,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.709999978542328,
+          "p95": 18.236500012874604,
+          "p99": 18.406549969911577
+        },
+        "gpuMs": {
+          "median": 11.925187,
+          "p95": 15.11878125,
+          "p99": 16.14622039
+        },
+        "submitMs": {
+          "median": 1.1825000643730164,
+          "p95": 1.8907499849796292,
+          "p99": 2.171049956083298
+        }
+      }
+    },
+    {
+      "pair": 9,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.674999952316284,
+          "p95": 17.606249904632566,
+          "p99": 18.099750005006793
+        },
+        "gpuMs": {
+          "median": 12.329583,
+          "p95": 15.466399999999998,
+          "p99": 16.135170570000007
+        },
+        "submitMs": {
+          "median": 1.159999966621399,
+          "p95": 1.905250084400177,
+          "p99": 2.1642000818252565
+        }
+      }
+    },
+    {
+      "pair": 10,
+      "mode": "proxy",
+      "unresolved": 0,
+      "disjoint": 0,
+      "memory": {
+        "bufferBytes": 93421632,
+        "imageBytes": 6990636,
+        "trackedBytes": 100412268,
+        "unknownFormats": []
+      },
+      "measurements": {
+        "frameMs": {
+          "median": 16.742500007152557,
+          "p95": 18.200500041246414,
+          "p99": 18.4127500140667
+        },
+        "gpuMs": {
+          "median": 11.782979000000001,
+          "p95": 14.052501099999999,
+          "p99": 14.993611750000001
+        },
+        "submitMs": {
+          "median": 1.2724999785423279,
+          "p95": 1.9212499558925624,
+          "p99": 2.165149986743929
+        }
+      }
+    }
+  ],
+  "paired": [
+    {
+      "pair": 1,
+      "gpu_median_delta_ms": -1.4593124999999993,
+      "frame_median_delta_ms": 0.047500014305114746
+    },
+    {
+      "pair": 2,
+      "gpu_median_delta_ms": -1.5333959999999998,
+      "frame_median_delta_ms": -0.022500038146972656
+    },
+    {
+      "pair": 3,
+      "gpu_median_delta_ms": -1.4450210000000006,
+      "frame_median_delta_ms": -0.039999961853027344
+    },
+    {
+      "pair": 4,
+      "gpu_median_delta_ms": -1.6573545000000003,
+      "frame_median_delta_ms": -0.017499983310699463
+    },
+    {
+      "pair": 5,
+      "gpu_median_delta_ms": -2.331208,
+      "frame_median_delta_ms": 0.047500014305114746
+    },
+    {
+      "pair": 6,
+      "gpu_median_delta_ms": -1.6339579999999998,
+      "frame_median_delta_ms": -0.0975000262260437
+    },
+    {
+      "pair": 7,
+      "gpu_median_delta_ms": -2.3684995000000004,
+      "frame_median_delta_ms": -0.07749992609024048
+    },
+    {
+      "pair": 8,
+      "gpu_median_delta_ms": -2.0811460000000004,
+      "frame_median_delta_ms": 0.10499995946884155
+    },
+    {
+      "pair": 9,
+      "gpu_median_delta_ms": -1.7534785,
+      "frame_median_delta_ms": -0.047500014305114746
+    },
+    {
+      "pair": 10,
+      "gpu_median_delta_ms": -1.930874499999998,
+      "frame_median_delta_ms": 0.07499998807907104
+    }
+  ]
+}

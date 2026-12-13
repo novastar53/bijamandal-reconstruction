@@ -30,13 +30,17 @@ export function disposeScene(root) {
   for (const resource of [...geometries, ...materials, ...textures]) resource.dispose();
 }
 
-function architectureGroups(source) {
+function architectureGroups(source, study = false) {
   const root = new THREE.Group();
   const groups = new Map();
   const repeats = new Map();
+  function record(batch, names) {
+    if (study) batch.userData.studySources = names;
+  }
   source.updateMatrixWorld(true);
   source.traverseVisible((mesh) => {
     if (!mesh.isMesh && !mesh.isLine && !mesh.isPoints) return;
+    const name = study ? mesh.userData.studyNodeName ?? mesh.name : mesh.name;
     const key = layerOf(mesh.name);
     if (!groups.has(key)) {
       const group = new THREE.Group();
@@ -49,6 +53,7 @@ function architectureGroups(source) {
       const copy = mesh.clone(false);
       copy.matrix.copy(mesh.matrixWorld);
       copy.matrixAutoUpdate = false;
+      record(copy, [name]);
       group.add(copy);
       return;
     }
@@ -56,33 +61,38 @@ function architectureGroups(source) {
     const batchable = mesh.isMesh && mesh.matrixWorld.determinant() > 0 && !mesh.isSkinnedMesh &&
       !mesh.morphTargetInfluences && !Array.isArray(mesh.material);
     if (batchable && repeats.has(id)) {
-      repeats.get(id).matrices.push(mesh.matrixWorld.clone());
+      const entry = repeats.get(id);
+      entry.matrices.push(mesh.matrixWorld.clone());
+      if (study) entry.names.push(name);
     } else if (batchable) {
-      repeats.set(id, { group, mesh, matrices: [mesh.matrixWorld.clone()] });
+      repeats.set(id, { group, mesh, matrices: [mesh.matrixWorld.clone()], names: study ? [name] : null });
     } else {
       const copy = mesh.clone(false);
       copy.matrix.copy(mesh.matrixWorld);
       copy.matrixAutoUpdate = false;
+      record(copy, [name]);
       group.add(copy);
     }
   });
-  for (const { group, mesh, matrices } of repeats.values()) {
+  for (const { group, mesh, matrices, names } of repeats.values()) {
     if (matrices.length === 1) {
       const copy = mesh.clone(false);
       copy.matrix.copy(matrices[0]);
       copy.matrixAutoUpdate = false;
+      record(copy, names);
       group.add(copy);
     } else {
       const instances = new THREE.InstancedMesh(mesh.geometry, mesh.material, matrices.length);
       matrices.forEach((matrix, index) => instances.setMatrixAt(index, matrix));
       instances.computeBoundingSphere();
+      record(instances, names);
       group.add(instances);
     }
   }
   return { root, groups };
 }
 
-export function createStage(canvas, onFrame, { preferCompressed = true, profileFrame } = {}) {
+export function createStage(canvas, onFrame, { preferCompressed = true, profileFrame, geometryLOD } = {}) {
   const renderer = new THREE.WebGLRenderer({
     canvas, alpha: true, antialias: true, logarithmicDepthBuffer: true,
   });
@@ -121,6 +131,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   let bounds;
   let radius;
   let frame = null;
+  let contextLost = false;
   let aspect = 1;
   let orthoHalfHeight = 1;
   let comparisonHeight = 0;
@@ -158,10 +169,16 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   }
 
   function invalidate() {
-    if (frame !== null) return;
+    if (frame !== null || contextLost) return;
     frame = requestAnimationFrame(() => {
       if (model && controls.autoRotate) controls.update();
-      if (profileFrame) profileFrame(draw);
+      const frameState = {
+        root: model?.root, camera, pixels: canvas.height,
+        requiresOriginal: clipping || Boolean(comparisonHeight),
+        shadowDirty: updateShadow, textures: renderer.info.memory.textures,
+      };
+      if (profileFrame) profileFrame(draw, frameState);
+      else if (geometryLOD) geometryLOD.render(draw, frameState);
       else draw();
       if (model) onFrame(camera, renderer.info.render, clipping ? clippingPlane : null);
       frame = null;
@@ -250,13 +267,14 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     invalidate();
   }
 
-  function setModel(source, canonical) {
-    const next = architectureGroups(source);
+  function setModel(source, canonical, distanceSpec) {
+    const next = architectureGroups(source, Boolean(profileFrame || distanceSpec));
     const nextBounds = new THREE.Box3().setFromObject(next.root);
     if (nextBounds.isEmpty() || !Number.isFinite(nextBounds.getSize(new THREE.Vector3()).length())) {
       disposeScene(next.root);
       throw new Error('This GLB contains no visible geometry.');
     }
+    geometryLOD?.setSource(distanceSpec, next.root, nextBounds);
     if (model) {
       scene.remove(model.root);
       for (const [mesh, original] of originalMeshes) mesh.material = original;
@@ -309,6 +327,19 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     invalidate();
   }
 
+  if (geometryLOD) {
+    canvas.addEventListener('webglcontextlost', () => {
+      contextLost = true;
+      if (frame !== null) cancelAnimationFrame(frame);
+      frame = null;
+      geometryLOD.onContextLost();
+    });
+    canvas.addEventListener('webglcontextrestored', () => {
+      contextLost = false;
+      updateShadow();
+      invalidate();
+    });
+  }
   controls.addEventListener('change', invalidate);
   new ResizeObserver(resize).observe(canvas);
   resize();

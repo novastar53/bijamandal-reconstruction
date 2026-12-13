@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>H3 geometry LOD study</title>
+<style>
+html,body { margin:0; background:#fff; }
+canvas { width:100vw; height:100vh; display:block; }
+</style>
+<canvas aria-label="H3 geometry LOD test"></canvas>
+<script type="module">
+import { Vector3 } from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { createStage } from '../scene.js';
+
+const canvas = document.querySelector('canvas');
+const gl = canvas.getContext('webgl2', { alpha:true, antialias:true });
+const frame = { number: 0 };
+const stage = createStage(canvas, (_, rendering) => {
+  frame.draws = rendering.calls;
+  frame.triangles = rendering.triangles;
+  frame.number++;
+});
+
+function rendered() {
+  return new Promise(resolve => requestAnimationFrame(() => {
+    gl.finish();
+    resolve({ ...frame });
+  }));
+}
+
+window.LODStudy = {
+  async load(variant) {
+    const start = performance.now();
+    const response = await fetch('/h3-study-geometry?variant=' + encodeURIComponent(variant));
+    if (!response.ok) throw Error(response.statusText);
+    const payload = await response.arrayBuffer();
+    const endTransfer = performance.now();
+    const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+    const { scene } = await loader.parseAsync(payload, '');
+    const model = stage.setModel(scene, true);
+    stage.setStone(true);
+    const initial = await rendered();
+    return { ...initial, bytes:payload.byteLength, requestMs:endTransfer-start,
+      firstFrameMs:performance.now()-start, bounds:[model.bounds.min.toArray(), model.bounds.max.toArray()],
+      groups:model.keys };
+  },
+  async capture(span, center) {
+    stage.setOrthographic(true);
+    stage.setView('front');
+    const camera = stage.controls.object;
+    stage.controls.target.set(...center);
+    camera.position.copy(stage.controls.target).add(new Vector3(0, 0, 170));
+    camera.zoom = (camera.top-camera.bottom)/span;
+    camera.updateProjectionMatrix();
+    stage.controls.update();
+    stage.invalidate();
+    return rendered();
+  },
+  async orbit() {
+    stage.setOrthographic(false);
+    stage.setView('orbit');
+    await rendered();
+    const camera = stage.controls.object;
+    const orbit = [];
+    for(let index=0; index<12; index++){
+      const start = performance.now();
+      camera.position.sub(stage.controls.target).applyAxisAngle(new Vector3(0,1,0),.047).add(stage.controls.target);
+      stage.controls.update();
+      stage.invalidate();
+      await rendered();
+      if(index>=2) orbit.push(performance.now()-start);
+    }
+    return orbit;
+  },
+};
+</script>
+</html>

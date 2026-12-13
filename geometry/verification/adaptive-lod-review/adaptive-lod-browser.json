@@ -1,0 +1,612 @@
+{
+  "browser": "158.0.8127.108",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+  "rows": [
+    {
+      "model": "v10.9e-h1",
+      "disabled": {
+        "calls": 232,
+        "triangles": 23623886,
+        "memory": {
+          "bufferBytes": 103590408,
+          "imageBytes": 1060,
+          "trackedBytes": 103591468,
+          "unknownFormats": []
+        }
+      },
+      "reduced": {
+        "calls": 232,
+        "triangles": 17622574,
+        "memory": {
+          "bufferBytes": 87076936,
+          "imageBytes": 1060,
+          "trackedBytes": 87077996,
+          "unknownFormats": []
+        }
+      },
+      "restored": {
+        "calls": 232,
+        "triangles": 23623886,
+        "memory": {
+          "bufferBytes": 103590408,
+          "imageBytes": 1060,
+          "trackedBytes": 103591468,
+          "unknownFormats": []
+        }
+      },
+      "transitions": [
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 19033930,
+            "memory": {
+              "bufferBytes": 90995208,
+              "imageBytes": 1060,
+              "trackedBytes": 90996268,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17622574,
+            "memory": {
+              "bufferBytes": 87076936,
+              "imageBytes": 1060,
+              "trackedBytes": 87077996,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          }
+        },
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 19033930,
+            "memory": {
+              "bufferBytes": 90995208,
+              "imageBytes": 1060,
+              "trackedBytes": 90996268,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17622574,
+            "memory": {
+              "bufferBytes": 87076936,
+              "imageBytes": 1060,
+              "trackedBytes": 87077996,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          }
+        },
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 19033930,
+            "memory": {
+              "bufferBytes": 90995208,
+              "imageBytes": 1060,
+              "trackedBytes": 90996268,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17622574,
+            "memory": {
+              "bufferBytes": 87076936,
+              "imageBytes": 1060,
+              "trackedBytes": 87077996,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          }
+        },
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 19033930,
+            "memory": {
+              "bufferBytes": 90995208,
+              "imageBytes": 1060,
+              "trackedBytes": 90996268,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17622574,
+            "memory": {
+              "bufferBytes": 87076936,
+              "imageBytes": 1060,
+              "trackedBytes": 87077996,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          }
+        },
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 19033930,
+            "memory": {
+              "bufferBytes": 90995208,
+              "imageBytes": 1060,
+              "trackedBytes": 90996268,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17622574,
+            "memory": {
+              "bufferBytes": 87076936,
+              "imageBytes": 1060,
+              "trackedBytes": 87077996,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 107213548,
+            "imageBytes": 1060,
+            "trackedBytes": 107214608
+          }
+        }
+      ],
+      "requests": 1
+    },
+    {
+      "model": "v10.9e-h2",
+      "disabled": {
+        "calls": 232,
+        "triangles": 23890710,
+        "memory": {
+          "bufferBytes": 104985944,
+          "imageBytes": 1060,
+          "trackedBytes": 104987004,
+          "unknownFormats": []
+        }
+      },
+      "reduced": {
+        "calls": 232,
+        "triangles": 17606926,
+        "memory": {
+          "bufferBytes": 87483868,
+          "imageBytes": 1060,
+          "trackedBytes": 87484928,
+          "unknownFormats": []
+        }
+      },
+      "restored": {
+        "calls": 232,
+        "triangles": 23890710,
+        "memory": {
+          "bufferBytes": 104985944,
+          "imageBytes": 1060,
+          "trackedBytes": 104987004,
+          "unknownFormats": []
+        }
+      },
+      "transitions": [
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 19567822,
+            "memory": {
+              "bufferBytes": 92390568,
+              "imageBytes": 1060,
+              "trackedBytes": 92391628,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17606926,
+            "memory": {
+              "bufferBytes": 87483868,
+              "imageBytes": 1060,
+              "trackedBytes": 87484928,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          }
+        },
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 19567822,
+            "memory": {
+              "bufferBytes": 92390568,
+              "imageBytes": 1060,
+              "trackedBytes": 92391628,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17606926,
+            "memory": {
+              "bufferBytes": 87483868,
+              "imageBytes": 1060,
+              "trackedBytes": 87484928,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          }
+        },
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 19567822,
+            "memory": {
+              "bufferBytes": 92390568,
+              "imageBytes": 1060,
+              "trackedBytes": 92391628,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17606926,
+            "memory": {
+              "bufferBytes": 87483868,
+              "imageBytes": 1060,
+              "trackedBytes": 87484928,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          }
+        },
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 19567822,
+            "memory": {
+              "bufferBytes": 92390568,
+              "imageBytes": 1060,
+              "trackedBytes": 92391628,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17606926,
+            "memory": {
+              "bufferBytes": 87483868,
+              "imageBytes": 1060,
+              "trackedBytes": 87484928,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          }
+        },
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 19567822,
+            "memory": {
+              "bufferBytes": 92390568,
+              "imageBytes": 1060,
+              "trackedBytes": 92391628,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 17606926,
+            "memory": {
+              "bufferBytes": 87483868,
+              "imageBytes": 1060,
+              "trackedBytes": 87484928,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 109524144,
+            "imageBytes": 1060,
+            "trackedBytes": 109525204
+          }
+        }
+      ],
+      "requests": 1
+    },
+    {
+      "model": "v10.9e-h3",
+      "disabled": {
+        "calls": 250,
+        "triangles": 28431366,
+        "memory": {
+          "bufferBytes": 123712280,
+          "imageBytes": 1060,
+          "trackedBytes": 123713340,
+          "unknownFormats": []
+        }
+      },
+      "reduced": {
+        "calls": 250,
+        "triangles": 20797054,
+        "memory": {
+          "bufferBytes": 101483308,
+          "imageBytes": 1060,
+          "trackedBytes": 101484368,
+          "unknownFormats": []
+        }
+      },
+      "restored": {
+        "calls": 250,
+        "triangles": 28431366,
+        "memory": {
+          "bufferBytes": 123712280,
+          "imageBytes": 1060,
+          "trackedBytes": 123713340,
+          "unknownFormats": []
+        }
+      },
+      "transitions": [
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 21047282,
+            "memory": {
+              "bufferBytes": 107650856,
+              "imageBytes": 1060,
+              "trackedBytes": 107651916,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 20797054,
+            "memory": {
+              "bufferBytes": 101483308,
+              "imageBytes": 1060,
+              "trackedBytes": 101484368,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          }
+        },
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 21047282,
+            "memory": {
+              "bufferBytes": 107650856,
+              "imageBytes": 1060,
+              "trackedBytes": 107651916,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 20797054,
+            "memory": {
+              "bufferBytes": 101483308,
+              "imageBytes": 1060,
+              "trackedBytes": 101484368,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          }
+        },
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 21047282,
+            "memory": {
+              "bufferBytes": 107650856,
+              "imageBytes": 1060,
+              "trackedBytes": 107651916,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 20797054,
+            "memory": {
+              "bufferBytes": 101483308,
+              "imageBytes": 1060,
+              "trackedBytes": 101484368,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          }
+        },
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 21047282,
+            "memory": {
+              "bufferBytes": 107650856,
+              "imageBytes": 1060,
+              "trackedBytes": 107651916,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 20797054,
+            "memory": {
+              "bufferBytes": 101483308,
+              "imageBytes": 1060,
+              "trackedBytes": 101484368,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          }
+        },
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 21047282,
+            "memory": {
+              "bufferBytes": 107650856,
+              "imageBytes": 1060,
+              "trackedBytes": 107651916,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 20797054,
+            "memory": {
+              "bufferBytes": 101483308,
+              "imageBytes": 1060,
+              "trackedBytes": 101484368,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 129161752,
+            "imageBytes": 1060,
+            "trackedBytes": 129162812
+          }
+        }
+      ],
+      "requests": 1
+    }
+  ],
+  "failures": [
+    {
+      "response": 503,
+      "fellBack": true
+    },
+    {
+      "response": 200,
+      "fellBack": true
+    }
+  ],
+  "retryRecovered": true,
+  "lateReplyIgnored": true,
+  "sectionOriginal": true,
+  "comparisonOriginal": true,
+  "bothProjections": true,
+  "layerAndShadows": true,
+  "historicalModelControlHidden": true,
+  "physicalMobileTested": false
+}
