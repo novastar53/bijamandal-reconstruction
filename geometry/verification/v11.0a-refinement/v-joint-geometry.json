@@ -1,0 +1,183 @@
+{
+  "baseline_full_h1_sha256": "f59a693cc746cc46eeae2efcfcaf2c71d84196e6d3de57bdb4070536edc70f8f",
+  "panels": {
+    "jagati": {
+      "span_m": 3.05,
+      "derivatives": {
+        "retained": {
+          "file": "jagati-plain.glb",
+          "sha256": "e869fbbb8f4804cef0d3dd2eb050e90173172a2ddc71fa56c31ff55c27d69bce",
+          "bytes": 3900,
+          "mesh_nodes": 1,
+          "triangles": 140,
+          "head_width_mm": 0,
+          "bed_width_mm": 0,
+          "depth_mm": 0
+        },
+        "existing": {
+          "file": "jagati-groove.glb",
+          "sha256": "5e67ccf6d3e690523fcd4c96a225832a7e6b5899065c0606f1429e7d0863bbf3",
+          "bytes": 56716,
+          "mesh_nodes": 1,
+          "triangles": 2780,
+          "surface_comparison": {
+            "samples": 12936,
+            "maximum_recess_m": 0.01,
+            "max_unintended_outward_m": 0.0,
+            "rms_deviation_m": 0.0027883102192343416
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            0.0,
+            2.0208011960851892e-05
+          ],
+          "head_width_mm": 14,
+          "bed_width_mm": 12,
+          "depth_mm": 10
+        },
+        "v3-2": {
+          "file": "jagati-v3-2.glb",
+          "triangles": 2972,
+          "head_width_mm": 3,
+          "bed_width_mm": 3,
+          "depth_mm": 2,
+          "sha256": "e8ed08ca3559f8eccd385fc77897b0fc0881524a54014ae2edce1ed64b9f02b7",
+          "surface_comparison": {
+            "samples": 12936,
+            "maximum_recess_m": 0.002,
+            "max_unintended_outward_m": 1.199999999368373e-08,
+            "rms_deviation_m": 0.0004838730611590957
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            3.049999995008434e-07,
+            4.458456355949743e-05
+          ]
+        },
+        "v6-4": {
+          "file": "jagati-v6-4.glb",
+          "triangles": 2972,
+          "head_width_mm": 6,
+          "bed_width_mm": 6,
+          "depth_mm": 4,
+          "sha256": "5aa5ff0b0ce987ab60b88c9a7f557f427c15cefa48de5cd593e6ab31ba13843b",
+          "surface_comparison": {
+            "samples": 12936,
+            "maximum_recess_m": 0.004000001000000003,
+            "max_unintended_outward_m": 1.199999999368373e-08,
+            "rms_deviation_m": 0.0010488313202967477
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            3.049999995008434e-07,
+            8.727447759137184e-05
+          ]
+        },
+        "v10-6": {
+          "file": "jagati-v10-6.glb",
+          "triangles": 2972,
+          "head_width_mm": 10,
+          "bed_width_mm": 10,
+          "depth_mm": 6,
+          "sha256": "ebf67d37a4c00f39a694aa18d6bb603389531987937ce9db0f0d9912954d73c8",
+          "surface_comparison": {
+            "samples": 12936,
+            "maximum_recess_m": 0.006000001000000005,
+            "max_unintended_outward_m": 1.199999999368373e-08,
+            "rms_deviation_m": 0.0017642880354831415
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            3.049999995008434e-07,
+            0.00012753243796513762
+          ]
+        }
+      }
+    },
+    "vedibandha": {
+      "span_m": 1.3899999999999988,
+      "derivatives": {
+        "retained": {
+          "file": "vedibandha-plain.glb",
+          "sha256": "cb2bab56c45efc621039771a1cc87a28d0761d64b6e2d4511d42c8a935ec943d",
+          "bytes": 6144,
+          "mesh_nodes": 1,
+          "triangles": 252,
+          "head_width_mm": 0,
+          "bed_width_mm": 0,
+          "depth_mm": 0
+        },
+        "existing": {
+          "file": "vedibandha-groove.glb",
+          "sha256": "dc458ba3f2aac358c51e124de4c6dee177055623294e28a803b98e9f6537eca9",
+          "bytes": 43596,
+          "mesh_nodes": 1,
+          "triangles": 2124,
+          "surface_comparison": {
+            "samples": 12446,
+            "maximum_recess_m": 0.009999995285729441,
+            "max_unintended_outward_m": 0.0,
+            "rms_deviation_m": 0.0022579154188602547
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            0.0,
+            7.042988347105531e-08
+          ],
+          "head_width_mm": 14,
+          "bed_width_mm": 12,
+          "depth_mm": 10
+        },
+        "v3-2": {
+          "file": "vedibandha-v3-2.glb",
+          "triangles": 2428,
+          "head_width_mm": 3,
+          "bed_width_mm": 3,
+          "depth_mm": 2,
+          "sha256": "d7f27c4b0663c877b9a32c0d44666ffc1868a3d3bd122095b974d74586971480",
+          "surface_comparison": {
+            "samples": 12446,
+            "maximum_recess_m": 0.002016895667649121,
+            "max_unintended_outward_m": 7.999999995789153e-09,
+            "rms_deviation_m": 0.0004596001569513068
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            1.3899999977251553e-07,
+            6.246005595318696e-07
+          ]
+        },
+        "v6-4": {
+          "file": "vedibandha-v6-4.glb",
+          "triangles": 2428,
+          "head_width_mm": 6,
+          "bed_width_mm": 6,
+          "depth_mm": 4,
+          "sha256": "773559668182b49460fa304865cdbb8eb57593e4d2bbc4e81f68d1f72cc2a508",
+          "surface_comparison": {
+            "samples": 12446,
+            "maximum_recess_m": 0.004016899667158014,
+            "max_unintended_outward_m": 7.999999995789153e-09,
+            "rms_deviation_m": 0.0009875787849967157
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            1.3899999977251553e-07,
+            6.287873512845869e-07
+          ]
+        },
+        "v10-6": {
+          "file": "vedibandha-v10-6.glb",
+          "triangles": 2428,
+          "head_width_mm": 10,
+          "bed_width_mm": 10,
+          "depth_mm": 6,
+          "sha256": "f1bddac6c997195ebb9d5fe70b62eabab3ba84e3a2789ad32136ebfdced3db03",
+          "surface_comparison": {
+            "samples": 12446,
+            "maximum_recess_m": 0.006016874200353739,
+            "max_unintended_outward_m": 7.999999995789153e-09,
+            "rms_deviation_m": 0.0016579839259232814
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            1.3899999977251553e-07,
+            5.940339124316767e-07
+          ]
+        }
+      }
+    }
+  }
+}
