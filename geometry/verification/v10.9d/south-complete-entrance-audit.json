@@ -1,0 +1,2507 @@
+{
+  "source_full_h1_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+  "approved_jamb_feet_sha256": "a1135bfdba604829d844c0f77644915173b9beb832633f138e01e21fd1902b6b",
+  "isolated_surround_sha256": "4f620138a1eb3ec74457b9f5ccb9835d2c79467a221960ee91f7cfed6fcfccb7",
+  "archived_south_figural_overlay_sha256": "c3b11c73cc58709196262540d73a47fdbee4882d03c0a147ec1b13f9dc9c4394",
+  "preserved_feet_nodes": [
+    "south_jamb_4_right_foot",
+    "south_jamb_4_left_foot",
+    "south_jamb_3_right_foot",
+    "south_jamb_3_left_foot",
+    "south_jamb_2_right_foot",
+    "south_jamb_2_left_foot",
+    "south_jamb_1_right_foot",
+    "south_jamb_1_left_foot"
+  ],
+  "superseded_foot_panels_from_v10_9c": [
+    "portal_0_jamb_1_lower_panels",
+    "portal_0_jamb_2_lower_panels",
+    "portal_0_jamb_3_lower_panels",
+    "portal_0_jamb_4_lower_panels"
+  ],
+  "superseded_study_trim": [
+    "portal_0_jamb_1_spiral_foliage",
+    "portal_0_jamb_2_figure_frames",
+    "portal_0_jamb_2_lintel_flowers",
+    "portal_0_jamb_3_spiral_foliage",
+    "portal_0_jamb_4_figure_frames",
+    "portal_0_jamb_4_lintel_flowers",
+    "portal_0_jamb_5_spiral_foliage",
+    "portal_0_05_niche_architrave_0",
+    "portal_0_05_niche_architrave_1",
+    "portal_0_06_lalatabimba_frame",
+    "portal_0_07_lalatabimba_recess",
+    "portal_0_08_floral_fascia"
+  ],
+  "archived_figural_nodes": [
+    "portal_0_figures_guardian_-1",
+    "portal_0_figures_guardian_1",
+    "portal_0_figures_jamb_2",
+    "portal_0_figures_jamb_4",
+    "portal_0_figures_lintel_row_0",
+    "portal_0_figures_lintel_row_1"
+  ],
+  "clearance_audit_reference": "v10.9c (accepted feet present in both variants)",
+  "tested_retained_nodes": [
+    "access_facade_0",
+    "bhadra_portal_cap_0",
+    "portal_0_01_structural_stone_frame",
+    "portal_0_02_threshold_2",
+    "portal_0_03_outer_stambhas",
+    "portal_0_04_spiral_shaft_carving",
+    "portal_0_jamb_1_fillet_0",
+    "portal_0_jamb_1_fillet_1",
+    "portal_0_jamb_1_stone",
+    "portal_0_jamb_2_fillet_0",
+    "portal_0_jamb_2_fillet_1",
+    "portal_0_jamb_2_stone",
+    "portal_0_jamb_3_fillet_0",
+    "portal_0_jamb_3_fillet_1",
+    "portal_0_jamb_3_stone",
+    "portal_0_jamb_4_fillet_0",
+    "portal_0_jamb_4_fillet_1",
+    "portal_0_jamb_4_stone",
+    "portal_0_jamb_5_fillet_0",
+    "portal_0_jamb_5_fillet_1",
+    "portal_0_jamb_5_lower_panels",
+    "portal_0_jamb_5_stone",
+    "portal_0_lintel_00",
+    "portal_0_lintel_01",
+    "portal_0_lintel_02",
+    "portal_0_lintel_03",
+    "portal_0_lintel_04",
+    "portal_0_lintel_05",
+    "portal_0_lintel_06",
+    "portal_0_lintel_07",
+    "portal_0_lintel_08",
+    "portal_0_lintel_09"
+  ],
+  "pair_section_tests": 407478,
+  "classified_contacts": [
+    {
+      "insert": "south_complete_band_1",
+      "contact_with": "portal_0_jamb_1_stone",
+      "class": "mitred facing bed",
+      "peak_contact_section_m2": 0.042265587152999315,
+      "sampled_contact_volume_m3": 0.022399700275982218,
+      "peak_z_m_and_xy_bounds_m": [
+        10.305158070800001,
+        -1.509500027,
+        -19.545,
+        1.509500027,
+        -19.531000137
+      ],
+      "observed_height_range_m": [
+        6.243000242599921,
+        10.403731008000001
+      ]
+    },
+    {
+      "insert": "south_complete_band_2",
+      "contact_with": "portal_0_jamb_2_stone",
+      "class": "mitred facing bed",
+      "peak_contact_section_m2": 0.049238484785994865,
+      "sampled_contact_volume_m3": 0.023783384894360913,
+      "peak_z_m_and_xy_bounds_m": [
+        10.4615732846,
+        -1.75849998,
+        -19.36499997,
+        1.75849998,
+        -19.350999832
+      ],
+      "observed_height_range_m": [
+        6.243006215699921,
+        10.558111008000001
+      ]
+    },
+    {
+      "insert": "south_complete_band_3",
+      "contact_with": "portal_0_jamb_3_stone",
+      "class": "mitred facing bed",
+      "peak_contact_section_m2": 0.05621192933893581,
+      "sampled_contact_volume_m3": 0.025167244288533033,
+      "peak_z_m_and_xy_bounds_m": [
+        10.615124999999999,
+        -2.007499933,
+        -19.185000008,
+        2.007499933,
+        -19.170999527
+      ],
+      "observed_height_range_m": [
+        6.243003510899921,
+        10.712490909164398
+      ]
+    },
+    {
+      "insert": "south_complete_band_4",
+      "contact_with": "portal_0_jamb_4_stone",
+      "class": "mitred facing bed",
+      "peak_contact_section_m2": 0.06318541650901624,
+      "sampled_contact_volume_m3": 0.026551073656831667,
+      "peak_z_m_and_xy_bounds_m": [
+        10.7682800388,
+        -2.256500006,
+        -19.004999979,
+        2.256500006,
+        -18.990999222
+      ],
+      "observed_height_range_m": [
+        6.243008920499921,
+        10.86687077133612
+      ]
+    },
+    {
+      "insert": "south_complete_band_5",
+      "contact_with": "portal_0_jamb_5_stone",
+      "class": "mitred facing bed",
+      "peak_contact_section_m2": 0.06793248047112078,
+      "sampled_contact_volume_m3": 0.022577762968759872,
+      "peak_z_m_and_xy_bounds_m": [
+        10.9271152482,
+        -2.426300049,
+        -18.825000016,
+        2.426300049,
+        -18.811000824
+      ],
+      "observed_height_range_m": [
+        6.243006328399921,
+        10.972448790276488
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_4_stone",
+      "class": "stepped blank-field backing",
+      "peak_contact_section_m2": 0.02304029321601255,
+      "sampled_contact_volume_m3": 0.0029981269371480504,
+      "peak_z_m_and_xy_bounds_m": [
+        10.7545938163,
+        -0.360000014,
+        -19.004999979,
+        0.360000014,
+        -18.972999573
+      ],
+      "observed_height_range_m": [
+        10.752359592800001,
+        10.8833294362
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_4_fillet_1",
+      "class": "concealed fillet behind centre frame",
+      "peak_contact_section_m2": 0.07128000205200005,
+      "sampled_contact_volume_m3": 0.0013894713743142536,
+      "peak_z_m_and_xy_bounds_m": [
+        10.8739482212,
+        -0.360000014,
+        -19.103999978,
+        0.360000014,
+        -19.004999979
+      ],
+      "observed_height_range_m": [
+        10.8691197007,
+        10.889838839000001
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_4_fillet_0",
+      "class": "concealed fillet behind centre frame",
+      "peak_contact_section_m2": 0.07128000205200005,
+      "sampled_contact_volume_m3": 0.0014294815907670165,
+      "peak_z_m_and_xy_bounds_m": [
+        10.7499105,
+        -0.360000014,
+        -19.103999978,
+        0.360000014,
+        -19.004999979
+      ],
+      "observed_height_range_m": [
+        10.742639700700002,
+        10.766501530500001
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_3_stone",
+      "class": "stepped blank-field backing",
+      "peak_contact_section_m2": 0.03178224483597445,
+      "sampled_contact_volume_m3": 0.003148961482369038,
+      "peak_z_m_and_xy_bounds_m": [
+        10.727742926500001,
+        -0.360000014,
+        -19.185000008,
+        0.360000014,
+        -19.140858003
+      ],
+      "observed_height_range_m": [
+        10.5977725,
+        10.730506
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_3_fillet_1",
+      "class": "concealed fillet behind centre frame",
+      "peak_contact_section_m2": 0.07128000277200014,
+      "sampled_contact_volume_m3": 0.001524683683783648,
+      "peak_z_m_and_xy_bounds_m": [
+        10.7192868093,
+        -0.360000014,
+        -19.284000008,
+        0.360000014,
+        -19.185000008
+      ],
+      "observed_height_range_m": [
+        10.7147397007,
+        10.73818285
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_3_fillet_0",
+      "class": "concealed fillet behind centre frame",
+      "peak_contact_section_m2": 0.07128000277200014,
+      "sampled_contact_volume_m3": 0.001459748028175134,
+      "peak_z_m_and_xy_bounds_m": [
+        10.594282,
+        -0.360000014,
+        -19.284000008,
+        0.360000014,
+        -19.185000008
+      ],
+      "observed_height_range_m": [
+        10.588259700700002,
+        10.6118400059
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_2_stone",
+      "class": "stepped blank-field backing",
+      "peak_contact_section_m2": 0.038903497992912726,
+      "sampled_contact_volume_m3": 0.00279565580378843,
+      "peak_z_m_and_xy_bounds_m": [
+        10.5730814019,
+        -0.360000014,
+        -19.36499997,
+        0.360000014,
+        -19.310967336
+      ],
+      "observed_height_range_m": [
+        10.444477,
+        10.5769807199
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_2_fillet_1",
+      "class": "concealed fillet behind centre frame",
+      "peak_contact_section_m2": 0.07128000277200014,
+      "sampled_contact_volume_m3": 0.0015246702696660023,
+      "peak_z_m_and_xy_bounds_m": [
+        10.565282213,
+        -0.360000014,
+        -19.46399997,
+        0.360000014,
+        -19.36499997
+      ],
+      "observed_height_range_m": [
+        10.5603597007,
+        10.584137557893177
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_2_fillet_0",
+      "class": "concealed fillet behind centre frame",
+      "peak_contact_section_m2": 0.07128000277200014,
+      "sampled_contact_volume_m3": 0.001336574939801041,
+      "peak_z_m_and_xy_bounds_m": [
+        10.4447752801,
+        -0.360000014,
+        -19.46399997,
+        0.360000014,
+        -19.36499997
+      ],
+      "observed_height_range_m": [
+        10.434489500000002,
+        10.457322714541071
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_1_stone",
+      "class": "stepped blank-field backing",
+      "peak_contact_section_m2": 0.033212227531586584,
+      "sampled_contact_volume_m3": 0.0011688737857781727,
+      "peak_z_m_and_xy_bounds_m": [
+        10.419156597199999,
+        -0.360000014,
+        -19.544510747,
+        0.360000014,
+        -19.498382655
+      ],
+      "observed_height_range_m": [
+        10.354736801134742,
+        10.422634
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "portal_0_jamb_1_fillet_1",
+      "class": "concealed fillet behind centre frame",
+      "peak_contact_section_m2": 0.0712800510120009,
+      "sampled_contact_volume_m3": 0.0015246833141921957,
+      "peak_z_m_and_xy_bounds_m": [
+        10.4107003673,
+        -0.360000014,
+        -19.644000067,
+        0.360000014,
+        -19.545
+      ],
+      "observed_height_range_m": [
+        10.405970910099999,
+        10.429476005534253
+      ]
+    },
+    {
+      "insert": "south_complete_frieze_1",
+      "contact_with": "portal_0_lintel_03",
+      "class": "rebated lintel fascia",
+      "peak_contact_section_m2": 0.08383512315220917,
+      "sampled_contact_volume_m3": 0.03227651857593311,
+      "peak_z_m_and_xy_bounds_m": [
+        11.443042,
+        -2.619999886,
+        -18.924000016,
+        2.619999886,
+        -18.908000946
+      ],
+      "observed_height_range_m": [
+        11.42820536711737,
+        11.8107947862
+      ]
+    },
+    {
+      "insert": "south_complete_frieze_2",
+      "contact_with": "portal_0_lintel_06",
+      "class": "rebated lintel fascia",
+      "peak_contact_section_m2": 0.08384421979180275,
+      "sampled_contact_volume_m3": 0.03290884987147628,
+      "peak_z_m_and_xy_bounds_m": [
+        11.99072869601737,
+        -2.619999886,
+        -19.013999997,
+        2.619999886,
+        -18.997999191
+      ],
+      "observed_height_range_m": [
+        11.99072869601737,
+        12.380771317521752
+      ]
+    },
+    {
+      "insert": "south_complete_receiving_courses",
+      "contact_with": "portal_0_lintel_09",
+      "class": "lower bearing on the retained lintel",
+      "peak_contact_section_m2": 3.7190272084543845,
+      "sampled_contact_volume_m3": 0.024534753756381,
+      "peak_z_m_and_xy_bounds_m": [
+        12.627578158786774,
+        -2.767788869,
+        -19.065839942,
+        2.767788869,
+        -18.3939991
+      ],
+      "observed_height_range_m": [
+        12.627578158786774,
+        12.633000202178955
+      ]
+    },
+    {
+      "insert": "south_complete_receiving_courses",
+      "contact_with": "bhadra_portal_cap_0",
+      "class": "concealed upper bearing beneath the retained cap",
+      "peak_contact_section_m2": 0.6193803319440073,
+      "sampled_contact_volume_m3": 0.001858140995832092,
+      "peak_z_m_and_xy_bounds_m": [
+        14.0803381,
+        -2.789999962,
+        -18.504999161,
+        2.789999962,
+        -18.3939991
+      ],
+      "observed_height_range_m": [
+        14.0803381,
+        14.0826619
+      ]
+    },
+    {
+      "insert": "south_complete_receiving_courses",
+      "contact_with": "access_facade_0",
+      "class": "shallow rear bed in the retained portal fascia",
+      "peak_contact_section_m2": 0.1450854441039392,
+      "sampled_contact_volume_m3": 0.20376221037468806,
+      "peak_z_m_and_xy_bounds_m": [
+        14.041296899999999,
+        -2.789999962,
+        -18.420000076,
+        2.789999962,
+        -18.3939991
+      ],
+      "observed_height_range_m": [
+        12.628705158786772,
+        14.0777031
+      ]
+    },
+    {
+      "insert": "south_complete_threshold_left",
+      "contact_with": "portal_0_02_threshold_2",
+      "class": "retained sill flank below the tread",
+      "peak_contact_section_m2": 0.017479463743024965,
+      "sampled_contact_volume_m3": 0.0012204033159992885,
+      "peak_z_m_and_xy_bounds_m": [
+        5.323577800000001,
+        -2.539999962,
+        -19.320000013,
+        -1.620000005,
+        -19.301000595
+      ],
+      "observed_height_range_m": [
+        5.31357065,
+        5.3841968
+      ]
+    },
+    {
+      "insert": "south_complete_threshold_right",
+      "contact_with": "portal_0_02_threshold_2",
+      "class": "retained sill flank below the tread",
+      "peak_contact_section_m2": 0.017479463743024965,
+      "sampled_contact_volume_m3": 0.0012204033159992885,
+      "peak_z_m_and_xy_bounds_m": [
+        5.323577800000001,
+        1.620000005,
+        -19.320000013,
+        2.539999962,
+        -19.301000595
+      ],
+      "observed_height_range_m": [
+        5.31357065,
+        5.3841968
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "south_complete_band_1",
+      "class": "concealed ornament behind centre frame",
+      "peak_contact_section_m2": 0.03179307729263034,
+      "sampled_contact_volume_m3": 0.0012764699522164558,
+      "peak_z_m_and_xy_bounds_m": [
+        10.399378010200001,
+        -0.360000014,
+        -19.585322491,
+        0.360000014,
+        -19.531000137
+      ],
+      "observed_height_range_m": [
+        10.354077844234741,
+        10.4037790182
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "south_complete_band_2",
+      "class": "concealed ornament behind centre frame",
+      "peak_contact_section_m2": 0.0489028480805623,
+      "sampled_contact_volume_m3": 0.0029512915355202804,
+      "peak_z_m_and_xy_bounds_m": [
+        10.5437641917,
+        -0.360000014,
+        -19.444602942,
+        0.360000014,
+        -19.350999832
+      ],
+      "observed_height_range_m": [
+        10.4595230817,
+        10.5584405428
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "south_complete_band_3",
+      "class": "concealed ornament behind centre frame",
+      "peak_contact_section_m2": 0.03155079056177933,
+      "sampled_contact_volume_m3": 0.002550953009724736,
+      "peak_z_m_and_xy_bounds_m": [
+        10.7079644522,
+        -0.360000014,
+        -19.233698324,
+        0.360000014,
+        -19.170999527
+      ],
+      "observed_height_range_m": [
+        10.6139139009,
+        10.712490909164398
+      ]
+    },
+    {
+      "insert": "south_complete_lalatabimba",
+      "contact_with": "south_complete_band_4",
+      "class": "concealed ornament behind centre frame",
+      "peak_contact_section_m2": 0.04858931345098125,
+      "sampled_contact_volume_m3": 0.0029519816997460413,
+      "peak_z_m_and_xy_bounds_m": [
+        10.7831403163,
+        -0.360000014,
+        -19.084345456,
+        0.360000014,
+        -18.990999222
+      ],
+      "observed_height_range_m": [
+        10.7682800388,
+        10.867026635436119
+      ]
+    }
+  ],
+  "unclassified_intersections": 0,
+  "course_bearings": [
+    {
+      "host": "portal_0_lintel_09",
+      "section_m": 12.628,
+      "projected_new_stone_m2": 3.722035237176813,
+      "overlap_m2": 3.7220352371768124,
+      "coverage": 0.9999999999999999
+    },
+    {
+      "host": "bhadra_portal_cap_0",
+      "section_m": 14.081,
+      "projected_new_stone_m2": 0.6193803319440073,
+      "overlap_m2": 0.6193803319440073,
+      "coverage": 1.0
+    }
+  ],
+  "parts": {
+    "south_complete_band_1": {
+      "bounds_native_m": [
+        [
+          -1.5095000267028809,
+          -19.60239028930664,
+          6.241000175476074
+        ],
+        [
+          1.5095000267028809,
+          -19.5310001373291,
+          10.404290199279785
+        ]
+      ],
+      "triangles": 51908,
+      "volume_m3": 0.0542545781735905
+    },
+    "south_complete_band_2": {
+      "bounds_native_m": [
+        [
+          -1.7584999799728394,
+          -19.444988250732422,
+          6.241000175476074
+        ],
+        [
+          1.7584999799728394,
+          -19.35099983215332,
+          10.558670043945312
+        ]
+      ],
+      "triangles": 55520,
+      "volume_m3": 0.06683128879117647
+    },
+    "south_complete_band_3": {
+      "bounds_native_m": [
+        [
+          -2.007499933242798,
+          -19.259441375732422,
+          6.241000175476074
+        ],
+        [
+          2.007499933242798,
+          -19.17099952697754,
+          10.71304988861084
+        ]
+      ],
+      "triangles": 59384,
+      "volume_m3": 0.06411763417914979
+    },
+    "south_complete_band_4": {
+      "bounds_native_m": [
+        [
+          -2.256500005722046,
+          -19.084999084472656,
+          6.241000175476074
+        ],
+        [
+          2.256500005722046,
+          -18.990999221801758,
+          10.867429733276367
+        ]
+      ],
+      "triangles": 63080,
+      "volume_m3": 0.07496798681580473
+    },
+    "south_complete_band_5": {
+      "bounds_native_m": [
+        [
+          -2.505500078201294,
+          -18.871000289916992,
+          6.241000175476074
+        ],
+        [
+          2.505500078201294,
+          -18.81100082397461,
+          10.972705841064453
+        ]
+      ],
+      "triangles": 66944,
+      "volume_m3": 0.05961939380787501
+    },
+    "south_complete_lalatabimba": {
+      "bounds_native_m": [
+        [
+          -0.36000001430511475,
+          -19.776216506958008,
+          10.354000091552734
+        ],
+        [
+          0.36000001430511475,
+          -18.972999572753906,
+          10.890000343322754
+        ]
+      ],
+      "triangles": 30256,
+      "volume_m3": 0.18667408953157213
+    },
+    "south_complete_frieze_1": {
+      "bounds_native_m": [
+        [
+          -2.619999885559082,
+          -19.04959487915039,
+          11.427000045776367
+        ],
+        [
+          2.619999885559082,
+          -18.908000946044922,
+          11.812000274658203
+        ]
+      ],
+      "triangles": 57864,
+      "volume_m3": 0.10167627004707909
+    },
+    "south_complete_frieze_2": {
+      "bounds_native_m": [
+        [
+          -2.619999885559082,
+          -19.112407684326172,
+          11.989500045776367
+        ],
+        [
+          2.619999885559082,
+          -18.99799919128418,
+          12.381999969482422
+        ]
+      ],
+      "triangles": 57864,
+      "volume_m3": 0.10978219944046004
+    },
+    "south_complete_receiving_courses": {
+      "bounds_native_m": [
+        [
+          -2.7899999618530273,
+          -19.091999053955078,
+          12.62600040435791
+        ],
+        [
+          2.7899999618530273,
+          -18.393999099731445,
+          14.083000183105469
+        ]
+      ],
+      "triangles": 144,
+      "volume_m3": 2.7467865023066977
+    },
+    "south_complete_threshold_left": {
+      "bounds_native_m": [
+        [
+          -2.5399999618530273,
+          -19.381000518798828,
+          5.309000015258789
+        ],
+        [
+          -1.6200000047683716,
+          -19.301000595092773,
+          5.386000156402588
+        ]
+      ],
+      "triangles": 48,
+      "volume_m3": 0.004348711771241681
+    },
+    "south_complete_threshold_right": {
+      "bounds_native_m": [
+        [
+          1.6200000047683716,
+          -19.381000518798828,
+          5.309000015258789
+        ],
+        [
+          2.5399999618530273,
+          -19.301000595092773,
+          5.386000156402588
+        ]
+      ],
+      "triangles": 48,
+      "volume_m3": 0.004348711771241681
+    }
+  },
+  "passage": {
+    "structural_slot_probe": {
+      "levels_m": [
+        11.3049,
+        11.3051
+      ],
+      "wall_stone_areas_m2": [
+        0.0,
+        23.322000000000003
+      ],
+      "tested_radial_window_m": [
+        6.91,
+        15.88
+      ]
+    },
+    "clear_strip_m": 2.6,
+    "minimum_centred_clear_width_m": 2.6099999,
+    "clear_radius_range_m": [
+      6.9,
+      20.12
+    ],
+    "first_carved_head_contact_bracket_m": [
+      10.277500000000014,
+      10.278000000000015
+    ],
+    "structural_slot_top_datum_m": 11.305,
+    "max_clear_strip_change_m2": 0.0,
+    "sections": [
+      {
+        "height_m": 5.407,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.453711538461539,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.500423076923077,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.547134615384615,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.593846153846154,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.640557692307692,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.687269230769231,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.73398076923077,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.780692307692307,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.827403846153846,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.874115384615385,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.920826923076923,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 5.967538461538462,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.0142500000000005,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.060961538461538,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.107673076923077,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.154384615384616,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.201096153846154,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.247807692307692,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.294519230769231,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.341230769230769,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.387942307692308,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.4346538461538465,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.481365384615385,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.528076923076923,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.5747884615384615,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.6215,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.668211538461539,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.7149230769230766,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.761634615384615,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.808346153846154,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.8550576923076925,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.901769230769231,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.94848076923077,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 6.9951923076923075,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.041903846153846,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.088615384615385,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.135326923076923,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.182038461538461,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.22875,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.275461538461538,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.322173076923077,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.368884615384616,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.415596153846154,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.462307692307693,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.509019230769231,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.555730769230769,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.602442307692308,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.649153846153846,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.695865384615384,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.742576923076923,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.789288461538462,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.836,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.882711538461539,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.929423076923078,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 7.976134615384616,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.022846153846153,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.069557692307693,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.11626923076923,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.162980769230769,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.209692307692308,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.256403846153846,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.303115384615385,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.349826923076924,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.396538461538462,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.44325,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.48996153846154,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.536673076923076,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.583384615384615,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.630096153846154,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.676807692307692,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.72351923076923,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.77023076923077,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.816942307692308,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.863653846153847,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.910365384615385,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 8.957076923076922,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.003788461538463,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.0505,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.097211538461538,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.143923076923077,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.190634615384615,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.237346153846154,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.284057692307693,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.330769230769231,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.37748076923077,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.424192307692309,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.470903846153846,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.517615384615386,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.564326923076923,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.611038461538461,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.65775,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.704461538461539,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.751173076923077,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.797884615384616,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.844596153846155,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.891307692307691,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.938019230769232,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 9.984730769230769,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.03144230769231,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.078153846153846,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.124865384615385,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.171576923076923,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.218288461538462,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.265,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.266,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.2665,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.267000000000001,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.267500000000002,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.268000000000002,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.268500000000003,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.269000000000004,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.269500000000004,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.270000000000005,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.270500000000006,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.271000000000006,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.271500000000007,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.272000000000007,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.272500000000008,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.273000000000009,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.27350000000001,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.27400000000001,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.27450000000001,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.275000000000011,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.275500000000012,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.276000000000012,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.276500000000013,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.277000000000013,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.277500000000014,
+        "prior_centred_width_m": 2.6099999,
+        "study_centred_width_m": 2.6099999,
+        "prior_strip_stone_m2": 0.0,
+        "study_strip_stone_m2": 0.0,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.278000000000015,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 1.9743388600000082,
+        "study_strip_stone_m2": 1.9743388600000082,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.278500000000015,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.03221959200001,
+        "study_strip_stone_m2": 2.03221959200001,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.279000000000016,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.0901003500000046,
+        "study_strip_stone_m2": 2.0901003500000046,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.279500000000017,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.2577485060000075,
+        "study_strip_stone_m2": 2.2577485060000075,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.280000000000017,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.33221781000001,
+        "study_strip_stone_m2": 2.33221781000001,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.280500000000018,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.4066870880000018,
+        "study_strip_stone_m2": 2.4066870880000018,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.281000000000018,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.4811564179999976,
+        "study_strip_stone_m2": 2.4811564179999976,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.281500000000019,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.5556257220000003,
+        "study_strip_stone_m2": 2.5556257220000003,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.28200000000002,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.630095025999994,
+        "study_strip_stone_m2": 2.630095025999994,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.28250000000002,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.7045643559999997,
+        "study_strip_stone_m2": 2.7045643559999997,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.28300000000002,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.779033634000001,
+        "study_strip_stone_m2": 2.779033634000001,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.283500000000021,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.853502938000003,
+        "study_strip_stone_m2": 2.853502938000003,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.284000000000022,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.9263079820000018,
+        "study_strip_stone_m2": 2.9263079820000018,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.284500000000023,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 2.9841887400000053,
+        "study_strip_stone_m2": 2.9841887400000053,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.285000000000023,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.042069472000007,
+        "study_strip_stone_m2": 3.042069472000007,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.285500000000024,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.099950230000002,
+        "study_strip_stone_m2": 3.099950230000002,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.286000000000024,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.157830962000004,
+        "study_strip_stone_m2": 3.157830962000004,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.286500000000025,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.2157116940000052,
+        "study_strip_stone_m2": 3.2157116940000052,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.287000000000026,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.273592452,
+        "study_strip_stone_m2": 3.273592452,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.287500000000026,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.331473210000004,
+        "study_strip_stone_m2": 3.331473210000004,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.288000000000027,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.3893539420000054,
+        "study_strip_stone_m2": 3.3893539420000054,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.288500000000028,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.4472347,
+        "study_strip_stone_m2": 3.4472347,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.289000000000028,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.505115432000002,
+        "study_strip_stone_m2": 3.505115432000002,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.289500000000029,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.562996164000004,
+        "study_strip_stone_m2": 3.562996164000004,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.29000000000003,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.620876895999996,
+        "study_strip_stone_m2": 3.620876895999996,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 10.315,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.585868386711548,
+        "study_strip_stone_m2": 4.625699620894023,
+        "strip_change_m2": 0.07409334103560807
+      },
+      {
+        "height_m": 10.344117647058823,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.605968437159847,
+        "study_strip_stone_m2": 4.620329070054973,
+        "strip_change_m2": 0.08141937011239157
+      },
+      {
+        "height_m": 10.373235294117647,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.760815283365475,
+        "study_strip_stone_m2": 4.699175865131543,
+        "strip_change_m2": 0.12015261612647642
+      },
+      {
+        "height_m": 10.40235294117647,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.738962517835139,
+        "study_strip_stone_m2": 4.732545271708727,
+        "strip_change_m2": 0.10001210426348885
+      },
+      {
+        "height_m": 10.431470588235294,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.147003957369623,
+        "study_strip_stone_m2": 4.184538341718952,
+        "strip_change_m2": 0.13903883815548446
+      },
+      {
+        "height_m": 10.460588235294118,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.623529797395091,
+        "study_strip_stone_m2": 4.836020873513548,
+        "strip_change_m2": 0.24500898942406169
+      },
+      {
+        "height_m": 10.48970588235294,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.645176135950648,
+        "study_strip_stone_m2": 4.825137173539301,
+        "strip_change_m2": 0.23760366332446597
+      },
+      {
+        "height_m": 10.518823529411764,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.651586687141163,
+        "study_strip_stone_m2": 4.8241142719302195,
+        "strip_change_m2": 0.2407785113333075
+      },
+      {
+        "height_m": 10.547941176470587,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.631791883538373,
+        "study_strip_stone_m2": 4.855374505595069,
+        "strip_change_m2": 0.2651873493215582
+      },
+      {
+        "height_m": 10.577058823529411,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.711999556329367,
+        "study_strip_stone_m2": 4.853525204284447,
+        "strip_change_m2": 0.17048647820878363
+      },
+      {
+        "height_m": 10.606176470588235,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.881996630725926,
+        "study_strip_stone_m2": 5.104924798934745,
+        "strip_change_m2": 0.25413375429378504
+      },
+      {
+        "height_m": 10.635294117647058,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.65654096103586,
+        "study_strip_stone_m2": 4.953996982123328,
+        "strip_change_m2": 0.36053497038419324
+      },
+      {
+        "height_m": 10.664411764705882,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.663838350521305,
+        "study_strip_stone_m2": 4.967929684037262,
+        "strip_change_m2": 0.3730996405260412
+      },
+      {
+        "height_m": 10.693529411764706,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.661181263847514,
+        "study_strip_stone_m2": 4.955702670293343,
+        "strip_change_m2": 0.369491322817024
+      },
+      {
+        "height_m": 10.72264705882353,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.881996630269024,
+        "study_strip_stone_m2": 5.105322595266322,
+        "strip_change_m2": 0.25384605073883104
+      },
+      {
+        "height_m": 10.751764705882353,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.804139501149331,
+        "study_strip_stone_m2": 5.171236193252934,
+        "strip_change_m2": 0.3952998313594653
+      },
+      {
+        "height_m": 10.780882352941177,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.635939877113397,
+        "study_strip_stone_m2": 5.134162652761883,
+        "strip_change_m2": 0.5420913825728952
+      },
+      {
+        "height_m": 10.809999999999999,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.656049397281638,
+        "study_strip_stone_m2": 5.1138606203043135,
+        "strip_change_m2": 0.5364263646247152
+      },
+      {
+        "height_m": 10.839117647058822,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.649318909257834,
+        "study_strip_stone_m2": 5.122656288246934,
+        "strip_change_m2": 0.549712561605117
+      },
+      {
+        "height_m": 10.868235294117646,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.688732605464722,
+        "study_strip_stone_m2": 5.060951420069133,
+        "strip_change_m2": 0.42350852262322414
+      },
+      {
+        "height_m": 10.89735294117647,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.360781415996757,
+        "study_strip_stone_m2": 4.184819079999998,
+        "strip_change_m2": 0.17596233599675945
+      },
+      {
+        "height_m": 10.926470588235293,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.738962517663618,
+        "study_strip_stone_m2": 4.563000182000003,
+        "strip_change_m2": 0.1759623356636143
+      },
+      {
+        "height_m": 10.955588235294117,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.694705147751287,
+        "study_strip_stone_m2": 4.623049186764572,
+        "strip_change_m2": 0.17534179078805878
+      },
+      {
+        "height_m": 10.98470588235294,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.603530495163814,
+        "study_strip_stone_m2": 4.563000182000003,
+        "strip_change_m2": 0.040530313163809326
+      },
+      {
+        "height_m": 11.013823529411765,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.576367481419313,
+        "study_strip_stone_m2": 4.563000182000003,
+        "strip_change_m2": 0.013367299419309218
+      },
+      {
+        "height_m": 11.042941176470588,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 4.519047624,
+        "study_strip_stone_m2": 4.519047624,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 11.072058823529412,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.510000130000005,
+        "study_strip_stone_m2": 3.510000130000005,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 11.101176470588236,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.510000130000005,
+        "study_strip_stone_m2": 3.510000130000005,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 11.13029411764706,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.510000130000005,
+        "study_strip_stone_m2": 3.510000130000005,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 11.159411764705881,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 5.616000207999999,
+        "study_strip_stone_m2": 5.616000207999999,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 11.188529411764705,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 5.616000208,
+        "study_strip_stone_m2": 5.616000208,
+        "strip_change_m2": 0.0
+      },
+      {
+        "height_m": 11.217647058823529,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 5.047555327440743,
+        "study_strip_stone_m2": 5.041182562000003,
+        "strip_change_m2": 0.006372765440738675
+      },
+      {
+        "height_m": 11.246764705882352,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 5.964583100140219,
+        "study_strip_stone_m2": 5.943600182000001,
+        "strip_change_m2": 0.02098291814021843
+      },
+      {
+        "height_m": 11.275882352941176,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 5.981028498651759,
+        "study_strip_stone_m2": 5.943600182000002,
+        "strip_change_m2": 0.03742831665175703
+      },
+      {
+        "height_m": 11.305,
+        "prior_centred_width_m": 0.0,
+        "study_centred_width_m": 0.0,
+        "prior_strip_stone_m2": 3.5340705341556227,
+        "study_strip_stone_m2": 3.510000130000005,
+        "strip_change_m2": 0.024070404155617623
+      }
+    ]
+  },
+  "south_stair_bodies": [
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        28.200000762939453,
+        27.65999984741211
+      ],
+      "height_m": 0.28600001335144043,
+      "rise_m": 0.28600001335144043,
+      "width_m": 10.800000190734863
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        27.65999984741211,
+        27.1200008392334
+      ],
+      "height_m": 0.5720000267028809,
+      "rise_m": 0.28600001335144043,
+      "width_m": 10.100000381469727
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        27.1200008392334,
+        26.579999923706055
+      ],
+      "height_m": 0.8579999804496765,
+      "rise_m": 0.28599995374679565,
+      "width_m": 9.399999618530273
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        26.579999923706055,
+        26.040000915527344
+      ],
+      "height_m": 1.1440000534057617,
+      "rise_m": 0.2860000729560852,
+      "width_m": 8.699999809265137
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        26.040000915527344,
+        25.5
+      ],
+      "height_m": 1.4299999475479126,
+      "rise_m": 0.2859998941421509,
+      "width_m": 8.0
+    },
+    {
+      "type": "landing",
+      "outward_to_inward_radius_m": [
+        25.5,
+        24.799999237060547
+      ],
+      "height_m": 1.4299999475479126,
+      "rise_m": 0.0,
+      "width_m": 8.0
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        24.799999237060547,
+        24.440000534057617
+      ],
+      "height_m": 1.715384602546692,
+      "rise_m": 0.2853846549987793,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        24.440000534057617,
+        24.079999923706055
+      ],
+      "height_m": 2.0007691383361816,
+      "rise_m": 0.28538453578948975,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        24.079999923706055,
+        23.719999313354492
+      ],
+      "height_m": 2.286153793334961,
+      "rise_m": 0.2853846549987793,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        23.719999313354492,
+        23.360000610351562
+      ],
+      "height_m": 2.5715384483337402,
+      "rise_m": 0.2853846549987793,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        23.360000610351562,
+        23.0
+      ],
+      "height_m": 2.8569231033325195,
+      "rise_m": 0.2853846549987793,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        23.0,
+        22.639999389648438
+      ],
+      "height_m": 3.142307758331299,
+      "rise_m": 0.2853846549987793,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        22.639999389648438,
+        22.280000686645508
+      ],
+      "height_m": 3.427692413330078,
+      "rise_m": 0.2853846549987793,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        22.280000686645508,
+        21.920000076293945
+      ],
+      "height_m": 3.7130768299102783,
+      "rise_m": 0.2853844165802002,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        21.920000076293945,
+        21.559999465942383
+      ],
+      "height_m": 3.9984614849090576,
+      "rise_m": 0.2853846549987793,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        21.559999465942383,
+        21.200000762939453
+      ],
+      "height_m": 4.283846378326416,
+      "rise_m": 0.2853848934173584,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        21.200000762939453,
+        20.84000015258789
+      ],
+      "height_m": 4.569230556488037,
+      "rise_m": 0.2853841781616211,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        20.84000015258789,
+        20.479999542236328
+      ],
+      "height_m": 4.854615211486816,
+      "rise_m": 0.2853846549987793,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "riser",
+      "outward_to_inward_radius_m": [
+        20.479999542236328,
+        20.1200008392334
+      ],
+      "height_m": 5.139999866485596,
+      "rise_m": 0.2853846549987793,
+      "width_m": 3.799999952316284
+    },
+    {
+      "type": "threshold platform",
+      "outward_to_inward_radius_m": [
+        20.1200008392334,
+        16.5
+      ],
+      "height_m": 5.139999866485596,
+      "rise_m": 0.0,
+      "width_m": 3.799999952316284
+    }
+  ]
+}
