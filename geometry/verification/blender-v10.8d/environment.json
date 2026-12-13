@@ -1,0 +1,114 @@
+{
+  "host": {
+    "cpu": "Apple M3 Pro",
+    "cpu_cores": 12,
+    "gpu_cores": 18,
+    "unified_memory_gib": 18,
+    "macos": "26.2 (25C56)"
+  },
+  "official_binary_sha256": "e73d564f97061b2496ccc5a0bd738937d2d3d0acae23621a00bbc7534dfd135f",
+  "renderer_version": "5.2.4 LTS",
+  "render_build": "cd5dc428cce1",
+  "materials": [
+    {
+      "path": "viewer/materials/basalt-albedo.webp",
+      "transfer_bytes": 314504,
+      "sha256": "0b9c8ac5db593e21b0b1b77a1a2da762be2fdf70cc4b6296fce1a6146d1b0472",
+      "licence": "CC0-1.0"
+    },
+    {
+      "path": "viewer/materials/weathered-albedo.webp",
+      "transfer_bytes": 243936,
+      "sha256": "85c1cc992e219a041cbe6dab6d9605a0d7e01bf8fb820e1339a55199012c8f47",
+      "licence": "CC0-1.0"
+    },
+    {
+      "path": "viewer/materials/fresh-albedo.webp",
+      "transfer_bytes": 237074,
+      "sha256": "94223b0d4ba3697d793379967d5b2de06938bae5767c0973d1219dbeb22f5daf",
+      "licence": "CC0-1.0"
+    },
+    {
+      "path": "viewer/materials/basalt-surface.webp",
+      "transfer_bytes": 671766,
+      "sha256": "ac8be8fcb545396286043fc797d7b87bb7a968af276dd07c94142aadc5ac4d29",
+      "licence": "CC0-1.0"
+    },
+    {
+      "path": "viewer/materials/sandstone-surface.webp",
+      "transfer_bytes": 750816,
+      "sha256": "e12ceaefa71183095330ff68f20d385fe19392825081ef61c6e4c00f78658f66",
+      "licence": "CC0-1.0"
+    },
+    {
+      "path": "viewer/materials/daylight.hdr",
+      "transfer_bytes": 1435119,
+      "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798",
+      "licence": "CC0-1.0"
+    }
+  ],
+  "initial_metal": {
+    "device": "metal",
+    "metalrt_policy": "ON",
+    "devices": [
+      {
+        "name": "Apple M3 Pro (GPU - 18 cores)",
+        "type": "METAL"
+      }
+    ],
+    "blender": "5.2.4 LTS",
+    "build_hash": "cd5dc428cce1",
+    "numpy": "2.3.4",
+    "source_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+    "duration_in_blender_s": 268.5220009998884,
+    "macos_maxrss_unit": "bytes",
+    "render": [
+      {
+        "shot": "mahanasi",
+        "preset": "weathered",
+        "file": "mahanasi-weathered.png",
+        "elapsed_s": 267.32020529091824,
+        "process_maxrss_raw": 2034630656,
+        "landmarks": [
+          [
+            -0.17967171967029572,
+            -3.3706395626068115
+          ],
+          [
+            -0.17967326939105988,
+            9.944984436035156
+          ],
+          [
+            0.9411928057670593,
+            -3.8981142044067383
+          ],
+          [
+            -4.511256694793701,
+            -3.0393669605255127
+          ],
+          [
+            0.5409402251243591,
+            0.48396244645118713
+          ],
+          [
+            0.9490287899971008,
+            2.527637004852295
+          ],
+          [
+            0.9804167747497559,
+            -1.2461246252059937
+          ]
+        ],
+        "eye_blender_m": [
+          48.20000076293945,
+          -9.5,
+          29.899999618530273
+        ]
+      }
+    ],
+    "settings_note": "Pilot with HDR strength 0.58 and AgX exposure +0.30",
+    "kernel_compiler_seen": "MTLCompilerService was active throughout the initial device setup",
+    "resident_bytes": 2034630656,
+    "footprint_bytes": 7236308472
+  }
+}

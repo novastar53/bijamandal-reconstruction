@@ -1,0 +1,193 @@
+{
+  "format": 1,
+  "frame": {
+    "width": 980,
+    "height": 820,
+    "background": "#f1ede5",
+    "near": 0.2,
+    "far": 380
+  },
+  "daylight": {
+    "profile": "oblique",
+    "azimuth": 57,
+    "elevation": 33,
+    "sun_angle_degrees": 0.75,
+    "sun_energy": 2.25,
+    "hdr_strength": 0.8,
+    "environment_rotation": 0.56
+  },
+  "cycles": {
+    "samples": 32,
+    "noise_threshold": 0.025,
+    "min_samples": 12,
+    "max_bounces": 6,
+    "diffuse_bounces": 3,
+    "glossy_bounces": 3,
+    "view_transform": "AgX",
+    "exposure": 0.45,
+    "seed": 24811
+  },
+  "presets": {
+    "clay": {
+      "label": "Architectural clay"
+    },
+    "weathered": {
+      "label": "Weathered dark sandstone",
+      "surface": "sandstone",
+      "tile": 1.36,
+      "bump": 0.24,
+      "roughness": [
+        0.78,
+        0.96
+      ],
+      "variation": 0.14,
+      "sky": 1
+    },
+    "fresh": {
+      "label": "Freshly carved sandstone",
+      "surface": "sandstone",
+      "tile": 0.8,
+      "bump": 0.18,
+      "roughness": [
+        0.75,
+        0.9
+      ],
+      "variation": 0.055,
+      "sky": 0.79
+    },
+    "basalt": {
+      "label": "Black basalt",
+      "surface": "basalt",
+      "tile": 0.91,
+      "bump": 0.29,
+      "roughness": [
+        0.76,
+        0.91
+      ],
+      "variation": 0.075,
+      "sky": 1
+    }
+  },
+  "cameras": [
+    {
+      "id": "elevation",
+      "label": "East elevation",
+      "projection": "orthographic",
+      "position": [
+        145,
+        41.245,
+        0
+      ],
+      "target": [
+        0,
+        41.245,
+        0
+      ],
+      "vertical_span_m": 94
+    },
+    {
+      "id": "ground-oblique",
+      "label": "Ground-level southeast oblique",
+      "projection": "perspective",
+      "position": [
+        118,
+        1.65,
+        100
+      ],
+      "target": [
+        0,
+        39,
+        0
+      ],
+      "vertical_fov_degrees": 40
+    },
+    {
+      "id": "mahanasi",
+      "label": "East mah\u0101n\u0101s\u012b",
+      "projection": "orthographic",
+      "position": [
+        48.2,
+        29.9,
+        9.5
+      ],
+      "target": [
+        17.1,
+        25.96,
+        0
+      ],
+      "vertical_span_m": 6.15,
+      "subject": "mahanasi_v10_5d_east"
+    },
+    {
+      "id": "kutastambha",
+      "label": "Bh\u016bmi 3 principal k\u016b\u1e6dastambha",
+      "projection": "orthographic",
+      "position": [
+        44.2,
+        41.15,
+        6.6
+      ],
+      "target": [
+        13.24,
+        37.9,
+        -4.64
+      ],
+      "vertical_span_m": 8,
+      "subject": "kutastambha_b3_S1-2"
+    },
+    {
+      "id": "jangha",
+      "label": "East pratiratha and pilasters",
+      "projection": "orthographic",
+      "position": [
+        44,
+        15.2,
+        2.2
+      ],
+      "target": [
+        14.72,
+        13.1,
+        -4.3
+      ],
+      "vertical_span_m": 6.7,
+      "subject": "jangha_v10_6e_S1-2-1--pediment-rim"
+    }
+  ],
+  "landmarks": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      82.49,
+      0
+    ],
+    [
+      28.2,
+      0,
+      0
+    ],
+    [
+      -25.5,
+      0,
+      25.5
+    ],
+    [
+      18.13,
+      25.98,
+      0
+    ],
+    [
+      13.24,
+      37.91,
+      -4.63
+    ],
+    [
+      15.11,
+      14.76,
+      -4.3
+    ]
+  ]
+}
