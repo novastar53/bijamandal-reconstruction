@@ -1,0 +1,407 @@
+{
+  "baseline_full_h1_sha256": "f59a693cc746cc46eeae2efcfcaf2c71d84196e6d3de57bdb4070536edc70f8f",
+  "panels": {
+    "jagati": {
+      "approved_mesh_node": "access_base_jagati",
+      "tangent_native_xy": [
+        1.0,
+        0.0
+      ],
+      "outward_native_xy": [
+        0.0,
+        -1.0
+      ],
+      "face_span_native_m": [
+        5.55,
+        8.6
+      ],
+      "profile_native_z_and_outward_m": [
+        [
+          0.0,
+          0.16,
+          25.5
+        ],
+        [
+          0.16,
+          0.17,
+          25.43
+        ],
+        [
+          0.17,
+          0.42,
+          25.36
+        ],
+        [
+          0.42,
+          0.429,
+          25.288
+        ],
+        [
+          0.429,
+          0.43,
+          25.208
+        ],
+        [
+          0.43,
+          1.0,
+          25.2
+        ],
+        [
+          1.0,
+          1.001,
+          25.209
+        ],
+        [
+          1.001,
+          1.01,
+          25.299
+        ],
+        [
+          1.01,
+          1.43,
+          25.38
+        ]
+      ],
+      "bed_datums_native_m": [
+        0.0,
+        0.17,
+        0.43,
+        1.01,
+        1.43
+      ],
+      "local_bed_levels_m": [
+        0.0,
+        0.17,
+        0.43,
+        1.01,
+        1.43
+      ],
+      "course_block_bounds_local_m": [
+        [
+          0.0,
+          0.17,
+          [
+            -1.525,
+            -0.2745000000000001,
+            0.8235,
+            1.525
+          ]
+        ],
+        [
+          0.17,
+          0.43,
+          [
+            -1.525,
+            -0.7929999999999999,
+            0.24399999999999986,
+            1.525
+          ]
+        ],
+        [
+          0.43,
+          1.01,
+          [
+            -1.525,
+            -0.39649999999999996,
+            0.7014999999999999,
+            1.525
+          ]
+        ],
+        [
+          1.01,
+          1.43,
+          [
+            -1.525,
+            -0.9149999999999999,
+            0.09150000000000008,
+            1.0064999999999997,
+            1.525
+          ]
+        ]
+      ],
+      "tested_joint_dimensions_m": {
+        "shader_head_width": 0.014,
+        "shader_bed_width": 0.012,
+        "V_groove_peak_depth": 0.01,
+        "explicit_gap": 0.009,
+        "explicit_chamfer": 0.005,
+        "explicit_backing_recess": 0.024
+      },
+      "derivatives": {
+        "plain": {
+          "file": "jagati-plain.glb",
+          "sha256": "e869fbbb8f4804cef0d3dd2eb050e90173172a2ddc71fa56c31ff55c27d69bce",
+          "bytes": 3900,
+          "mesh_nodes": 1,
+          "triangles": 140
+        },
+        "groove": {
+          "file": "jagati-groove.glb",
+          "sha256": "5e67ccf6d3e690523fcd4c96a225832a7e6b5899065c0606f1429e7d0863bbf3",
+          "bytes": 56716,
+          "mesh_nodes": 1,
+          "triangles": 2780,
+          "surface_comparison": {
+            "samples": 12936,
+            "maximum_recess_m": 0.01,
+            "max_unintended_outward_m": 0.0,
+            "rms_deviation_m": 0.0027883102192343416
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            0.0,
+            2.0208011960851892e-05
+          ]
+        },
+        "blocks": {
+          "file": "jagati-blocks.glb",
+          "sha256": "4b887210d65de3d7947388dfebfd5f752b645e5bd1202a5961311a5252b2b796",
+          "bytes": 22968,
+          "mesh_nodes": 14,
+          "triangles": 1304,
+          "surface_comparison": {
+            "samples": 12936,
+            "maximum_recess_m": 0.02400002200000001,
+            "max_unintended_outward_m": 3.999999997894577e-09,
+            "rms_deviation_m": 0.009749326083159019
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            0.0,
+            0.00735571013247591
+          ]
+        },
+        "shader": {
+          "file": "jagati-plain.glb",
+          "sha256": "e869fbbb8f4804cef0d3dd2eb050e90173172a2ddc71fa56c31ff55c27d69bce",
+          "bytes": 3900,
+          "mesh_nodes": 1,
+          "triangles": 140,
+          "surface_comparison": {
+            "maximum_recess_m": 0.0,
+            "max_unintended_outward_m": 0.0,
+            "rms_deviation_m": 0.0
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "vedibandha": {
+      "approved_mesh_node": "access_base_kumbha",
+      "tangent_native_xy": [
+        0.0,
+        -1.0
+      ],
+      "outward_native_xy": [
+        1.0,
+        0.0
+      ],
+      "face_span_native_m": [
+        9.71,
+        11.1
+      ],
+      "profile_native_z_and_outward_m": [
+        [
+          5.14,
+          5.2847691,
+          11.56522
+        ],
+        [
+          5.2847691,
+          5.3064842,
+          11.64022
+        ],
+        [
+          5.3064842,
+          5.4729686,
+          11.65
+        ],
+        [
+          5.4729686,
+          5.5743065,
+          11.60978
+        ],
+        [
+          5.5743065,
+          5.7190757,
+          11.51211
+        ],
+        [
+          5.7190757,
+          5.8638444,
+          11.39721
+        ],
+        [
+          5.8638444,
+          5.9391241,
+          11.30988
+        ],
+        [
+          5.9391241,
+          6.0086131,
+          11.27768
+        ],
+        [
+          6.0086131,
+          6.1533823,
+          11.27053
+        ],
+        [
+          6.1533823,
+          6.298151,
+          11.26087
+        ],
+        [
+          6.298151,
+          6.4429197,
+          11.25121
+        ],
+        [
+          6.4429197,
+          6.5384674,
+          11.24319
+        ],
+        [
+          6.5384674,
+          6.5876889,
+          11.24862
+        ],
+        [
+          6.5876889,
+          6.7324576,
+          11.28261
+        ],
+        [
+          6.7324576,
+          6.8772264,
+          11.33333
+        ],
+        [
+          6.8772264,
+          6.93802947368421,
+          11.36935
+        ]
+      ],
+      "bed_datums_native_m": [
+        5.14,
+        5.472968421052631,
+        5.939124210526315,
+        6.538467368421053,
+        6.93802947368421
+      ],
+      "local_bed_levels_m": [
+        0.0,
+        0.33296842105263114,
+        0.7991242105263154,
+        1.398467368421053,
+        1.7980294736842106
+      ],
+      "course_block_bounds_local_m": [
+        [
+          0.0,
+          0.33296842105263114,
+          [
+            -0.6949999999999994,
+            -0.08339999999999992,
+            0.6949999999999994
+          ]
+        ],
+        [
+          0.33296842105263114,
+          0.7991242105263154,
+          [
+            -0.6949999999999994,
+            0.16679999999999984,
+            0.6949999999999994
+          ]
+        ],
+        [
+          0.7991242105263154,
+          1.398467368421053,
+          [
+            -0.6949999999999994,
+            -0.22239999999999976,
+            0.6949999999999994
+          ]
+        ],
+        [
+          1.398467368421053,
+          1.7980294736842106,
+          [
+            -0.6949999999999994,
+            0.0834,
+            0.6949999999999994
+          ]
+        ]
+      ],
+      "tested_joint_dimensions_m": {
+        "shader_head_width": 0.014,
+        "shader_bed_width": 0.012,
+        "V_groove_peak_depth": 0.01,
+        "explicit_gap": 0.009,
+        "explicit_chamfer": 0.005,
+        "explicit_backing_recess": 0.024
+      },
+      "derivatives": {
+        "plain": {
+          "file": "vedibandha-plain.glb",
+          "sha256": "cb2bab56c45efc621039771a1cc87a28d0761d64b6e2d4511d42c8a935ec943d",
+          "bytes": 6144,
+          "mesh_nodes": 1,
+          "triangles": 252
+        },
+        "groove": {
+          "file": "vedibandha-groove.glb",
+          "sha256": "dc458ba3f2aac358c51e124de4c6dee177055623294e28a803b98e9f6537eca9",
+          "bytes": 43596,
+          "mesh_nodes": 1,
+          "triangles": 2124,
+          "surface_comparison": {
+            "samples": 12446,
+            "maximum_recess_m": 0.009999995285729441,
+            "max_unintended_outward_m": 0.0,
+            "rms_deviation_m": 0.0022579154188602547
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            0.0,
+            7.042988347105531e-08
+          ]
+        },
+        "blocks": {
+          "file": "vedibandha-blocks.glb",
+          "sha256": "5c1450f2227ed5c3c176aefd3c8f156cc7cc5b26c0438a8ea8c396cc041d0dc8",
+          "bytes": 25640,
+          "mesh_nodes": 9,
+          "triangles": 1500,
+          "surface_comparison": {
+            "samples": 12446,
+            "maximum_recess_m": 0.024000017999999956,
+            "max_unintended_outward_m": 3.999999997894577e-09,
+            "rms_deviation_m": 0.009189465505359965
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            0.0,
+            0.006059043941238135
+          ]
+        },
+        "shader": {
+          "file": "vedibandha-plain.glb",
+          "sha256": "cb2bab56c45efc621039771a1cc87a28d0761d64b6e2d4511d42c8a935ec943d",
+          "bytes": 6144,
+          "mesh_nodes": 1,
+          "triangles": 252,
+          "surface_comparison": {
+            "maximum_recess_m": 0.0,
+            "max_unintended_outward_m": 0.0,
+            "rms_deviation_m": 0.0
+          },
+          "front_and_oblique_silhouette_change_m2": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}
