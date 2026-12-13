@@ -1,0 +1,26 @@
+{
+  "v10.9e-h1": {
+    "approvedSHA256": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+    "manifestSHA256": "0d1d9754868fc3d87e8178166108ae3555ad67fadeed516a473e8dfa9b4129ff",
+    "packSHA256": "a516e78ee06f9f92104a6ca59c0bc1fba917597a6a24eb3f86ffb5a7ca2e6850",
+    "packBytes": 5468092,
+    "worldErrorM": 0.003191048642178592,
+    "sampledSurfaceSHA256": "6e50083f504eb700807a2723debaccae3678b87062d22acea56b0e1a85b33e7b"
+  },
+  "v10.9e-h2": {
+    "approvedSHA256": "473f0f324e7770e571a38e525847886a3abbde0e421efc0dc62d4167aa8e4344",
+    "manifestSHA256": "25b57523a61252561289c9bdc7daa554271838267efa9dcefdf21ce85f396463",
+    "packSHA256": "a587630e194e720a99bd589cfad0f3a78fc436220bd20e97ca1de70164a90607",
+    "packBytes": 5778824,
+    "worldErrorM": 0.003034312902241084,
+    "sampledSurfaceSHA256": "caba2c85a10e72cf27ca0ddc8fb0f205690f7f79078d0e389fd28ad9658b2aeb"
+  },
+  "v10.9e-h3": {
+    "approvedSHA256": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a",
+    "manifestSHA256": "86f6b2971705f2bda827d05627fb389be7187e955824ca6d417d686341a44ecb",
+    "packSHA256": "b21460608f53e569b690e77658facd721c2aec2fc92e190dc53c86ec4abaf96e",
+    "packBytes": 7158912,
+    "worldErrorM": 0.006689988807474608,
+    "sampledSurfaceSHA256": "2cdd4696fa9196ece48ecedac650a8577a3e1d8b9bd585a92ac0fb8a45a27a4e"
+  }
+}

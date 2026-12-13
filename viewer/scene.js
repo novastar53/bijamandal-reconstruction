@@ -92,7 +92,7 @@ function architectureGroups(source, study = false) {
   return { root, groups };
 }
 
-export function createStage(canvas, onFrame, { preferCompressed = true, profileFrame } = {}) {
+export function createStage(canvas, onFrame, { preferCompressed = true, profileFrame, geometryLOD } = {}) {
   const renderer = new THREE.WebGLRenderer({
     canvas, alpha: true, antialias: true, logarithmicDepthBuffer: true,
   });
@@ -171,11 +171,13 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     if (frame !== null) return;
     frame = requestAnimationFrame(() => {
       if (model && controls.autoRotate) controls.update();
-      if (profileFrame) profileFrame(draw, {
+      const frameState = {
         root: model?.root, camera, pixels: canvas.height,
         requiresOriginal: clipping || Boolean(comparisonHeight),
         shadowDirty: updateShadow, textures: renderer.info.memory.textures,
-      });
+      };
+      if (profileFrame) profileFrame(draw, frameState);
+      else if (geometryLOD) geometryLOD.render(draw, frameState);
       else draw();
       if (model) onFrame(camera, renderer.info.render, clipping ? clippingPlane : null);
       frame = null;
@@ -264,13 +266,14 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     invalidate();
   }
 
-  function setModel(source, canonical) {
-    const next = architectureGroups(source, Boolean(profileFrame));
+  function setModel(source, canonical, distanceSpec) {
+    const next = architectureGroups(source, Boolean(profileFrame || distanceSpec));
     const nextBounds = new THREE.Box3().setFromObject(next.root);
     if (nextBounds.isEmpty() || !Number.isFinite(nextBounds.getSize(new THREE.Vector3()).length())) {
       disposeScene(next.root);
       throw new Error('This GLB contains no visible geometry.');
     }
+    geometryLOD?.setSource(distanceSpec, next.root, nextBounds);
     if (model) {
       scene.remove(model.root);
       for (const [mesh, original] of originalMeshes) mesh.material = original;

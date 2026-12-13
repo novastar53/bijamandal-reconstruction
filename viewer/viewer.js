@@ -4,6 +4,8 @@ import { activeModelCatalog, archivedModelCatalog, archiveReleases, defaultModel
 import { createStage, disposeScene } from './scene.js';
 import { daylight } from './stone-lighting.js';
 import { stonePresets } from './stone-materials.js';
+import { certifiedBytes, createAdaptiveLOD, sha256 } from './adaptive-lod.js';
+import adaptiveCatalogue from './adaptive-lod-catalogue.json';
 
 const $ = (id) => document.getElementById(id);
 const canvas = $('canvas');
@@ -22,6 +24,53 @@ let modelBytes;
 let activeLoad;
 let surfaceRequest = 0;
 let currentSurface = 'clay';
+const lodMessages = {
+  original: 'Full detail',
+  loading: 'Loading distance detail…',
+  proxy: 'Reduced detail at distance',
+  unavailable: 'Distance detail unavailable. Full detail is active.',
+};
+const geometryLOD = __LOD_REVIEW__ ? createAdaptiveLOD({
+  load: loadAdaptiveProxy,
+  invalidate: () => stage.invalidate(),
+  report(mode) {
+    const message = $('adaptive-lod-status');
+    message.dataset.mode = mode;
+    message.textContent = lodMessages[mode];
+  },
+}) : undefined;
+
+async function loadAdaptiveProxy(spec, signal) {
+  const [manifestBytes, binary] = await Promise.all([
+    certifiedBytes(spec.url + '.json', spec.manifestSHA256, signal),
+    certifiedBytes(spec.url + '.glb', spec.packSHA256, signal),
+  ]);
+  if (signal.aborted) throw signal.reason;
+  const manifest = JSON.parse(new TextDecoder().decode(manifestBytes));
+  if (manifest.approvedSHA256 !== spec.approvedSHA256) throw new Error('Mismatched distance detail source.');
+  const {scene} = await parseGLB(binary);
+  try {
+    const mapping = new Map(manifest.meshes.map(row => [row.id,row.names]));
+    const geometries = new Set();
+    const proxies = new Map();
+    const materials = new Set();
+    scene.traverse(mesh => {
+      if (!mesh.isMesh) return;
+      const names = mapping.get(mesh.name);
+      if (!names) throw new Error('Unknown distance detail template.');
+      for (const name of names) proxies.set(name,mesh.geometry);
+      geometries.add(mesh.geometry);
+      materials.add(mesh.material);
+      mapping.delete(mesh.name);
+    });
+    if (mapping.size || signal.aborted) throw new Error('Incomplete distance detail asset.');
+    for (const material of materials) material.dispose();
+    return {geometries,proxies};
+  } catch (issue) {
+    disposeScene(scene);
+    throw issue;
+  }
+}
 
 function bindDaylight() {
   const profile = $('daylight-profile');
@@ -235,12 +284,22 @@ async function loadModel(name, version, getBuffer) {
     if (buffer.byteLength < 20 || new DataView(buffer).getUint32(0, true) !== 0x46546c67) {
       throw new Error('Choose a valid GLB file.');
     }
-    const gltf = await parseGLB(buffer);
+    const approvedDistance = geometryLOD && adaptiveCatalogue[version];
+    const check = approvedDistance && globalThis.crypto?.subtle ? sha256(buffer).catch(() => '') : '';
+    const [gltf,digest] = await Promise.all([parseGLB(buffer), check]);
     if (request.signal.aborted) {
       disposeScene(gltf.scene);
       return;
     }
-    const model = stage.setModel(gltf.scene, Boolean(version));
+    const distanceSpec = approvedDistance && digest === approvedDistance.approvedSHA256
+      ? {...approvedDistance, url: './generated/adaptive-lod/' + version }
+      : undefined;
+    if (distanceSpec) gltf.scene.traverse(mesh => {
+      const index = gltf.parser.associations.get(mesh)?.nodes;
+      if (index !== undefined) mesh.userData.studyNodeName = gltf.parser.json.nodes[index].name;
+    });
+    const model = stage.setModel(gltf.scene, Boolean(version), distanceSpec);
+    $('adaptive-lod-control').hidden = !distanceSpec;
     bounds = model.bounds;
     modelKind = version;
     modelBytes = buffer.byteLength;
@@ -315,7 +374,7 @@ function populateArchive() {
 
 function initialize() {
   const preferCompressed = new URLSearchParams(window.location.search).get('stoneTextures') !== 'webp';
-  stage = createStage(canvas, updateFrame, { preferCompressed });
+  stage = createStage(canvas, updateFrame, { preferCompressed, geometryLOD });
   bindDaylight();
   $('model-picker').hidden = !__MODEL_BUNDLE__;
   const groups = new Map();
@@ -342,6 +401,9 @@ function initialize() {
     const [file] = event.target.files;
     if (file) loadModel(file.name, undefined, () => file.arrayBuffer());
     event.target.value = '';
+  });
+  if (geometryLOD) $('adaptive-lod').addEventListener('change', event => {
+    geometryLOD.setEnabled(event.target.checked);
   });
   $('ortho').addEventListener('change', () => stage.setOrthographic($('ortho').checked));
   $('spin').addEventListener('change', () => {
