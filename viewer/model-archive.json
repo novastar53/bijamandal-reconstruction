@@ -163,6 +163,44 @@
         "commit": "7340eea2d28ae803d15196372140f8ddfa83e5c1",
         "path": "docs/v10.6e-production-models.sha256"
       }
+    },
+    {
+      "version": "v10.5d",
+      "sourceCommit": "5e99414d44fead0ee5ebfeb8aa2e54b3d87c4fa1",
+      "tag": "archive-v10.5d",
+      "sourcePaths": [
+        "docs/provenance.md",
+        "docs/v10.5d-mahanasi-integration.md",
+        "geometry/verification/v10.5d-integration",
+        "docs/figures/v10.5d-full-comparison.png"
+      ],
+      "assets": [
+        {
+          "hypothesis": "H1",
+          "heightM": 82.49,
+          "bytes": 26355556,
+          "sha256": "2ff373eeedd492be0e0702d7210b2f6b6d84f3eb7bf8ed31868b150f21a43b62",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.5d/v10.5d-h1.glb"
+        },
+        {
+          "hypothesis": "H2",
+          "heightM": 85.76,
+          "bytes": 26594376,
+          "sha256": "dadbfe03bfddb711ec44f0f1262c84f1dee61f20140babfed3f001c6e8ae372d",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.5d/v10.5d-h2.glb"
+        },
+        {
+          "hypothesis": "H3",
+          "heightM": 96.29,
+          "bytes": 32372028,
+          "sha256": "b60f9867a8c6effd812dcf1d3ca2f61273721346f9abd41b69ecc9e6b232d101",
+          "url": "https://github.com/novastar53/bijamandal-reconstruction/releases/download/archive-v10.5d/v10.5d-h3.glb"
+        }
+      ],
+      "approvedChecksums": {
+        "commit": "b1259ddc00af120ea7068cb32abff04488f5a0e8",
+        "path": "docs/v10.5d-production-models.sha256"
+      }
     }
   ]
 }

@@ -206,3 +206,7 @@ The eight moulded inner jamb feet accepted at `760f880` carry forward into the c
 ### v10.9e sarvatobhadra working hypothesis
 
 The integrated study gives all four retained cardinal passages the approved v10.9d doorway and v10.9b devakoṣṭha, with equal architectural treatment by rotation. The archaeological record identifies seven excavated southern steps and leaves the original number and function of sanctum entrances unresolved. The west staircase and all inherited structural openings remain in the model. The four-entrance interpretation is an adopted reconstruction hypothesis. The earlier access comparisons remain part of the evidence record, and the figurative fields stay unfigured. [Integrated architecture and verification](research/v10.9e-sarvatobhadra-integration.md) · [Integration issue #60](https://github.com/novastar53/bijamandal-reconstruction/issues/60)
+
+### v10.9e primary architecture accepted
+
+The architectural review accepted the four matching cardinal entrances and devakoṣṭhas at `8a29d77`. v10.9e is the authoritative H1–H3 architecture. Its four functional entrances implement the adopted sarvatobhadra reconstruction hypothesis. The original sanctum layout remains archaeologically unresolved. The earlier orientation research, fixed site geometry, established dimensions and unfigured niches carry forward. New evidence is required to reopen a major architectural decision. [Frozen architectural baseline](research/primary-architecture-baseline.md) · [Production release and archives](v10.9e-production-release.md)
