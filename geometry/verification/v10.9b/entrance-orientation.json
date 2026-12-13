@@ -1,0 +1,246 @@
+{
+  "source_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+  "entrance_camera_outward_glb": [
+    0,
+    0,
+    1
+  ],
+  "approach_datum_m": 5.14,
+  "nominal_clear_width_m": 2.61,
+  "nominal_structural_head_m": 11.305,
+  "test_slot_half_width_m": 1.3,
+  "test_slot_native_y_m": [
+    -18.75,
+    -6.9
+  ],
+  "faces": [
+    {
+      "face": "south",
+      "access_index": 0,
+      "lata_index": 3,
+      "outward_xyz_native": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "outward_xyz_glb": [
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "stair_bounds_in_local_section_xyz_m": [
+        [
+          -5.4,
+          -28.200001,
+          0.0
+        ],
+        [
+          5.4,
+          -16.5,
+          5.14
+        ]
+      ],
+      "portal_and_host_nodes_sampled": 65,
+      "slot_sections": [
+        {
+          "height_m": 5.29,
+          "model_stone_in_slot_m2": {
+            "portal_0_02_threshold_1": 4.368000140400002
+          }
+        },
+        {
+          "height_m": 5.489999999999999,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 7.64,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 9.84,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 11.315,
+          "model_stone_in_slot_m2": {
+            "portal_0_lintel_02": 4.368000140400002,
+            "portal_0_01_structural_stone_frame": 3.5100001404000065,
+            "access_wall_shell_openings": 23.3999987624,
+            "access_facade_0": 6.5520011882
+          }
+        }
+      ]
+    },
+    {
+      "face": "east",
+      "access_index": 1,
+      "lata_index": 0,
+      "outward_xyz_native": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "outward_xyz_glb": [
+        1.0,
+        -0.0,
+        0.0
+      ],
+      "stair_bounds_in_local_section_xyz_m": [
+        [
+          -5.4,
+          -28.200001,
+          0.0
+        ],
+        [
+          5.4,
+          -16.5,
+          5.14
+        ]
+      ],
+      "portal_and_host_nodes_sampled": 65,
+      "slot_sections": [
+        {
+          "height_m": 5.29,
+          "model_stone_in_slot_m2": {
+            "portal_1_02_threshold_1": 4.368000140400002
+          }
+        },
+        {
+          "height_m": 5.489999999999999,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 7.64,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 9.84,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 11.315,
+          "model_stone_in_slot_m2": {
+            "portal_1_lintel_02": 4.368000140400002,
+            "portal_1_01_structural_stone_frame": 3.5100001404000065,
+            "access_wall_shell_openings": 23.3999987624,
+            "access_facade_1": 6.5520011882
+          }
+        }
+      ]
+    },
+    {
+      "face": "north",
+      "access_index": 2,
+      "lata_index": 1,
+      "outward_xyz_native": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "outward_xyz_glb": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "stair_bounds_in_local_section_xyz_m": [
+        [
+          -5.4,
+          -28.200001,
+          0.0
+        ],
+        [
+          5.4,
+          -16.5,
+          5.14
+        ]
+      ],
+      "portal_and_host_nodes_sampled": 65,
+      "slot_sections": [
+        {
+          "height_m": 5.29,
+          "model_stone_in_slot_m2": {
+            "portal_2_02_threshold_1": 4.368000140400002
+          }
+        },
+        {
+          "height_m": 5.489999999999999,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 7.64,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 9.84,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 11.315,
+          "model_stone_in_slot_m2": {
+            "portal_2_lintel_02": 4.368000140400002,
+            "portal_2_01_structural_stone_frame": 3.5100001404000065,
+            "access_wall_shell_openings": 23.3999987624,
+            "access_facade_2": 6.5520011882
+          }
+        }
+      ]
+    },
+    {
+      "face": "west",
+      "access_index": 3,
+      "lata_index": 2,
+      "outward_xyz_native": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "outward_xyz_glb": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "stair_bounds_in_local_section_xyz_m": [
+        [
+          -5.4,
+          -28.200001,
+          0.0
+        ],
+        [
+          5.4,
+          -16.5,
+          5.14
+        ]
+      ],
+      "portal_and_host_nodes_sampled": 65,
+      "slot_sections": [
+        {
+          "height_m": 5.29,
+          "model_stone_in_slot_m2": {
+            "portal_3_02_threshold_1": 4.368000140400002
+          }
+        },
+        {
+          "height_m": 5.489999999999999,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 7.64,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 9.84,
+          "model_stone_in_slot_m2": {}
+        },
+        {
+          "height_m": 11.315,
+          "model_stone_in_slot_m2": {
+            "portal_3_lintel_02": 4.368000140400002,
+            "portal_3_01_structural_stone_frame": 3.5100001404000065,
+            "access_wall_shell_openings": 23.3999987624,
+            "access_facade_3": 6.5520011882
+          }
+        }
+      ]
+    }
+  ]
+}

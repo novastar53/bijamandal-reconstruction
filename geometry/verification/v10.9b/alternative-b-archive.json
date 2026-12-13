@@ -1,0 +1,14 @@
+{
+  "version": "v10.9a",
+  "alternative": "B \u2014 embedded wall pavilion",
+  "archived_file": "west-B-wall-pavilion.glb",
+  "byte_length": 16238080,
+  "sha256": "f8160f29829a1b71e2593a3d3497628763d6581eb2852f40c3fa3d53b62b2156",
+  "source_commit": "f950f01ed749c00d6b17b1714ea87987f0151044",
+  "input_full_h1_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+  "local_study_archive": "bijamandal-v10.9a-review/archive/alternative-b/",
+  "generator": "geometry/study_v10_9a_cardinal.py",
+  "verification": "geometry/verification/v10.9a/cardinal-inventory.json",
+  "plate": "docs/figures/v10.9a-cardinal-alternatives.png",
+  "scope": "Local component archive. Comparison images, generator and verification are versioned in git."
+}

@@ -1,0 +1,507 @@
+{
+  "approvedWebH1": "cba0f3ba93965a403c2c4c089c7fb8486e9e4e3cac0149e3ec784692cdb5c0b7",
+  "studyInsert": "4f620138a1eb3ec74457b9f5ccb9835d2c79467a221960ee91f7cfed6fcfccb7",
+  "captures": [
+    {
+      "file": "approved-feet-clay-templeFront.png",
+      "variant": "approved-feet",
+      "material": "clay",
+      "view": "templeFront",
+      "calls": 230,
+      "triangles": 21704782,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "approved-feet-clay-templeOblique.png",
+      "variant": "approved-feet",
+      "material": "clay",
+      "view": "templeOblique",
+      "calls": 230,
+      "triangles": 21704782,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "approved-feet-clay-shrineFront.png",
+      "variant": "approved-feet",
+      "material": "clay",
+      "view": "shrineFront",
+      "calls": 151,
+      "triangles": 12384688,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "approved-feet-clay-shrineOblique.png",
+      "variant": "approved-feet",
+      "material": "clay",
+      "view": "shrineOblique",
+      "calls": 156,
+      "triangles": 12385568,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "approved-feet-clay-headOblique.png",
+      "variant": "approved-feet",
+      "material": "clay",
+      "view": "headOblique",
+      "calls": 143,
+      "triangles": 12299856,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "approved-feet-weathered-templeFront.png",
+      "variant": "approved-feet",
+      "material": "weathered",
+      "view": "templeFront",
+      "calls": 460,
+      "triangles": 43409564,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "approved-feet-weathered-templeOblique.png",
+      "variant": "approved-feet",
+      "material": "weathered",
+      "view": "templeOblique",
+      "calls": 460,
+      "triangles": 43409564,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "approved-feet-weathered-shrineFront.png",
+      "variant": "approved-feet",
+      "material": "weathered",
+      "view": "shrineFront",
+      "calls": 381,
+      "triangles": 34089470,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "approved-feet-weathered-shrineOblique.png",
+      "variant": "approved-feet",
+      "material": "weathered",
+      "view": "shrineOblique",
+      "calls": 386,
+      "triangles": 34090350,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "approved-feet-weathered-headOblique.png",
+      "variant": "approved-feet",
+      "material": "weathered",
+      "view": "headOblique",
+      "calls": 373,
+      "triangles": 34004638,
+      "added": 0,
+      "retained": 1134,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 4,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-clay-templeFront.png",
+      "variant": "complete-surround",
+      "material": "clay",
+      "view": "templeFront",
+      "calls": 241,
+      "triangles": 22016274,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-clay-templeOblique.png",
+      "variant": "complete-surround",
+      "material": "clay",
+      "view": "templeOblique",
+      "calls": 241,
+      "triangles": 22016274,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-clay-shrineFront.png",
+      "variant": "complete-surround",
+      "material": "clay",
+      "view": "shrineFront",
+      "calls": 162,
+      "triangles": 12696180,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-clay-shrineOblique.png",
+      "variant": "complete-surround",
+      "material": "clay",
+      "view": "shrineOblique",
+      "calls": 167,
+      "triangles": 12697060,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-clay-headOblique.png",
+      "variant": "complete-surround",
+      "material": "clay",
+      "view": "headOblique",
+      "calls": 152,
+      "triangles": 12611252,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-weathered-templeFront.png",
+      "variant": "complete-surround",
+      "material": "weathered",
+      "view": "templeFront",
+      "calls": 482,
+      "triangles": 44032548,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-weathered-templeOblique.png",
+      "variant": "complete-surround",
+      "material": "weathered",
+      "view": "templeOblique",
+      "calls": 482,
+      "triangles": 44032548,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-weathered-shrineFront.png",
+      "variant": "complete-surround",
+      "material": "weathered",
+      "view": "shrineFront",
+      "calls": 403,
+      "triangles": 34712454,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-weathered-shrineOblique.png",
+      "variant": "complete-surround",
+      "material": "weathered",
+      "view": "shrineOblique",
+      "calls": 408,
+      "triangles": 34713334,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    },
+    {
+      "file": "complete-surround-weathered-headOblique.png",
+      "variant": "complete-surround",
+      "material": "weathered",
+      "view": "headOblique",
+      "calls": 393,
+      "triangles": 34627526,
+      "added": 11,
+      "retained": 1122,
+      "hiddenInheritedDoorwayFigures": 24,
+      "retired": 16,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "preservedFeet": 8
+    }
+  ],
+  "approvedFeet": "a1135bfdba604829d844c0f77644915173b9beb832633f138e01e21fd1902b6b"
+}
