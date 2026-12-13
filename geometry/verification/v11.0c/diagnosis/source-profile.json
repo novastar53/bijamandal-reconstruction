@@ -1,0 +1,115 @@
+{
+  "approved_sha256": "f59a693cc746cc46eeae2efcfcaf2c71d84196e6d3de57bdb4070536edc70f8f",
+  "stock_sha256": "a15bdbc6dbe71b29646c63146ae822bda8b2f8c21bc1d75d0739d236867b18e5",
+  "boundary_sha256": "691a1fa2981e83a2afa77c4b6146fe12c7cf49947b5de17386929aa4b376969a",
+  "bands": {
+    "jagati": {
+      "slabs": 16,
+      "old_triangles": 1760,
+      "boundary_only_triangles": 1396,
+      "moulding_station_spacing_mm": [
+        0.9999999999998899,
+        134.00005,
+        143.00000000000003
+      ],
+      "overlapping_internal_cap_area_m2": 28014.30057868678,
+      "interior_profile_ledge_and_soffit_area_m2": 2006.6395182652645
+    },
+    "jadyakumbha": {
+      "slabs": 27,
+      "old_triangles": 15876,
+      "boundary_only_triangles": 14220,
+      "moulding_station_spacing_mm": [
+        2.9858000000000384,
+        22.39429999999998,
+        44.78889999999991
+      ],
+      "overlapping_internal_cap_area_m2": 28820.602660808257,
+      "interior_profile_ledge_and_soffit_area_m2": 1497.9148185797915
+    },
+    "karnaka": {
+      "slabs": 33,
+      "old_triangles": 19404,
+      "boundary_only_triangles": 19580,
+      "moulding_station_spacing_mm": [
+        0.6531999999999094,
+        18.941799999999898,
+        43.762500000000145
+      ],
+      "overlapping_internal_cap_area_m2": 31362.981935466567,
+      "interior_profile_ledge_and_soffit_area_m2": 1375.4592275739917
+    },
+    "pattika": {
+      "slabs": 29,
+      "old_triangles": 17052,
+      "boundary_only_triangles": 13054,
+      "moulding_station_spacing_mm": [
+        3.4835000000001948,
+        22.64299999999997,
+        45.286500000000004
+      ],
+      "overlapping_internal_cap_area_m2": 26757.496911400365,
+      "interior_profile_ledge_and_soffit_area_m2": 1171.848805978141
+    },
+    "antarapatra": {
+      "slabs": 18,
+      "old_triangles": 10584,
+      "boundary_only_triangles": 9780,
+      "moulding_station_spacing_mm": [
+        0.9500999999998427,
+        17.539750000000076,
+        29.45209999999987
+      ],
+      "overlapping_internal_cap_area_m2": 15092.412454490219,
+      "interior_profile_ledge_and_soffit_area_m2": 1003.5274295112137
+    },
+    "kapotali": {
+      "slabs": 22,
+      "old_triangles": 12968,
+      "boundary_only_triangles": 12190,
+      "moulding_station_spacing_mm": [
+        2.612599999999965,
+        19.99709999999988,
+        44.415500000000385
+      ],
+      "overlapping_internal_cap_area_m2": 19986.939378894607,
+      "interior_profile_ledge_and_soffit_area_m2": 1201.4721217082156
+    },
+    "khura": {
+      "slabs": 35,
+      "old_triangles": 21124,
+      "boundary_only_triangles": 18004,
+      "moulding_station_spacing_mm": [
+        1.5673999999998856,
+        21.78530000000034,
+        42.32550000000046
+      ],
+      "overlapping_internal_cap_area_m2": 28710.89686191424,
+      "interior_profile_ledge_and_soffit_area_m2": 996.4671780454283
+    },
+    "kumbha": {
+      "slabs": 32,
+      "old_triangles": 16192,
+      "boundary_only_triangles": 14208,
+      "moulding_station_spacing_mm": [
+        10.133699999999024,
+        112.19575000000015,
+        144.76970000000122
+      ],
+      "overlapping_internal_cap_area_m2": 14716.572766165367,
+      "interior_profile_ledge_and_soffit_area_m2": 679.1294647966735
+    },
+    "kalasa": {
+      "slabs": 20,
+      "old_triangles": 10304,
+      "boundary_only_triangles": 9280,
+      "moulding_station_spacing_mm": [
+        17.28819999999942,
+        100.85059999999935,
+        144.07350000000108
+      ],
+      "overlapping_internal_cap_area_m2": 9078.24010996806,
+      "interior_profile_ledge_and_soffit_area_m2": 649.7154583296254
+    }
+  }
+}

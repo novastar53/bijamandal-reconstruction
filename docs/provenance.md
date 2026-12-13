@@ -220,3 +220,7 @@ The subsequent V-joint sweep uses the same course profiles and the earlier stone
 ### v11.0b southeast base quadrant
 
 The approved H1 base supplies the geometry for the isolated southeast review. Proposed horizontal beds and staggered head joints follow the developed plain returns while the approved moulding stations, stair junctions and architectural bearings remain fixed. The recorded ASI repairs establish modern restoration in the lower platform and southeast fabric. Block dimensions and individual joint positions are provisional. [Quadrant study and evidence](research/v11.0b-masonry-quadrant.md) · [Editable layout record](../geometry/verification/v11.0b/quadrant-layout.json)
+
+### v11.0c complete base research
+
+The complete-base study repeats the approved southeast joint schedule around H1–H3. The accepted 6 mm by 4 mm treatment remains provisionally dimensioned. ASI documentation identifies modern repairs at Bijamaṇḍal and replacement paving at Udayeśvara. The investigated stair treads and terrace paving retain the approved surfaces pending further evidence. The comparison plates use separate lighting normals to account for the inherited moulding tessellation. [Complete study](research/v11.0c-complete-base-masonry.md) · [Rendering diagnosis](research/v11.0c-moulding-diagnosis.md)
