@@ -1,0 +1,463 @@
+{
+  "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "timings": {
+    "cpu": {
+      "median_elapsed_s_by_shot": {
+        "elevation": 3.9087760415277444,
+        "mahanasi": 8.921934604470152
+      },
+      "process_peak_rss_bytes": 4460707840,
+      "process_peak_footprint_bytes": 4264677648
+    },
+    "metal": {
+      "median_elapsed_s_by_shot": {
+        "elevation": 3.2498234795057215,
+        "mahanasi": 3.372189354035072
+      },
+      "process_peak_rss_bytes": 3781918720,
+      "process_peak_footprint_bytes": 8536674672
+    }
+  },
+  "trials": [
+    {
+      "pair": 1,
+      "device": "metal",
+      "metalrt_policy": "ON",
+      "devices": [
+        {
+          "name": "Apple M3 Pro (GPU - 18 cores)",
+          "type": "METAL"
+        }
+      ],
+      "blender": "5.2.4 LTS",
+      "build_hash": "cd5dc428cce1",
+      "numpy": "2.3.4",
+      "source_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+      "duration_in_blender_s": 8.575773249962367,
+      "maxrss_unit": "bytes",
+      "persistent_data": false,
+      "render": [
+        {
+          "shot": "elevation",
+          "preset": "weathered",
+          "file": "elevation-weathered.png",
+          "elapsed_s": 3.7003066249890253,
+          "process_maxrss_raw": 2441052160,
+          "landmarks": [
+            [
+              0.5000000596046448,
+              0.061223335564136505
+            ],
+            [
+              0.5000000596046448,
+              0.9387764930725098
+            ],
+            [
+              0.5000000596046448,
+              0.061223335564136505
+            ],
+            [
+              0.27301353216171265,
+              0.061223335564136505
+            ],
+            [
+              0.5000000596046448,
+              0.3376063108444214
+            ],
+            [
+              0.5412136912345886,
+              0.464521199464798
+            ],
+            [
+              0.538276195526123,
+              0.21824461221694946
+            ]
+          ],
+          "eye_blender_m": [
+            145.0,
+            0.0,
+            41.244998931884766
+          ]
+        },
+        {
+          "shot": "mahanasi",
+          "preset": "weathered",
+          "file": "mahanasi-weathered.png",
+          "elapsed_s": 3.420734375016764,
+          "process_maxrss_raw": 3781918720,
+          "landmarks": [
+            [
+              -0.17967171967029572,
+              -3.3706395626068115
+            ],
+            [
+              -0.17967326939105988,
+              9.944984436035156
+            ],
+            [
+              0.9411928057670593,
+              -3.8981142044067383
+            ],
+            [
+              -4.511256694793701,
+              -3.0393669605255127
+            ],
+            [
+              0.5409402251243591,
+              0.48396244645118713
+            ],
+            [
+              0.9490287899971008,
+              2.527637004852295
+            ],
+            [
+              0.9804167747497559,
+              -1.2461246252059937
+            ]
+          ],
+          "eye_blender_m": [
+            48.20000076293945,
+            -9.5,
+            29.899999618530273
+          ]
+        }
+      ],
+      "process_wall_s": 12.127840208006091,
+      "process_max_resident_bytes": 3781918720,
+      "process_peak_footprint_bytes": 8536674672,
+      "memory_and_device_log_excerpt": [
+        "CYCLES DEVICES [{\"name\": \"Apple M3 Pro (GPU - 18 cores)\", \"type\": \"METAL\"}]"
+      ]
+    },
+    {
+      "pair": 1,
+      "device": "cpu",
+      "metalrt_policy": null,
+      "devices": [
+        {
+          "name": "Apple M3 Pro",
+          "type": "CPU"
+        }
+      ],
+      "blender": "5.2.4 LTS",
+      "build_hash": "cd5dc428cce1",
+      "numpy": "2.3.4",
+      "source_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+      "duration_in_blender_s": 13.946177250007167,
+      "maxrss_unit": "bytes",
+      "persistent_data": false,
+      "render": [
+        {
+          "shot": "elevation",
+          "preset": "weathered",
+          "file": "elevation-weathered.png",
+          "elapsed_s": 3.8321589580737054,
+          "process_maxrss_raw": 4313907200,
+          "landmarks": [
+            [
+              0.5000000596046448,
+              0.061223335564136505
+            ],
+            [
+              0.5000000596046448,
+              0.9387764930725098
+            ],
+            [
+              0.5000000596046448,
+              0.061223335564136505
+            ],
+            [
+              0.27301353216171265,
+              0.061223335564136505
+            ],
+            [
+              0.5000000596046448,
+              0.3376063108444214
+            ],
+            [
+              0.5412136912345886,
+              0.464521199464798
+            ],
+            [
+              0.538276195526123,
+              0.21824461221694946
+            ]
+          ],
+          "eye_blender_m": [
+            145.0,
+            0.0,
+            41.244998931884766
+          ]
+        },
+        {
+          "shot": "mahanasi",
+          "preset": "weathered",
+          "file": "mahanasi-weathered.png",
+          "elapsed_s": 8.956270124996081,
+          "process_maxrss_raw": 4442652672,
+          "landmarks": [
+            [
+              -0.17967171967029572,
+              -3.3706395626068115
+            ],
+            [
+              -0.17967326939105988,
+              9.944984436035156
+            ],
+            [
+              0.9411928057670593,
+              -3.8981142044067383
+            ],
+            [
+              -4.511256694793701,
+              -3.0393669605255127
+            ],
+            [
+              0.5409402251243591,
+              0.48396244645118713
+            ],
+            [
+              0.9490287899971008,
+              2.527637004852295
+            ],
+            [
+              0.9804167747497559,
+              -1.2461246252059937
+            ]
+          ],
+          "eye_blender_m": [
+            48.20000076293945,
+            -9.5,
+            29.899999618530273
+          ]
+        }
+      ],
+      "process_wall_s": 14.888137958012521,
+      "process_max_resident_bytes": 4442652672,
+      "process_peak_footprint_bytes": 4246704376,
+      "memory_and_device_log_excerpt": [
+        "CYCLES DEVICES [{\"name\": \"Apple M3 Pro\", \"type\": \"CPU\"}]"
+      ]
+    },
+    {
+      "pair": 2,
+      "device": "cpu",
+      "metalrt_policy": null,
+      "devices": [
+        {
+          "name": "Apple M3 Pro",
+          "type": "CPU"
+        }
+      ],
+      "blender": "5.2.4 LTS",
+      "build_hash": "cd5dc428cce1",
+      "numpy": "2.3.4",
+      "source_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+      "duration_in_blender_s": 13.737494457978755,
+      "maxrss_unit": "bytes",
+      "persistent_data": false,
+      "render": [
+        {
+          "shot": "elevation",
+          "preset": "weathered",
+          "file": "elevation-weathered.png",
+          "elapsed_s": 3.9853931249817833,
+          "process_maxrss_raw": 4317528064,
+          "landmarks": [
+            [
+              0.5000000596046448,
+              0.061223335564136505
+            ],
+            [
+              0.5000000596046448,
+              0.9387764930725098
+            ],
+            [
+              0.5000000596046448,
+              0.061223335564136505
+            ],
+            [
+              0.27301353216171265,
+              0.061223335564136505
+            ],
+            [
+              0.5000000596046448,
+              0.3376063108444214
+            ],
+            [
+              0.5412136912345886,
+              0.464521199464798
+            ],
+            [
+              0.538276195526123,
+              0.21824461221694946
+            ]
+          ],
+          "eye_blender_m": [
+            145.0,
+            0.0,
+            41.244998931884766
+          ]
+        },
+        {
+          "shot": "mahanasi",
+          "preset": "weathered",
+          "file": "mahanasi-weathered.png",
+          "elapsed_s": 8.887599083944224,
+          "process_maxrss_raw": 4460707840,
+          "landmarks": [
+            [
+              -0.17967171967029572,
+              -3.3706395626068115
+            ],
+            [
+              -0.17967326939105988,
+              9.944984436035156
+            ],
+            [
+              0.9411928057670593,
+              -3.8981142044067383
+            ],
+            [
+              -4.511256694793701,
+              -3.0393669605255127
+            ],
+            [
+              0.5409402251243591,
+              0.48396244645118713
+            ],
+            [
+              0.9490287899971008,
+              2.527637004852295
+            ],
+            [
+              0.9804167747497559,
+              -1.2461246252059937
+            ]
+          ],
+          "eye_blender_m": [
+            48.20000076293945,
+            -9.5,
+            29.899999618530273
+          ]
+        }
+      ],
+      "process_wall_s": 14.396404042025097,
+      "process_max_resident_bytes": 4460707840,
+      "process_peak_footprint_bytes": 4264677648,
+      "memory_and_device_log_excerpt": [
+        "CYCLES DEVICES [{\"name\": \"Apple M3 Pro\", \"type\": \"CPU\"}]"
+      ]
+    },
+    {
+      "pair": 2,
+      "device": "metal",
+      "metalrt_policy": "ON",
+      "devices": [
+        {
+          "name": "Apple M3 Pro (GPU - 18 cores)",
+          "type": "METAL"
+        }
+      ],
+      "blender": "5.2.4 LTS",
+      "build_hash": "cd5dc428cce1",
+      "numpy": "2.3.4",
+      "source_sha256": "c053af335f85163ac7ad9a5fccc9b63e49899acdade517cc33424adb56e22871",
+      "duration_in_blender_s": 6.96309758303687,
+      "maxrss_unit": "bytes",
+      "persistent_data": false,
+      "render": [
+        {
+          "shot": "elevation",
+          "preset": "weathered",
+          "file": "elevation-weathered.png",
+          "elapsed_s": 2.7993403340224177,
+          "process_maxrss_raw": 3276390400,
+          "landmarks": [
+            [
+              0.5000000596046448,
+              0.061223335564136505
+            ],
+            [
+              0.5000000596046448,
+              0.9387764930725098
+            ],
+            [
+              0.5000000596046448,
+              0.061223335564136505
+            ],
+            [
+              0.27301353216171265,
+              0.061223335564136505
+            ],
+            [
+              0.5000000596046448,
+              0.3376063108444214
+            ],
+            [
+              0.5412136912345886,
+              0.464521199464798
+            ],
+            [
+              0.538276195526123,
+              0.21824461221694946
+            ]
+          ],
+          "eye_blender_m": [
+            145.0,
+            0.0,
+            41.244998931884766
+          ]
+        },
+        {
+          "shot": "mahanasi",
+          "preset": "weathered",
+          "file": "mahanasi-weathered.png",
+          "elapsed_s": 3.3236443330533803,
+          "process_maxrss_raw": 3665051648,
+          "landmarks": [
+            [
+              -0.17967171967029572,
+              -3.3706395626068115
+            ],
+            [
+              -0.17967326939105988,
+              9.944984436035156
+            ],
+            [
+              0.9411928057670593,
+              -3.8981142044067383
+            ],
+            [
+              -4.511256694793701,
+              -3.0393669605255127
+            ],
+            [
+              0.5409402251243591,
+              0.48396244645118713
+            ],
+            [
+              0.9490287899971008,
+              2.527637004852295
+            ],
+            [
+              0.9804167747497559,
+              -1.2461246252059937
+            ]
+          ],
+          "eye_blender_m": [
+            48.20000076293945,
+            -9.5,
+            29.899999618530273
+          ]
+        }
+      ],
+      "process_wall_s": 7.686180999968201,
+      "process_max_resident_bytes": 3665051648,
+      "process_peak_footprint_bytes": 8483426768,
+      "memory_and_device_log_excerpt": [
+        "CYCLES DEVICES [{\"name\": \"Apple M3 Pro (GPU - 18 cores)\", \"type\": \"METAL\"}]"
+      ]
+    }
+  ]
+}
