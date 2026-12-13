@@ -1,5 +1,5 @@
 import { LoadingManager, Vector3 } from 'three';
-import { annotations, layers } from './architecture.js';
+import { annotationsFor, layers } from './architecture.js';
 import { activeModelCatalog, archivedModelCatalog, archiveReleases, defaultModel } from './model-catalog.js';
 import { createStage, disposeScene } from './scene.js';
 import { daylight } from './stone-lighting.js';
@@ -159,13 +159,13 @@ function selectAnnotation(note) {
   selectView(note.view);
 }
 
-function makeAnnotations(canonical) {
+function makeAnnotations(version) {
   $('annotations').replaceChildren();
   $('markers').replaceChildren();
   $('annotation-detail').hidden = true;
   markers = [];
-  if (!canonical) return;
-  for (const annotation of annotations) {
+  if (!version) return;
+  for (const annotation of annotationsFor(version)) {
     const note = annotation.id === 'mahanasi' && visible.has('mahanasi')
       ? { ...annotation, layer: 'mahanasi' } : annotation;
     if (!visible.has(note.layer)) continue;
@@ -246,7 +246,7 @@ async function loadModel(name, version, getBuffer) {
     modelBytes = buffer.byteLength;
     const record = modelCatalog.find(({ id }) => id === version);
     makeLayers(model.keys);
-    makeAnnotations(Boolean(version));
+    makeAnnotations(version);
     $('model-title').textContent = version ? 'Reconstruction' : name;
     $('height').textContent = `${(bounds.max.y - bounds.min.y).toFixed(2)} m`;
     for (const id of ['metrics', 'section-panel', 'layer-panel', 'material-panel', 'display-panel']) $(id).hidden = false;
