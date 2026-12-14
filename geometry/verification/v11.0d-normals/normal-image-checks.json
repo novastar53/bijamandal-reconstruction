@@ -1,0 +1,62 @@
+[
+  {
+    "reference": "bounded-perspective-plain",
+    "case": "perspective-shadow",
+    "pixels_changed_above_4_RGB": 426773,
+    "mean_absolute_rgb_difference": 7.220205727452271
+  },
+  {
+    "reference": "bounded-perspective-plain",
+    "case": "perspective-ao",
+    "pixels_changed_above_4_RGB": 112700,
+    "mean_absolute_rgb_difference": 1.9875164581961817
+  },
+  {
+    "reference": "bounded-perspective-plain",
+    "case": "perspective-both",
+    "pixels_changed_above_4_RGB": 448402,
+    "mean_absolute_rgb_difference": 8.911463133640552
+  },
+  {
+    "reference": "bounded-orthographic-plain",
+    "case": "orthographic-shadow",
+    "pixels_changed_above_4_RGB": 430227,
+    "mean_absolute_rgb_difference": 7.621480689049814
+  },
+  {
+    "reference": "bounded-orthographic-plain",
+    "case": "orthographic-ao",
+    "pixels_changed_above_4_RGB": 85183,
+    "mean_absolute_rgb_difference": 1.7891436251920123
+  },
+  {
+    "reference": "bounded-orthographic-plain",
+    "case": "orthographic-both",
+    "pixels_changed_above_4_RGB": 449883,
+    "mean_absolute_rgb_difference": 9.152471472459952
+  },
+  {
+    "reference": "prior-ground",
+    "case": "bounded-ground",
+    "pixels_changed_above_4_RGB": 5632,
+    "mean_absolute_rgb_difference": 0.13143241167434716
+  },
+  {
+    "reference": "prior-return",
+    "case": "bounded-return",
+    "pixels_changed_above_4_RGB": 4704,
+    "mean_absolute_rgb_difference": 0.1221938775510204
+  },
+  {
+    "reference": "prior-ledge",
+    "case": "bounded-ledge",
+    "pixels_changed_above_4_RGB": 7379,
+    "mean_absolute_rgb_difference": 0.14457318411235462
+  },
+  {
+    "reference": "prior-soffit",
+    "case": "bounded-soffit",
+    "pixels_changed_above_4_RGB": 11235,
+    "mean_absolute_rgb_difference": 0.22557987711213517
+  }
+]
