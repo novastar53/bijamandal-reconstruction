@@ -1,0 +1,38 @@
+{
+  "geometry_unchanged_outside_trial_node": true,
+  "adaptive_lod_catalogue_behavior": "Review assets have different checksums. The certified production registrations stay unchanged.",
+  "reports": [
+    {
+      "format": "full",
+      "source": "full-v11.0c-h1.glb",
+      "approved_source_sha256": "57def97d692ad73107d4dff9ffeaec18b8356d638d1e0450baa3cbf408c8c7d7",
+      "target": "full-v11.0d-h1-southeast.glb",
+      "sha256": "bf5c1f7dfb619b63a5b9aaa14b850a9fb1074e7a8809afc0ab5163f0eb49efdf",
+      "bytes": 151292852,
+      "retained_node_count": 1177,
+      "changed_geometry": "access_wall_shell_openings",
+      "native_world_transform_verified": true,
+      "oriented_shell_triangles_match_measured_sections": true,
+      "triangles": 28739310,
+      "base_nodes_retained": 9,
+      "adaptive_lod_placements_verified": 0,
+      "production_LOD_enabled": false
+    },
+    {
+      "format": "web",
+      "source": "web-v11.0c-h1.glb",
+      "approved_source_sha256": "50cb2bf442c5cbb41cf328681a984a2732de485f0668ef4af6072d0cde130357",
+      "target": "web-v11.0d-h1-southeast.glb",
+      "sha256": "1cf1a685dbc5e17e08d686e856c9e1a8e1c80f3170542d7ad69b36302d72786a",
+      "bytes": 34271500,
+      "retained_node_count": 1177,
+      "changed_geometry": "access_wall_shell_openings",
+      "native_world_transform_verified": true,
+      "oriented_shell_triangles_match_measured_sections": true,
+      "triangles": 24076372,
+      "base_nodes_retained": 9,
+      "adaptive_lod_placements_verified": 308,
+      "production_LOD_enabled": false
+    }
+  ]
+}

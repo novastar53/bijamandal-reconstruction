@@ -1,0 +1,306 @@
+{
+  "joint_schedule": {
+    "bed_runs": 160,
+    "head_joints": 21,
+    "architectural_components": {
+      "Architectural interface": 3,
+      "Cardinal devako\u1e63\u1e6dha": 14,
+      "Retained moulding or wall facing": 20,
+      "Pilaster assembly": 30,
+      "Niche frame and backing": 60,
+      "Sculptural support": 10,
+      "Niche pediment": 30,
+      "Cardinal doorway": 60
+    },
+    "plain_facing_zones": 149
+  },
+  "sampled_min_full_width_mm": 5.997952839853096,
+  "sampled_max_full_width_mm": 6.0010252797198,
+  "sampled_min_full_depth_mm": 3.9985375782399655,
+  "sampled_max_full_depth_mm": 4.000258962253635,
+  "minimum_sampled_remaining_stone_mm": 49.866425508845026,
+  "seven_point_width_sections": 1309,
+  "geometric_audit": {
+    "source_full_sha256": "57def97d692ad73107d4dff9ffeaec18b8356d638d1e0450baa3cbf408c8c7d7",
+    "replacement_shell_sha256": "45d49bb89e1891b8cfed25f252b3a5e981bd92cd6074896bf670abe0ea2b3a63",
+    "source_wall_triangles": 10000,
+    "review_shell_triangles": 30186,
+    "source_slabs": 19,
+    "rebuilt_slabs": 2,
+    "closed_solids": 40,
+    "comparisons": {
+      "section_levels": 542,
+      "max_unintended_added_area_m2_beyond_tolerance": 0.0,
+      "max_other_quadrant_or_protected_approach_loss_m2": 0.0,
+      "max_loss_of_existing_wall_contact_or_cavity_envelope_m2": 0.0,
+      "max_passage_change_m2": 0.0,
+      "independent_cardinal_passage_sections": 344,
+      "max_sampled_plan_boundary_hausdorff_m": 0.006786158582438803,
+      "max_sampled_plan_boundary_hausdorff_height_m": 17.08,
+      "classified_guard_loss_m2": {
+        "niche envelopes": 0.0,
+        "jamb and cardinal faces": 0.0
+      },
+      "joined_corner_count": 85,
+      "max_joined_corner_error_m": 2.0213864440083147e-06,
+      "max_mitre_bisector_recess_m": 0.006786039453292557
+    },
+    "bearing_checks": {
+      "lower wall bearing": {
+        "retained_node": "access_base_kalasa",
+        "wall_height_m": 10.342751300000002,
+        "seat_height_m": 10.3425113,
+        "approved_area_m2": 481.1218415481956,
+        "jointed_area_m2": 481.1218415481957,
+        "section_difference_m2": 0.0
+      },
+      "upper receiving contact": {
+        "retained_node": "cornice",
+        "wall_height_m": 20.0267221,
+        "seat_height_m": 20.0298421,
+        "approved_area_m2": 607.861125128629,
+        "jointed_area_m2": 607.8611251286285,
+        "section_difference_m2": 0.0
+      }
+    },
+    "minimum_sampled_backing_threshold_m": 0.04,
+    "historical_head_fade_diagnosis": {
+      "study": "v11.0c accepted jagat\u012b, unchanged",
+      "x_native_m": 6.4204,
+      "source_slab_m": [
+        0.0,
+        0.143
+      ],
+      "nominal_intended_fade_m": 0.003,
+      "independent_depth_mm_at_0.08137": 2.28,
+      "interpolated_depth_mm_at_0.08137": 2.276083916083916,
+      "independent_depth_mm_at_0.14613": 4.0,
+      "cause": "The original intended end fade was evaluated only at the slab ends. The mesh interpolates the depth over the entire first 143 mm slab.",
+      "new_wall_fade_m": 0.038,
+      "new_wall_explicit_stations": [
+        "commencement",
+        "full depth after fade",
+        "start of terminal fade",
+        "termination"
+      ]
+    }
+  },
+  "browser": {
+    "chrome": "158.0.8127.108",
+    "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+    "viewport": {
+      "width": 1080,
+      "height": 700
+    },
+    "render_pairs": 28,
+    "original_clay_lighting": true,
+    "screen_mask_comparisons": [
+      {
+        "view": "southeast",
+        "material": "clay",
+        "lighting": "diffuse",
+        "changed_mask_pixels": 0,
+        "union_pixels": 608480
+      },
+      {
+        "view": "southeast",
+        "material": "clay",
+        "lighting": "rake",
+        "changed_mask_pixels": 0,
+        "union_pixels": 608480
+      },
+      {
+        "view": "southeast",
+        "material": "fresh",
+        "lighting": "diffuse",
+        "changed_mask_pixels": 0,
+        "union_pixels": 608480
+      },
+      {
+        "view": "southeast",
+        "material": "fresh",
+        "lighting": "rake",
+        "changed_mask_pixels": 0,
+        "union_pixels": 608480
+      },
+      {
+        "view": "southeast",
+        "material": "weathered",
+        "lighting": "diffuse",
+        "changed_mask_pixels": 0,
+        "union_pixels": 608480
+      },
+      {
+        "view": "southeast",
+        "material": "weathered",
+        "lighting": "rake",
+        "changed_mask_pixels": 0,
+        "union_pixels": 608480
+      },
+      {
+        "view": "ground",
+        "material": "clay",
+        "lighting": "diffuse",
+        "changed_mask_pixels": 0,
+        "union_pixels": 524498
+      },
+      {
+        "view": "ground",
+        "material": "clay",
+        "lighting": "rake",
+        "changed_mask_pixels": 0,
+        "union_pixels": 524498
+      },
+      {
+        "view": "ground",
+        "material": "fresh",
+        "lighting": "diffuse",
+        "changed_mask_pixels": 0,
+        "union_pixels": 524498
+      },
+      {
+        "view": "ground",
+        "material": "fresh",
+        "lighting": "rake",
+        "changed_mask_pixels": 0,
+        "union_pixels": 524498
+      },
+      {
+        "view": "ground",
+        "material": "weathered",
+        "lighting": "diffuse",
+        "changed_mask_pixels": 0,
+        "union_pixels": 524498
+      },
+      {
+        "view": "ground",
+        "material": "weathered",
+        "lighting": "rake",
+        "changed_mask_pixels": 0,
+        "union_pixels": 524498
+      },
+      {
+        "view": "receiving",
+        "material": "clay",
+        "lighting": "diffuse",
+        "changed_mask_pixels": 0,
+        "union_pixels": 756000
+      },
+      {
+        "view": "receiving",
+        "material": "fresh",
+        "lighting": "diffuse",
+        "changed_mask_pixels": 0,
+        "union_pixels": 756000
+      },
+      {
+        "view": "receiving",
+        "material": "weathered",
+        "lighting": "diffuse",
+        "changed_mask_pixels": 0,
+        "union_pixels": 756000
+      },
+      {
+        "view": "receiving",
+        "material": "weathered",
+        "lighting": "rake",
+        "changed_mask_pixels": 0,
+        "union_pixels": 756000
+      }
+    ],
+    "direct_gpu_timings": [
+      {
+        "material": "clay",
+        "variant": "retained",
+        "sample_count": 72,
+        "gpu_median_ms": 18.5427705,
+        "gpu_p95_ms": 26.7000368,
+        "gpu_p99_ms": 27.319288750000002,
+        "tracked_geometry_buffers_bytes": 83467024,
+        "draw_calls": 196,
+        "submitted_triangles": 18381302,
+        "world_bounds_m": [
+          [
+            -28.200000762939453,
+            -6.261658028292472e-15,
+            -28.200000762939453
+          ],
+          [
+            28.200000762939453,
+            82.49000549316406,
+            28.200000762939453
+          ]
+        ]
+      },
+      {
+        "material": "clay",
+        "variant": "jointed",
+        "sample_count": 72,
+        "gpu_median_ms": 18.944187499999998,
+        "gpu_p95_ms": 26.680530400000002,
+        "gpu_p99_ms": 30.182470320000004,
+        "tracked_geometry_buffers_bytes": 83756540,
+        "draw_calls": 196,
+        "submitted_triangles": 18401488,
+        "world_bounds_m": [
+          [
+            -28.200000762939453,
+            -6.261658028292472e-15,
+            -28.200000762939453
+          ],
+          [
+            28.200000762939453,
+            82.49000549316406,
+            28.200000762939453
+          ]
+        ]
+      },
+      {
+        "material": "weathered",
+        "variant": "retained",
+        "sample_count": 72,
+        "gpu_median_ms": 60.7758745,
+        "gpu_p95_ms": 68.3275865,
+        "gpu_p99_ms": 70.26553193000002,
+        "tracked_geometry_buffers_bytes": 83467024,
+        "draw_calls": 196,
+        "submitted_triangles": 18381302,
+        "world_bounds_m": [
+          [
+            -28.200000762939453,
+            -6.261658028292472e-15,
+            -28.200000762939453
+          ],
+          [
+            28.200000762939453,
+            82.49000549316406,
+            28.200000762939453
+          ]
+        ]
+      },
+      {
+        "material": "weathered",
+        "variant": "jointed",
+        "sample_count": 72,
+        "gpu_median_ms": 65.69437400000001,
+        "gpu_p95_ms": 77.91495365,
+        "gpu_p99_ms": 83.71527957,
+        "tracked_geometry_buffers_bytes": 83756540,
+        "draw_calls": 196,
+        "submitted_triangles": 18401488,
+        "world_bounds_m": [
+          [
+            -28.200000762939453,
+            -6.261658028292472e-15,
+            -28.200000762939453
+          ],
+          [
+            28.200000762939453,
+            82.49000549316406,
+            28.200000762939453
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -224,3 +224,7 @@ The approved H1 base supplies the geometry for the isolated southeast review. Pr
 ### v11.0c complete base research
 
 The complete-base study repeats the approved southeast joint schedule around H1–H3. The accepted 6 mm by 4 mm treatment remains provisionally dimensioned. ASI documentation identifies modern repairs at Bijamaṇḍal and replacement paving at Udayeśvara. The investigated stair treads and terrace paving retain the approved surfaces pending further evidence. The comparison plates use separate lighting normals to account for the inherited moulding tessellation. [Complete study](research/v11.0c-complete-base-masonry.md) · [Rendering diagnosis](research/v11.0c-moulding-diagnosis.md)
+
+### v11.0d southeast jaṅghā masonry study
+
+The H1 study retains the approved carved assembly groups and proposes discontinuous bed and head joints only in exposed backing, including selected ratha returns. The placement follows comparative architecture and the surviving integrity of framed Bijamaṇḍal fragments. The joint widths, depths, fades and bed datums remain reconstruction choices. The record distinguishes documented modern repairs from surviving original masonry. This study uses the adopted four-entrance hypothesis and keeps the figure fields unfigured. [Evidence, layout and verification](research/v11.0d-jangha-masonry.md)

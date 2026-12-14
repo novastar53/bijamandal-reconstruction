@@ -17,6 +17,7 @@ const setup = await fetch(fetchAsset('config')).then(response=>response.json());
 const mode = new URLSearchParams(location.search);
 const isolated = mode.has('joints');
 const complete = mode.has('complete');
+const wall = mode.has('wall');
 const width = canvas.clientWidth;
 const height = canvas.clientHeight;
 const aspect = width/height;
@@ -151,7 +152,7 @@ if (isolated) {
     draw();
     benchmark?.[1]();
   }});
-  const full = complete ? null : await asset('context.glb');
+  const full = complete || wall ? null : await asset('context.glb');
   const assets = new Map();
   const useAsset = name => {
     if (!assets.has(name)) assets.set(name,asset(name));
@@ -165,7 +166,7 @@ if (isolated) {
     });
     return draws;
   }
-  const trialDraws = complete ? null : await baseDraws('h1-southeast-base-v6-4.glb');
+  const trialDraws = complete || wall ? null : await baseDraws('h1-southeast-base-v6-4.glb');
   function applyBaseDraws(root, changed, profileNormals) {
     let replaced=0;
     root.traverse(node=>{
@@ -196,7 +197,7 @@ if (isolated) {
     });
   }
   function setPose(view) {
-    const {eye,focus} = poses[view];
+    const {eye,focus} = wall ? setup.views[view].pose : poses[view];
     stage.setOrthographic(false);
     stage.controls.target.fromArray(focus);
     stage.controls.object.position.fromArray(eye);
@@ -204,15 +205,17 @@ if (isolated) {
   }
   window.captureMasonry = async ({h,variant,material,lighting,view,testFrames,profileNormals}) => {
     const crop = view==='quadrant';
-    const selection = [h,variant,crop,profileNormals].join('/');
+    const selectedWallFile = wall ? setup.views[view].files[variant] : undefined;
+    const selection = [h,variant,crop,profileNormals,selectedWallFile].join('/');
     if (last !== selection) {
       // Keep only the current hypothesis/representation resident during this
       // measurement. Repeated materials and camera views share its geometry.
-      for (const name of assets.keys()) if (name.startsWith('v10.9e-') || name.startsWith('web-v11.0c-')) assets.delete(name);
-      const root = complete ? (await useAsset((variant==='jointed'?'web-v11.0c-':'v10.9e-')+h+'.glb')).clone(true)
+      for (const name of assets.keys()) if (name.startsWith('v10.9e-') || name.startsWith('web-v11.0c-') || wall) assets.delete(name);
+      const root = wall ? (await useAsset(selectedWallFile)).clone(true)
+        : complete ? (await useAsset((variant==='jointed'?'web-v11.0c-':'v10.9e-')+h+'.glb')).clone(true)
         : crop ? await asset('quadrant-only-'+variant+'.glb') : full.clone(true);
       if (complete && profileNormals) applyBaseDraws(root,await baseDraws('display-'+variant+'.glb'),true);
-      if (!complete && !crop && variant==='jointed') applyBaseDraws(root,trialDraws,false);
+      if (!complete && !wall && !crop && variant==='jointed') applyBaseDraws(root,trialDraws,false);
       bounds = stage.setModel(root,true).bounds;
       stage.setStone(true);
       last = selection;
