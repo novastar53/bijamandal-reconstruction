@@ -1,0 +1,1450 @@
+{
+  "browser": "158.0.8127.108",
+  "viewport": {
+    "width": 1080,
+    "height": 700
+  },
+  "rows": [
+    {
+      "view": "southeast",
+      "variant": "retained",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 219,
+      "triangles": 24337480,
+      "bufferBytes": 126325936,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-clay-diffuse-retained.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "retained",
+      "material": "clay",
+      "lighting": "rake",
+      "calls": 219,
+      "triangles": 24337480,
+      "bufferBytes": 126325936,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-clay-rake-retained.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "retained",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 219,
+      "triangles": 24337480,
+      "bufferBytes": 126325936,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-fresh-diffuse-retained.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "retained",
+      "material": "fresh",
+      "lighting": "rake",
+      "calls": 219,
+      "triangles": 24337480,
+      "bufferBytes": 126325936,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-fresh-rake-retained.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 219,
+      "triangles": 24337480,
+      "bufferBytes": 126325936,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-weathered-diffuse-retained.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 219,
+      "triangles": 24337480,
+      "bufferBytes": 126325936,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-weathered-rake-retained.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "jointed",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 219,
+      "triangles": 24337902,
+      "bufferBytes": 126334408,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-clay-diffuse-jointed.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "jointed",
+      "material": "clay",
+      "lighting": "rake",
+      "calls": 219,
+      "triangles": 24337902,
+      "bufferBytes": 126334408,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-clay-rake-jointed.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "jointed",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 219,
+      "triangles": 24337902,
+      "bufferBytes": 126334408,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-fresh-diffuse-jointed.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "jointed",
+      "material": "fresh",
+      "lighting": "rake",
+      "calls": 219,
+      "triangles": 24337902,
+      "bufferBytes": 126334408,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-fresh-rake-jointed.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 219,
+      "triangles": 24337902,
+      "bufferBytes": 126334408,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-weathered-diffuse-jointed.png"
+    },
+    {
+      "view": "southeast",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 219,
+      "triangles": 24337902,
+      "bufferBytes": 126334408,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "southeast-weathered-rake-jointed.png"
+    },
+    {
+      "view": "full",
+      "variant": "retained",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 232,
+      "triangles": 25238348,
+      "bufferBytes": 135879632,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "full-clay-diffuse-retained.png"
+    },
+    {
+      "view": "full",
+      "variant": "retained",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 232,
+      "triangles": 25238348,
+      "bufferBytes": 135879632,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "full-fresh-diffuse-retained.png"
+    },
+    {
+      "view": "full",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 232,
+      "triangles": 25238348,
+      "bufferBytes": 135879632,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "full-weathered-diffuse-retained.png"
+    },
+    {
+      "view": "full",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 232,
+      "triangles": 25238348,
+      "bufferBytes": 135879632,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "full-weathered-rake-retained.png"
+    },
+    {
+      "view": "full",
+      "variant": "jointed",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 232,
+      "triangles": 25238770,
+      "bufferBytes": 135888104,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "full-clay-diffuse-jointed.png"
+    },
+    {
+      "view": "full",
+      "variant": "jointed",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 232,
+      "triangles": 25238770,
+      "bufferBytes": 135888104,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "full-fresh-diffuse-jointed.png"
+    },
+    {
+      "view": "full",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 232,
+      "triangles": 25238770,
+      "bufferBytes": 135888104,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "full-weathered-diffuse-jointed.png"
+    },
+    {
+      "view": "full",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 232,
+      "triangles": 25238770,
+      "bufferBytes": 135888104,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -28.200000762939453,
+          -6.261658028292472e-15,
+          -28.200000762939453
+        ],
+        [
+          28.200000762939453,
+          82.49000549316406,
+          28.200000762939453
+        ]
+      ],
+      "file": "full-weathered-rake-jointed.png"
+    },
+    {
+      "view": "band-elevation",
+      "variant": "retained",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 45,
+      "triangles": 1230816,
+      "bufferBytes": 16355892,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -5.478685949356077e-9,
+          23.600000381469723,
+          0.019999999552970403
+        ],
+        [
+          16,
+          34.599998474121094,
+          18.218475341796882
+        ]
+      ],
+      "file": "band-elevation-clay-diffuse-retained.png"
+    },
+    {
+      "view": "band-elevation",
+      "variant": "retained",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 45,
+      "triangles": 1230816,
+      "bufferBytes": 16355892,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -5.478685949356077e-9,
+          23.600000381469723,
+          0.019999999552970403
+        ],
+        [
+          16,
+          34.599998474121094,
+          18.218475341796882
+        ]
+      ],
+      "file": "band-elevation-fresh-diffuse-retained.png"
+    },
+    {
+      "view": "band-elevation",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 45,
+      "triangles": 1230816,
+      "bufferBytes": 16355892,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -5.478685949356077e-9,
+          23.600000381469723,
+          0.019999999552970403
+        ],
+        [
+          16,
+          34.599998474121094,
+          18.218475341796882
+        ]
+      ],
+      "file": "band-elevation-weathered-diffuse-retained.png"
+    },
+    {
+      "view": "band-elevation",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 45,
+      "triangles": 1230816,
+      "bufferBytes": 16355892,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -5.478685949356077e-9,
+          23.600000381469723,
+          0.019999999552970403
+        ],
+        [
+          16,
+          34.599998474121094,
+          18.218475341796882
+        ]
+      ],
+      "file": "band-elevation-weathered-rake-retained.png"
+    },
+    {
+      "view": "band-elevation",
+      "variant": "jointed",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 45,
+      "triangles": 1231238,
+      "bufferBytes": 16363488,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -5.478685949356077e-9,
+          23.600000381469723,
+          0.019999999552970403
+        ],
+        [
+          16,
+          34.599998474121094,
+          18.218475341796882
+        ]
+      ],
+      "file": "band-elevation-clay-diffuse-jointed.png"
+    },
+    {
+      "view": "band-elevation",
+      "variant": "jointed",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 45,
+      "triangles": 1231238,
+      "bufferBytes": 16363488,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -5.478685949356077e-9,
+          23.600000381469723,
+          0.019999999552970403
+        ],
+        [
+          16,
+          34.599998474121094,
+          18.218475341796882
+        ]
+      ],
+      "file": "band-elevation-fresh-diffuse-jointed.png"
+    },
+    {
+      "view": "band-elevation",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 45,
+      "triangles": 1231238,
+      "bufferBytes": 16363488,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -5.478685949356077e-9,
+          23.600000381469723,
+          0.019999999552970403
+        ],
+        [
+          16,
+          34.599998474121094,
+          18.218475341796882
+        ]
+      ],
+      "file": "band-elevation-weathered-diffuse-jointed.png"
+    },
+    {
+      "view": "band-elevation",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 45,
+      "triangles": 1231238,
+      "bufferBytes": 16363488,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          -5.478685949356077e-9,
+          23.600000381469723,
+          0.019999999552970403
+        ],
+        [
+          16,
+          34.599998474121094,
+          18.218475341796882
+        ]
+      ],
+      "file": "band-elevation-weathered-rake-jointed.png"
+    },
+    {
+      "view": "bhumi-1",
+      "variant": "retained",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 8537,
+      "bufferBytes": 173268,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          2.046851396560669,
+          25.13699913024902,
+          13.118893623352056
+        ],
+        [
+          5.114180088043213,
+          26.603000640869137,
+          14.8932695388794
+        ]
+      ],
+      "file": "bhumi-1-clay-diffuse-retained.png"
+    },
+    {
+      "view": "bhumi-1",
+      "variant": "retained",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 8537,
+      "bufferBytes": 173268,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          2.046851396560669,
+          25.13699913024902,
+          13.118893623352056
+        ],
+        [
+          5.114180088043213,
+          26.603000640869137,
+          14.8932695388794
+        ]
+      ],
+      "file": "bhumi-1-fresh-diffuse-retained.png"
+    },
+    {
+      "view": "bhumi-1",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 8537,
+      "bufferBytes": 173268,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          2.046851396560669,
+          25.13699913024902,
+          13.118893623352056
+        ],
+        [
+          5.114180088043213,
+          26.603000640869137,
+          14.8932695388794
+        ]
+      ],
+      "file": "bhumi-1-weathered-diffuse-retained.png"
+    },
+    {
+      "view": "bhumi-1",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 2,
+      "triangles": 8537,
+      "bufferBytes": 173268,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          2.046851396560669,
+          25.13699913024902,
+          13.118893623352056
+        ],
+        [
+          5.114180088043213,
+          26.603000640869137,
+          14.8932695388794
+        ]
+      ],
+      "file": "bhumi-1-weathered-rake-retained.png"
+    },
+    {
+      "view": "bhumi-1",
+      "variant": "jointed",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 8731,
+      "bufferBytes": 176760,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          2.046851396560669,
+          25.13699913024902,
+          13.118893623352056
+        ],
+        [
+          5.114180088043213,
+          26.603000640869137,
+          14.8932695388794
+        ]
+      ],
+      "file": "bhumi-1-clay-diffuse-jointed.png"
+    },
+    {
+      "view": "bhumi-1",
+      "variant": "jointed",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 8731,
+      "bufferBytes": 176760,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          2.046851396560669,
+          25.13699913024902,
+          13.118893623352056
+        ],
+        [
+          5.114180088043213,
+          26.603000640869137,
+          14.8932695388794
+        ]
+      ],
+      "file": "bhumi-1-fresh-diffuse-jointed.png"
+    },
+    {
+      "view": "bhumi-1",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 8731,
+      "bufferBytes": 176760,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          2.046851396560669,
+          25.13699913024902,
+          13.118893623352056
+        ],
+        [
+          5.114180088043213,
+          26.603000640869137,
+          14.8932695388794
+        ]
+      ],
+      "file": "bhumi-1-weathered-diffuse-jointed.png"
+    },
+    {
+      "view": "bhumi-1",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 2,
+      "triangles": 8731,
+      "bufferBytes": 176760,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          2.046851396560669,
+          25.13699913024902,
+          13.118893623352056
+        ],
+        [
+          5.114180088043213,
+          26.603000640869137,
+          14.8932695388794
+        ]
+      ],
+      "file": "bhumi-1-weathered-rake-jointed.png"
+    },
+    {
+      "view": "carved-bhumi-1",
+      "variant": "retained",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 48678,
+      "bufferBytes": 876612,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.624898672103882,
+          23.658420562744137,
+          11.283823966979986
+        ],
+        [
+          6.421710014343262,
+          27.29000091552734,
+          15.752825736999517
+        ]
+      ],
+      "file": "carved-bhumi-1-clay-diffuse-retained.png"
+    },
+    {
+      "view": "carved-bhumi-1",
+      "variant": "retained",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 48678,
+      "bufferBytes": 876612,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.624898672103882,
+          23.658420562744137,
+          11.283823966979986
+        ],
+        [
+          6.421710014343262,
+          27.29000091552734,
+          15.752825736999517
+        ]
+      ],
+      "file": "carved-bhumi-1-fresh-diffuse-retained.png"
+    },
+    {
+      "view": "carved-bhumi-1",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 48678,
+      "bufferBytes": 876612,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.624898672103882,
+          23.658420562744137,
+          11.283823966979986
+        ],
+        [
+          6.421710014343262,
+          27.29000091552734,
+          15.752825736999517
+        ]
+      ],
+      "file": "carved-bhumi-1-weathered-diffuse-retained.png"
+    },
+    {
+      "view": "carved-bhumi-1",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 2,
+      "triangles": 48678,
+      "bufferBytes": 876612,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.624898672103882,
+          23.658420562744137,
+          11.283823966979986
+        ],
+        [
+          6.421710014343262,
+          27.29000091552734,
+          15.752825736999517
+        ]
+      ],
+      "file": "carved-bhumi-1-weathered-rake-retained.png"
+    },
+    {
+      "view": "carved-bhumi-1",
+      "variant": "jointed",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 48678,
+      "bufferBytes": 876612,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.624898672103882,
+          23.658420562744137,
+          11.283823966979986
+        ],
+        [
+          6.421710014343262,
+          27.29000091552734,
+          15.752825736999517
+        ]
+      ],
+      "file": "carved-bhumi-1-clay-diffuse-jointed.png"
+    },
+    {
+      "view": "carved-bhumi-1",
+      "variant": "jointed",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 48678,
+      "bufferBytes": 876612,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.624898672103882,
+          23.658420562744137,
+          11.283823966979986
+        ],
+        [
+          6.421710014343262,
+          27.29000091552734,
+          15.752825736999517
+        ]
+      ],
+      "file": "carved-bhumi-1-fresh-diffuse-jointed.png"
+    },
+    {
+      "view": "carved-bhumi-1",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 48678,
+      "bufferBytes": 876612,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.624898672103882,
+          23.658420562744137,
+          11.283823966979986
+        ],
+        [
+          6.421710014343262,
+          27.29000091552734,
+          15.752825736999517
+        ]
+      ],
+      "file": "carved-bhumi-1-weathered-diffuse-jointed.png"
+    },
+    {
+      "view": "carved-bhumi-1",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 2,
+      "triangles": 48678,
+      "bufferBytes": 876612,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.624898672103882,
+          23.658420562744137,
+          11.283823966979986
+        ],
+        [
+          6.421710014343262,
+          27.29000091552734,
+          15.752825736999517
+        ]
+      ],
+      "file": "carved-bhumi-1-weathered-rake-jointed.png"
+    },
+    {
+      "view": "bhumi-2",
+      "variant": "retained",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 2967,
+      "bufferBytes": 76428,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          1.965049386024475,
+          29.037000656127926,
+          12.903757095336921
+        ],
+        [
+          5.201710224151611,
+          30.613000869750973,
+          14.696160316467292
+        ]
+      ],
+      "file": "bhumi-2-clay-diffuse-retained.png"
+    },
+    {
+      "view": "bhumi-2",
+      "variant": "retained",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 2967,
+      "bufferBytes": 76428,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          1.965049386024475,
+          29.037000656127926,
+          12.903757095336921
+        ],
+        [
+          5.201710224151611,
+          30.613000869750973,
+          14.696160316467292
+        ]
+      ],
+      "file": "bhumi-2-fresh-diffuse-retained.png"
+    },
+    {
+      "view": "bhumi-2",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 2967,
+      "bufferBytes": 76428,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          1.965049386024475,
+          29.037000656127926,
+          12.903757095336921
+        ],
+        [
+          5.201710224151611,
+          30.613000869750973,
+          14.696160316467292
+        ]
+      ],
+      "file": "bhumi-2-weathered-diffuse-retained.png"
+    },
+    {
+      "view": "bhumi-2",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 2,
+      "triangles": 2967,
+      "bufferBytes": 76428,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          1.965049386024475,
+          29.037000656127926,
+          12.903757095336921
+        ],
+        [
+          5.201710224151611,
+          30.613000869750973,
+          14.696160316467292
+        ]
+      ],
+      "file": "bhumi-2-weathered-rake-retained.png"
+    },
+    {
+      "view": "bhumi-2",
+      "variant": "jointed",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 3195,
+      "bufferBytes": 80532,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          1.965049386024475,
+          29.037000656127926,
+          12.903757095336921
+        ],
+        [
+          5.201710224151611,
+          30.613000869750973,
+          14.696160316467292
+        ]
+      ],
+      "file": "bhumi-2-clay-diffuse-jointed.png"
+    },
+    {
+      "view": "bhumi-2",
+      "variant": "jointed",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 3195,
+      "bufferBytes": 80532,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          1.965049386024475,
+          29.037000656127926,
+          12.903757095336921
+        ],
+        [
+          5.201710224151611,
+          30.613000869750973,
+          14.696160316467292
+        ]
+      ],
+      "file": "bhumi-2-fresh-diffuse-jointed.png"
+    },
+    {
+      "view": "bhumi-2",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 3195,
+      "bufferBytes": 80532,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          1.965049386024475,
+          29.037000656127926,
+          12.903757095336921
+        ],
+        [
+          5.201710224151611,
+          30.613000869750973,
+          14.696160316467292
+        ]
+      ],
+      "file": "bhumi-2-weathered-diffuse-jointed.png"
+    },
+    {
+      "view": "bhumi-2",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 2,
+      "triangles": 3195,
+      "bufferBytes": 80532,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          1.965049386024475,
+          29.037000656127926,
+          12.903757095336921
+        ],
+        [
+          5.201710224151611,
+          30.613000869750973,
+          14.696160316467292
+        ]
+      ],
+      "file": "bhumi-2-weathered-rake-jointed.png"
+    },
+    {
+      "view": "carved-bhumi-2",
+      "variant": "retained",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 90026,
+      "bufferBytes": 1621956,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.3238601684570312,
+          27.29000091552734,
+          10.804388046264654
+        ],
+        [
+          6.4153337478637695,
+          34.553157806396484,
+          15.222499847412116
+        ]
+      ],
+      "file": "carved-bhumi-2-clay-diffuse-retained.png"
+    },
+    {
+      "view": "carved-bhumi-2",
+      "variant": "retained",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 90026,
+      "bufferBytes": 1621956,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.3238601684570312,
+          27.29000091552734,
+          10.804388046264654
+        ],
+        [
+          6.4153337478637695,
+          34.553157806396484,
+          15.222499847412116
+        ]
+      ],
+      "file": "carved-bhumi-2-fresh-diffuse-retained.png"
+    },
+    {
+      "view": "carved-bhumi-2",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 90026,
+      "bufferBytes": 1621956,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.3238601684570312,
+          27.29000091552734,
+          10.804388046264654
+        ],
+        [
+          6.4153337478637695,
+          34.553157806396484,
+          15.222499847412116
+        ]
+      ],
+      "file": "carved-bhumi-2-weathered-diffuse-retained.png"
+    },
+    {
+      "view": "carved-bhumi-2",
+      "variant": "retained",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 2,
+      "triangles": 90026,
+      "bufferBytes": 1621956,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.3238601684570312,
+          27.29000091552734,
+          10.804388046264654
+        ],
+        [
+          6.4153337478637695,
+          34.553157806396484,
+          15.222499847412116
+        ]
+      ],
+      "file": "carved-bhumi-2-weathered-rake-retained.png"
+    },
+    {
+      "view": "carved-bhumi-2",
+      "variant": "jointed",
+      "material": "clay",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 90026,
+      "bufferBytes": 1621956,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.3238601684570312,
+          27.29000091552734,
+          10.804388046264654
+        ],
+        [
+          6.4153337478637695,
+          34.553157806396484,
+          15.222499847412116
+        ]
+      ],
+      "file": "carved-bhumi-2-clay-diffuse-jointed.png"
+    },
+    {
+      "view": "carved-bhumi-2",
+      "variant": "jointed",
+      "material": "fresh",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 90026,
+      "bufferBytes": 1621956,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.3238601684570312,
+          27.29000091552734,
+          10.804388046264654
+        ],
+        [
+          6.4153337478637695,
+          34.553157806396484,
+          15.222499847412116
+        ]
+      ],
+      "file": "carved-bhumi-2-fresh-diffuse-jointed.png"
+    },
+    {
+      "view": "carved-bhumi-2",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "diffuse",
+      "calls": 2,
+      "triangles": 90026,
+      "bufferBytes": 1621956,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.3238601684570312,
+          27.29000091552734,
+          10.804388046264654
+        ],
+        [
+          6.4153337478637695,
+          34.553157806396484,
+          15.222499847412116
+        ]
+      ],
+      "file": "carved-bhumi-2-weathered-diffuse-jointed.png"
+    },
+    {
+      "view": "carved-bhumi-2",
+      "variant": "jointed",
+      "material": "weathered",
+      "lighting": "rake",
+      "calls": 2,
+      "triangles": 90026,
+      "bufferBytes": 1621956,
+      "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+      "performance": null,
+      "bounds": [
+        [
+          3.3238601684570312,
+          27.29000091552734,
+          10.804388046264654
+        ],
+        [
+          6.4153337478637695,
+          34.553157806396484,
+          15.222499847412116
+        ]
+      ],
+      "file": "carved-bhumi-2-weathered-rake-jointed.png"
+    }
+  ],
+  "timings": []
+}

@@ -1,0 +1,30 @@
+{
+  "approved_web_context_sha256": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+  "contextual_backings": [
+    "tier_backing",
+    "upper_backing"
+  ],
+  "results": [
+    {
+      "variant": "retained",
+      "file": "context-retained.glb",
+      "bytes": 50165444,
+      "sha256": "4d64b5f1bc19de7d9cf7e5aa9e02a41a63581eca2fd1c9b98a504ef4c9bf1e04",
+      "retained_placement_count": 1176,
+      "retained_mesh_templates": 209
+    },
+    {
+      "variant": "jointed",
+      "file": "context-jointed.glb",
+      "bytes": 51544452,
+      "sha256": "f9543bb5d3c7cad7c53ddf2b59ddfc506a373549e1e1cd7456d3212de00d2241",
+      "retained_placement_count": 1176,
+      "retained_mesh_templates": 209
+    }
+  ],
+  "certified_pack_sha256": "a516e78ee06f9f92104a6ca59c0bc1fba917597a6a24eb3f86ffb5a7ca2e6850",
+  "certified_mapping_sha256": "0d1d9754868fc3d87e8178166108ae3555ad67fadeed516a473e8dfa9b4129ff",
+  "certified_source_placements_retained": 308,
+  "edited_proxy_placements": 0,
+  "approved_pack_gate": "Context files stay outside the approved model and LOD catalogues."
+}
