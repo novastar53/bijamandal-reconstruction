@@ -1,0 +1,546 @@
+{
+  "classification": "review display geometry only",
+  "source_approved_architecture_sha256": "f59a693cc746cc46eeae2efcfcaf2c71d84196e6d3de57bdb4070536edc70f8f",
+  "prior_display_sha256": "ad19c87f0c6afd76e68eb6b234f94fd35a11d72641d1804b34d01f32ffbbdf88",
+  "bounded_display_sha256": "9dbcc55daf231e994dd4c06d357b55a38b5bb3feee12337fc4ae05de87e07dfd",
+  "min_hemisphere_dot": 0.15,
+  "classification_threshold_mm": 0.12000000000000001,
+  "projecting_and_recessed_corner_classification_radius_mm": 15.0,
+  "architecture_band_edge_classification_radius_mm": 7.0,
+  "bands": {
+    "jagati": {
+      "groove": {
+        "faces": 18648,
+        "area_m2": 6.340272841042511,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999997,
+        "stored_minimum_dot": 0.9999999655361209
+      },
+      "soffit": {
+        "faces": 8408,
+        "area_m2": 29960.078570636997,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0,
+        "stored_minimum_dot": 1.0
+      },
+      "ledge": {
+        "faces": 8408,
+        "area_m2": 29960.078570636997,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0,
+        "stored_minimum_dot": 1.0
+      },
+      "band_edge": {
+        "faces": 916,
+        "area_m2": 3794.3417678481455,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0,
+        "stored_minimum_dot": 1.0
+      },
+      "projecting_corner_sample": {
+        "faces": 0,
+        "area_m2": 0.0,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": null
+      },
+      "recessed_corner_sample": {
+        "faces": 0,
+        "area_m2": 0.0,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": null
+      },
+      "all": {
+        "faces": 48456,
+        "area_m2": 60212.29916890777,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999997
+      },
+      "prior_degenerate_export_faces": 0,
+      "reloaded_minimum_dot": 0.9999999655361209,
+      "area_m2_below_degenerate_face_threshold": 0.0
+    },
+    "jadyakumbha": {
+      "groove": {
+        "faces": 6973,
+        "area_m2": 1.779081493329955,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999997,
+        "stored_minimum_dot": 0.9999999625056167
+      },
+      "soffit": {
+        "faces": 3784,
+        "area_m2": 1218.9140395018617,
+        "prior_hemisphere_violation_area_m2": 4.670284249641554e-05,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "ledge": {
+        "faces": 17774,
+        "area_m2": 1218.9140286098448,
+        "prior_hemisphere_violation_area_m2": 0.8669290734312654,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "band_edge": {
+        "faces": 1112,
+        "area_m2": 2138.674425280182,
+        "prior_hemisphere_violation_area_m2": 4.37012204201892e-10,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0,
+        "stored_minimum_dot": 1.0
+      },
+      "projecting_corner_sample": {
+        "faces": 57,
+        "area_m2": 0.003879392257431391,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "recessed_corner_sample": {
+        "faces": 4,
+        "area_m2": 0.0,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9862571801943396
+      },
+      "all": {
+        "faces": 54382,
+        "area_m2": 2549.7445558371705,
+        "prior_hemisphere_violation_area_m2": 0.8669757762737618,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.14999999999999492
+      },
+      "prior_degenerate_export_faces": 249,
+      "reloaded_minimum_dot": 0.1499999925365243,
+      "area_m2_below_degenerate_face_threshold": 2.3626398615306243e-09
+    },
+    "karnaka": {
+      "groove": {
+        "faces": 1987,
+        "area_m2": 1.4788186557071648,
+        "prior_hemisphere_violation_area_m2": 0.7327826339277923,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999997,
+        "stored_minimum_dot": 0.9999999621082802
+      },
+      "soffit": {
+        "faces": 12176,
+        "area_m2": 1146.5352623847393,
+        "prior_hemisphere_violation_area_m2": 0.818213168907576,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "ledge": {
+        "faces": 15264,
+        "area_m2": 1146.5352697861176,
+        "prior_hemisphere_violation_area_m2": 5.5997396003704125e-05,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "band_edge": {
+        "faces": 788,
+        "area_m2": 1854.512705583596,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0,
+        "stored_minimum_dot": 1.0
+      },
+      "projecting_corner_sample": {
+        "faces": 66,
+        "area_m2": 0.009082487976684206,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "recessed_corner_sample": {
+        "faces": 11,
+        "area_m2": 0.0,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15
+      },
+      "all": {
+        "faces": 55759,
+        "area_m2": 2413.474719638436,
+        "prior_hemisphere_violation_area_m2": 1.551051800231372,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.14999999999999855
+      },
+      "prior_degenerate_export_faces": 325,
+      "reloaded_minimum_dot": 0.14999999293016536,
+      "area_m2_below_degenerate_face_threshold": 1.3369572116062045e-10
+    },
+    "pattika": {
+      "groove": {
+        "faces": 8539,
+        "area_m2": 3.0168862365062097,
+        "prior_hemisphere_violation_area_m2": 0.6706205305460682,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999997,
+        "stored_minimum_dot": 0.9999999615608566
+      },
+      "soffit": {
+        "faces": 7973,
+        "area_m2": 1039.4359259436296,
+        "prior_hemisphere_violation_area_m2": 1.7246376046387013e-05,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "ledge": {
+        "faces": 6688,
+        "area_m2": 1039.4359321068946,
+        "prior_hemisphere_violation_area_m2": 1.643474206503015e-06,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "band_edge": {
+        "faces": 1697,
+        "area_m2": 1795.1867109449902,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999998,
+        "stored_minimum_dot": 0.9999999734268826
+      },
+      "projecting_corner_sample": {
+        "faces": 1,
+        "area_m2": 0.0,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0
+      },
+      "recessed_corner_sample": {
+        "faces": 25,
+        "area_m2": 0.0013256642346277658,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "all": {
+        "faces": 50005,
+        "area_m2": 2195.7847471089694,
+        "prior_hemisphere_violation_area_m2": 0.6706394203963212,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.14999999999998306
+      },
+      "prior_degenerate_export_faces": 62,
+      "reloaded_minimum_dot": 0.1499999921976744,
+      "area_m2_below_degenerate_face_threshold": 3.680042937048711e-09
+    },
+    "antarapatra": {
+      "groove": {
+        "faces": 4507,
+        "area_m2": 0.19616072019778047,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999997,
+        "stored_minimum_dot": 0.9999999674633697
+      },
+      "soffit": {
+        "faces": 9641,
+        "area_m2": 959.1021256139131,
+        "prior_hemisphere_violation_area_m2": 2.557396214797336e-06,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "ledge": {
+        "faces": 7424,
+        "area_m2": 959.1021252734768,
+        "prior_hemisphere_violation_area_m2": 18.751192423318344,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "band_edge": {
+        "faces": 1678,
+        "area_m2": 1806.8151364964274,
+        "prior_hemisphere_violation_area_m2": 4.547473508864641e-13,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999997,
+        "stored_minimum_dot": 0.9999999722754573
+      },
+      "projecting_corner_sample": {
+        "faces": 0,
+        "area_m2": 0.0,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": null
+      },
+      "recessed_corner_sample": {
+        "faces": 1,
+        "area_m2": 0.0,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0
+      },
+      "all": {
+        "faces": 37116,
+        "area_m2": 1972.1766799015886,
+        "prior_hemisphere_violation_area_m2": 18.75119498071456,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15
+      },
+      "prior_degenerate_export_faces": 52,
+      "reloaded_minimum_dot": 0.15000000596046448,
+      "area_m2_below_degenerate_face_threshold": 1.118905856856145e-09
+    },
+    "kapotali": {
+      "groove": {
+        "faces": 4044,
+        "area_m2": 1.5500885526653585,
+        "prior_hemisphere_violation_area_m2": 0.0003241101934286893,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999997,
+        "stored_minimum_dot": 0.9999999632026199
+      },
+      "soffit": {
+        "faces": 6448,
+        "area_m2": 1023.3015336487799,
+        "prior_hemisphere_violation_area_m2": 2.8836348462846217e-05,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "ledge": {
+        "faces": 11081,
+        "area_m2": 1023.3015350048387,
+        "prior_hemisphere_violation_area_m2": 5.2176901590428315e-06,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "band_edge": {
+        "faces": 1728,
+        "area_m2": 1753.796175522401,
+        "prior_hemisphere_violation_area_m2": 0.0003241101934286893,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999998,
+        "stored_minimum_dot": 0.9999999707507375
+      },
+      "projecting_corner_sample": {
+        "faces": 232,
+        "area_m2": 0.030099558230110977,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "recessed_corner_sample": {
+        "faces": 49,
+        "area_m2": 0.003747654759419402,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.7733577489852905
+      },
+      "all": {
+        "faces": 40587,
+        "area_m2": 2137.7566885644624,
+        "prior_hemisphere_violation_area_m2": 0.00035816423205057836,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.1499999999999834
+      },
+      "prior_degenerate_export_faces": 88,
+      "reloaded_minimum_dot": 0.14999999218711443,
+      "area_m2_below_degenerate_face_threshold": 7.73070496506989e-11
+    },
+    "khura": {
+      "groove": {
+        "faces": 17943,
+        "area_m2": 3.245743081310155,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999996,
+        "stored_minimum_dot": 0.9999999583936329
+      },
+      "soffit": {
+        "faces": 14131,
+        "area_m2": 900.864769470382,
+        "prior_hemisphere_violation_area_m2": 10.588478611147934,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "ledge": {
+        "faces": 17170,
+        "area_m2": 900.8647852797137,
+        "prior_hemisphere_violation_area_m2": 0.994067889210271,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "band_edge": {
+        "faces": 1281,
+        "area_m2": 1654.173989581935,
+        "prior_hemisphere_violation_area_m2": 1.0390976967755705e-10,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0,
+        "stored_minimum_dot": 1.0
+      },
+      "projecting_corner_sample": {
+        "faces": 976,
+        "area_m2": 0.18935409383672808,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.2536344775827297,
+        "stored_minimum_dot": 0.25363447278440654
+      },
+      "recessed_corner_sample": {
+        "faces": 340,
+        "area_m2": 0.047072359744771045,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.25363447694053365
+      },
+      "all": {
+        "faces": 85350,
+        "area_m2": 1941.5349789101138,
+        "prior_hemisphere_violation_area_m2": 11.582546500358205,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15
+      },
+      "prior_degenerate_export_faces": 276,
+      "reloaded_minimum_dot": 0.15000000596046448,
+      "area_m2_below_degenerate_face_threshold": 2.2989752324065194e-08
+    },
+    "kumbha": {
+      "groove": {
+        "faces": 23466,
+        "area_m2": 8.796943464151388,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999996,
+        "stored_minimum_dot": 0.9999999583936329
+      },
+      "soffit": {
+        "faces": 15114,
+        "area_m2": 578.3145852695841,
+        "prior_hemisphere_violation_area_m2": 3.16763448608981e-05,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "ledge": {
+        "faces": 15200,
+        "area_m2": 578.3145827060621,
+        "prior_hemisphere_violation_area_m2": 1.3924614279403613e-05,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "band_edge": {
+        "faces": 1180,
+        "area_m2": 966.8591888170639,
+        "prior_hemisphere_violation_area_m2": 1.5652403817512095e-09,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0,
+        "stored_minimum_dot": 1.0
+      },
+      "projecting_corner_sample": {
+        "faces": 1697,
+        "area_m2": 1.0103695933078456,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.17607463395692172,
+        "stored_minimum_dot": 0.17607463896274567
+      },
+      "recessed_corner_sample": {
+        "faces": 272,
+        "area_m2": 1.329519224940254,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.2513499448280299,
+        "stored_minimum_dot": 0.2513499460054708
+      },
+      "all": {
+        "faces": 89422,
+        "area_m2": 2012.430932843677,
+        "prior_hemisphere_violation_area_m2": 4.560095914030171e-05,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15
+      },
+      "prior_degenerate_export_faces": 192,
+      "reloaded_minimum_dot": 0.15000000596046448,
+      "area_m2_below_degenerate_face_threshold": 1.7465424662077567e-08
+    },
+    "kalasa": {
+      "groove": {
+        "faces": 13424,
+        "area_m2": 4.592020955064056,
+        "prior_hemisphere_violation_area_m2": 0.6035961641378336,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.9999999999999996,
+        "stored_minimum_dot": 0.9999999583936329
+      },
+      "soffit": {
+        "faces": 8757,
+        "area_m2": 567.8410909691327,
+        "prior_hemisphere_violation_area_m2": 2.16500341707615e-05,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "ledge": {
+        "faces": 12148,
+        "area_m2": 567.841087449455,
+        "prior_hemisphere_violation_area_m2": 2.1245595917207538e-05,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "band_edge": {
+        "faces": 1222,
+        "area_m2": 970.9611836661221,
+        "prior_hemisphere_violation_area_m2": 6.573418431798927e-08,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 1.0,
+        "stored_minimum_dot": 1.0
+      },
+      "projecting_corner_sample": {
+        "faces": 1208,
+        "area_m2": 0.7663310180799823,
+        "prior_hemisphere_violation_area_m2": 0.0006341026841520856,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.15,
+        "stored_minimum_dot": 0.15000000596046448
+      },
+      "recessed_corner_sample": {
+        "faces": 320,
+        "area_m2": 0.091106901093397,
+        "prior_hemisphere_violation_area_m2": 0.0,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.5959851094652954,
+        "stored_minimum_dot": 0.5959851226181064
+      },
+      "all": {
+        "faces": 56147,
+        "area_m2": 1618.779795307606,
+        "prior_hemisphere_violation_area_m2": 0.6036390597679215,
+        "after_hemisphere_violation_area_m2": 0.0,
+        "least_dot": 0.14999999999999847
+      },
+      "prior_degenerate_export_faces": 163,
+      "reloaded_minimum_dot": 0.14999999293016536,
+      "area_m2_below_degenerate_face_threshold": 9.044583748618606e-09
+    }
+  },
+  "reloaded_triangle_positions_unchanged": true
+}
