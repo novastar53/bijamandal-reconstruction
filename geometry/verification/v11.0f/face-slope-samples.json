@@ -1,0 +1,284 @@
+{
+  "h1": {
+    "SE-B01-13": {
+      "bhumi": 1,
+      "kind": "bed",
+      "profile_face_width_mm": 6.023247181745031,
+      "profile_face_normal_depth_mm": 3.9845616943693765
+    },
+    "SE-H01-31": {
+      "bhumi": 1,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9845575311849366
+    },
+    "SE-B02-15": {
+      "bhumi": 2,
+      "kind": "bed",
+      "profile_face_width_mm": 6.0001811461448895,
+      "profile_face_normal_depth_mm": 3.999879239549289
+    },
+    "SE-H02-36": {
+      "bhumi": 2,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9969332802385735
+    },
+    "SE-B03-15": {
+      "bhumi": 3,
+      "kind": "bed",
+      "profile_face_width_mm": 6.0008258804938945,
+      "profile_face_normal_depth_mm": 3.99944948878015
+    },
+    "SE-H03-36": {
+      "bhumi": 3,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.985748914403753
+    },
+    "SE-B04-15": {
+      "bhumi": 4,
+      "kind": "bed",
+      "profile_face_width_mm": 6.001791277132125,
+      "profile_face_normal_depth_mm": 3.9988061716581513
+    },
+    "SE-H04-36": {
+      "bhumi": 4,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9685303575307636
+    },
+    "SE-B05-15": {
+      "bhumi": 5,
+      "kind": "bed",
+      "profile_face_width_mm": 6.002999236778205,
+      "profile_face_normal_depth_mm": 3.9980015078064115
+    },
+    "SE-H05-36": {
+      "bhumi": 5,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9471190215448453
+    },
+    "SE-B06-15": {
+      "bhumi": 6,
+      "kind": "bed",
+      "profile_face_width_mm": 6.004364903809714,
+      "profile_face_normal_depth_mm": 3.99709217951964
+    },
+    "SE-H06-36": {
+      "bhumi": 6,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.923198599696521
+    },
+    "SE-B07-15": {
+      "bhumi": 7,
+      "kind": "bed",
+      "profile_face_width_mm": 6.005809740082427,
+      "profile_face_normal_depth_mm": 3.9961305866593455
+    },
+    "SE-H07-36": {
+      "bhumi": 7,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.8982505605020776
+    }
+  },
+  "h2": {
+    "SE-B01-13": {
+      "bhumi": 1,
+      "kind": "bed",
+      "profile_face_width_mm": 6.023247181745031,
+      "profile_face_normal_depth_mm": 3.9845616943693765
+    },
+    "SE-H01-31": {
+      "bhumi": 1,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9845575311849366
+    },
+    "SE-B02-15": {
+      "bhumi": 2,
+      "kind": "bed",
+      "profile_face_width_mm": 6.000138176261118,
+      "profile_face_normal_depth_mm": 3.9999078846139478
+    },
+    "SE-H02-36": {
+      "bhumi": 2,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9976603882843516
+    },
+    "SE-B03-15": {
+      "bhumi": 3,
+      "kind": "bed",
+      "profile_face_width_mm": 6.000636923743384,
+      "profile_face_normal_depth_mm": 3.9995754292409433
+    },
+    "SE-H03-36": {
+      "bhumi": 3,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.989006236488396
+    },
+    "SE-B04-15": {
+      "bhumi": 4,
+      "kind": "bed",
+      "profile_face_width_mm": 6.001411854747069,
+      "profile_face_normal_depth_mm": 3.999058984931386
+    },
+    "SE-H04-36": {
+      "bhumi": 4,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9751752764992863
+    },
+    "SE-B05-15": {
+      "bhumi": 5,
+      "kind": "bed",
+      "profile_face_width_mm": 6.002425360070248,
+      "profile_face_normal_depth_mm": 3.998383746619237
+    },
+    "SE-H05-36": {
+      "bhumi": 5,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.957145149292672
+    },
+    "SE-B06-15": {
+      "bhumi": 6,
+      "kind": "bed",
+      "profile_face_width_mm": 6.0036305702587285,
+      "profile_face_normal_depth_mm": 3.9975810835018972
+    },
+    "SE-H06-36": {
+      "bhumi": 6,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9359353445861633
+    },
+    "SE-B07-15": {
+      "bhumi": 7,
+      "kind": "bed",
+      "profile_face_width_mm": 6.004983845059021,
+      "profile_face_normal_depth_mm": 3.996680194193613
+    },
+    "SE-H07-36": {
+      "bhumi": 7,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9124403272256973
+    }
+  },
+  "h3": {
+    "SE-B01-13": {
+      "bhumi": 1,
+      "kind": "bed",
+      "profile_face_width_mm": 6.023247181745031,
+      "profile_face_normal_depth_mm": 3.9845616943693765
+    },
+    "SE-H01-31": {
+      "bhumi": 1,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9845575311849366
+    },
+    "SE-B02-15": {
+      "bhumi": 2,
+      "kind": "bed",
+      "profile_face_width_mm": 6.000059306633687,
+      "profile_face_normal_depth_mm": 3.9999604626350136
+    },
+    "SE-H02-36": {
+      "bhumi": 2,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.998994486107847
+    },
+    "SE-B03-15": {
+      "bhumi": 3,
+      "kind": "bed",
+      "profile_face_width_mm": 6.000273336709877,
+      "profile_face_normal_depth_mm": 3.9998177838278104
+    },
+    "SE-H03-36": {
+      "bhumi": 3,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.9952727527434475
+    },
+    "SE-B04-15": {
+      "bhumi": 4,
+      "kind": "bed",
+      "profile_face_width_mm": 6.000605884875961,
+      "profile_face_normal_depth_mm": 3.999596117533739
+    },
+    "SE-H04-36": {
+      "bhumi": 4,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.989289178829831
+    },
+    "SE-B05-15": {
+      "bhumi": 5,
+      "kind": "bed",
+      "profile_face_width_mm": 6.001040979290002,
+      "profile_face_normal_depth_mm": 3.9993061341899887
+    },
+    "SE-H05-36": {
+      "bhumi": 5,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.981438459338354
+    },
+    "SE-B06-15": {
+      "bhumi": 6,
+      "kind": "bed",
+      "profile_face_width_mm": 6.001558324667551,
+      "profile_face_normal_depth_mm": 3.99896138663777
+    },
+    "SE-H06-36": {
+      "bhumi": 6,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.972126290878701
+    },
+    "SE-B07-15": {
+      "bhumi": 7,
+      "kind": "bed",
+      "profile_face_width_mm": 6.00213914072242,
+      "profile_face_normal_depth_mm": 3.9985744144397413
+    },
+    "SE-H07-36": {
+      "bhumi": 7,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.961713497500905
+    },
+    "SE-B08-15": {
+      "bhumi": 8,
+      "kind": "bed",
+      "profile_face_width_mm": 6.002766087384295,
+      "profile_face_normal_depth_mm": 3.9981567914897713
+    },
+    "SE-H08-36": {
+      "bhumi": 8,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.950540839049588
+    },
+    "SE-B09-15": {
+      "bhumi": 9,
+      "kind": "bed",
+      "profile_face_width_mm": 6.003421539265473,
+      "profile_face_normal_depth_mm": 3.997720273851774
+    },
+    "SE-H09-36": {
+      "bhumi": 9,
+      "kind": "head",
+      "profile_face_width_mm": 6.0,
+      "profile_face_normal_depth_mm": 3.938925258803494
+    }
+  }
+}

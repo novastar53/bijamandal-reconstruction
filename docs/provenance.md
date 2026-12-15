@@ -236,3 +236,11 @@ The H1 study retains the approved carved assembly groups and proposes discontinu
 ### v11.0d complete jaṅghā masonry review
 
 The approved southeast seam schedule is rotated to all forty decorated faces across H1–H3. The four-entrance hypothesis, historic archaeological uncertainties and original carved surfaces remain documented in the southeast study. The provisional joints are confined to plain backing and registered ratha returns. The demonstrated placement, thickness and bearing results reflect the model and the sampled sections. [Complete wall review](research/v11.0d-complete-jangha.md)
+
+### v11.0d and v11.0e approved research milestones
+
+Independent computation checked all six complete-wall exports and the isolated H1 tower trial. The complete wall preserved the decoded retained geometry exactly and passed the sampled rotational, bearing and clearance checks. The isolated first-bhūmi context changed corresponding backing positions by up to 0.582 µm through float32 transform baking. The archived prototypes retain the reviewed byte streams. [Independent approval records and precision finding](research/v11.0d-v11.0e-independent-approval.md)
+
+### v11.0f complete śikhara masonry candidate
+
+The course schedule follows exposed backing across all twenty-three bhūmis of H1–H3. The two studied levels in each tier, staggered head positions and protected carved assemblies use comparative architectural relationships. The bed positions, bond, block lengths and 6 × 4 mm joint profile remain provisional. The layout reserves the roofs, receiving seats, kūṭastambha and nandī ornament, cardinal latās, gavākṣa jāla and mahānāsīs. The consolidated study uses the approved complete-wall files, retaining the base, jaṅghā and unfigured fields. The exported backing keeps its local coordinates and placements. [Course schedule, complete comparison and verification](research/v11.0f-complete-masonry.md)
