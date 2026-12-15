@@ -1,0 +1,166 @@
+{
+  "guarded_assemblies": 40,
+  "protected_components_by_class": {
+    "lower or upper interface": 2,
+    "cardinal entrance or jamb": 148,
+    "cardinal devako\u1e63\u1e6dha": 40,
+    "ratha facing or retained moulding": 68,
+    "pilaster": 120,
+    "niche framing": 240,
+    "pedestal": 40,
+    "niche pediment": 120
+  },
+  "wall_faces": [
+    "S1-2-1",
+    "S1-2-2",
+    "S1-3-1",
+    "S1-3-2",
+    "S1-4-1",
+    "S1-4-2",
+    "S1-5-1",
+    "S1-5-2",
+    "S1-6-1",
+    "S1-6-2",
+    "S2-2-1",
+    "S2-2-2",
+    "S2-3-1",
+    "S2-3-2",
+    "S2-4-1",
+    "S2-4-2",
+    "S2-5-1",
+    "S2-5-2",
+    "S2-6-1",
+    "S2-6-2",
+    "S3-2-1",
+    "S3-2-2",
+    "S3-3-1",
+    "S3-3-2",
+    "S3-4-1",
+    "S3-4-2",
+    "S3-5-1",
+    "S3-5-2",
+    "S3-6-1",
+    "S3-6-2",
+    "S4-2-1",
+    "S4-2-2",
+    "S4-3-1",
+    "S4-3-2",
+    "S4-4-1",
+    "S4-4-2",
+    "S4-5-1",
+    "S4-5-2",
+    "S4-6-1",
+    "S4-6-2"
+  ],
+  "bounds_native_m": [
+    [
+      -18.036842346191406,
+      -18.036842346191406,
+      10.342631340026855
+    ],
+    [
+      18.036842346191406,
+      18.036842346191406,
+      20.02684211730957
+    ]
+  ],
+  "source_wall_triangles": 10000,
+  "derived_wall_triangles": 66648,
+  "source_decoded_mesh_bodies": 1,
+  "wall_closed_solids": 40,
+  "quadrant_continuity": {
+    "SE_to_approved_m2": 0.0,
+    "rotated_quadrants_m2": {
+      "NE": 0.0,
+      "NW": 0.0,
+      "SW": 0.0
+    },
+    "levels": 262
+  },
+  "bearings": [
+    {
+      "interface": "lower ved\u012bbandha bearing",
+      "retained_node": "access_base_kalasa",
+      "datum_m": 10.3426313,
+      "original_m2": 481.12184154819545,
+      "derived_m2": 481.1218415481957,
+      "quadrants": [
+        {
+          "quadrant": "SE",
+          "original_m2": 120.28046038704888,
+          "derived_m2": 120.2804603870489
+        },
+        {
+          "quadrant": "NE",
+          "original_m2": 120.28046038704892,
+          "derived_m2": 120.28046038704892
+        },
+        {
+          "quadrant": "NW",
+          "original_m2": 120.28046038704888,
+          "derived_m2": 120.28046038704889
+        },
+        {
+          "quadrant": "SW",
+          "original_m2": 120.28046038704889,
+          "derived_m2": 120.28046038704893
+        }
+      ]
+    },
+    {
+      "interface": "upper receiving course",
+      "retained_node": "cornice",
+      "datum_m": 20.0268421,
+      "original_m2": 607.8611251286286,
+      "derived_m2": 607.8611251286285,
+      "quadrants": [
+        {
+          "quadrant": "SE",
+          "original_m2": 151.96528128215724,
+          "derived_m2": 151.9652812821572
+        },
+        {
+          "quadrant": "NE",
+          "original_m2": 151.9652812821572,
+          "derived_m2": 151.9652812821572
+        },
+        {
+          "quadrant": "NW",
+          "original_m2": 151.96528128215724,
+          "derived_m2": 151.96528128215724
+        },
+        {
+          "quadrant": "SW",
+          "original_m2": 151.96528128215724,
+          "derived_m2": 151.9652812821572
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "section_levels": 557,
+    "max_unintended_added_area_m2_beyond_tolerance": 0.0,
+    "max_other_quadrant_or_protected_approach_loss_m2": 0.0,
+    "max_loss_of_existing_wall_contact_or_cavity_envelope_m2": 0.0,
+    "max_passage_change_m2": 0.0,
+    "independent_cardinal_passage_sections": 404,
+    "max_sampled_plan_boundary_hausdorff_m": 0.006786158582438803,
+    "max_sampled_plan_boundary_hausdorff_height_m": 17.08,
+    "classified_guard_loss_m2": {
+      "niche envelopes": 0.0,
+      "jamb and cardinal faces": 0.0
+    }
+  },
+  "joint_sections": 5236,
+  "sampled_miters": 340,
+  "worst_miter_error_um": 2.0213864440083147,
+  "full_joint_width_range_mm": [
+    5.997952839853096,
+    6.0010252797198
+  ],
+  "full_joint_depth_range_mm": [
+    3.9985375782399655,
+    4.000258962253635
+  ],
+  "minimum_actual_backing_mm": 49.866425508845026
+}

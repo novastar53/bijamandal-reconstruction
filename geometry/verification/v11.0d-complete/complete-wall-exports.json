@@ -1,0 +1,160 @@
+{
+  "reports": [
+    {
+      "format": "full",
+      "h": "h1",
+      "audit_key": "full-h1",
+      "source": "full-v11.0c-h1.glb",
+      "source_sha256": "57def97d692ad73107d4dff9ffeaec18b8356d638d1e0450baa3cbf408c8c7d7",
+      "file": "full-v11.0d-h1-complete-wall.glb",
+      "sha256": "f35d586104370911a696f4556b12ed5d59077c8beb4d0d866dd45ed71f03b55d",
+      "bytes": 152022096,
+      "retained_placements": 1177,
+      "base_placements_exact": 9,
+      "changed_nodes": [
+        "access_wall_shell_openings"
+      ],
+      "replacement_oriented_surface_exact": true,
+      "triangles": 28775772,
+      "source_LOD": null
+    },
+    {
+      "format": "web",
+      "h": "h1",
+      "audit_key": "web-h1",
+      "source": "web-v11.0c-h1.glb",
+      "source_sha256": "50cb2bf442c5cbb41cf328681a984a2732de485f0668ef4af6072d0cde130357",
+      "file": "web-v11.0d-h1-complete-wall.glb",
+      "sha256": "2d3d887b62d36f40116c2cceb1767f9326cab05f7422c444657de16679e38e82",
+      "bytes": 34431496,
+      "retained_placements": 1177,
+      "base_placements_exact": 9,
+      "changed_nodes": [
+        "access_wall_shell_openings"
+      ],
+      "replacement_oriented_surface_exact": true,
+      "triangles": 24112834,
+      "source_LOD": {
+        "original": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+        "proxyMap": "0d1d9754868fc3d87e8178166108ae3555ad67fadeed516a473e8dfa9b4129ff",
+        "pack": "a516e78ee06f9f92104a6ca59c0bc1fba917597a6a24eb3f86ffb5a7ca2e6850",
+        "exactMappedPlacements": 308
+      }
+    },
+    {
+      "format": "full",
+      "h": "h2",
+      "audit_key": "full-h1",
+      "source": "full-v11.0c-h2.glb",
+      "source_sha256": "671020ee67f23a2530ade165de6fe2906d159bc6461ddb77841b107cb0cbe0fe",
+      "file": "full-v11.0d-h2-complete-wall.glb",
+      "sha256": "44dad39e55e3e65644990de0f7f2300ff7ec9c02002f3c291aab563504a42fd6",
+      "bytes": 153393452,
+      "retained_placements": 1177,
+      "base_placements_exact": 9,
+      "changed_nodes": [
+        "access_wall_shell_openings"
+      ],
+      "replacement_oriented_surface_exact": true,
+      "triangles": 29240732,
+      "source_LOD": null
+    },
+    {
+      "format": "web",
+      "h": "h2",
+      "audit_key": "web-h1",
+      "source": "web-v11.0c-h2.glb",
+      "source_sha256": "17e4f9a9ce7eba5083607087d1b796d4660171fc50c3b094f0a396a480d3be44",
+      "file": "web-v11.0d-h2-complete-wall.glb",
+      "sha256": "f72e8b52b27135742de8ea26eca8b46701e4892268fd23d41289668ae2f1fe29",
+      "bytes": 34707004,
+      "retained_placements": 1177,
+      "base_placements_exact": 9,
+      "changed_nodes": [
+        "access_wall_shell_openings"
+      ],
+      "replacement_oriented_surface_exact": true,
+      "triangles": 24379658,
+      "source_LOD": {
+        "original": "473f0f324e7770e571a38e525847886a3abbde0e421efc0dc62d4167aa8e4344",
+        "proxyMap": "25b57523a61252561289c9bdc7daa554271838267efa9dcefdf21ce85f396463",
+        "pack": "a587630e194e720a99bd589cfad0f3a78fc436220bd20e97ca1de70164a90607",
+        "exactMappedPlacements": 316
+      }
+    },
+    {
+      "format": "full",
+      "h": "h3",
+      "audit_key": "full-h1",
+      "source": "full-v11.0c-h3.glb",
+      "source_sha256": "6b69148fa5c3e524a7133dd7bd19e872b0c629782e778ff7144f1d012889c021",
+      "file": "full-v11.0d-h3-complete-wall.glb",
+      "sha256": "1dfbe5447ea682890f873ef521ec04a654576d44ff6bb9455d072ffaa93c8b22",
+      "bytes": 173555360,
+      "retained_placements": 1249,
+      "base_placements_exact": 9,
+      "changed_nodes": [
+        "access_wall_shell_openings"
+      ],
+      "replacement_oriented_surface_exact": true,
+      "triangles": 34753836,
+      "source_LOD": null
+    },
+    {
+      "format": "web",
+      "h": "h3",
+      "audit_key": "web-h1",
+      "source": "web-v11.0c-h3.glb",
+      "source_sha256": "eb88943a70f9bdbbf148e2417a7fa66a87f42331ec1a25e5a46cd2dbb6cc35be",
+      "file": "web-v11.0d-h3-complete-wall.glb",
+      "sha256": "20967f243a01674ea5327730b6fe0c5426928bb3c7ee5c6fc294154475f28f73",
+      "bytes": 39531000,
+      "retained_placements": 1249,
+      "base_placements_exact": 9,
+      "changed_nodes": [
+        "access_wall_shell_openings"
+      ],
+      "replacement_oriented_surface_exact": true,
+      "triangles": 28920314,
+      "source_LOD": {
+        "original": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a",
+        "proxyMap": "86f6b2971705f2bda827d05627fb389be7187e955824ca6d417d686341a44ecb",
+        "pack": "b21460608f53e569b690e77658facd721c2aec2fc92e190dc53c86ec4abaf96e",
+        "exactMappedPlacements": 376
+      }
+    }
+  ],
+  "geometry_audit_groups": [
+    {
+      "audit_key": "full-h1",
+      "applies_to": [
+        "full-h1",
+        "full-h2",
+        "full-h3"
+      ]
+    },
+    {
+      "audit_key": "web-h1",
+      "applies_to": [
+        "web-h1",
+        "web-h2",
+        "web-h3"
+      ],
+      "file": "decoded-wall-guards-web-h1.glb",
+      "sha256": "dc4b5d5b5f538f66410125f2d803a1df59768a98b82b9088fa21340f49517a61"
+    }
+  ],
+  "guard_fixtures": [
+    {
+      "audit_key": "web-h1",
+      "applies_to": [
+        "web-h1",
+        "web-h2",
+        "web-h3"
+      ],
+      "file": "decoded-wall-guards-web-h1.glb",
+      "sha256": "dc4b5d5b5f538f66410125f2d803a1df59768a98b82b9088fa21340f49517a61"
+    }
+  ],
+  "proxy_policy": "Original source-model and pack checksums remain authoritative. The research GLBs use original detail and have no pack registration."
+}

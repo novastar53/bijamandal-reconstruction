@@ -478,7 +478,7 @@ def fit_width(offsets, depths):
     return float(-last[1]/last[0]+first[1]/first[0])
 
 
-def measure_joints(original, exported, slabs, joints, protected):
+def measure_joints(original, exported, slabs, joints, protected, *, allowed=QUADRANT, observe=None):
     offered=set()
     reference_cache={}
     exported_cache={}
@@ -585,12 +585,13 @@ def measure_joints(original, exported, slabs, joints, protected):
     protected_crossings=0
     from shapely.affinity import rotate
     void=box(-1.300,-21.,1.300,-6.91)
+    allowed_tolerance=allowed.buffer(TOL)
     for z in levels:
         old,new=states(z)
         assert old.is_valid and new.is_valid
         out=new.difference(old.buffer(TOL)).area
         removed=old.difference(new.buffer(TOL))
-        outside=removed.difference(QUADRANT.buffer(TOL)).area
+        outside=removed.difference(allowed_tolerance).area
         others=protected.raw_at(z)
         contact=removed.intersection(others).area
         if not removed.is_empty:
@@ -613,6 +614,8 @@ def measure_joints(original, exported, slabs, joints, protected):
                 assert abs(old.intersection(path).area-new.intersection(path).area)<1e-8
                 assert new.intersection(path).area < 1e-8,(z,turn)
                 protected_crossings+=1
+        if observe is not None:
+            observe(z,old,new)
     return report,{
         'section_levels':len(levels),'max_unintended_added_area_m2_beyond_tolerance':outward,
         'max_other_quadrant_or_protected_approach_loss_m2':change_outside,

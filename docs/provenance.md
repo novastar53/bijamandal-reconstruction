@@ -228,3 +228,7 @@ The complete-base study repeats the approved southeast joint schedule around H1�
 ### v11.0d southeast jaṅghā masonry study
 
 The H1 study retains the approved carved assembly groups and proposes discontinuous bed and head joints only in exposed backing, including selected ratha returns. The placement follows comparative architecture and the surviving integrity of framed Bijamaṇḍal fragments. The joint widths, depths, fades and bed datums remain reconstruction choices. The record distinguishes documented modern repairs from surviving original masonry. This study uses the adopted four-entrance hypothesis and keeps the figure fields unfigured. [Evidence, layout and verification](research/v11.0d-jangha-masonry.md)
+
+### v11.0d complete jaṅghā masonry review
+
+The approved southeast seam schedule is rotated to all forty decorated faces across H1–H3. The four-entrance hypothesis, historic archaeological uncertainties and original carved surfaces remain documented in the southeast study. The provisional joints are confined to plain backing and registered ratha returns. The demonstrated placement, thickness and bearing results reflect the model and the sampled sections. [Complete wall review](research/v11.0d-complete-jangha.md)

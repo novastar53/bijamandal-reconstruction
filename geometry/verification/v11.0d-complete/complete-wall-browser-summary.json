@@ -1,0 +1,463 @@
+{
+  "capture_browser": "158.0.8127.108",
+  "gpu_adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+  "paired_silhouette_masks": [
+    {
+      "view": "h1-front",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h1-oblique",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h2-front",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h2-oblique",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h3-front",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h3-oblique",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h1-wall-se",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h1-wall-se",
+      "material": "weathered",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h1-wall-sw",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h1-wall-sw",
+      "material": "weathered",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h1-wall-nw",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h1-wall-nw",
+      "material": "weathered",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h1-wall-ne",
+      "material": "clay",
+      "changed_pixels": 0
+    },
+    {
+      "view": "h1-wall-ne",
+      "material": "weathered",
+      "changed_pixels": 0
+    }
+  ],
+  "direct_gpu_timing": [
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "clay",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 11.541687,
+      "p95_GPU_ms": 11.989812,
+      "p99_GPU_ms": 12.07485525,
+      "draw_calls": 232,
+      "submitted_triangles": 24112834,
+      "tracked_gl_buffers_bytes": 110560928
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "clay",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 11.588749499999999,
+      "p95_GPU_ms": 11.97191575,
+      "p99_GPU_ms": 12.03026995,
+      "draw_calls": 232,
+      "submitted_triangles": 24056186,
+      "tracked_gl_buffers_bytes": 109760944
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "fresh",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 13.746437,
+      "p95_GPU_ms": 15.789811749999998,
+      "p99_GPU_ms": 17.24471775,
+      "draw_calls": 232,
+      "submitted_triangles": 24112834,
+      "tracked_gl_buffers_bytes": 110560928
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "fresh",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 13.835499500000001,
+      "p95_GPU_ms": 14.955124,
+      "p99_GPU_ms": 16.5188513,
+      "draw_calls": 232,
+      "submitted_triangles": 24056186,
+      "tracked_gl_buffers_bytes": 109760944
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "weathered",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 13.6392915,
+      "p95_GPU_ms": 17.36836425,
+      "p99_GPU_ms": 17.677579050000002,
+      "draw_calls": 232,
+      "submitted_triangles": 24112834,
+      "tracked_gl_buffers_bytes": 110560928
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "weathered",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 13.769354,
+      "p95_GPU_ms": 16.27509375,
+      "p99_GPU_ms": 18.26408915,
+      "draw_calls": 232,
+      "submitted_triangles": 24056186,
+      "tracked_gl_buffers_bytes": 109760944
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "clay",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 12.515041499999999,
+      "p95_GPU_ms": 14.45654075,
+      "p99_GPU_ms": 16.043709749999998,
+      "draw_calls": 232,
+      "submitted_triangles": 24112834,
+      "tracked_gl_buffers_bytes": 110560928
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "clay",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 12.656854,
+      "p95_GPU_ms": 15.02843725,
+      "p99_GPU_ms": 15.669528949999998,
+      "draw_calls": 232,
+      "submitted_triangles": 24056186,
+      "tracked_gl_buffers_bytes": 109760944
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "fresh",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 17.64375,
+      "p95_GPU_ms": 22.13068725,
+      "p99_GPU_ms": 23.8898056,
+      "draw_calls": 232,
+      "submitted_triangles": 24112834,
+      "tracked_gl_buffers_bytes": 110560928
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "fresh",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 17.920728500000003,
+      "p95_GPU_ms": 24.868885,
+      "p99_GPU_ms": 26.855190999999998,
+      "draw_calls": 232,
+      "submitted_triangles": 24056186,
+      "tracked_gl_buffers_bytes": 109760944
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "weathered",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 17.615062,
+      "p95_GPU_ms": 21.617552,
+      "p99_GPU_ms": 24.818193199999993,
+      "draw_calls": 232,
+      "submitted_triangles": 24112834,
+      "tracked_gl_buffers_bytes": 110560928
+    },
+    {
+      "camera": "h1-oblique",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "weathered",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 17.3642705,
+      "p95_GPU_ms": 19.9388845,
+      "p99_GPU_ms": 21.16620975,
+      "draw_calls": 232,
+      "submitted_triangles": 24056186,
+      "tracked_gl_buffers_bytes": 109760944
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "clay",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 11.522395,
+      "p95_GPU_ms": 14.04222875,
+      "p99_GPU_ms": 14.934315999999999,
+      "draw_calls": 196,
+      "submitted_triangles": 18437950,
+      "tracked_gl_buffers_bytes": 84267008
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "clay",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 11.412333,
+      "p95_GPU_ms": 13.370186499999999,
+      "p99_GPU_ms": 14.32739735,
+      "draw_calls": 196,
+      "submitted_triangles": 18381302,
+      "tracked_gl_buffers_bytes": 83467024
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "fresh",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 25.264687,
+      "p95_GPU_ms": 31.470613750000002,
+      "p99_GPU_ms": 32.03197215,
+      "draw_calls": 196,
+      "submitted_triangles": 18437950,
+      "tracked_gl_buffers_bytes": 84267008
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "fresh",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 19.099145,
+      "p95_GPU_ms": 25.055801250000002,
+      "p99_GPU_ms": 26.876932999999998,
+      "draw_calls": 196,
+      "submitted_triangles": 18381302,
+      "tracked_gl_buffers_bytes": 109760944
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "weathered",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 22.0717705,
+      "p95_GPU_ms": 31.59531225,
+      "p99_GPU_ms": 32.357581249999996,
+      "draw_calls": 196,
+      "submitted_triangles": 18437950,
+      "tracked_gl_buffers_bytes": 110560928
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 640,
+        "height": 410
+      },
+      "material": "weathered",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 19.457333,
+      "p95_GPU_ms": 25.2569685,
+      "p99_GPU_ms": 26.0276875,
+      "draw_calls": 196,
+      "submitted_triangles": 18381302,
+      "tracked_gl_buffers_bytes": 83467024
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "clay",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 30.6481245,
+      "p95_GPU_ms": 32.77137425,
+      "p99_GPU_ms": 33.1013138,
+      "draw_calls": 196,
+      "submitted_triangles": 18437950,
+      "tracked_gl_buffers_bytes": 84267008
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "clay",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 30.44375,
+      "p95_GPU_ms": 32.494249499999995,
+      "p99_GPU_ms": 32.69041775,
+      "draw_calls": 196,
+      "submitted_triangles": 18381302,
+      "tracked_gl_buffers_bytes": 83467024
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "fresh",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 79.4528535,
+      "p95_GPU_ms": 87.114479,
+      "p99_GPU_ms": 88.33796435000001,
+      "draw_calls": 196,
+      "submitted_triangles": 18437950,
+      "tracked_gl_buffers_bytes": 84267008
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "fresh",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 77.76789500000001,
+      "p95_GPU_ms": 86.34321775,
+      "p99_GPU_ms": 87.2154809,
+      "draw_calls": 196,
+      "submitted_triangles": 18381302,
+      "tracked_gl_buffers_bytes": 83467024
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "weathered",
+      "variant": "jointed",
+      "samples": 36,
+      "median_GPU_ms": 78.803812,
+      "p95_GPU_ms": 85.90451025,
+      "p99_GPU_ms": 86.01609495,
+      "draw_calls": 196,
+      "submitted_triangles": 18437950,
+      "tracked_gl_buffers_bytes": 84267008
+    },
+    {
+      "camera": "h1-wall-se",
+      "viewport": {
+        "width": 1280,
+        "height": 820
+      },
+      "material": "weathered",
+      "variant": "retained",
+      "samples": 36,
+      "median_GPU_ms": 81.1734785,
+      "p95_GPU_ms": 85.93415525,
+      "p99_GPU_ms": 87.9575184,
+      "draw_calls": 196,
+      "submitted_triangles": 18381302,
+      "tracked_gl_buffers_bytes": 109760944
+    }
+  ],
+  "capture_count": 28
+}

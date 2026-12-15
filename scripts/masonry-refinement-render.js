@@ -197,11 +197,12 @@ if (isolated) {
     });
   }
   function setPose(view) {
-    const {eye,focus} = wall ? setup.views[view].pose : poses[view];
+    const {eye,focus,orthographic} = wall ? setup.views[view].pose : poses[view];
     stage.setOrthographic(false);
     stage.controls.target.fromArray(focus);
     stage.controls.object.position.fromArray(eye);
     stage.controls.update();
+    if (orthographic) stage.setOrthographic(true);
   }
   window.captureMasonry = async ({h,variant,material,lighting,view,testFrames,profileNormals}) => {
     const crop = view==='quadrant';
