@@ -1,0 +1,131 @@
+{
+  "views": {
+    "southeast": {
+      "pose": {
+        "eye": [
+          37.0,
+          31.0,
+          49.0
+        ],
+        "focus": [
+          8.0,
+          27.2,
+          5.6
+        ]
+      },
+      "files": {
+        "retained": "context-retained.glb",
+        "jointed": "context-jointed.glb"
+      }
+    },
+    "full": {
+      "pose": {
+        "eye": [
+          120.0,
+          69.0,
+          148.0
+        ],
+        "focus": [
+          0.0,
+          42.0,
+          0.0
+        ]
+      },
+      "files": {
+        "retained": "context-retained.glb",
+        "jointed": "context-jointed.glb"
+      }
+    },
+    "band-elevation": {
+      "pose": {
+        "eye": [
+          4.6,
+          29.0,
+          48.0
+        ],
+        "focus": [
+          4.6,
+          29.0,
+          10.0
+        ],
+        "orthographic": true
+      },
+      "files": {
+        "retained": "isolated-bands-retained.glb",
+        "jointed": "isolated-bands-jointed.glb"
+      }
+    },
+    "bhumi-1": {
+      "pose": {
+        "eye": [
+          2.06418,
+          26.23,
+          18.04327
+        ],
+        "focus": [
+          3.46418,
+          25.87,
+          13.44327
+        ]
+      },
+      "files": {
+        "retained": "isolated-bhumi-1-retained.glb",
+        "jointed": "isolated-bhumi-1-jointed.glb"
+      }
+    },
+    "carved-bhumi-1": {
+      "pose": {
+        "eye": [
+          7.367985263633727,
+          26.8269112701416,
+          23.438128746032714
+        ],
+        "focus": [
+          5.023304343223572,
+          25.474210739135742,
+          13.518324851989746
+        ]
+      },
+      "files": {
+        "retained": "isolated-carved-bhumi-1-retained.glb",
+        "jointed": "isolated-carved-bhumi-1-jointed.glb"
+      }
+    },
+    "bhumi-2": {
+      "pose": {
+        "eye": [
+          2.15171,
+          30.185,
+          17.846159999999998
+        ],
+        "focus": [
+          3.55171,
+          29.825,
+          13.24616
+        ]
+      },
+      "files": {
+        "retained": "isolated-bhumi-2-retained.glb",
+        "jointed": "isolated-bhumi-2-jointed.glb"
+      }
+    },
+    "carved-bhumi-2": {
+      "pose": {
+        "eye": [
+          8.667238541412353,
+          33.112526428222665,
+          29.080389106750484
+        ],
+        "focus": [
+          4.869596958160397,
+          30.92157936096192,
+          13.013443946838368
+        ]
+      },
+      "files": {
+        "retained": "isolated-carved-bhumi-2-retained.glb",
+        "jointed": "isolated-carved-bhumi-2-jointed.glb"
+      }
+    }
+  }
+}

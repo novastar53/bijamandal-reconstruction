@@ -5,7 +5,7 @@ import { copyFile,mkdir,mkdtemp,readFile,rm,stat,writeFile } from 'node:fs/promi
 import { basename,join } from 'node:path';
 import { chromium } from '@playwright/test';
 import { createServer } from 'vite';
-const [out,approved]=process.argv.slice(2);
+const [out,approved,flag]=process.argv.slice(2);
 assert(out&&approved,'Usage: node scripts/render-v11.0d-wall.mjs STUDY APPROVED_V110C_H1_WEB');
 const config=join(out,'wall-review-views.json');
 const {views}=JSON.parse(await readFile(config));
@@ -58,7 +58,7 @@ try {
     }
     console.log(view,'captured');
   }
-  for (const material of ['clay','weathered']) for(let pair=0;pair<3;pair++) {
+  if (flag!=='--pictures') for (const material of ['clay','weathered']) for(let pair=0;pair<3;pair++) {
     for (const variant of pair%2?['jointed','retained']:['retained','jointed']) {
       const input={view:'southeast',variant,material,lighting:'diffuse',testFrames:24};
       const result=await page.evaluate(input=>window.captureMasonry(input),input);
