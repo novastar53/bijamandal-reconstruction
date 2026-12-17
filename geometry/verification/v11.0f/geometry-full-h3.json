@@ -1,0 +1,103 @@
+{
+  "source": "full-v11.0d-h3-complete-wall.glb",
+  "source_sha256": "1dfbe5447ea682890f873ef521ec04a654576d44ff6bb9455d072ffaa93c8b22",
+  "backing_coordinate_source": "full-h3",
+  "meshes": {
+    "tier_backing": {
+      "retained_local_prefix_vertices": 830450,
+      "unchanged_oriented_source_triangles": 1655368,
+      "source_triangles": 1660896,
+      "trial_triangles": 1685992,
+      "before_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "after_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "authored_position_sha256": "153da88023927944af4a0eebbaced59f053441598331e75ce2dc01a4e6973da3",
+      "authored_index_sha256": "11cda27f4711d11f29360fcd348c9da3e6fc6a0833f9f18ee5330131a138f701"
+    },
+    "upper_backing": {
+      "retained_local_prefix_vertices": 475242,
+      "unchanged_oriented_source_triangles": 928912,
+      "source_triangles": 950480,
+      "trial_triangles": 1074120,
+      "before_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "after_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "authored_position_sha256": "9eb9acad8617bf17f62b6aaeeb3abb1bd6ac74d67752e748f77351e48403537d",
+      "authored_index_sha256": "8b168494c1c3eb90ccbe94af5dac1be5c62ed103e5a8530351e4210f9308ab9c"
+    }
+  },
+  "guard_nodes": 378,
+  "seam_count": 1488,
+  "profile_sections": 10416,
+  "minimum_sampled_ornament_guard_mm_capped_at_45": 38.9781847045215,
+  "measured_plateau_width_mm": [
+    5.994314795210831,
+    6.0050418042567975
+  ],
+  "max_depth_recipe_error_um": 5.685501563625875,
+  "tier_interface_count": 10,
+  "upper_assembly_seats_checked": 288,
+  "receiving_overlap_areas_m2": [
+    {
+      "datum_m": 23.658421052631578,
+      "before": 692.5319087372592,
+      "after": 692.5319087092607
+    },
+    {
+      "datum_m": 27.29,
+      "before": 647.0702873037621,
+      "after": 647.0702873037621
+    },
+    {
+      "datum_m": 34.55315789473684,
+      "before": 623.5154171247967,
+      "after": 623.5154171138012
+    },
+    {
+      "datum_m": 41.45315789473684,
+      "before": 580.4995505272148,
+      "after": 580.4995505049745
+    },
+    {
+      "datum_m": 47.99,
+      "before": 523.2182610948348,
+      "after": 523.2182610948348
+    },
+    {
+      "datum_m": 54.16368421052632,
+      "before": 456.87316585256804,
+      "after": 456.87316584615024
+    },
+    {
+      "datum_m": 59.974210526315794,
+      "before": 386.3196577744724,
+      "after": 386.3196578143353
+    },
+    {
+      "datum_m": 65.42157894736843,
+      "before": 315.81954043284657,
+      "after": 315.8195404775416
+    },
+    {
+      "datum_m": 70.50578947368422,
+      "before": 248.8837145014244,
+      "after": 248.88371446134528
+    },
+    {
+      "datum_m": 75.22684210526316,
+      "before": 188.19617917413726,
+      "after": 188.1961792311959
+    }
+  ],
+  "section_data_sha256": "2d872e78149680ca3c0745421a7154446929cdf526552b4fdc13d6a16011a7e3"
+}

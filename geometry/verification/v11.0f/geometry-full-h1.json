@@ -1,0 +1,93 @@
+{
+  "source": "full-v11.0d-h1-complete-wall.glb",
+  "source_sha256": "f35d586104370911a696f4556b12ed5d59077c8beb4d0d866dd45ed71f03b55d",
+  "backing_coordinate_source": "full-h1",
+  "meshes": {
+    "tier_backing": {
+      "retained_local_prefix_vertices": 830450,
+      "unchanged_oriented_source_triangles": 1655368,
+      "source_triangles": 1660896,
+      "trial_triangles": 1685992,
+      "before_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "after_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "authored_position_sha256": "153da88023927944af4a0eebbaced59f053441598331e75ce2dc01a4e6973da3",
+      "authored_index_sha256": "11cda27f4711d11f29360fcd348c9da3e6fc6a0833f9f18ee5330131a138f701"
+    },
+    "upper_backing": {
+      "retained_local_prefix_vertices": 356650,
+      "unchanged_oriented_source_triangles": 697204,
+      "source_triangles": 713296,
+      "trial_triangles": 806216,
+      "before_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "after_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "authored_position_sha256": "8d578a0e77ba248b90dabb3846897842363cda87a7d7b0cc24780af396bf2c33",
+      "authored_index_sha256": "94f186169ea9cc4dbc0a080d12d003d20a1714b13655d5be2456dedd0e148232"
+    }
+  },
+  "guard_nodes": 306,
+  "seam_count": 1152,
+  "profile_sections": 8064,
+  "minimum_sampled_ornament_guard_mm_capped_at_45": 38.98414793401833,
+  "measured_plateau_width_mm": [
+    5.9979767702655895,
+    6.002591339988398
+  ],
+  "max_depth_recipe_error_um": 2.9771737386070876,
+  "tier_interface_count": 8,
+  "upper_assembly_seats_checked": 216,
+  "receiving_overlap_areas_m2": [
+    {
+      "datum_m": 23.658421052631578,
+      "before": 692.5319087372592,
+      "after": 692.5319087092607
+    },
+    {
+      "datum_m": 27.29,
+      "before": 647.0700518448822,
+      "after": 647.0700518448822
+    },
+    {
+      "datum_m": 34.55315789473684,
+      "before": 606.1851997073954,
+      "after": 606.1851996699777
+    },
+    {
+      "datum_m": 41.271578947368425,
+      "before": 535.376508988658,
+      "after": 535.3765090236172
+    },
+    {
+      "datum_m": 47.445263157894736,
+      "before": 447.7320022393633,
+      "after": 447.73200228585966
+    },
+    {
+      "datum_m": 53.07421052631579,
+      "before": 355.00022807026096,
+      "after": 355.00022813521394
+    },
+    {
+      "datum_m": 58.15842105263158,
+      "before": 266.53605466147195,
+      "after": 266.53605462141695
+    },
+    {
+      "datum_m": 62.6978947368421,
+      "before": 188.84232032245612,
+      "after": 188.84232038748712
+    }
+  ],
+  "section_data_sha256": "4b98b4a7bf32c03957d600e426064c488464d98a0acca28e98d300e669c23782"
+}

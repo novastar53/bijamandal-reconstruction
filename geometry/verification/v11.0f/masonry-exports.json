@@ -1,0 +1,214 @@
+{
+  "reports": [
+    {
+      "h": "h1",
+      "format": "full",
+      "approved_wall_source": "full-v11.0d-h1-complete-wall.glb",
+      "approved_wall_sha256": "f35d586104370911a696f4556b12ed5d59077c8beb4d0d866dd45ed71f03b55d",
+      "file": "full-v11.0f-h1-masonry.glb",
+      "sha256": "d57e11bc383c171a89568d1206ee3058971c90710db47716e698d518886ac027",
+      "bytes": 154417876,
+      "triangles": 28893788,
+      "added_triangles": 118016,
+      "changed_backings": [
+        {
+          "name": "tier_backing",
+          "retained_full_source_local_position_count": 830450,
+          "triangles": 1685992,
+          "transform_preserved_exactly": true
+        },
+        {
+          "name": "upper_backing",
+          "retained_full_source_local_position_count": 356650,
+          "triangles": 806216,
+          "transform_preserved_exactly": true
+        }
+      ],
+      "backing_policy": "Identical, full-precision local backing surface in both formats",
+      "exact_retained_placements": 1176,
+      "exact_base_placements": 9,
+      "exact_wall": true,
+      "study_only_LOD": null
+    },
+    {
+      "h": "h1",
+      "format": "web",
+      "approved_wall_source": "web-v11.0d-h1-complete-wall.glb",
+      "approved_wall_sha256": "2d3d887b62d36f40116c2cceb1767f9326cab05f7422c444657de16679e38e82",
+      "file": "web-v11.0f-h1-masonry.glb",
+      "sha256": "23f85b17310aec6aa4cb2875640ec79d5d4a2baa8f8f11893b601d2c71f81630",
+      "bytes": 55015388,
+      "triangles": 25845312,
+      "added_triangles": 1732478,
+      "changed_backings": [
+        {
+          "name": "tier_backing",
+          "retained_full_source_local_position_count": 830450,
+          "triangles": 1685992,
+          "transform_preserved_exactly": true
+        },
+        {
+          "name": "upper_backing",
+          "retained_full_source_local_position_count": 356650,
+          "triangles": 806216,
+          "transform_preserved_exactly": true
+        }
+      ],
+      "backing_policy": "Identical, full-precision local backing surface in both formats",
+      "exact_retained_placements": 1176,
+      "exact_base_placements": 9,
+      "exact_wall": true,
+      "study_only_LOD": {
+        "id": "v11.0f-h1",
+        "derivedFrom": "v10.9e-h1",
+        "originalModelSHA256": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+        "approvedSHA256": "23f85b17310aec6aa4cb2875640ec79d5d4a2baa8f8f11893b601d2c71f81630",
+        "manifestSHA256": "ceea126351c2a06940ccb00f31ed9c8dbba16480775007a54b1ad5c933859435",
+        "packSHA256": "a516e78ee06f9f92104a6ca59c0bc1fba917597a6a24eb3f86ffb5a7ca2e6850",
+        "packBytes": 5468092,
+        "worldErrorM": 0.003191048642178592,
+        "mappedExactPlacements": 308
+      }
+    },
+    {
+      "h": "h2",
+      "format": "full",
+      "approved_wall_source": "full-v11.0d-h2-complete-wall.glb",
+      "approved_wall_sha256": "44dad39e55e3e65644990de0f7f2300ff7ec9c02002f3c291aab563504a42fd6",
+      "file": "full-v11.0f-h2-masonry.glb",
+      "sha256": "22e74d2044c3b74202282def46c62f0184ce4fcb30d16bbe0969b1b068c15307",
+      "bytes": 155782928,
+      "triangles": 29358420,
+      "added_triangles": 117688,
+      "changed_backings": [
+        {
+          "name": "tier_backing",
+          "retained_full_source_local_position_count": 830450,
+          "triangles": 1685992,
+          "transform_preserved_exactly": true
+        },
+        {
+          "name": "upper_backing",
+          "retained_full_source_local_position_count": 356650,
+          "triangles": 805888,
+          "transform_preserved_exactly": true
+        }
+      ],
+      "backing_policy": "Identical, full-precision local backing surface in both formats",
+      "exact_retained_placements": 1176,
+      "exact_base_placements": 9,
+      "exact_wall": true,
+      "study_only_LOD": null
+    },
+    {
+      "h": "h2",
+      "format": "web",
+      "approved_wall_source": "web-v11.0d-h2-complete-wall.glb",
+      "approved_wall_sha256": "f72e8b52b27135742de8ea26eca8b46701e4892268fd23d41289668ae2f1fe29",
+      "file": "web-v11.0f-h2-masonry.glb",
+      "sha256": "440fec07b21440c829c21c9db62bd7e34dad79aeba2ae50f09d3f77017271238",
+      "bytes": 55089608,
+      "triangles": 26111804,
+      "added_triangles": 1732146,
+      "changed_backings": [
+        {
+          "name": "tier_backing",
+          "retained_full_source_local_position_count": 830450,
+          "triangles": 1685992,
+          "transform_preserved_exactly": true
+        },
+        {
+          "name": "upper_backing",
+          "retained_full_source_local_position_count": 356650,
+          "triangles": 805888,
+          "transform_preserved_exactly": true
+        }
+      ],
+      "backing_policy": "Identical, full-precision local backing surface in both formats",
+      "exact_retained_placements": 1176,
+      "exact_base_placements": 9,
+      "exact_wall": true,
+      "study_only_LOD": {
+        "id": "v11.0f-h2",
+        "derivedFrom": "v10.9e-h2",
+        "originalModelSHA256": "473f0f324e7770e571a38e525847886a3abbde0e421efc0dc62d4167aa8e4344",
+        "approvedSHA256": "440fec07b21440c829c21c9db62bd7e34dad79aeba2ae50f09d3f77017271238",
+        "manifestSHA256": "c0b51c3cffd736e39746f0b7450b3793775996b6f211be988e2ffa369da70249",
+        "packSHA256": "a587630e194e720a99bd589cfad0f3a78fc436220bd20e97ca1de70164a90607",
+        "packBytes": 5778824,
+        "worldErrorM": 0.003034312902241084,
+        "mappedExactPlacements": 316
+      }
+    },
+    {
+      "h": "h3",
+      "format": "full",
+      "approved_wall_source": "full-v11.0d-h3-complete-wall.glb",
+      "approved_wall_sha256": "1dfbe5447ea682890f873ef521ec04a654576d44ff6bb9455d072ffaa93c8b22",
+      "file": "full-v11.0f-h3-masonry.glb",
+      "sha256": "bb99bc21732ecd8e48fd44a5e31e4d57fb10eb2f2da4417e24b21fdba1c1e919",
+      "bytes": 176574176,
+      "triangles": 34902572,
+      "added_triangles": 148736,
+      "changed_backings": [
+        {
+          "name": "tier_backing",
+          "retained_full_source_local_position_count": 830450,
+          "triangles": 1685992,
+          "transform_preserved_exactly": true
+        },
+        {
+          "name": "upper_backing",
+          "retained_full_source_local_position_count": 475242,
+          "triangles": 1074120,
+          "transform_preserved_exactly": true
+        }
+      ],
+      "backing_policy": "Identical, full-precision local backing surface in both formats",
+      "exact_retained_placements": 1248,
+      "exact_base_placements": 9,
+      "exact_wall": true,
+      "study_only_LOD": null
+    },
+    {
+      "h": "h3",
+      "format": "web",
+      "approved_wall_source": "web-v11.0d-h3-complete-wall.glb",
+      "approved_wall_sha256": "20967f243a01674ea5327730b6fe0c5426928bb3c7ee5c6fc294154475f28f73",
+      "file": "web-v11.0f-h3-masonry.glb",
+      "sha256": "8ad24391b9f97d23e3c9b78a5c50153ca2cd8d12b1902c85142d5f3f6a195e16",
+      "bytes": 61127616,
+      "triangles": 30844800,
+      "added_triangles": 1924486,
+      "changed_backings": [
+        {
+          "name": "tier_backing",
+          "retained_full_source_local_position_count": 830450,
+          "triangles": 1685992,
+          "transform_preserved_exactly": true
+        },
+        {
+          "name": "upper_backing",
+          "retained_full_source_local_position_count": 475242,
+          "triangles": 1074120,
+          "transform_preserved_exactly": true
+        }
+      ],
+      "backing_policy": "Identical, full-precision local backing surface in both formats",
+      "exact_retained_placements": 1248,
+      "exact_base_placements": 9,
+      "exact_wall": true,
+      "study_only_LOD": {
+        "id": "v11.0f-h3",
+        "derivedFrom": "v10.9e-h3",
+        "originalModelSHA256": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a",
+        "approvedSHA256": "8ad24391b9f97d23e3c9b78a5c50153ca2cd8d12b1902c85142d5f3f6a195e16",
+        "manifestSHA256": "c6a7667bb878cd27d3fdd52aed8a63313ce221d7583f6a630115c9b61ee289f1",
+        "packSHA256": "b21460608f53e569b690e77658facd721c2aec2fc92e190dc53c86ec4abaf96e",
+        "packBytes": 7158912,
+        "worldErrorM": 0.006689988807474608,
+        "mappedExactPlacements": 376
+      }
+    }
+  ]
+}

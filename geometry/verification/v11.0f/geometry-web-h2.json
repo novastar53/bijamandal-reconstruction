@@ -1,0 +1,94 @@
+{
+  "source": "web-v11.0d-h2-complete-wall.glb",
+  "source_sha256": "f72e8b52b27135742de8ea26eca8b46701e4892268fd23d41289668ae2f1fe29",
+  "backing_coordinate_source": "full-h2",
+  "meshes": {
+    "tier_backing": {
+      "retained_local_prefix_vertices": 830450,
+      "unchanged_oriented_source_triangles": 1655368,
+      "source_triangles": 1660896,
+      "trial_triangles": 1685992,
+      "before_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "after_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "authored_position_sha256": "153da88023927944af4a0eebbaced59f053441598331e75ce2dc01a4e6973da3",
+      "authored_index_sha256": "11cda27f4711d11f29360fcd348c9da3e6fc6a0833f9f18ee5330131a138f701"
+    },
+    "upper_backing": {
+      "retained_local_prefix_vertices": 356650,
+      "unchanged_oriented_source_triangles": 697156,
+      "source_triangles": 713296,
+      "trial_triangles": 805888,
+      "before_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "after_edge_topology": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0
+      },
+      "authored_position_sha256": "68cce36f689c0854b5743760fb61548546e35b561054527bdd7f196cbfd2393f",
+      "authored_index_sha256": "5009e8e9935050fc44361bc2cdde66af2329556cb5b6fecb9681265f12e58427"
+    }
+  },
+  "guard_nodes": 306,
+  "seam_count": 1152,
+  "profile_sections": 8064,
+  "minimum_sampled_ornament_guard_mm_capped_at_45": 38.98268037318863,
+  "measured_plateau_width_mm": [
+    5.9962222434734835,
+    6.002542838860855
+  ],
+  "max_depth_recipe_error_um": 3.0477865256648555,
+  "tier_interface_count": 8,
+  "upper_assembly_seats_checked": 216,
+  "receiving_overlap_areas_m2": [
+    {
+      "datum_m": 23.658421052631578,
+      "before": 692.5319087372592,
+      "after": 692.5319087092607
+    },
+    {
+      "datum_m": 27.29,
+      "before": 647.0701215401454,
+      "after": 647.0701215401454
+    },
+    {
+      "datum_m": 34.55315789473684,
+      "before": 611.2884958141921,
+      "after": 611.2884957774621
+    },
+    {
+      "datum_m": 41.45315789473684,
+      "before": 546.8999947632266,
+      "after": 546.8999947100535
+    },
+    {
+      "datum_m": 47.99,
+      "before": 463.2890468757793,
+      "after": 463.2890468757793
+    },
+    {
+      "datum_m": 54.16368421052632,
+      "before": 369.9973987638214,
+      "after": 369.9973987578879
+    },
+    {
+      "datum_m": 59.974210526315794,
+      "before": 275.90331611564494,
+      "after": 275.9033161722299
+    },
+    {
+      "datum_m": 65.42157894736843,
+      "before": 188.6509694217262,
+      "after": 188.6509694649206
+    }
+  ],
+  "section_data_sha256": "f7ac762232c17b67077b8cbe50cb4c9a627498c429a0089aa0f92b763f84390f",
+  "reseated_actual_optimized_guard_ray_count": 24192
+}
