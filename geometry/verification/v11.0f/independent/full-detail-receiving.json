@@ -1,0 +1,216 @@
+{
+  "h1": [
+    {
+      "datum_m": 23.658421052631578,
+      "full_source_area_m2": 692.5309153761644,
+      "candidate_area_m2": 692.5309153761644,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 0,
+      "worst_seat_change_beyond_15um_m2": 0
+    },
+    {
+      "datum_m": 27.29,
+      "full_source_area_m2": 647.0698185924266,
+      "candidate_area_m2": 647.0698185924266,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 34.55315789473684,
+      "full_source_area_m2": 606.1845312512526,
+      "candidate_area_m2": 606.1845312512526,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 41.271578947368425,
+      "full_source_area_m2": 535.3754958580695,
+      "candidate_area_m2": 535.3754958580695,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 47.445263157894736,
+      "full_source_area_m2": 447.7307522579074,
+      "candidate_area_m2": 447.7307522579074,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 53.07421052631579,
+      "full_source_area_m2": 354.99885217646954,
+      "candidate_area_m2": 354.99885217646954,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 58.15842105263158,
+      "full_source_area_m2": 266.5346578174675,
+      "candidate_area_m2": 266.5346578174675,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 62.6978947368421,
+      "full_source_area_m2": 188.8436473047842,
+      "candidate_area_m2": 188.8436473047842,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 0,
+      "worst_seat_change_beyond_15um_m2": 0
+    }
+  ],
+  "h2": [
+    {
+      "datum_m": 23.658421052631578,
+      "full_source_area_m2": 692.5309153761644,
+      "candidate_area_m2": 692.5309153761644,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 0,
+      "worst_seat_change_beyond_15um_m2": 0
+    },
+    {
+      "datum_m": 27.29,
+      "full_source_area_m2": 647.0699184376891,
+      "candidate_area_m2": 647.0699184376891,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 34.55315789473684,
+      "full_source_area_m2": 611.2879104119394,
+      "candidate_area_m2": 611.2879104119394,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 41.45315789473684,
+      "full_source_area_m2": 546.8990919726907,
+      "candidate_area_m2": 546.8990919726907,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 47.99,
+      "full_source_area_m2": 463.28791153370855,
+      "candidate_area_m2": 463.28791153370855,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 54.16368421052632,
+      "full_source_area_m2": 369.9961271925967,
+      "candidate_area_m2": 369.9961271925967,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 59.974210526315794,
+      "full_source_area_m2": 275.9020092088711,
+      "candidate_area_m2": 275.9020092088711,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 65.42157894736843,
+      "full_source_area_m2": 188.65220823972663,
+      "candidate_area_m2": 188.65220823972663,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 0,
+      "worst_seat_change_beyond_15um_m2": 0
+    }
+  ],
+  "h3": [
+    {
+      "datum_m": 23.658421052631578,
+      "full_source_area_m2": 692.5309153761644,
+      "candidate_area_m2": 692.5309153761644,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 0,
+      "worst_seat_change_beyond_15um_m2": 0
+    },
+    {
+      "datum_m": 27.29,
+      "full_source_area_m2": 647.0701549046908,
+      "candidate_area_m2": 647.0701549046908,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 34.55315789473684,
+      "full_source_area_m2": 623.5150287110655,
+      "candidate_area_m2": 623.5150287110655,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 41.45315789473684,
+      "full_source_area_m2": 580.4989410510061,
+      "candidate_area_m2": 580.4989410510061,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 47.99,
+      "full_source_area_m2": 523.2174702731036,
+      "candidate_area_m2": 523.2174702731036,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 54.16368421052632,
+      "full_source_area_m2": 456.87224095029046,
+      "candidate_area_m2": 456.87224095029046,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 59.974210526315794,
+      "full_source_area_m2": 386.31864440423703,
+      "candidate_area_m2": 386.31864440423703,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 65.42157894736843,
+      "full_source_area_m2": 315.81848862798324,
+      "candidate_area_m2": 315.81848862798324,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 70.50578947368422,
+      "full_source_area_m2": 248.88266616872446,
+      "candidate_area_m2": 248.88266616872446,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 36,
+      "worst_seat_change_beyond_15um_m2": 0.0
+    },
+    {
+      "datum_m": 75.22684210526316,
+      "full_source_area_m2": 188.1971804955765,
+      "candidate_area_m2": 188.1971804955765,
+      "change_beyond_15um_m2": 0.0,
+      "seats": 0,
+      "worst_seat_change_beyond_15um_m2": 0
+    }
+  ]
+}

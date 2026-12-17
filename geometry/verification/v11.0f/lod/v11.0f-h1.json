@@ -1,0 +1,829 @@
+{
+  "approvedSHA256": "23f85b17310aec6aa4cb2875640ec79d5d4a2baa8f8f11893b601d2c71f81630",
+  "pack": {
+    "bytes": 5468092,
+    "sha256": "a516e78ee06f9f92104a6ca59c0bc1fba917597a6a24eb3f86ffb5a7ca2e6850"
+  },
+  "fullSamples": {
+    "bytes": 33291988,
+    "sha256": "8e049156fe0fb67c3a489f137a67ecf07dcb417f6dd59e6b294a4e17ad390c5e"
+  },
+  "proxySamples": {
+    "bytes": 16758652,
+    "sha256": "4099ddef6e2a59cc6c1f73fb27e4e92540bda7ff6417fe22510fef469808fe2b"
+  },
+  "meshes": [
+    {
+      "id": "lod-0",
+      "names": [
+        "kutastambha_b2_S1-2",
+        "kutastambha_b2_S2-2",
+        "kutastambha_b2_S3-2",
+        "kutastambha_b2_S4-2"
+      ],
+      "source": "kutastambha_b2_S1-2",
+      "sourceTriangles": 67976,
+      "proxyTriangles": 32628,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-1",
+      "names": [
+        "kutastambha_b2_N1-1",
+        "kutastambha_b2_N2-1",
+        "kutastambha_b2_N3-1",
+        "kutastambha_b2_N4-1"
+      ],
+      "source": "kutastambha_b2_N1-1",
+      "sourceTriangles": 22050,
+      "proxyTriangles": 10584,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-2",
+      "names": [
+        "kutastambha_b2_N1-2",
+        "kutastambha_b2_N2-2",
+        "kutastambha_b2_N3-2",
+        "kutastambha_b2_N4-2"
+      ],
+      "source": "kutastambha_b2_N1-2",
+      "sourceTriangles": 22050,
+      "proxyTriangles": 10584,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-3",
+      "names": [
+        "kutastambha_b2_S1-4",
+        "kutastambha_b2_S2-4",
+        "kutastambha_b2_S3-4",
+        "kutastambha_b2_S4-4"
+      ],
+      "source": "kutastambha_b2_S1-4",
+      "sourceTriangles": 67976,
+      "proxyTriangles": 32628,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-4",
+      "names": [
+        "kutastambha_b2_N1-3",
+        "kutastambha_b2_N2-3",
+        "kutastambha_b2_N3-3",
+        "kutastambha_b2_N4-3"
+      ],
+      "source": "kutastambha_b2_N1-3",
+      "sourceTriangles": 22050,
+      "proxyTriangles": 10584,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-5",
+      "names": [
+        "kutastambha_b2_N1-4",
+        "kutastambha_b2_N2-4",
+        "kutastambha_b2_N3-4",
+        "kutastambha_b2_N4-4"
+      ],
+      "source": "kutastambha_b2_N1-4",
+      "sourceTriangles": 22050,
+      "proxyTriangles": 10584,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-6",
+      "names": [
+        "kutastambha_b2_S1-6",
+        "kutastambha_b2_S2-6",
+        "kutastambha_b2_S3-6",
+        "kutastambha_b2_S4-6"
+      ],
+      "source": "kutastambha_b2_S1-6",
+      "sourceTriangles": 67976,
+      "proxyTriangles": 32628,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-7",
+      "names": [
+        "kutastambha_b3_S1-2",
+        "kutastambha_b3_S2-2",
+        "kutastambha_b3_S3-2",
+        "kutastambha_b3_S4-2"
+      ],
+      "source": "kutastambha_b3_S1-2",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-8",
+      "names": [
+        "kutastambha_b3_N1-1",
+        "kutastambha_b3_N2-1",
+        "kutastambha_b3_N3-1",
+        "kutastambha_b3_N4-1"
+      ],
+      "source": "kutastambha_b3_N1-1",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-9",
+      "names": [
+        "kutastambha_b3_N1-2",
+        "kutastambha_b3_N2-2",
+        "kutastambha_b3_N3-2",
+        "kutastambha_b3_N4-2"
+      ],
+      "source": "kutastambha_b3_N1-2",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-10",
+      "names": [
+        "kutastambha_b3_S1-4",
+        "kutastambha_b3_S2-4",
+        "kutastambha_b3_S3-4",
+        "kutastambha_b3_S4-4"
+      ],
+      "source": "kutastambha_b3_S1-4",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-11",
+      "names": [
+        "kutastambha_b3_N1-3",
+        "kutastambha_b3_N2-3",
+        "kutastambha_b3_N3-3",
+        "kutastambha_b3_N4-3"
+      ],
+      "source": "kutastambha_b3_N1-3",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-12",
+      "names": [
+        "kutastambha_b3_S1-5",
+        "kutastambha_b3_S2-5",
+        "kutastambha_b3_S3-5",
+        "kutastambha_b3_S4-5"
+      ],
+      "source": "kutastambha_b3_S1-5",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-13",
+      "names": [
+        "kutastambha_b3_N1-4",
+        "kutastambha_b3_N2-4",
+        "kutastambha_b3_N3-4",
+        "kutastambha_b3_N4-4"
+      ],
+      "source": "kutastambha_b3_N1-4",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-14",
+      "names": [
+        "kutastambha_b3_S1-6",
+        "kutastambha_b3_S2-6",
+        "kutastambha_b3_S3-6",
+        "kutastambha_b3_S4-6"
+      ],
+      "source": "kutastambha_b3_S1-6",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-15",
+      "names": [
+        "kutastambha_b4_S1-2",
+        "kutastambha_b4_S2-2",
+        "kutastambha_b4_S3-2",
+        "kutastambha_b4_S4-2"
+      ],
+      "source": "kutastambha_b4_S1-2",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-16",
+      "names": [
+        "kutastambha_b4_N1-1",
+        "kutastambha_b4_N2-1",
+        "kutastambha_b4_N3-1",
+        "kutastambha_b4_N4-1"
+      ],
+      "source": "kutastambha_b4_N1-1",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-17",
+      "names": [
+        "kutastambha_b4_S1-3",
+        "kutastambha_b4_S2-3",
+        "kutastambha_b4_S3-3",
+        "kutastambha_b4_S4-3"
+      ],
+      "source": "kutastambha_b4_S1-3",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-18",
+      "names": [
+        "kutastambha_b4_N1-2",
+        "kutastambha_b4_N2-2",
+        "kutastambha_b4_N3-2",
+        "kutastambha_b4_N4-2"
+      ],
+      "source": "kutastambha_b4_N1-2",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-19",
+      "names": [
+        "kutastambha_b4_S1-4",
+        "kutastambha_b4_S2-4",
+        "kutastambha_b4_S3-4",
+        "kutastambha_b4_S4-4"
+      ],
+      "source": "kutastambha_b4_S1-4",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-20",
+      "names": [
+        "kutastambha_b4_N1-3",
+        "kutastambha_b4_N2-3",
+        "kutastambha_b4_N3-3",
+        "kutastambha_b4_N4-3"
+      ],
+      "source": "kutastambha_b4_N1-3",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-21",
+      "names": [
+        "kutastambha_b4_S1-5",
+        "kutastambha_b4_S2-5",
+        "kutastambha_b4_S3-5",
+        "kutastambha_b4_S4-5"
+      ],
+      "source": "kutastambha_b4_S1-5",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-22",
+      "names": [
+        "kutastambha_b4_N1-4",
+        "kutastambha_b4_N2-4",
+        "kutastambha_b4_N3-4",
+        "kutastambha_b4_N4-4"
+      ],
+      "source": "kutastambha_b4_N1-4",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-23",
+      "names": [
+        "kutastambha_b4_S1-6",
+        "kutastambha_b4_S2-6",
+        "kutastambha_b4_S3-6",
+        "kutastambha_b4_S4-6"
+      ],
+      "source": "kutastambha_b4_S1-6",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-24",
+      "names": [
+        "kutastambha_b5_N1-1",
+        "kutastambha_b5_N2-1",
+        "kutastambha_b5_N3-1",
+        "kutastambha_b5_N4-1"
+      ],
+      "source": "kutastambha_b5_N1-1",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-25",
+      "names": [
+        "kutastambha_b5_S1-3",
+        "kutastambha_b5_S2-3",
+        "kutastambha_b5_S3-3",
+        "kutastambha_b5_S4-3"
+      ],
+      "source": "kutastambha_b5_S1-3",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-26",
+      "names": [
+        "kutastambha_b5_N1-2",
+        "kutastambha_b5_N2-2",
+        "kutastambha_b5_N3-2",
+        "kutastambha_b5_N4-2"
+      ],
+      "source": "kutastambha_b5_N1-2",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-27",
+      "names": [
+        "kutastambha_b5_S1-4",
+        "kutastambha_b5_S2-4",
+        "kutastambha_b5_S3-4",
+        "kutastambha_b5_S4-4"
+      ],
+      "source": "kutastambha_b5_S1-4",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-28",
+      "names": [
+        "kutastambha_b5_S1-5",
+        "kutastambha_b5_S2-5",
+        "kutastambha_b5_S3-5",
+        "kutastambha_b5_S4-5"
+      ],
+      "source": "kutastambha_b5_S1-5",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-29",
+      "names": [
+        "kutastambha_b6_S1-2",
+        "kutastambha_b6_S2-2",
+        "kutastambha_b6_S3-2",
+        "kutastambha_b6_S4-2"
+      ],
+      "source": "kutastambha_b6_S1-2",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-30",
+      "names": [
+        "kutastambha_b6_N1-1",
+        "kutastambha_b6_N2-1",
+        "kutastambha_b6_N3-1",
+        "kutastambha_b6_N4-1"
+      ],
+      "source": "kutastambha_b6_N1-1",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-31",
+      "names": [
+        "kutastambha_b6_S1-3",
+        "kutastambha_b6_S2-3",
+        "kutastambha_b6_S3-3",
+        "kutastambha_b6_S4-3"
+      ],
+      "source": "kutastambha_b6_S1-3",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-32",
+      "names": [
+        "kutastambha_b6_N1-2",
+        "kutastambha_b6_N2-2",
+        "kutastambha_b6_N3-2",
+        "kutastambha_b6_N4-2"
+      ],
+      "source": "kutastambha_b6_N1-2",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-33",
+      "names": [
+        "kutastambha_b6_S1-4",
+        "kutastambha_b6_S2-4",
+        "kutastambha_b6_S3-4",
+        "kutastambha_b6_S4-4"
+      ],
+      "source": "kutastambha_b6_S1-4",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-34",
+      "names": [
+        "kutastambha_b6_N1-3",
+        "kutastambha_b6_N2-3",
+        "kutastambha_b6_N3-3",
+        "kutastambha_b6_N4-3"
+      ],
+      "source": "kutastambha_b6_N1-3",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-35",
+      "names": [
+        "kutastambha_b6_S1-5",
+        "kutastambha_b6_S2-5",
+        "kutastambha_b6_S3-5",
+        "kutastambha_b6_S4-5"
+      ],
+      "source": "kutastambha_b6_S1-5",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-36",
+      "names": [
+        "kutastambha_b6_N1-4",
+        "kutastambha_b6_N2-4",
+        "kutastambha_b6_N3-4",
+        "kutastambha_b6_N4-4"
+      ],
+      "source": "kutastambha_b6_N1-4",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-37",
+      "names": [
+        "kutastambha_b6_S1-6",
+        "kutastambha_b6_S2-6",
+        "kutastambha_b6_S3-6",
+        "kutastambha_b6_S4-6"
+      ],
+      "source": "kutastambha_b6_S1-6",
+      "sourceTriangles": 67808,
+      "proxyTriangles": 32546,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-38",
+      "names": [
+        "kutastambha_b7_S1-2",
+        "kutastambha_b7_S2-2",
+        "kutastambha_b7_S3-2",
+        "kutastambha_b7_S4-2"
+      ],
+      "source": "kutastambha_b7_S1-2",
+      "sourceTriangles": 68080,
+      "proxyTriangles": 32678,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-39",
+      "names": [
+        "kutastambha_b7_N1-1",
+        "kutastambha_b7_N2-1",
+        "kutastambha_b7_N3-1",
+        "kutastambha_b7_N4-1"
+      ],
+      "source": "kutastambha_b7_N1-1",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-40",
+      "names": [
+        "kutastambha_b7_S1-3",
+        "kutastambha_b7_S2-3",
+        "kutastambha_b7_S3-3",
+        "kutastambha_b7_S4-3"
+      ],
+      "source": "kutastambha_b7_S1-3",
+      "sourceTriangles": 68064,
+      "proxyTriangles": 32670,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-41",
+      "names": [
+        "kutastambha_b7_N1-2",
+        "kutastambha_b7_N2-2",
+        "kutastambha_b7_N3-2",
+        "kutastambha_b7_N4-2"
+      ],
+      "source": "kutastambha_b7_N1-2",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-42",
+      "names": [
+        "kutastambha_b7_S1-4",
+        "kutastambha_b7_S2-4",
+        "kutastambha_b7_S3-4",
+        "kutastambha_b7_S4-4"
+      ],
+      "source": "kutastambha_b7_S1-4",
+      "sourceTriangles": 68040,
+      "proxyTriangles": 32658,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-43",
+      "names": [
+        "kutastambha_b7_N1-3",
+        "kutastambha_b7_N2-3",
+        "kutastambha_b7_N3-3",
+        "kutastambha_b7_N4-3"
+      ],
+      "source": "kutastambha_b7_N1-3",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-44",
+      "names": [
+        "kutastambha_b7_S1-5",
+        "kutastambha_b7_S2-5",
+        "kutastambha_b7_S3-5",
+        "kutastambha_b7_S4-5"
+      ],
+      "source": "kutastambha_b7_S1-5",
+      "sourceTriangles": 68056,
+      "proxyTriangles": 32666,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-45",
+      "names": [
+        "kutastambha_b7_N1-4",
+        "kutastambha_b7_N2-4",
+        "kutastambha_b7_N3-4",
+        "kutastambha_b7_N4-4"
+      ],
+      "source": "kutastambha_b7_N1-4",
+      "sourceTriangles": 21888,
+      "proxyTriangles": 10506,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-46",
+      "names": [
+        "kutastambha_b7_S1-6",
+        "kutastambha_b7_S2-6",
+        "kutastambha_b7_S3-6",
+        "kutastambha_b7_S4-6"
+      ],
+      "source": "kutastambha_b7_S1-6",
+      "sourceTriangles": 68080,
+      "proxyTriangles": 32678,
+      "worldScale": 1
+    },
+    {
+      "id": "lod-47",
+      "names": [
+        "jangha_v10_6e_S1-2-1--upper-facing",
+        "jangha_v10_6e_S1-6-2--upper-facing",
+        "jangha_v10_6e_S2-2-1--upper-facing",
+        "jangha_v10_6e_S2-6-2--upper-facing",
+        "jangha_v10_6e_S3-2-1--upper-facing",
+        "jangha_v10_6e_S3-6-2--upper-facing",
+        "jangha_v10_6e_S4-2-1--upper-facing",
+        "jangha_v10_6e_S4-6-2--upper-facing"
+      ],
+      "source": "jangha_v10_6e_S1-2-1--upper-facing",
+      "sourceTriangles": 62868,
+      "proxyTriangles": 30176,
+      "worldScale": 9.103157894736842
+    },
+    {
+      "id": "lod-48",
+      "names": [
+        "jangha_v10_6e_S1-2-1--pediment-rim",
+        "jangha_v10_6e_S1-6-2--pediment-rim",
+        "jangha_v10_6e_S2-2-1--pediment-rim",
+        "jangha_v10_6e_S2-6-2--pediment-rim",
+        "jangha_v10_6e_S3-2-1--pediment-rim",
+        "jangha_v10_6e_S3-6-2--pediment-rim",
+        "jangha_v10_6e_S4-2-1--pediment-rim",
+        "jangha_v10_6e_S4-6-2--pediment-rim"
+      ],
+      "source": "jangha_v10_6e_S1-2-1--pediment-rim",
+      "sourceTriangles": 2166,
+      "proxyTriangles": 1038,
+      "worldScale": 9.103157894736842
+    },
+    {
+      "id": "lod-49",
+      "names": [
+        "jangha_v10_6e_S1-2-1--pediment-relief",
+        "jangha_v10_6e_S1-6-2--pediment-relief",
+        "jangha_v10_6e_S2-2-1--pediment-relief",
+        "jangha_v10_6e_S2-6-2--pediment-relief",
+        "jangha_v10_6e_S3-2-1--pediment-relief",
+        "jangha_v10_6e_S3-6-2--pediment-relief",
+        "jangha_v10_6e_S4-2-1--pediment-relief",
+        "jangha_v10_6e_S4-6-2--pediment-relief"
+      ],
+      "source": "jangha_v10_6e_S1-2-1--pediment-relief",
+      "sourceTriangles": 35402,
+      "proxyTriangles": 16992,
+      "worldScale": 9.103157894736842
+    },
+    {
+      "id": "lod-50",
+      "names": [
+        "jangha_v10_6e_S1-2-2--upper-facing",
+        "jangha_v10_6e_S1-3-1--upper-facing",
+        "jangha_v10_6e_S1-3-2--upper-facing",
+        "jangha_v10_6e_S1-5-1--upper-facing",
+        "jangha_v10_6e_S1-5-2--upper-facing",
+        "jangha_v10_6e_S1-6-1--upper-facing",
+        "jangha_v10_6e_S2-2-2--upper-facing",
+        "jangha_v10_6e_S2-3-1--upper-facing",
+        "jangha_v10_6e_S2-3-2--upper-facing",
+        "jangha_v10_6e_S2-5-1--upper-facing",
+        "jangha_v10_6e_S2-5-2--upper-facing",
+        "jangha_v10_6e_S2-6-1--upper-facing",
+        "jangha_v10_6e_S3-2-2--upper-facing",
+        "jangha_v10_6e_S3-3-1--upper-facing",
+        "jangha_v10_6e_S3-3-2--upper-facing",
+        "jangha_v10_6e_S3-5-1--upper-facing",
+        "jangha_v10_6e_S3-5-2--upper-facing",
+        "jangha_v10_6e_S3-6-1--upper-facing",
+        "jangha_v10_6e_S4-2-2--upper-facing",
+        "jangha_v10_6e_S4-3-1--upper-facing",
+        "jangha_v10_6e_S4-3-2--upper-facing",
+        "jangha_v10_6e_S4-5-1--upper-facing",
+        "jangha_v10_6e_S4-5-2--upper-facing",
+        "jangha_v10_6e_S4-6-1--upper-facing"
+      ],
+      "source": "jangha_v10_6e_S1-2-2--upper-facing",
+      "sourceTriangles": 62868,
+      "proxyTriangles": 30176,
+      "worldScale": 9.103157894736842
+    },
+    {
+      "id": "lod-51",
+      "names": [
+        "jangha_v10_6e_S1-2-2--pediment-rim",
+        "jangha_v10_6e_S1-3-1--pediment-rim",
+        "jangha_v10_6e_S1-3-2--pediment-rim",
+        "jangha_v10_6e_S1-5-1--pediment-rim",
+        "jangha_v10_6e_S1-5-2--pediment-rim",
+        "jangha_v10_6e_S1-6-1--pediment-rim",
+        "jangha_v10_6e_S2-2-2--pediment-rim",
+        "jangha_v10_6e_S2-3-1--pediment-rim",
+        "jangha_v10_6e_S2-3-2--pediment-rim",
+        "jangha_v10_6e_S2-5-1--pediment-rim",
+        "jangha_v10_6e_S2-5-2--pediment-rim",
+        "jangha_v10_6e_S2-6-1--pediment-rim",
+        "jangha_v10_6e_S3-2-2--pediment-rim",
+        "jangha_v10_6e_S3-3-1--pediment-rim",
+        "jangha_v10_6e_S3-3-2--pediment-rim",
+        "jangha_v10_6e_S3-5-1--pediment-rim",
+        "jangha_v10_6e_S3-5-2--pediment-rim",
+        "jangha_v10_6e_S3-6-1--pediment-rim",
+        "jangha_v10_6e_S4-2-2--pediment-rim",
+        "jangha_v10_6e_S4-3-1--pediment-rim",
+        "jangha_v10_6e_S4-3-2--pediment-rim",
+        "jangha_v10_6e_S4-5-1--pediment-rim",
+        "jangha_v10_6e_S4-5-2--pediment-rim",
+        "jangha_v10_6e_S4-6-1--pediment-rim"
+      ],
+      "source": "jangha_v10_6e_S1-2-2--pediment-rim",
+      "sourceTriangles": 2166,
+      "proxyTriangles": 1038,
+      "worldScale": 9.103157894736842
+    },
+    {
+      "id": "lod-52",
+      "names": [
+        "jangha_v10_6e_S1-2-2--pediment-relief",
+        "jangha_v10_6e_S1-3-1--pediment-relief",
+        "jangha_v10_6e_S1-3-2--pediment-relief",
+        "jangha_v10_6e_S1-5-1--pediment-relief",
+        "jangha_v10_6e_S1-5-2--pediment-relief",
+        "jangha_v10_6e_S1-6-1--pediment-relief",
+        "jangha_v10_6e_S2-2-2--pediment-relief",
+        "jangha_v10_6e_S2-3-1--pediment-relief",
+        "jangha_v10_6e_S2-3-2--pediment-relief",
+        "jangha_v10_6e_S2-5-1--pediment-relief",
+        "jangha_v10_6e_S2-5-2--pediment-relief",
+        "jangha_v10_6e_S2-6-1--pediment-relief",
+        "jangha_v10_6e_S3-2-2--pediment-relief",
+        "jangha_v10_6e_S3-3-1--pediment-relief",
+        "jangha_v10_6e_S3-3-2--pediment-relief",
+        "jangha_v10_6e_S3-5-1--pediment-relief",
+        "jangha_v10_6e_S3-5-2--pediment-relief",
+        "jangha_v10_6e_S3-6-1--pediment-relief",
+        "jangha_v10_6e_S4-2-2--pediment-relief",
+        "jangha_v10_6e_S4-3-1--pediment-relief",
+        "jangha_v10_6e_S4-3-2--pediment-relief",
+        "jangha_v10_6e_S4-5-1--pediment-relief",
+        "jangha_v10_6e_S4-5-2--pediment-relief",
+        "jangha_v10_6e_S4-6-1--pediment-relief"
+      ],
+      "source": "jangha_v10_6e_S1-2-2--pediment-relief",
+      "sourceTriangles": 35402,
+      "proxyTriangles": 16992,
+      "worldScale": 9.103157894736842
+    },
+    {
+      "id": "lod-53",
+      "names": [
+        "jangha_v10_6e_S1-4-1--upper-facing",
+        "jangha_v10_6e_S1-4-2--upper-facing",
+        "jangha_v10_6e_S2-4-1--upper-facing",
+        "jangha_v10_6e_S2-4-2--upper-facing",
+        "jangha_v10_6e_S3-4-1--upper-facing",
+        "jangha_v10_6e_S3-4-2--upper-facing",
+        "jangha_v10_6e_S4-4-1--upper-facing",
+        "jangha_v10_6e_S4-4-2--upper-facing"
+      ],
+      "source": "jangha_v10_6e_S1-4-1--upper-facing",
+      "sourceTriangles": 62868,
+      "proxyTriangles": 30176,
+      "worldScale": 9.103157894736842
+    },
+    {
+      "id": "lod-54",
+      "names": [
+        "jangha_v10_6e_S1-4-1--pediment-rim",
+        "jangha_v10_6e_S1-4-2--pediment-rim",
+        "jangha_v10_6e_S2-4-1--pediment-rim",
+        "jangha_v10_6e_S2-4-2--pediment-rim",
+        "jangha_v10_6e_S3-4-1--pediment-rim",
+        "jangha_v10_6e_S3-4-2--pediment-rim",
+        "jangha_v10_6e_S4-4-1--pediment-rim",
+        "jangha_v10_6e_S4-4-2--pediment-rim"
+      ],
+      "source": "jangha_v10_6e_S1-4-1--pediment-rim",
+      "sourceTriangles": 2368,
+      "proxyTriangles": 1136,
+      "worldScale": 9.103157894736842
+    },
+    {
+      "id": "lod-55",
+      "names": [
+        "jangha_v10_6e_S1-4-1--pediment-relief",
+        "jangha_v10_6e_S1-4-2--pediment-relief",
+        "jangha_v10_6e_S2-4-1--pediment-relief",
+        "jangha_v10_6e_S2-4-2--pediment-relief",
+        "jangha_v10_6e_S3-4-1--pediment-relief",
+        "jangha_v10_6e_S3-4-2--pediment-relief",
+        "jangha_v10_6e_S4-4-1--pediment-relief",
+        "jangha_v10_6e_S4-4-2--pediment-relief"
+      ],
+      "source": "jangha_v10_6e_S1-4-1--pediment-relief",
+      "sourceTriangles": 36282,
+      "proxyTriangles": 17414,
+      "worldScale": 9.103157894736842
+    }
+  ]
+}

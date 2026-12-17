@@ -22,5 +22,29 @@
     "packBytes": 7158912,
     "worldErrorM": 0.006689988807474608,
     "sampledSurfaceSHA256": "2cdd4696fa9196ece48ecedac650a8577a3e1d8b9bd585a92ac0fb8a45a27a4e"
+  },
+  "v11.0f-h1": {
+    "approvedSHA256": "23f85b17310aec6aa4cb2875640ec79d5d4a2baa8f8f11893b601d2c71f81630",
+    "manifestSHA256": "ceea126351c2a06940ccb00f31ed9c8dbba16480775007a54b1ad5c933859435",
+    "packSHA256": "a516e78ee06f9f92104a6ca59c0bc1fba917597a6a24eb3f86ffb5a7ca2e6850",
+    "packBytes": 5468092,
+    "worldErrorM": 0.003191048642178592,
+    "sampledSurfaceSHA256": "6e50083f504eb700807a2723debaccae3678b87062d22acea56b0e1a85b33e7b"
+  },
+  "v11.0f-h2": {
+    "approvedSHA256": "440fec07b21440c829c21c9db62bd7e34dad79aeba2ae50f09d3f77017271238",
+    "manifestSHA256": "c0b51c3cffd736e39746f0b7450b3793775996b6f211be988e2ffa369da70249",
+    "packSHA256": "a587630e194e720a99bd589cfad0f3a78fc436220bd20e97ca1de70164a90607",
+    "packBytes": 5778824,
+    "worldErrorM": 0.003034312902241084,
+    "sampledSurfaceSHA256": "caba2c85a10e72cf27ca0ddc8fb0f205690f7f79078d0e389fd28ad9658b2aeb"
+  },
+  "v11.0f-h3": {
+    "approvedSHA256": "8ad24391b9f97d23e3c9b78a5c50153ca2cd8d12b1902c85142d5f3f6a195e16",
+    "manifestSHA256": "c6a7667bb878cd27d3fdd52aed8a63313ce221d7583f6a630115c9b61ee289f1",
+    "packSHA256": "b21460608f53e569b690e77658facd721c2aec2fc92e190dc53c86ec4abaf96e",
+    "packBytes": 7158912,
+    "worldErrorM": 0.006689988807474608,
+    "sampledSurfaceSHA256": "2cdd4696fa9196ece48ecedac650a8577a3e1d8b9bd585a92ac0fb8a45a27a4e"
   }
 }

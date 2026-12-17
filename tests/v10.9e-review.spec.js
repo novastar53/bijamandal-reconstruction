@@ -3,9 +3,9 @@ import { basename, join } from 'node:path';
 import manifest from '../viewer/model-archive.json' with { type: 'json' };
 import { expect, test } from '@playwright/test';
 
-test('v10.9e review renders the four-entrance models with independent architectural controls', async ({ page }) => {
+test('v11.0f review renders the four-entrance models with independent architectural controls', async ({ page }) => {
   const isLive = Boolean(process.env.BIJAMANDAL_VIEWER_URL);
-  test.skip(!isLive && !existsSync('dist/generated/v10.9e-h1.glb'),'Requires the v10.9e model bundle.');
+  test.skip(!isLive && !existsSync('dist/generated/v11.0f-h1.glb'),'Requires the v11.0f model bundle.');
   test.skip(!isLive && existsSync('dist/generated/v10.0.glb'),'This check exercises the nine-model production selector.');
   test.setTimeout(180_000);
   const errors=[];
@@ -13,16 +13,16 @@ test('v10.9e review renders the four-entrance models with independent architectu
   await page.goto('./');
   const model=page.getByLabel('Model version');
   const stats=page.locator('#stats');
-  const initial=['v10.9e','v10.8d','v10.6e'].flatMap(version =>
+  const initial=['v11.0f','v10.9e','v10.8d'].flatMap(version =>
     ['h1','h2','h3'].map(hypothesis => version+'-'+hypothesis));
-  await expect(model).toHaveValue('v10.9e-h1');
+  await expect(model).toHaveValue('v11.0f-h1');
   expect(await model.locator('option').evaluateAll(options => options.map(option => option.value))).toEqual(initial);
 
   const controls=Object.fromEntries(['Wall & portals','Cardinal bhadras','Platform & stairs','Jaṅghā detail',
     'Mahānāsī','Gavākṣa jāla','Crown'].map(name => [name,page.getByRole('checkbox',{name,exact:true})]));
   const section=page.getByLabel('Cut plane');
   for (const [id,height] of [['h1','82.49'],['h2','85.76'],['h3','96.29']]) {
-    if (await model.inputValue()!=='v10.9e-'+id) await model.selectOption('v10.9e-'+id);
+    if (await model.inputValue()!=='v11.0f-'+id) await model.selectOption('v11.0f-'+id);
     await expect(page.locator('#status')).toBeEmpty({timeout:60_000});
     await expect(page.locator('#height')).toHaveText(height+' m');
     await expect(page.getByRole('alert')).toBeHidden();
@@ -81,7 +81,7 @@ test('all restored permanent archive GLBs render in the current viewer', async (
   test.skip(!directory, 'Supply the directory of independently verified archive GLBs.');
   test.setTimeout(240_000);
   const assets = manifest.releases.flatMap(release => release.assets);
-  expect(assets).toHaveLength(14);
+  expect(assets).toHaveLength(17);
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('./');
