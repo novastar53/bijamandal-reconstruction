@@ -61,7 +61,7 @@ export const annotations = [
 ];
 
 export function annotationsFor(version) {
-  if (!version?.startsWith('v10.9e-')) return annotations;
+  if (!/^v(10\.9e|11\.0f)-/.test(version)) return annotations;
   return annotations.map(note => {
     if (note.id === 'portal') {
       return {

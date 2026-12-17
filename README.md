@@ -1,6 +1,6 @@
 # Bijamaṇḍal reconstruction
 
-A procedural, comparative reconstruction of the lost Paramāra-period shrine at Vidisha. v10.6e incorporates the approved jaṅghā on all forty decorated faces of each elevation hypothesis. It retains the carved mahānāsīs and continuous gavākṣa jāla. The model draws on surviving platform masonry and comparative Bhūmija architecture. See [provenance and modelling assumptions](docs/provenance.md).
+A procedural, comparative reconstruction of the lost Paramāra-period shrine at Vidisha. [v11.0f](docs/v11.0f-release.md) completes masonry on the authoritative v10.9e architecture. v10.6e incorporated the approved jaṅghā on all forty decorated faces of each elevation hypothesis. It retains the carved mahānāsīs and continuous gavākṣa jāla. The model draws on surviving platform masonry and comparative Bhūmija architecture. See [provenance and modelling assumptions](docs/provenance.md).
 
 ![v10.0 archival preview](viewer/poster.png)
 
@@ -23,9 +23,9 @@ node scripts/prepare-lata-integration.mjs
 npm run dev
 ```
 
-Open the local URL printed by Vite. The viewer starts on v10.6e H1 and loads other versions when selected. Drag to orbit, right-drag or Shift-drag to pan, and scroll or pinch to zoom. The model view also supports arrow keys, plus and minus, and R to reset. Choose **Entrance** or select an annotation for a closer look. Use **Cross-section** to cut along a cardinal axis or at a height, move the cut, and reverse the retained side. The clipping plane exposes the existing geometry and leaves intersected surfaces open.
+Open the local URL printed by Vite. The viewer starts on v11.0f H1 and loads other versions when selected. Drag to orbit, right-drag or Shift-drag to pan, and scroll or pinch to zoom. The model view also supports arrow keys, plus and minus, and R to reset. Choose **Entrance** or select an annotation for a closer look. Use **Cross-section** to cut along a cardinal axis or at a height, move the cut, and reverse the retained side. The clipping plane exposes the existing geometry and leaves intersected surfaces open.
 
-Choose H1, H2, or H3 for v10.6e, v10.5d or v10.4c. Use **Archived models** to download an earlier release and inspect it with **Open local GLB**. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use **Jaṅghā detail** to see the structural wall separately from its niche and pilaster trim. Use **Mahānāsī** and **Gavākṣa jāla** to inspect the superstructure carvings independently. The latā spine, rails and receiving seats have a separate control.
+Choose H1, H2, or H3 for v11.0f, v10.9e or v10.8d. Use **Archived models** to download an earlier release and inspect it with **Open local GLB**. Turn on **Compare at same scale** to compare south-facing orthographic elevations with a shared ground line and 10 m scale bar. Use **Jaṅghā detail** to see the structural wall separately from its niche and pilaster trim. Use **Mahānāsī** and **Gavākṣa jāla** to inspect the superstructure carvings independently. The latā spine, rails and receiving seats have a separate control.
 
 Use **Open local GLB** to open a self-contained model on your device. Bundled models include project-specific annotations and dimensions.
 

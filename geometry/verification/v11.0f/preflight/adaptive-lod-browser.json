@@ -1,0 +1,691 @@
+{
+  "browser": "159.0.8154.59",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+  "rows": [
+    {
+      "model": "v11.0f-h1",
+      "disabled": {
+        "calls": 232,
+        "triangles": 25845312,
+        "memory": {
+          "bufferBytes": 145245928,
+          "imageBytes": 1060,
+          "trackedBytes": 145246988,
+          "unknownFormats": []
+        }
+      },
+      "reduced": {
+        "calls": 232,
+        "triangles": 19844000,
+        "memory": {
+          "bufferBytes": 128732456,
+          "imageBytes": 1060,
+          "trackedBytes": 128733516,
+          "unknownFormats": []
+        }
+      },
+      "restored": {
+        "calls": 232,
+        "triangles": 25845312,
+        "memory": {
+          "bufferBytes": 145245928,
+          "imageBytes": 1060,
+          "trackedBytes": 145246988,
+          "unknownFormats": []
+        }
+      },
+      "transitions": [
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 21255356,
+            "memory": {
+              "bufferBytes": 132650728,
+              "imageBytes": 1060,
+              "trackedBytes": 132651788,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19844000,
+            "memory": {
+              "bufferBytes": 128732456,
+              "imageBytes": 1060,
+              "trackedBytes": 128733516,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          }
+        },
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 21255356,
+            "memory": {
+              "bufferBytes": 132650728,
+              "imageBytes": 1060,
+              "trackedBytes": 132651788,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19844000,
+            "memory": {
+              "bufferBytes": 128732456,
+              "imageBytes": 1060,
+              "trackedBytes": 128733516,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          }
+        },
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 21255356,
+            "memory": {
+              "bufferBytes": 132650728,
+              "imageBytes": 1060,
+              "trackedBytes": 132651788,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19844000,
+            "memory": {
+              "bufferBytes": 128732456,
+              "imageBytes": 1060,
+              "trackedBytes": 128733516,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          }
+        },
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 21255356,
+            "memory": {
+              "bufferBytes": 132650728,
+              "imageBytes": 1060,
+              "trackedBytes": 132651788,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19844000,
+            "memory": {
+              "bufferBytes": 128732456,
+              "imageBytes": 1060,
+              "trackedBytes": 128733516,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          }
+        },
+        {
+          "near": {
+            "calls": 200,
+            "triangles": 21255356,
+            "memory": {
+              "bufferBytes": 132650728,
+              "imageBytes": 1060,
+              "trackedBytes": 132651788,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19844000,
+            "memory": {
+              "bufferBytes": 128732456,
+              "imageBytes": 1060,
+              "trackedBytes": 128733516,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 148869068,
+            "imageBytes": 1060,
+            "trackedBytes": 148870128
+          }
+        }
+      ],
+      "network": [
+        {
+          "path": "/bijamandal-reconstruction/generated/v11.0f-h1.glb",
+          "ms": 82.20000004768372,
+          "transferBytes": 55015688,
+          "encodedBytes": 55015388,
+          "decodedBytes": 55015388
+        },
+        {
+          "path": "/bijamandal-reconstruction/adaptive-lod/v11.0f-h1.json",
+          "ms": 1.5999999046325684,
+          "transferBytes": 22830,
+          "encodedBytes": 22530,
+          "decodedBytes": 22530
+        },
+        {
+          "path": "/bijamandal-reconstruction/adaptive-lod/v11.0f-h1.glb",
+          "ms": 8.099999904632568,
+          "transferBytes": 5468392,
+          "encodedBytes": 5468092,
+          "decodedBytes": 5468092
+        }
+      ],
+      "activationMs": 133.5,
+      "requests": 1
+    },
+    {
+      "model": "v11.0f-h2",
+      "disabled": {
+        "calls": 232,
+        "triangles": 26111804,
+        "memory": {
+          "bufferBytes": 146635080,
+          "imageBytes": 1060,
+          "trackedBytes": 146636140,
+          "unknownFormats": []
+        }
+      },
+      "reduced": {
+        "calls": 232,
+        "triangles": 19828020,
+        "memory": {
+          "bufferBytes": 129133004,
+          "imageBytes": 1060,
+          "trackedBytes": 129134064,
+          "unknownFormats": []
+        }
+      },
+      "restored": {
+        "calls": 232,
+        "triangles": 26111804,
+        "memory": {
+          "bufferBytes": 146635080,
+          "imageBytes": 1060,
+          "trackedBytes": 146636140,
+          "unknownFormats": []
+        }
+      },
+      "transitions": [
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 21788916,
+            "memory": {
+              "bufferBytes": 134039704,
+              "imageBytes": 1060,
+              "trackedBytes": 134040764,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19828020,
+            "memory": {
+              "bufferBytes": 129133004,
+              "imageBytes": 1060,
+              "trackedBytes": 129134064,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          }
+        },
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 21788916,
+            "memory": {
+              "bufferBytes": 134039704,
+              "imageBytes": 1060,
+              "trackedBytes": 134040764,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19828020,
+            "memory": {
+              "bufferBytes": 129133004,
+              "imageBytes": 1060,
+              "trackedBytes": 129134064,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          }
+        },
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 21788916,
+            "memory": {
+              "bufferBytes": 134039704,
+              "imageBytes": 1060,
+              "trackedBytes": 134040764,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19828020,
+            "memory": {
+              "bufferBytes": 129133004,
+              "imageBytes": 1060,
+              "trackedBytes": 129134064,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          }
+        },
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 21788916,
+            "memory": {
+              "bufferBytes": 134039704,
+              "imageBytes": 1060,
+              "trackedBytes": 134040764,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19828020,
+            "memory": {
+              "bufferBytes": 129133004,
+              "imageBytes": 1060,
+              "trackedBytes": 129134064,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          }
+        },
+        {
+          "near": {
+            "calls": 201,
+            "triangles": 21788916,
+            "memory": {
+              "bufferBytes": 134039704,
+              "imageBytes": 1060,
+              "trackedBytes": 134040764,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          },
+          "far": {
+            "calls": 232,
+            "triangles": 19828020,
+            "memory": {
+              "bufferBytes": 129133004,
+              "imageBytes": 1060,
+              "trackedBytes": 129134064,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 151173280,
+            "imageBytes": 1060,
+            "trackedBytes": 151174340
+          }
+        }
+      ],
+      "network": [
+        {
+          "path": "/bijamandal-reconstruction/generated/v11.0f-h2.glb",
+          "ms": 69.09999990463257,
+          "transferBytes": 55089908,
+          "encodedBytes": 55089608,
+          "decodedBytes": 55089608
+        },
+        {
+          "path": "/bijamandal-reconstruction/adaptive-lod/v11.0f-h2.json",
+          "ms": 2.5999999046325684,
+          "transferBytes": 23446,
+          "encodedBytes": 23146,
+          "decodedBytes": 23146
+        },
+        {
+          "path": "/bijamandal-reconstruction/adaptive-lod/v11.0f-h2.glb",
+          "ms": 10.5,
+          "transferBytes": 5779124,
+          "encodedBytes": 5778824,
+          "decodedBytes": 5778824
+        }
+      ],
+      "activationMs": 130.5,
+      "requests": 1
+    },
+    {
+      "model": "v11.0f-h3",
+      "disabled": {
+        "calls": 250,
+        "triangles": 30844800,
+        "memory": {
+          "bufferBytes": 169216584,
+          "imageBytes": 1060,
+          "trackedBytes": 169217644,
+          "unknownFormats": []
+        }
+      },
+      "reduced": {
+        "calls": 250,
+        "triangles": 23210488,
+        "memory": {
+          "bufferBytes": 146987612,
+          "imageBytes": 1060,
+          "trackedBytes": 146988672,
+          "unknownFormats": []
+        }
+      },
+      "restored": {
+        "calls": 250,
+        "triangles": 30844800,
+        "memory": {
+          "bufferBytes": 169216584,
+          "imageBytes": 1060,
+          "trackedBytes": 169217644,
+          "unknownFormats": []
+        }
+      },
+      "transitions": [
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 23460716,
+            "memory": {
+              "bufferBytes": 153155160,
+              "imageBytes": 1060,
+              "trackedBytes": 153156220,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 23210488,
+            "memory": {
+              "bufferBytes": 146987612,
+              "imageBytes": 1060,
+              "trackedBytes": 146988672,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          }
+        },
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 23460716,
+            "memory": {
+              "bufferBytes": 153155160,
+              "imageBytes": 1060,
+              "trackedBytes": 153156220,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 23210488,
+            "memory": {
+              "bufferBytes": 146987612,
+              "imageBytes": 1060,
+              "trackedBytes": 146988672,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          }
+        },
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 23460716,
+            "memory": {
+              "bufferBytes": 153155160,
+              "imageBytes": 1060,
+              "trackedBytes": 153156220,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 23210488,
+            "memory": {
+              "bufferBytes": 146987612,
+              "imageBytes": 1060,
+              "trackedBytes": 146988672,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          }
+        },
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 23460716,
+            "memory": {
+              "bufferBytes": 153155160,
+              "imageBytes": 1060,
+              "trackedBytes": 153156220,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 23210488,
+            "memory": {
+              "bufferBytes": 146987612,
+              "imageBytes": 1060,
+              "trackedBytes": 146988672,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          }
+        },
+        {
+          "near": {
+            "calls": 205,
+            "triangles": 23460716,
+            "memory": {
+              "bufferBytes": 153155160,
+              "imageBytes": 1060,
+              "trackedBytes": 153156220,
+              "unknownFormats": []
+            }
+          },
+          "nearPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          },
+          "far": {
+            "calls": 250,
+            "triangles": 23210488,
+            "memory": {
+              "bufferBytes": 146987612,
+              "imageBytes": 1060,
+              "trackedBytes": 146988672,
+              "unknownFormats": []
+            }
+          },
+          "farPeak": {
+            "bufferBytes": 174666056,
+            "imageBytes": 1060,
+            "trackedBytes": 174667116
+          }
+        }
+      ],
+      "network": [
+        {
+          "path": "/bijamandal-reconstruction/generated/v11.0f-h3.glb",
+          "ms": 83.5,
+          "transferBytes": 61127916,
+          "encodedBytes": 61127616,
+          "decodedBytes": 61127616
+        },
+        {
+          "path": "/bijamandal-reconstruction/adaptive-lod/v11.0f-h3.json",
+          "ms": 3.200000047683716,
+          "transferBytes": 28161,
+          "encodedBytes": 27861,
+          "decodedBytes": 27861
+        },
+        {
+          "path": "/bijamandal-reconstruction/adaptive-lod/v11.0f-h3.glb",
+          "ms": 12.299999952316284,
+          "transferBytes": 7159212,
+          "encodedBytes": 7158912,
+          "decodedBytes": 7158912
+        }
+      ],
+      "activationMs": 132.20000004768372,
+      "requests": 1
+    }
+  ],
+  "failures": [
+    {
+      "response": 503,
+      "fellBack": true
+    },
+    {
+      "response": 200,
+      "fellBack": true
+    }
+  ],
+  "retryRecovered": true,
+  "lateReplyIgnored": true,
+  "sectionOriginal": true,
+  "comparisonOriginal": true,
+  "bothProjections": true,
+  "layerAndShadows": true,
+  "historicalModelControlHidden": true,
+  "physicalMobileTested": false,
+  "contextLoss": {
+    "available": true,
+    "checkboxOnAfterLoss": false
+  },
+  "modelHeightChecks": 9,
+  "optionalGPUTimingUnavailablePassed": true,
+  "url": "http://localhost:4173/bijamandal-reconstruction/"
+}

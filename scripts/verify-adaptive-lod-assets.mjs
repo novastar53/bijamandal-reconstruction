@@ -11,11 +11,25 @@ const local = filename => new URL('../'+filename,import.meta.url);
 export async function verifiedLODAssets(directory) {
   const catalogue = JSON.parse(await readFile(local('viewer/adaptive-lod-catalogue.json')));
   const archive = JSON.parse(await readFile(local('docs/v10.9e-adaptive-lod-release.json')));
-  const approval = await readFile(local('docs/v10.9e-production-models.sha256'),'utf8');
+  const approval = await readFile(local('docs/v11.0f-production-models.sha256'),'utf8');
   const models = new Map(approval.trim().split('\n').map(line=>{
     const [sha,path] = line.trim().split(/\s+/);
     return [path,sha];
   }));
+  for (const [source,record] of Object.entries(archive.models)) {
+    const target=source.replace('v10.9e-', 'v11.0f-');
+    const spec=catalogue[target];
+    assert.equal(spec.worldErrorM,catalogue[source].worldErrorM);
+    const mapping=await readFile(local('geometry/verification/v11.0f/lod/'+target+'.json'));
+    archive.models[target]={
+      approved_sha256:models.get('generated/'+target+'.glb'),
+      sampled_surface_sha256:record.sampled_surface_sha256,
+      asset_records:{
+        glb:{...record.asset_records.glb,asset:target+'.glb'},
+        json:{asset:target+'.json',bytes:mapping.length,sha256:digest(mapping)}
+      }
+    };
+  }
   assert.deepEqual(Object.keys(archive.models).sort(),Object.keys(catalogue).sort());
   const checked = new Map();
   for (const [id,spec] of Object.entries(catalogue)) {

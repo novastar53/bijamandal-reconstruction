@@ -385,7 +385,7 @@ test('stone release shares lazy maps across rapid surface changes and repeated m
     await material.selectOption('fresh');
     await expect(page.locator('#surface-note')).toBeHidden();
     expect((await canvas.screenshot()).equals(basalt)).toBe(false);
-    for (const [id, height] of [['v10.8d-h3', '96.29 m'], ['v10.6e-h1', '82.49 m'], ['v10.8d-h3', '96.29 m']]) {
+    for (const [id, height] of [['v10.8d-h3', '96.29 m'], ['v10.9e-h1', '82.49 m'], ['v10.8d-h3', '96.29 m']]) {
       await choice.selectOption(id);
       await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
       await expect(choice).toHaveValue(id);
@@ -536,9 +536,9 @@ test('production jaṅghā toggles separately from its structural wall on all th
     return Number(stats.split(' draw calls')[0].replace(/\D/g, ''));
   };
   await expect(choice).toHaveValue(defaultModel);
-  await expect(choice.locator('option[value^="v10.6e-"]')).toHaveCount(3);
+  await expect(choice.locator('option[value^="v11.0f-"]')).toHaveCount(3);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
-    await choice.selectOption(`v10.6e-${id}`);
+    await choice.selectOption(`v11.0f-${id}`);
     await expect(page.locator('#status')).toBeEmpty({ timeout: 60_000 });
     await expect(page.locator('#height')).toHaveText(height);
     await expect(jangha).toBeChecked();

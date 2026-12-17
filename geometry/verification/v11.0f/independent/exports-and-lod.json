@@ -1,0 +1,447 @@
+{
+  "hypotheses": {
+    "h1": {
+      "full": {
+        "source": "f35d586104370911a696f4556b12ed5d59077c8beb4d0d866dd45ed71f03b55d",
+        "candidate": "d57e11bc383c171a89568d1206ee3058971c90710db47716e698d518886ac027",
+        "retained": 1176,
+        "baseMeshes": [
+          "access_base_antarapatra",
+          "access_base_jadyakumbha",
+          "access_base_jagati",
+          "access_base_kalasa",
+          "access_base_kapotali",
+          "access_base_karnaka",
+          "access_base_khura",
+          "access_base_kumbha",
+          "access_base_pattika"
+        ],
+        "wallExact": true,
+        "verifiedGuardExcerptNodes": 306,
+        "edited": [
+          "tier_backing",
+          "upper_backing"
+        ],
+        "backingWorldMatrices": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            5.2026315789473685,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "heightM": 82.49000549316406
+      },
+      "web": {
+        "source": "2d3d887b62d36f40116c2cceb1767f9326cab05f7422c444657de16679e38e82",
+        "candidate": "23f85b17310aec6aa4cb2875640ec79d5d4a2baa8f8f11893b601d2c71f81630",
+        "retained": 1176,
+        "baseMeshes": [
+          "access_base_kalasa",
+          "access_base_kumbha",
+          "access_base_khura",
+          "access_base_kapotali",
+          "access_base_antarapatra",
+          "access_base_pattika",
+          "access_base_karnaka",
+          "access_base_jadyakumbha",
+          "access_base_jagati"
+        ],
+        "wallExact": true,
+        "verifiedGuardExcerptNodes": 306,
+        "edited": [
+          "tier_backing",
+          "upper_backing"
+        ],
+        "backingWorldMatrices": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            5.2026315789473685,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "heightM": 82.49000549316406
+      },
+      "commonBacking": {
+        "tier_backing": {
+          "decodedPositionsEqualAcrossFormats": true,
+          "decodedOrientedFacesEqualAcrossFormats": true,
+          "positionPrefixVertices": 830450,
+          "verifiedUncutPrefixTriangles": 1655368
+        },
+        "upper_backing": {
+          "decodedPositionsEqualAcrossFormats": true,
+          "decodedOrientedFacesEqualAcrossFormats": true,
+          "positionPrefixVertices": 356650,
+          "verifiedUncutPrefixTriangles": 697204
+        }
+      }
+    },
+    "h2": {
+      "full": {
+        "source": "44dad39e55e3e65644990de0f7f2300ff7ec9c02002f3c291aab563504a42fd6",
+        "candidate": "22e74d2044c3b74202282def46c62f0184ce4fcb30d16bbe0969b1b068c15307",
+        "retained": 1176,
+        "baseMeshes": [
+          "access_base_antarapatra",
+          "access_base_jadyakumbha",
+          "access_base_jagati",
+          "access_base_kalasa",
+          "access_base_kapotali",
+          "access_base_karnaka",
+          "access_base_khura",
+          "access_base_kumbha",
+          "access_base_pattika"
+        ],
+        "wallExact": true,
+        "verifiedGuardExcerptNodes": 306,
+        "edited": [
+          "tier_backing",
+          "upper_backing"
+        ],
+        "backingWorldMatrices": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            5.2026315789473685,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "heightM": 85.7584228515625
+      },
+      "web": {
+        "source": "f72e8b52b27135742de8ea26eca8b46701e4892268fd23d41289668ae2f1fe29",
+        "candidate": "440fec07b21440c829c21c9db62bd7e34dad79aeba2ae50f09d3f77017271238",
+        "retained": 1176,
+        "baseMeshes": [
+          "access_base_kalasa",
+          "access_base_kumbha",
+          "access_base_khura",
+          "access_base_kapotali",
+          "access_base_antarapatra",
+          "access_base_pattika",
+          "access_base_karnaka",
+          "access_base_jadyakumbha",
+          "access_base_jagati"
+        ],
+        "wallExact": true,
+        "verifiedGuardExcerptNodes": 306,
+        "edited": [
+          "tier_backing",
+          "upper_backing"
+        ],
+        "backingWorldMatrices": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            5.2026315789473685,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "heightM": 85.7584228515625
+      },
+      "commonBacking": {
+        "tier_backing": {
+          "decodedPositionsEqualAcrossFormats": true,
+          "decodedOrientedFacesEqualAcrossFormats": true,
+          "positionPrefixVertices": 830450,
+          "verifiedUncutPrefixTriangles": 1655368
+        },
+        "upper_backing": {
+          "decodedPositionsEqualAcrossFormats": true,
+          "decodedOrientedFacesEqualAcrossFormats": true,
+          "positionPrefixVertices": 356650,
+          "verifiedUncutPrefixTriangles": 697156
+        }
+      }
+    },
+    "h3": {
+      "full": {
+        "source": "1dfbe5447ea682890f873ef521ec04a654576d44ff6bb9455d072ffaa93c8b22",
+        "candidate": "bb99bc21732ecd8e48fd44a5e31e4d57fb10eb2f2da4417e24b21fdba1c1e919",
+        "retained": 1248,
+        "baseMeshes": [
+          "access_base_antarapatra",
+          "access_base_jadyakumbha",
+          "access_base_jagati",
+          "access_base_kalasa",
+          "access_base_kapotali",
+          "access_base_karnaka",
+          "access_base_khura",
+          "access_base_kumbha",
+          "access_base_pattika"
+        ],
+        "wallExact": true,
+        "verifiedGuardExcerptNodes": 378,
+        "edited": [
+          "tier_backing",
+          "upper_backing"
+        ],
+        "backingWorldMatrices": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            5.2026315789473685,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "heightM": 96.29000091552734
+      },
+      "web": {
+        "source": "20967f243a01674ea5327730b6fe0c5426928bb3c7ee5c6fc294154475f28f73",
+        "candidate": "8ad24391b9f97d23e3c9b78a5c50153ca2cd8d12b1902c85142d5f3f6a195e16",
+        "retained": 1248,
+        "baseMeshes": [
+          "access_base_kalasa",
+          "access_base_kumbha",
+          "access_base_khura",
+          "access_base_kapotali",
+          "access_base_antarapatra",
+          "access_base_pattika",
+          "access_base_karnaka",
+          "access_base_jadyakumbha",
+          "access_base_jagati"
+        ],
+        "wallExact": true,
+        "verifiedGuardExcerptNodes": 378,
+        "edited": [
+          "tier_backing",
+          "upper_backing"
+        ],
+        "backingWorldMatrices": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            5.2026315789473685,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2.220446049250313e-16,
+            -1,
+            0,
+            0,
+            1,
+            2.220446049250313e-16,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "heightM": 96.29000091552734
+      },
+      "commonBacking": {
+        "tier_backing": {
+          "decodedPositionsEqualAcrossFormats": true,
+          "decodedOrientedFacesEqualAcrossFormats": true,
+          "positionPrefixVertices": 830450,
+          "verifiedUncutPrefixTriangles": 1655368
+        },
+        "upper_backing": {
+          "decodedPositionsEqualAcrossFormats": true,
+          "decodedOrientedFacesEqualAcrossFormats": true,
+          "positionPrefixVertices": 475242,
+          "verifiedUncutPrefixTriangles": 928912
+        }
+      }
+    }
+  },
+  "associations": {
+    "h1": {
+      "mappedPlacements": 308,
+      "packTemplates": 56,
+      "pack": "a516e78ee06f9f92104a6ca59c0bc1fba917597a6a24eb3f86ffb5a7ca2e6850",
+      "source": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+      "candidate": "23f85b17310aec6aa4cb2875640ec79d5d4a2baa8f8f11893b601d2c71f81630",
+      "affectedBackings": [],
+      "candidateIdAbsentFromProductionCatalogue": true
+    },
+    "h2": {
+      "mappedPlacements": 316,
+      "packTemplates": 58,
+      "pack": "a587630e194e720a99bd589cfad0f3a78fc436220bd20e97ca1de70164a90607",
+      "source": "473f0f324e7770e571a38e525847886a3abbde0e421efc0dc62d4167aa8e4344",
+      "candidate": "440fec07b21440c829c21c9db62bd7e34dad79aeba2ae50f09d3f77017271238",
+      "affectedBackings": [],
+      "candidateIdAbsentFromProductionCatalogue": true
+    },
+    "h3": {
+      "mappedPlacements": 376,
+      "packTemplates": 73,
+      "pack": "b21460608f53e569b690e77658facd721c2aec2fc92e190dc53c86ec4abaf96e",
+      "source": "82e9f8ff9c607944dba43a725ef4dd210a388f887d3865506995270d5b5f240a",
+      "candidate": "8ad24391b9f97d23e3c9b78a5c50153ca2cd8d12b1902c85142d5f3f6a195e16",
+      "affectedBackings": [],
+      "candidateIdAbsentFromProductionCatalogue": true
+    }
+  }
+}

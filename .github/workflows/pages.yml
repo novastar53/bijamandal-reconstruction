@@ -52,6 +52,10 @@ jobs:
         run: |
           mkdir -p viewer/generated/adaptive-lod
           gh release download adaptive-lod-v10.9e --pattern 'v10.9e-h*.glb' --pattern 'v10.9e-h*.json' --dir viewer/generated/adaptive-lod
+          for h in h1 h2 h3; do
+            cp viewer/generated/adaptive-lod/v10.9e-$h.glb viewer/generated/adaptive-lod/v11.0f-$h.glb
+            cp geometry/verification/v11.0f/lod/v11.0f-$h.json viewer/generated/adaptive-lod/
+          done
           node scripts/verify-adaptive-lod-assets.mjs viewer/generated/adaptive-lod
       - name: Restore and verify the active approved web models
         if: inputs.include_models
@@ -65,8 +69,8 @@ jobs:
             [[ "$APPROVED_MODEL_ARCHIVE_RUN" =~ ^[0-9]+$ ]]
             gh run download "$APPROVED_MODEL_ARCHIVE_RUN" --name github-pages --dir "$archive"
           else
-            gh release download v10.9e --pattern 'pages-models-v10.9e.tar' --dir "$archive"
-            mv "$archive/pages-models-v10.9e.tar" "$archive/artifact.tar"
+            gh release download v11.0f --pattern 'pages-models-v11.0f.tar' --dir "$archive"
+            mv "$archive/pages-models-v11.0f.tar" "$archive/artifact.tar"
           fi
           checksums="$archive/active-models.sha256"
           node scripts/model-archive.mjs active-checksums > "$checksums"
