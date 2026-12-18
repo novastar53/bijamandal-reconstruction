@@ -1,6 +1,6 @@
 # H1 vedībandha · v11.1b architectural review
 
-**Decision requested** — Accept or revise the original station profile and the explicit union of V-grooves on this southeast return. The study changes no production code or model. v10.9e remains the architectural authority and v11.0f remains deployed. The architectural and independent computational reviews are pending.
+**Architectural decision.** The continuous source profile, local bearing cuts, silhouette and broader head-to-bed junction are accepted. The junction is a modelling convention. v10.9e remains authoritative and v11.0f remains deployed.
 
 [Review package and reproduction](#reproduction) · [Visual matrix](#visual-evidence) · [Rendering cost](#rendering-cost)
 
@@ -48,7 +48,7 @@ The old loft takes the maximum of bed relief and a head that already fades towar
 
 The stepped mesh sampled only 0 and 3 mm. Interpolating between those vertices happens to give 2 mm at half distance. The v11.1a mesh inserts rows at +1.39965 and +1.89317 mm. Interpolating the same rule through those rows predicts 0.21319 mm. This accounts for the measurement. The diagonal also affects the **side-to-side** profile, visible in the plot. The old centre value alone would conceal that asymmetry.
 
-v11.1b takes the larger of the actual bed and the full triangular head inside its assigned course. On the head centreline this holds the total recess at 4 mm. The exposed head relative to the bed grows linearly from 0 to 4 mm. The triangulation explicitly joins the deep bed edge to the head valley, following the intersection of the two V planes. Neither an additive cut nor an extra head fade is needed. The original course plan and the production meshes remain unchanged.
+At the sampled vertices the generator takes the larger of bed depth B and head depth H. Its diagonal then connects the deepest corners. Across a junction flank the resulting triangles give a total recess of min(4 mm, B + H), measured from the plain profile. Relative to the adjacent bed the additional depth is min(4 mm − B, H). At 1.5 mm above the bed, the total depths at lateral distances of 0, 1.5, 2.25 and 3 mm are approximately 4, 4, 3 and 2 mm. The two combination rules agree on the centreline, so a transverse section is needed to distinguish them.
 
 ![Row sensitivity and full cross-head comparison](plates/junction.png)
 
@@ -61,7 +61,7 @@ v11.1b takes the larger of the actual bed and the full triangular head inside it
 | 3.00 | 3.999 | 3.999 | 3.999 |
 | 4.00 | 3.999 | 3.999 | 3.999 |
 
-All 14 ends of the ten cropped heads were checked every 0.05 mm from 0 to 7 mm on their respective course sides. Across each end, 33 transverse rays span ±4 mm. The refined centreline maximum error is 0.000844 mm. The full cross profiles agree with the union rule within 0.004 mm. Serialized widths are 5.99957–6.00052 mm and the deepest measured vertex is 4.00036 mm. Row controls and dimensions
+All 14 ends of the ten cropped heads were checked every 0.05 mm from 0 to 7 mm on their respective course sides. Across each end, 33 transverse rays span ±4 mm. The refined centreline maximum error is 0.000844 mm. An independent GLB section readback across all 14 ends found a maximum residual of 0.000820 mm against the capped rule and 2.000351 mm against the pointwise maximum. Serialized widths are 5.99957–6.00052 mm and the deepest measured vertex is 4.00036 mm.
 
 ## Corners, interfaces and silhouette
 
