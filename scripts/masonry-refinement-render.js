@@ -199,6 +199,11 @@ if (isolated) {
   function setPose(view) {
     const {eye,focus,orthographic} = wall ? setup.views[view].pose : poses[view];
     stage.setOrthographic(false);
+    if (wall && setup.views[view].pose.closeUp) {
+      stage.controls.minDistance = .01;
+      stage.controls.object.near = .001;
+      stage.controls.object.updateProjectionMatrix();
+    }
     stage.controls.target.fromArray(focus);
     stage.controls.object.position.fromArray(eye);
     stage.controls.update();

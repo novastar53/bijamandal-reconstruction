@@ -13,4 +13,10 @@ Returning both lower-band endpoints to the original datum would move the contact
 
 Run `python geometry/check_v11_1c_bearings.py full-v11.0f-h1-masonry.glb` from the repository root to reproduce the sections. The source endpoint values are in `geometry/bijamandal_v10_0_access.py`.
 
-The architectural decision needed is whether to accept those changes in contact footprint or specify a local bearing treatment that departs from the source profile. The integrated H1 model, H2/H3 propagation, matched views and full-model performance comparisons are pending that decision.
+## H1 integration checkpoint
+
+The architectural review accepted both footprint changes subject to complete interface verification. The H1 full and web candidates now include the eight connected profiled bands from jadyakumbha through kalaśa. The retained jagatī supplies the platform controls. The exporter checks all other placements against v11.0f after decoding.
+
+[Full bearing polygons and measurements](bearings.json) cover nine interfaces from platform to wall. [Mesh and joint measurements](h1.json) cover the eight exported bands and four cardinal passages. [Section checks](sections.json) and [retained access contacts](contacts.json) record the other geometry checks at this checkpoint. The contact table includes inherited intersections with stairs and cheeks. It compares volumes for architectural review.
+
+The work is paused before H2/H3 propagation. On resumption, review the changed stair and cheek contact volumes, verify the H1 web readback against the full candidate, then regenerate matched views, silhouettes and benchmarks against the final H1 export. Preliminary browser output predates the last mesh cleanup. The two GLB manifests here identify the saved candidates. v10.9e remains authoritative and v11.0f remains deployed.
