@@ -1,0 +1,252 @@
+{
+  "jadyakumbha": {
+    "triangles": 11052,
+    "bodies": 1,
+    "watertight": true,
+    "consistent_winding": true,
+    "positive_volume": true,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "heads": {
+      "samples": 3080,
+      "max_error_mm": 0.0015682871003751264,
+      "worst_sample": {
+        "z": 1.6986323999999997,
+        "xy": [
+          16.659011292438795,
+          -9.010857877873107
+        ],
+        "lateral_m": 0.0,
+        "expected_m": 0.004
+      }
+    }
+  },
+  "karnaka": {
+    "triangles": 9588,
+    "bodies": 1,
+    "watertight": true,
+    "consistent_winding": true,
+    "positive_volume": true,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "heads": {
+      "samples": 140,
+      "max_error_mm": 0.0008383765496590808,
+      "worst_sample": {
+        "z": 2.375632974,
+        "xy": [
+          15.792170880695156,
+          -5.198692393385929
+        ],
+        "lateral_m": 0.0035,
+        "expected_m": 0.0
+      }
+    }
+  },
+  "pattika": {
+    "triangles": 10576,
+    "bodies": 1,
+    "watertight": true,
+    "consistent_winding": true,
+    "positive_volume": true,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "heads": {
+      "samples": 4480,
+      "max_error_mm": 0.001988202101987618,
+      "worst_sample": {
+        "z": 2.9439421240000003,
+        "xy": [
+          9.073325872640545,
+          -13.859578616352657
+        ],
+        "lateral_m": -0.0035,
+        "expected_m": 0.0
+      }
+    }
+  },
+  "antarapatra": {
+    "triangles": 9532,
+    "bodies": 1,
+    "watertight": true,
+    "consistent_winding": true,
+    "positive_volume": true,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "heads": {
+      "samples": 448,
+      "max_error_mm": 0.0012469230212782192,
+      "worst_sample": {
+        "z": 3.5985211,
+        "xy": [
+          16.617131369,
+          -3.549911261
+        ],
+        "lateral_m": 0.0,
+        "expected_m": 0.004
+      }
+    }
+  },
+  "kapotali": {
+    "triangles": 9298,
+    "bodies": 1,
+    "watertight": true,
+    "consistent_winding": true,
+    "positive_volume": true,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "heads": {
+      "samples": 1540,
+      "max_error_mm": 0.0010592474009342434,
+      "worst_sample": {
+        "z": 3.9017483105,
+        "xy": [
+          4.608364625393198,
+          -16.30245053896344
+        ],
+        "lateral_m": 0.0,
+        "expected_m": 0.004
+      }
+    }
+  },
+  "khura": {
+    "triangles": 22200,
+    "bodies": 1,
+    "watertight": true,
+    "consistent_winding": true,
+    "positive_volume": true,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "heads": {
+      "samples": 10500,
+      "max_error_mm": 0.0014282009165970944,
+      "worst_sample": {
+        "z": 4.900727912,
+        "xy": [
+          3.430913448,
+          -16.387461374
+        ],
+        "lateral_m": 0.00225,
+        "expected_m": 0.001999999999999887
+      }
+    }
+  },
+  "kumbha": {
+    "triangles": 121564,
+    "bodies": 4,
+    "watertight": true,
+    "consistent_winding": true,
+    "positive_volume": true,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "heads": {
+      "samples": 21672,
+      "max_error_mm": 0.001242672793431033,
+      "worst_sample": {
+        "z": 6.9449293,
+        "xy": [
+          3.18457675,
+          -16.141123483
+        ],
+        "lateral_m": 0.00225,
+        "expected_m": 0.0010000000000000005
+      }
+    }
+  },
+  "kalasa": {
+    "triangles": 71318,
+    "bodies": 4,
+    "watertight": true,
+    "consistent_winding": true,
+    "positive_volume": true,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "heads": {
+      "samples": 11844,
+      "max_error_mm": 0.002175042365026511,
+      "worst_sample": {
+        "z": 9.444366884,
+        "xy": [
+          9.11436289302073,
+          -12.808471956900135
+        ],
+        "lateral_m": -0.00225,
+        "expected_m": 0.003999999999999962
+      }
+    }
+  },
+  "passages": [
+    {
+      "first_carved_head_contact_bracket_m": [
+        10.277500000000014,
+        10.278000000000015
+      ],
+      "structural_wall_slot_top_bracket_m": [
+        11.3049,
+        11.3051
+      ],
+      "minimum_centred_width_m": 2.6099998999999996,
+      "verified_clear_strip_width_m": 2.6,
+      "tested_radial_extent_to_sanctum_axis_m": [
+        0.0,
+        20.12
+      ],
+      "clear_horizontal_sections": 129,
+      "maximum_occupied_area_below_head_in_test_strip_m2": 0.0
+    },
+    {
+      "first_carved_head_contact_bracket_m": [
+        10.277500000000014,
+        10.278000000000015
+      ],
+      "structural_wall_slot_top_bracket_m": [
+        11.3049,
+        11.3051
+      ],
+      "minimum_centred_width_m": 2.6099998999999996,
+      "verified_clear_strip_width_m": 2.6,
+      "tested_radial_extent_to_sanctum_axis_m": [
+        0.0,
+        20.12
+      ],
+      "clear_horizontal_sections": 129,
+      "maximum_occupied_area_below_head_in_test_strip_m2": 0.0
+    },
+    {
+      "first_carved_head_contact_bracket_m": [
+        10.277500000000014,
+        10.278000000000015
+      ],
+      "structural_wall_slot_top_bracket_m": [
+        11.3049,
+        11.3051
+      ],
+      "minimum_centred_width_m": 2.6099998999999996,
+      "verified_clear_strip_width_m": 2.6,
+      "tested_radial_extent_to_sanctum_axis_m": [
+        0.0,
+        20.12
+      ],
+      "clear_horizontal_sections": 129,
+      "maximum_occupied_area_below_head_in_test_strip_m2": 0.0
+    },
+    {
+      "first_carved_head_contact_bracket_m": [
+        10.277500000000014,
+        10.278000000000015
+      ],
+      "structural_wall_slot_top_bracket_m": [
+        11.3049,
+        11.3051
+      ],
+      "minimum_centred_width_m": 2.6099998999999996,
+      "verified_clear_strip_width_m": 2.6,
+      "tested_radial_extent_to_sanctum_axis_m": [
+        0.0,
+        20.12
+      ],
+      "clear_horizontal_sections": 129,
+      "maximum_occupied_area_below_head_in_test_strip_m2": 0.0
+    }
+  ]
+}

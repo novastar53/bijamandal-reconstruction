@@ -1,0 +1,530 @@
+[
+  {
+    "file": "full-v11.1c-h1.glb",
+    "sha256": "585a1a52e149544b0fd951d3e46e4e30222eec67dbb002a55f27e6609f9afb0e",
+    "placements": 1178,
+    "matchingBaseAndEntranceNodes": 226,
+    "bands": {
+      "access_base_antarapatra": {
+        "vertices": 4768,
+        "triangles": 9532,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_jadyakumbha": {
+        "vertices": 5528,
+        "triangles": 11052,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_kalasa": {
+        "vertices": 35667,
+        "triangles": 71318,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 28,
+        "originalFourFaceEdges": 56
+      },
+      "access_base_kapotali": {
+        "vertices": 4651,
+        "triangles": 9298,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_karnaka": {
+        "vertices": 4796,
+        "triangles": 9588,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_khura": {
+        "vertices": 11102,
+        "triangles": 22200,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_kumbha": {
+        "vertices": 60790,
+        "triangles": 121564,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_pattika": {
+        "vertices": 5290,
+        "triangles": 10576,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      }
+    },
+    "originalSHA256": "87386b215a924821dc122edb12e4202478921eb42e3d60272bb9e85b36e42f06",
+    "exactUnaffectedPlacements": 1175
+  },
+  {
+    "file": "web-v11.1c-h1.glb",
+    "sha256": "32beccdbd6a7f9dfeabf78ce74ee7bbb5cb26608c8f71e6f8d52b947b52d0b95",
+    "placements": 1178,
+    "matchingBaseAndEntranceNodes": 226,
+    "bands": {
+      "access_base_kalasa": {
+        "vertices": 35667,
+        "triangles": 71318,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 28,
+        "originalFourFaceEdges": 56
+      },
+      "access_base_kumbha": {
+        "vertices": 60790,
+        "triangles": 121564,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_khura": {
+        "vertices": 11102,
+        "triangles": 22200,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_kapotali": {
+        "vertices": 4651,
+        "triangles": 9298,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_antarapatra": {
+        "vertices": 4768,
+        "triangles": 9532,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_pattika": {
+        "vertices": 5290,
+        "triangles": 10576,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_karnaka": {
+        "vertices": 4796,
+        "triangles": 9588,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_jadyakumbha": {
+        "vertices": 5528,
+        "triangles": 11052,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      }
+    },
+    "originalSHA256": "f81fa6ca7f59a4b2efe68b15591b127cf64c335c9eba2bbf6267e3ea941dc4cc",
+    "exactUnaffectedPlacements": 1175
+  },
+  {
+    "file": "full-v11.1c-h2.glb",
+    "sha256": "284da128cf46f7842628690bbad38d0c30ba16d059a5522b8c1396aaa353cf71",
+    "placements": 1178,
+    "matchingBaseAndEntranceNodes": 226,
+    "bands": {
+      "access_base_antarapatra": {
+        "vertices": 4768,
+        "triangles": 9532,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_jadyakumbha": {
+        "vertices": 5528,
+        "triangles": 11052,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_kalasa": {
+        "vertices": 35667,
+        "triangles": 71318,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 28,
+        "originalFourFaceEdges": 56
+      },
+      "access_base_kapotali": {
+        "vertices": 4651,
+        "triangles": 9298,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_karnaka": {
+        "vertices": 4796,
+        "triangles": 9588,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_khura": {
+        "vertices": 11102,
+        "triangles": 22200,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_kumbha": {
+        "vertices": 60790,
+        "triangles": 121564,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_pattika": {
+        "vertices": 5290,
+        "triangles": 10576,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      }
+    },
+    "originalSHA256": "68cd37ac5e90a7d1ef2982edc9b229b931423755d87fabaf9f4dc693fa1bdd5b",
+    "exactUnaffectedPlacements": 1175
+  },
+  {
+    "file": "web-v11.1c-h2.glb",
+    "sha256": "2f44baa697ddc4fedb33cbedc4d0f74d51a64b975ca9d60be7328533ad540d5b",
+    "placements": 1178,
+    "matchingBaseAndEntranceNodes": 226,
+    "bands": {
+      "access_base_kalasa": {
+        "vertices": 35667,
+        "triangles": 71318,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 28,
+        "originalFourFaceEdges": 56
+      },
+      "access_base_kumbha": {
+        "vertices": 60790,
+        "triangles": 121564,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_khura": {
+        "vertices": 11102,
+        "triangles": 22200,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_kapotali": {
+        "vertices": 4651,
+        "triangles": 9298,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_antarapatra": {
+        "vertices": 4768,
+        "triangles": 9532,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_pattika": {
+        "vertices": 5290,
+        "triangles": 10576,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_karnaka": {
+        "vertices": 4796,
+        "triangles": 9588,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_jadyakumbha": {
+        "vertices": 5528,
+        "triangles": 11052,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      }
+    },
+    "originalSHA256": "2e88759c452324432d07c332b2e8051f5c67eae7a66c8a1faa2ff24899fd45d6",
+    "exactUnaffectedPlacements": 1175
+  },
+  {
+    "file": "full-v11.1c-h3.glb",
+    "sha256": "fd42bbeabc83bef729caee65f23e0bd113438fd798c9c15d51558948945a9d05",
+    "placements": 1250,
+    "matchingBaseAndEntranceNodes": 226,
+    "bands": {
+      "access_base_antarapatra": {
+        "vertices": 4768,
+        "triangles": 9532,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_jadyakumbha": {
+        "vertices": 5528,
+        "triangles": 11052,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_kalasa": {
+        "vertices": 35667,
+        "triangles": 71318,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 28,
+        "originalFourFaceEdges": 56
+      },
+      "access_base_kapotali": {
+        "vertices": 4651,
+        "triangles": 9298,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_karnaka": {
+        "vertices": 4796,
+        "triangles": 9588,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_khura": {
+        "vertices": 11102,
+        "triangles": 22200,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_kumbha": {
+        "vertices": 60790,
+        "triangles": 121564,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_pattika": {
+        "vertices": 5290,
+        "triangles": 10576,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      }
+    },
+    "originalSHA256": "6127f4b441299696e23003300cade084ad1d2e969332c1b091d18cf8564b360a",
+    "exactUnaffectedPlacements": 1247
+  },
+  {
+    "file": "web-v11.1c-h3.glb",
+    "sha256": "641a6caa68c192d34388386e83289fffc1b1b35a00decff1d1ea1d6d2d67c4d3",
+    "placements": 1250,
+    "matchingBaseAndEntranceNodes": 226,
+    "bands": {
+      "access_base_kalasa": {
+        "vertices": 35667,
+        "triangles": 71318,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 28,
+        "originalFourFaceEdges": 56
+      },
+      "access_base_kumbha": {
+        "vertices": 60790,
+        "triangles": 121564,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_khura": {
+        "vertices": 11102,
+        "triangles": 22200,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0,
+        "removedOpposingPairs": 8,
+        "originalFourFaceEdges": 16
+      },
+      "access_base_kapotali": {
+        "vertices": 4651,
+        "triangles": 9298,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_antarapatra": {
+        "vertices": 4768,
+        "triangles": 9532,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_pattika": {
+        "vertices": 5290,
+        "triangles": 10576,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_karnaka": {
+        "vertices": 4796,
+        "triangles": 9588,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      },
+      "access_base_jadyakumbha": {
+        "vertices": 5528,
+        "triangles": 11052,
+        "coincidentFaceGroups": 0,
+        "boundaryEdges": 0,
+        "nonManifoldEdges": 0,
+        "fourFaceEdges": 0,
+        "inconsistentWindingEdges": 0
+      }
+    },
+    "originalSHA256": "b55ff2c78e549d93b4d2c1efdb5d6e842e19afbbc5c455512da23d57342f7889",
+    "exactUnaffectedPlacements": 1247
+  }
+]

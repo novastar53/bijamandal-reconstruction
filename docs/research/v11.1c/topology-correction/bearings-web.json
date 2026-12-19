@@ -1,0 +1,443 @@
+{
+  "khura/kumbha": {
+    "elevation_m": 5.14,
+    "source": {
+      "lower_m2": 798.3011227637974,
+      "upper_m2": 481.1218429854042,
+      "contact_m2": 481.1218429854042,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 317.1792797783934
+    },
+    "v11.0f": {
+      "lower_m2": 805.2622569540495,
+      "upper_m2": 489.3596160837633,
+      "contact_m2": 486.6228354520349,
+      "unsupported_upper_m2": 2.7367806317283794,
+      "exposed_lower_m2": 318.63942150201456,
+      "source_contact_gain_m2": 8.98361183411467e-06,
+      "source_contact_loss_m2": 5.501001450242578,
+      "lower_discrepancy_m2": 6.9611341902519825,
+      "upper_discrepancy_m2": 8.237791065582803,
+      "lower_boundary_error_m": 0.0883367451541989,
+      "upper_boundary_error_m": 0.13199032941238342
+    },
+    "v10.9e": {
+      "lower_m2": 805.2622554335887,
+      "upper_m2": 489.3596185478232,
+      "contact_m2": 486.6228339315744,
+      "unsupported_upper_m2": 2.7367846162487695,
+      "exposed_lower_m2": 318.63942150201467,
+      "source_contact_gain_m2": 8.983611837667384e-06,
+      "source_contact_loss_m2": 5.500999929782068,
+      "lower_discrepancy_m2": 6.961132669791255,
+      "upper_discrepancy_m2": 8.237793529642694,
+      "lower_boundary_error_m": 0.0883367451541989,
+      "upper_boundary_error_m": 0.13199032941238342
+    },
+    "v11.1c": {
+      "lower_m2": 798.301129335426,
+      "upper_m2": 481.12183860727146,
+      "contact_m2": 481.12183252853737,
+      "unsupported_upper_m2": 6.078733984675219e-06,
+      "exposed_lower_m2": 317.17929680688843,
+      "source_contact_gain_m2": 1.8966940726705696e-05,
+      "source_contact_loss_m2": 8.510074057230466e-06,
+      "lower_discrepancy_m2": 2.038707199449396e-05,
+      "upper_discrepancy_m2": 2.76938868511138e-05,
+      "lower_boundary_error_m": 6.437289396380793e-07,
+      "upper_boundary_error_m": 5.706964646123543e-07
+    }
+  },
+  "kumbha/kalasa": {
+    "elevation_m": 8.469684210526315,
+    "source": {
+      "lower_m2": 481.1218429854042,
+      "upper_m2": 481.1218429854042,
+      "contact_m2": 481.12184298540416,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 0.0
+    },
+    "v11.0f": {
+      "lower_m2": 477.49957544187464,
+      "upper_m2": 484.9945867506094,
+      "contact_m2": 477.49957544187464,
+      "unsupported_upper_m2": 7.4950113087347745,
+      "exposed_lower_m2": 0.0,
+      "source_contact_gain_m2": 3.6222719123320894,
+      "source_contact_loss_m2": 4.368802561370641e-06,
+      "lower_discrepancy_m2": 3.6222762811346714,
+      "upper_discrepancy_m2": 3.872761732428875,
+      "lower_boundary_error_m": 0.08159916290660202,
+      "upper_boundary_error_m": 0.06227216536186929
+    },
+    "v10.9e": {
+      "lower_m2": 477.4995753390872,
+      "upper_m2": 484.9945870670522,
+      "contact_m2": 477.4995753390872,
+      "unsupported_upper_m2": 7.495011727964993,
+      "exposed_lower_m2": 0.0,
+      "source_contact_gain_m2": 3.622272015119505,
+      "source_contact_loss_m2": 4.368802561370641e-06,
+      "lower_discrepancy_m2": 3.6222763839221344,
+      "upper_discrepancy_m2": 3.8727620488717083,
+      "lower_boundary_error_m": 0.08159916290660202,
+      "upper_boundary_error_m": 0.06227216536186929
+    },
+    "v11.1c": {
+      "lower_m2": 481.12183906266046,
+      "upper_m2": 481.1218378463518,
+      "contact_m2": 481.1218330305089,
+      "unsupported_upper_m2": 4.815842807361526e-06,
+      "exposed_lower_m2": 6.032151459053089e-06,
+      "source_contact_gain_m2": 1.9240421998428557e-05,
+      "source_contact_loss_m2": 9.285526848629973e-06,
+      "lower_discrepancy_m2": 2.744179819445021e-05,
+      "upper_discrepancy_m2": 2.9435913517702996e-05,
+      "lower_boundary_error_m": 5.706964646123543e-07,
+      "upper_boundary_error_m": 5.706964646123543e-07
+    }
+  },
+  "jadyakumbha/karnaka": {
+    "elevation_m": 2.057042253521127,
+    "source": {
+      "lower_m2": 939.136583802902,
+      "upper_m2": 939.136583802902,
+      "contact_m2": 939.136583802902,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 0.0
+    },
+    "v11.0f": {
+      "lower_m2": 939.9131266092736,
+      "upper_m2": 936.901644582963,
+      "contact_m2": 936.901644582963,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 3.0114820263106594,
+      "source_contact_gain_m2": 2.234939219938383,
+      "source_contact_loss_m2": 0.0,
+      "lower_discrepancy_m2": 0.7765428063720492,
+      "upper_discrepancy_m2": 2.234939219939065,
+      "lower_boundary_error_m": 0.008867856075941405,
+      "upper_boundary_error_m": 0.02554555763039807
+    },
+    "v10.9e": {
+      "lower_m2": 939.9131286089323,
+      "upper_m2": 936.9016486830296,
+      "contact_m2": 936.9016486830296,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 3.0114799259026768,
+      "source_contact_gain_m2": 2.234935119871693,
+      "source_contact_loss_m2": 0.0,
+      "lower_discrepancy_m2": 0.7765448060307563,
+      "upper_discrepancy_m2": 2.2349351198723753,
+      "lower_boundary_error_m": 0.008867856075941405,
+      "upper_boundary_error_m": 0.02554555763039807
+    },
+    "v11.1c": {
+      "lower_m2": 939.1365660353913,
+      "upper_m2": 939.1365652874147,
+      "contact_m2": 939.1365652874147,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 7.479766281903721e-07,
+      "source_contact_gain_m2": 2.9499236664743768e-05,
+      "source_contact_loss_m2": 1.0983749449290899e-05,
+      "lower_discrepancy_m2": 3.9735009486275404e-05,
+      "upper_discrepancy_m2": 4.0482986114332474e-05,
+      "lower_boundary_error_m": 5.944070521469874e-07,
+      "upper_boundary_error_m": 6.32558777846359e-07
+    }
+  },
+  "karnaka/pattika": {
+    "elevation_m": 2.7572394366197184,
+    "source": {
+      "lower_m2": 903.6799630572872,
+      "upper_m2": 903.6799630572872,
+      "contact_m2": 903.6799630572872,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 0.0
+    },
+    "v11.0f": {
+      "lower_m2": 917.6110635704108,
+      "upper_m2": 886.6845050540074,
+      "contact_m2": 886.6845050540072,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 30.926558516403702,
+      "source_contact_gain_m2": 16.995458003279055,
+      "source_contact_loss_m2": 0.0,
+      "lower_discrepancy_m2": 13.931100513123965,
+      "upper_discrepancy_m2": 16.995458003280078,
+      "lower_boundary_error_m": 0.16193516282827441,
+      "upper_boundary_error_m": 0.19949478479871016
+    },
+    "v10.9e": {
+      "lower_m2": 917.6110656278188,
+      "upper_m2": 886.6845055096854,
+      "contact_m2": 886.6845055096854,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 30.92656011813358,
+      "source_contact_gain_m2": 16.99545754760095,
+      "source_contact_loss_m2": 0.0,
+      "lower_discrepancy_m2": 13.931102570531948,
+      "upper_discrepancy_m2": 16.995457547601973,
+      "lower_boundary_error_m": 0.16193516282827441,
+      "upper_boundary_error_m": 0.19949478479871016
+    },
+    "v11.1c": {
+      "lower_m2": 903.6799402331835,
+      "upper_m2": 903.6799436006777,
+      "contact_m2": 903.6799393332461,
+      "unsupported_upper_m2": 4.267431673407867e-06,
+      "exposed_lower_m2": 8.99937504371829e-07,
+      "source_contact_gain_m2": 3.0477593554454183e-05,
+      "source_contact_loss_m2": 6.753553013408059e-06,
+      "lower_discrepancy_m2": 3.76106318848336e-05,
+      "upper_discrepancy_m2": 3.715130132780287e-05,
+      "lower_boundary_error_m": 8.531721604754239e-07,
+      "upper_boundary_error_m": 8.531721604754239e-07
+    }
+  },
+  "pattika/antarapatra": {
+    "elevation_m": 3.4365352112676053,
+    "source": {
+      "lower_m2": 903.6799630572872,
+      "upper_m2": 903.6799630572872,
+      "contact_m2": 903.6799630572872,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 0.0
+    },
+    "v11.0f": {
+      "lower_m2": 907.0230324083266,
+      "upper_m2": 890.3861773943181,
+      "contact_m2": 890.3861773943181,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 16.636855014008688,
+      "source_contact_gain_m2": 13.293785662968048,
+      "source_contact_loss_m2": 0.0,
+      "lower_discrepancy_m2": 3.343069351039958,
+      "upper_discrepancy_m2": 13.293785662969071,
+      "lower_boundary_error_m": 0.03898905597255261,
+      "upper_boundary_error_m": 0.15585926942718734
+    },
+    "v10.9e": {
+      "lower_m2": 907.023035874616,
+      "upper_m2": 890.3861800299801,
+      "contact_m2": 890.3861800299801,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 16.636855844635875,
+      "source_contact_gain_m2": 13.293783027306063,
+      "source_contact_loss_m2": 0.0,
+      "lower_discrepancy_m2": 3.34307281732913,
+      "upper_discrepancy_m2": 13.293783027307086,
+      "lower_boundary_error_m": 0.03898905597255261,
+      "upper_boundary_error_m": 0.15585926942718734
+    },
+    "v11.1c": {
+      "lower_m2": 903.6799416710019,
+      "upper_m2": 903.6799391196537,
+      "contact_m2": 903.6799362383211,
+      "unsupported_upper_m2": 2.8813323515719785e-06,
+      "exposed_lower_m2": 5.4326805377835e-06,
+      "source_contact_gain_m2": 3.166908754159287e-05,
+      "source_contact_loss_m2": 4.850122313373265e-06,
+      "lower_discrepancy_m2": 3.755266572327946e-05,
+      "upper_discrepancy_m2": 3.6607876011562996e-05,
+      "lower_boundary_error_m": 8.531721604754239e-07,
+      "upper_boundary_error_m": 8.531721604754239e-07
+    }
+  },
+  "antarapatra/kapotali": {
+    "elevation_m": 3.760507042253521,
+    "source": {
+      "lower_m2": 903.6799630572872,
+      "upper_m2": 903.6799630572872,
+      "contact_m2": 903.6799630572872,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 0.0
+    },
+    "v11.0f": {
+      "lower_m2": 914.6768109296413,
+      "upper_m2": 907.0873262891264,
+      "contact_m2": 907.0873262891264,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 7.589484640514911,
+      "source_contact_gain_m2": 0.0,
+      "source_contact_loss_m2": 3.407363231839554,
+      "lower_discrepancy_m2": 10.996847872354465,
+      "upper_discrepancy_m2": 3.407363231839554,
+      "lower_boundary_error_m": 0.12794471300997073,
+      "upper_boundary_error_m": 0.03973789680117182
+    },
+    "v10.9e": {
+      "lower_m2": 914.6768120397255,
+      "upper_m2": 907.0873262808075,
+      "contact_m2": 907.0873262808075,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 7.589485758917817,
+      "source_contact_gain_m2": 0.0,
+      "source_contact_loss_m2": 3.4073632235201785,
+      "lower_discrepancy_m2": 10.996848982438678,
+      "upper_discrepancy_m2": 3.4073632235206333,
+      "lower_boundary_error_m": 0.12794471300997073,
+      "upper_boundary_error_m": 0.03973789680117182
+    },
+    "v11.1c": {
+      "lower_m2": 903.6799391196537,
+      "upper_m2": 903.6799340453126,
+      "contact_m2": 903.6799333451512,
+      "unsupported_upper_m2": 7.001614954180212e-07,
+      "exposed_lower_m2": 5.774502556516749e-06,
+      "source_contact_gain_m2": 3.465707663352932e-05,
+      "source_contact_loss_m2": 4.944941202425635e-06,
+      "lower_discrepancy_m2": 3.660787601155759e-05,
+      "upper_discrepancy_m2": 3.936681583765105e-05,
+      "lower_boundary_error_m": 8.531721604754239e-07,
+      "upper_boundary_error_m": 8.531721604754239e-07
+    }
+  },
+  "kapotali/khura": {
+    "elevation_m": 4.293492957746479,
+    "source": {
+      "lower_m2": 839.3199829712821,
+      "upper_m2": 839.3199829712821,
+      "contact_m2": 839.3199829712821,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 0.0
+    },
+    "v11.0f": {
+      "lower_m2": 845.1308647832311,
+      "upper_m2": 848.9117547886017,
+      "contact_m2": 845.1308647832311,
+      "unsupported_upper_m2": 3.7808900053705656,
+      "exposed_lower_m2": 0.0,
+      "source_contact_gain_m2": 0.0,
+      "source_contact_loss_m2": 5.810881811949457,
+      "lower_discrepancy_m2": 5.810881811949571,
+      "upper_discrepancy_m2": 9.591771817320137,
+      "lower_boundary_error_m": 0.07086178461699746,
+      "upper_boundary_error_m": 0.11676016094685691
+    },
+    "v10.9e": {
+      "lower_m2": 845.1308640186926,
+      "upper_m2": 848.9117549793746,
+      "contact_m2": 845.1308640186926,
+      "unsupported_upper_m2": 3.7808909606819725,
+      "exposed_lower_m2": 0.0,
+      "source_contact_gain_m2": 0.0,
+      "source_contact_loss_m2": 5.8108810474109305,
+      "lower_discrepancy_m2": 5.810881047411044,
+      "upper_discrepancy_m2": 9.591772008093017,
+      "lower_boundary_error_m": 0.07086178461699746,
+      "upper_boundary_error_m": 0.11676016094685691
+    },
+    "v11.1c": {
+      "lower_m2": 839.3199974365385,
+      "upper_m2": 839.3199912917812,
+      "contact_m2": 839.3199841396895,
+      "unsupported_upper_m2": 7.152091695084213e-06,
+      "exposed_lower_m2": 1.3296849014428846e-05,
+      "source_contact_gain_m2": 1.7510731133188917e-05,
+      "source_contact_loss_m2": 1.867913897353173e-05,
+      "lower_discrepancy_m2": 4.0238562197829573e-05,
+      "upper_discrepancy_m2": 4.00168246613559e-05,
+      "lower_boundary_error_m": 1.631758561858528e-06,
+      "upper_boundary_error_m": 7.594285259078566e-06
+    }
+  },
+  "jagati/jadyakumbha": {
+    "elevation_m": 1.43,
+    "source": {
+      "lower_m2": 1884.95966287615,
+      "upper_m2": 1198.7613148943808,
+      "contact_m2": 1198.7613148943808,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 686.1983479817698
+    },
+    "v11.0f": {
+      "lower_m2": 1884.95966287615,
+      "upper_m2": 1198.7613115676995,
+      "contact_m2": 1198.7613115676995,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 686.1983513084506,
+      "source_contact_gain_m2": 3.770242437459094e-05,
+      "source_contact_loss_m2": 3.43757430728834e-05,
+      "lower_discrepancy_m2": 0.0,
+      "upper_discrepancy_m2": 7.207816744745667e-05,
+      "lower_boundary_error_m": 1.7763568394002505e-15,
+      "upper_boundary_error_m": 1.659648121019975e-06
+    },
+    "v10.9e": {
+      "lower_m2": 1884.95966287615,
+      "upper_m2": 1198.7613144837997,
+      "contact_m2": 1198.7613144837997,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 686.1983483923505,
+      "source_contact_gain_m2": 3.458580026596776e-05,
+      "source_contact_loss_m2": 3.4175219094742204e-05,
+      "lower_discrepancy_m2": 0.0,
+      "upper_discrepancy_m2": 6.876101936097544e-05,
+      "lower_boundary_error_m": 0.0,
+      "upper_boundary_error_m": 9.087671426295781e-07
+    },
+    "v11.1c": {
+      "lower_m2": 1884.95966287615,
+      "upper_m2": 1198.7613112346917,
+      "contact_m2": 1198.7613112346917,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 686.1983516414584,
+      "source_contact_gain_m2": 3.425119078739007e-05,
+      "source_contact_loss_m2": 3.059150163503467e-05,
+      "lower_discrepancy_m2": 0.0,
+      "upper_discrepancy_m2": 6.484269242176125e-05,
+      "lower_boundary_error_m": 1.7763568394002505e-15,
+      "upper_boundary_error_m": 9.087671426295781e-07
+    }
+  },
+  "kalasa/wall_shell_openings": {
+    "elevation_m": 10.342631578947369,
+    "source": {
+      "lower_m2": 481.1218429854042,
+      "upper_m2": 481.1218415685912,
+      "contact_m2": 481.1218283716478,
+      "unsupported_upper_m2": 1.3196943429565442e-05,
+      "exposed_lower_m2": 1.4613756379515657e-05
+    },
+    "v11.0f": {
+      "lower_m2": 485.96661560059647,
+      "upper_m2": 481.1218415685912,
+      "contact_m2": 481.1218415685912,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 4.844774032005262,
+      "source_contact_gain_m2": 2.6627459140725836e-15,
+      "source_contact_loss_m2": 1.3196943438748083e-05,
+      "lower_discrepancy_m2": 4.844790582415986,
+      "upper_discrepancy_m2": 0.0,
+      "lower_boundary_error_m": 0.07784067207992709,
+      "upper_boundary_error_m": 0.0
+    },
+    "v10.9e": {
+      "lower_m2": 485.9666142111096,
+      "upper_m2": 481.1218415685912,
+      "contact_m2": 481.1218415685912,
+      "unsupported_upper_m2": 0.0,
+      "exposed_lower_m2": 4.844772642518365,
+      "source_contact_gain_m2": 2.6627459140725836e-15,
+      "source_contact_loss_m2": 1.3196943438748083e-05,
+      "lower_discrepancy_m2": 4.8447891929291185,
+      "upper_discrepancy_m2": 0.0,
+      "lower_boundary_error_m": 0.07784067207992709,
+      "upper_boundary_error_m": 0.0
+    },
+    "v11.1c": {
+      "lower_m2": 481.1218420807322,
+      "upper_m2": 481.1218415685912,
+      "contact_m2": 481.1218377850606,
+      "unsupported_upper_m2": 3.783530578548369e-06,
+      "exposed_lower_m2": 4.295671594395909e-06,
+      "source_contact_gain_m2": 1.2873751998968424e-06,
+      "source_contact_loss_m2": 1.0700788052743205e-05,
+      "lower_discrepancy_m2": 2.8096437667570896e-05,
+      "upper_discrepancy_m2": 0.0,
+      "lower_boundary_error_m": 5.706964646123543e-07,
+      "upper_boundary_error_m": 0.0
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "antarapatra": {
+    "absolute_volume_delta_m3": 0.0,
+    "bounds_exact": true,
+    "transform_exact": true,
+    "old_triangles": 9532,
+    "corrected_triangles": 9532
+  },
+  "jadyakumbha": {
+    "absolute_volume_delta_m3": 0.0,
+    "bounds_exact": true,
+    "transform_exact": true,
+    "old_triangles": 11052,
+    "corrected_triangles": 11052
+  },
+  "kalasa": {
+    "absolute_volume_delta_m3": 0.0,
+    "bounds_exact": true,
+    "transform_exact": true,
+    "old_triangles": 71374,
+    "corrected_triangles": 71318
+  },
+  "kapotali": {
+    "absolute_volume_delta_m3": 0.0,
+    "bounds_exact": true,
+    "transform_exact": true,
+    "old_triangles": 9298,
+    "corrected_triangles": 9298
+  },
+  "karnaka": {
+    "absolute_volume_delta_m3": 0.0,
+    "bounds_exact": true,
+    "transform_exact": true,
+    "old_triangles": 9588,
+    "corrected_triangles": 9588
+  },
+  "khura": {
+    "absolute_volume_delta_m3": 0.0,
+    "bounds_exact": true,
+    "transform_exact": true,
+    "old_triangles": 22216,
+    "corrected_triangles": 22200
+  },
+  "kumbha": {
+    "absolute_volume_delta_m3": 2.2737367544323206e-13,
+    "bounds_exact": true,
+    "transform_exact": true,
+    "old_triangles": 121580,
+    "corrected_triangles": 121564
+  },
+  "pattika": {
+    "absolute_volume_delta_m3": 0.0,
+    "bounds_exact": true,
+    "transform_exact": true,
+    "old_triangles": 10576,
+    "corrected_triangles": 10576
+  }
+}

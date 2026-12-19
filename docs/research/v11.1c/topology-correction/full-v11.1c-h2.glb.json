@@ -1,0 +1,18 @@
+{
+  "file": "full-v11.1c-h2.glb",
+  "bytes": 150891832,
+  "sha256": "284da128cf46f7842628690bbad38d0c30ba16d059a5522b8c1396aaa353cf71",
+  "source": "full-v11.0f-h2-masonry.glb",
+  "sourceSHA256": "22e74d2044c3b74202282def46c62f0184ce4fcb30d16bbe0969b1b068c15307",
+  "retainedNodes": 1170,
+  "updatedNodes": [
+    "access_base_jadyakumbha",
+    "access_base_karnaka",
+    "access_base_pattika",
+    "access_base_antarapatra",
+    "access_base_kapotali",
+    "access_base_khura",
+    "access_base_kumbha",
+    "access_base_kalasa"
+  ]
+}
