@@ -256,7 +256,7 @@ async function verifyCatalogueContinuity() {
   }
   const docs = new URL('../docs/', import.meta.url);
   const ledgers = JSON.parse(await readFile(new URL('model-approval-ledgers.json', docs), 'utf8'));
-  const ledgerName = /^v\d+\.\d+[a-z]?-production-models\.sha256$/;
+  const ledgerName = /^v\d+\.\d+[a-z]?(?:-rc\.\d+)?-production-models\.sha256$/;
   if (!Array.isArray(ledgers) || !ledgers.length || new Set(ledgers).size !== ledgers.length ||
       ledgers.some(name => typeof name !== 'string' || !ledgerName.test(name))) {
     throw new Error('Invalid historical production model ledger inventory');

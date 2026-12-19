@@ -7,6 +7,10 @@ on:
         description: Include the approved web models and elevation hypotheses
         type: boolean
         default: false
+      rollback_v110f:
+        description: Restore the verified v11.0f viewer and model archives
+        type: boolean
+        default: false
       approved_model_archive_run:
         description: Optional Pages run ID containing the approved active GLBs
         type: string
@@ -34,6 +38,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
+          ref: ${{ inputs.rollback_v110f && 'e5abd4a25ba118a66fd7b225e5f0c54475107ffa' || github.sha }}
       - uses: actions/setup-node@v6
         with:
           node-version: 24
@@ -55,6 +60,10 @@ jobs:
           for h in h1 h2 h3; do
             cp viewer/generated/adaptive-lod/v10.9e-$h.glb viewer/generated/adaptive-lod/v11.0f-$h.glb
             cp geometry/verification/v11.0f/lod/v11.0f-$h.json viewer/generated/adaptive-lod/
+            if [[ -f geometry/verification/v11.1c-rc.1/lod/v11.1c-rc.1-$h.json ]]; then
+              cp viewer/generated/adaptive-lod/v10.9e-$h.glb viewer/generated/adaptive-lod/v11.1c-rc.1-$h.glb
+              cp geometry/verification/v11.1c-rc.1/lod/v11.1c-rc.1-$h.json viewer/generated/adaptive-lod/
+            fi
           done
           node scripts/verify-adaptive-lod-assets.mjs viewer/generated/adaptive-lod
       - name: Restore and verify the active approved web models
@@ -77,8 +86,14 @@ jobs:
           members=()
           while read -r digest path; do
             members+=("./$path")
-          done < "$checksums"
+          done < docs/v11.0f-production-models.sha256
           tar -xf "$archive/artifact.tar" -C viewer -- "${members[@]}"
+          if [[ -f docs/v11.1c-rc.1-production-models.sha256 ]]; then
+            gh release download v11.1c-rc.1 --pattern 'web-h*-carving.glb' --dir "$archive"
+            for h in h1 h2 h3; do
+              mv "$archive/web-$h-carving.glb" "viewer/generated/v11.1c-rc.1-$h.glb"
+            done
+          fi
           (cd viewer && sha256sum --check "$checksums")
           npm run build -- --mode reconstruction-lod
       - name: Verify exact compiled active GLBs
