@@ -79,7 +79,7 @@ try {
   };
   for (const [id,height] of versions) {
     console.log('Testing '+id);
-    const model = 'v11.0f-'+id;
+    const model = 'v11.1c-rc.1-'+id;
     if (id !== 'h1') await page.locator('#version').selectOption(model);
     await waitModel(page,model,height);
     await open(page,'display-panel');
@@ -144,9 +144,9 @@ try {
   }
 
   // Two independent failures. A later opt-in retries from the approved geometry.
-  await page.locator('#version').selectOption('v11.0f-h1');
-  await waitModel(page,'v11.0f-h1','82.49 m');
-  const primary = '**/adaptive-lod/v11.0f-h1.glb';
+  await page.locator('#version').selectOption('v11.1c-rc.1-h1');
+  await waitModel(page,'v11.1c-rc.1-h1','82.49 m');
+  const primary = '**/adaptive-lod/v11.1c-rc.1-h1.glb';
   const failures = [];
   for (const bad of [{status:503,body:'Unavailable'}, {status:200,body:'Corrupt GLB'}]) {
     await page.route(primary,route=>route.fulfill(bad),{times:1});
@@ -167,17 +167,17 @@ try {
   const held = new Promise(resolve=>{ release=resolve; });
   let started;
   const sawRequest = new Promise(resolve=>{ started=resolve; });
-  await page.route('**/adaptive-lod/v11.0f-h2.glb',async route => {
+  await page.route('**/adaptive-lod/v11.1c-rc.1-h2.glb',async route => {
     started();
     await held;
     await route.continue().catch(()=>{});
   },{times:1});
-  await page.locator('#version').selectOption('v11.0f-h2');
-  await waitModel(page,'v11.0f-h2','85.76 m');
+  await page.locator('#version').selectOption('v11.1c-rc.1-h2');
+  await waitModel(page,'v11.1c-rc.1-h2','85.76 m');
   await zoomOut(page);
   await Promise.race([sawRequest,new Promise((_,reject)=>setTimeout(()=>reject(new Error('H2 proxy was never requested.')),15000).unref())]);
-  await page.locator('#version').selectOption('v11.0f-h3');
-  await waitModel(page,'v11.0f-h3','96.29 m');
+  await page.locator('#version').selectOption('v11.1c-rc.1-h3');
+  await waitModel(page,'v11.1c-rc.1-h3','96.29 m');
   release();
   await zoomOut(page);
   await mode(page,'proxy');
@@ -254,7 +254,7 @@ try {
     };
   `});
   await noTimer.goto(url);
-  await waitModel(noTimer,'v11.0f-h1','82.49 m');
+  await waitModel(noTimer,'v11.1c-rc.1-h1','82.49 m');
   assert(await noTimer.evaluate(()=>window.lodGPU.gl.getExtension('EXT_disjoint_timer_query_webgl2')===null));
   await open(noTimer,'display-panel');
   await zoomOut(noTimer);

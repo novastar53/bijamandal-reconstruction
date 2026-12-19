@@ -22,7 +22,7 @@ function releaseModels([version, description]) {
   }));
 }
 
-export const activeModelCatalog = releases.slice(0, 3).flatMap(releaseModels);
+export const activeModelCatalog = releaseModels(['v11.1c-rc.1','conjectural centred carving on v10.9e architecture']).concat(releases.slice(0, 3).flatMap(releaseModels));
 export const hypotheses = releases.filter(([version]) => ['v10.2', 'v10.3'].includes(version)).flatMap(releaseModels);
 export const archivedModelCatalog = [
   ...releases.slice(3).flatMap(releaseModels),
@@ -30,7 +30,7 @@ export const archivedModelCatalog = [
   { id: 'v10.0', label: 'v10.0 baseline', bhumis: 7, targetHeightM: 82.49 },
 ];
 export const archiveReleases = archive.releases.toReversed();
-export const approvedChecksums = '../docs/v11.0f-production-models.sha256';
+export const approvedChecksums = '../docs/v11.1c-rc.1-production-models.sha256';
 export const defaultModel = activeModelCatalog[0].id;
 
 const archivedIds = new Set(archive.releases.flatMap(({ assets }) =>
