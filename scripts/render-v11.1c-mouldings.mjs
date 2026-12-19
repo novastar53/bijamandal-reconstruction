@@ -6,14 +6,15 @@ import {join,basename} from 'node:path';
 import {chromium} from '@playwright/test';
 import {createServer} from 'vite';
 
-const [archive,study,h]=process.argv.slice(2);
+const [archive,study,h,configFile]=process.argv.slice(2);
 assert(['h1','h2','h3'].includes(h));
-const views={
+const custom=configFile ? JSON.parse(await readFile(configFile)) : null;
+const views=custom?.views ?? {
   elevation:{eye:[0,46,184],focus:[0,46,0],orthographic:true},
   return:{eye:[16.5,7.8,17.1],focus:[10.6,5.8,11.1]},
   junction:{eye:[10.759,5.471,11.699],focus:[10.75783714,5.4705,11.65],closeUp:true},
 };
-const files={retained:'web-v11.0f-'+h+'-masonry.glb',jointed:'web-v11.1c-'+h+'.glb'};
+const files=custom?.files ?? {retained:'web-v11.0f-'+h+'-masonry.glb',jointed:'web-v11.1c-'+h+'.glb'};
 const models=new Map([[files.retained,join(archive,files.retained)],[files.jointed,join(study,files.jointed)]]);
 const config={views:Object.fromEntries(Object.entries(views).map(([key,pose])=>[key,{pose,files}]))};
 await mkdir('viewer/generated',{recursive:true});
