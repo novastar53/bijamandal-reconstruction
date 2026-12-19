@@ -1,5 +1,7 @@
 # v11.1c continuous moulding integration
 
+The six corrected review derivatives pass exact-coordinate topology checks after export. The [topology correction and checksum record](topology-correction/) documents the repaired meshes. The original integration checks and plates below document fb5450f.
+
 The v11.1b crop ends on plateaus. Its two accepted cuts do not establish the bearing footprints at the ends of the complete kumbha. The original kumbha station table has zero offset at both endpoints. At x = 10.175 m on the south face that puts both ends at radius 11.500000 m.
 
 Sections through the full v11.0f H1 GLB, 10 µm inside each adjacent band, give the following results. All radii are in metres.

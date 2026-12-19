@@ -1,0 +1,50 @@
+{
+  "jadyakumbha": {
+    "sections": 53,
+    "maximum_symmetric_difference_m2": 0.0001879529805768408,
+    "max_extra_area_beyond_1mm_m2": 0.0,
+    "max_missing_area_beyond_1mm_m2": 0.0
+  },
+  "karnaka": {
+    "sections": 61,
+    "maximum_symmetric_difference_m2": 0.0015782428703734431,
+    "max_extra_area_beyond_1mm_m2": 0.0,
+    "max_missing_area_beyond_1mm_m2": 0.0
+  },
+  "pattika": {
+    "sections": 59,
+    "maximum_symmetric_difference_m2": 0.0014996805612427146,
+    "max_extra_area_beyond_1mm_m2": 0.0,
+    "max_missing_area_beyond_1mm_m2": 0.0
+  },
+  "antarapatra": {
+    "sections": 33,
+    "maximum_symmetric_difference_m2": 0.00010407525923291406,
+    "max_extra_area_beyond_1mm_m2": 0.0,
+    "max_missing_area_beyond_1mm_m2": 0.0
+  },
+  "kapotali": {
+    "sections": 47,
+    "maximum_symmetric_difference_m2": 0.0003963712667450353,
+    "max_extra_area_beyond_1mm_m2": 0.0,
+    "max_missing_area_beyond_1mm_m2": 0.0
+  },
+  "khura": {
+    "sections": 69,
+    "maximum_symmetric_difference_m2": 0.0014134720450643108,
+    "max_extra_area_beyond_1mm_m2": 0.0,
+    "max_missing_area_beyond_1mm_m2": 0.0
+  },
+  "kumbha": {
+    "sections": 45,
+    "maximum_symmetric_difference_m2": 9.85394124817474e-05,
+    "max_extra_area_beyond_1mm_m2": 0.0,
+    "max_missing_area_beyond_1mm_m2": 0.0
+  },
+  "kalasa": {
+    "sections": 27,
+    "maximum_symmetric_difference_m2": 0.00011167370881856321,
+    "max_extra_area_beyond_1mm_m2": 0.0,
+    "max_missing_area_beyond_1mm_m2": 0.0
+  }
+}

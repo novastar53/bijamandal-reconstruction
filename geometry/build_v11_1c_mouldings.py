@@ -137,6 +137,41 @@ def ruled_strip(a,b,lo,hi):
     return mf.Manifold(mf.Mesh64(np.array(vertices),np.array(faces,dtype=np.uint64)))
 
 
+def finish_band(vertices, faces, name):
+    """Cancel residual internal loft caps at the precision used by the GLB."""
+    positions = np.asarray(vertices, dtype=np.float32)
+    unique, first, inverse = np.unique(positions, axis=0, return_index=True, return_inverse=True)
+    welded = inverse[faces]
+    _, face_groups, counts = np.unique(
+        np.sort(welded, axis=1), axis=0, return_inverse=True, return_counts=True,
+    )
+    duplicates = np.flatnonzero(counts[face_groups] > 1)
+    if not len(duplicates):
+        return trimesh.Trimesh(positions, faces, process=False)
+
+    if counts.max() != 2:
+        raise ValueError(f'{name}: expected pairs of coincident cap faces')
+    paired = duplicates[np.argsort(face_groups[duplicates])].reshape(-1, 2)
+    a, b, c = welded[paired].transpose(2, 0, 1)
+    winding = (a > b) ^ (a > c) ^ (b > c)
+    if np.any(winding[:, 0] == winding[:, 1]):
+        raise ValueError(f'{name}: coincident faces must have opposite winding')
+    elevations = unique[welded[paired[:, 0]], 2]
+    if (np.any(np.ptp(elevations, axis=1) != 0)
+            or elevations.min() <= positions[:, 2].min()
+            or elevations.max() >= positions[:, 2].max()):
+        raise ValueError(f'{name}: coincident faces must be on internal horizontal partitions')
+
+    # The face pairs enclose zero signed volume. Use the first occurrence of
+    # each exact point to keep the retained vertex order and triangle winding.
+    remaining = first[welded[counts[face_groups] == 1]]
+    surface = trimesh.Trimesh(positions, remaining, process=False)
+    surface.remove_unreferenced_vertices()
+    if not (surface.is_watertight and surface.is_winding_consistent and surface.volume > 0):
+        raise ValueError(f'{name}: cap removal must leave a closed, consistently wound solid')
+    return surface
+
+
 def band(name, table, layout, datum, sanctum):
     bottom,top=table[[0,-1],0]
     beds=np.array(layout['provisional_interior_beds_m'])
@@ -186,7 +221,7 @@ def band(name, table, layout, datum, sanctum):
         packed = total.to_mesh()
         clean = mf.Manifold(packed).with_precision(1e-8).remove_degenerates()
     mesh=clean.to_mesh()
-    return trimesh.Trimesh(mesh.vert_properties[:,:3],mesh.tri_verts,process=False)
+    return finish_band(mesh.vert_properties[:,:3],mesh.tri_verts,name)
 
 
 def main():

@@ -1,0 +1,173 @@
+{
+  "pairs_tested": 300,
+  "contacts": [
+    {
+      "band": "access_base_antarapatra",
+      "other": "access_stair_3",
+      "deployed_m3": 2.3562925231555436,
+      "candidate_m3": 2.3562925593567106
+    },
+    {
+      "band": "access_base_antarapatra",
+      "other": "access_stair_2",
+      "deployed_m3": 2.3562925231555405,
+      "candidate_m3": 2.356292559356711
+    },
+    {
+      "band": "access_base_antarapatra",
+      "other": "access_stair_1",
+      "deployed_m3": 2.3562925231555396,
+      "candidate_m3": 2.3562925593567092
+    },
+    {
+      "band": "access_base_antarapatra",
+      "other": "access_stair_0",
+      "deployed_m3": 2.3562925231555463,
+      "candidate_m3": 2.3562925593567154
+    },
+    {
+      "band": "access_base_jadyakumbha",
+      "other": "access_stair_3",
+      "deployed_m3": 7.836414655933124,
+      "candidate_m3": 7.836413549738116
+    },
+    {
+      "band": "access_base_jadyakumbha",
+      "other": "access_stair_2",
+      "deployed_m3": 7.83641465593313,
+      "candidate_m3": 7.836413549738117
+    },
+    {
+      "band": "access_base_jadyakumbha",
+      "other": "access_stair_1",
+      "deployed_m3": 7.836414655933124,
+      "candidate_m3": 7.836413547054261
+    },
+    {
+      "band": "access_base_jadyakumbha",
+      "other": "access_stair_0",
+      "deployed_m3": 7.836414655933134,
+      "candidate_m3": 7.836413547054265
+    },
+    {
+      "band": "access_base_jadyakumbha",
+      "other": "access_cheek_3",
+      "deployed_m3": 0.021351444940589763,
+      "candidate_m3": 0.021528486673094382
+    },
+    {
+      "band": "access_base_jadyakumbha",
+      "other": "access_cheek_2",
+      "deployed_m3": 0.021351444940589832,
+      "candidate_m3": 0.021528486673094354
+    },
+    {
+      "band": "access_base_jadyakumbha",
+      "other": "access_cheek_1",
+      "deployed_m3": 0.02135144494058977,
+      "candidate_m3": 0.021528484763416837
+    },
+    {
+      "band": "access_base_jadyakumbha",
+      "other": "access_cheek_0",
+      "deployed_m3": 0.021351444940590724,
+      "candidate_m3": 0.02152848476341783
+    },
+    {
+      "band": "access_base_kapotali",
+      "other": "access_stair_3",
+      "deployed_m3": 4.840984061595378,
+      "candidate_m3": 4.8409809591691335
+    },
+    {
+      "band": "access_base_kapotali",
+      "other": "access_stair_2",
+      "deployed_m3": 4.840984061595375,
+      "candidate_m3": 4.840980959169136
+    },
+    {
+      "band": "access_base_kapotali",
+      "other": "access_stair_1",
+      "deployed_m3": 4.8409840615953765,
+      "candidate_m3": 4.8409809591691335
+    },
+    {
+      "band": "access_base_kapotali",
+      "other": "access_stair_0",
+      "deployed_m3": 4.840984061595381,
+      "candidate_m3": 4.84098095916914
+    },
+    {
+      "band": "access_base_karnaka",
+      "other": "access_stair_3",
+      "deployed_m3": 6.767147951105,
+      "candidate_m3": 6.7668661815156055
+    },
+    {
+      "band": "access_base_karnaka",
+      "other": "access_stair_2",
+      "deployed_m3": 6.767147951104994,
+      "candidate_m3": 6.766867034841965
+    },
+    {
+      "band": "access_base_karnaka",
+      "other": "access_stair_1",
+      "deployed_m3": 6.7671479511050014,
+      "candidate_m3": 6.7668660244937024
+    },
+    {
+      "band": "access_base_karnaka",
+      "other": "access_stair_0",
+      "deployed_m3": 6.767147951105008,
+      "candidate_m3": 6.766866160010336
+    },
+    {
+      "band": "access_base_khura",
+      "other": "access_stair_3",
+      "deployed_m3": 5.1097731844554835,
+      "candidate_m3": 5.109652982762034
+    },
+    {
+      "band": "access_base_khura",
+      "other": "access_stair_2",
+      "deployed_m3": 5.109773184455471,
+      "candidate_m3": 5.109652976174926
+    },
+    {
+      "band": "access_base_khura",
+      "other": "access_stair_1",
+      "deployed_m3": 5.10977318445548,
+      "candidate_m3": 5.109652819458451
+    },
+    {
+      "band": "access_base_khura",
+      "other": "access_stair_0",
+      "deployed_m3": 5.109773184455483,
+      "candidate_m3": 5.109652831254579
+    },
+    {
+      "band": "access_base_pattika",
+      "other": "access_stair_3",
+      "deployed_m3": 6.3085668579535845,
+      "candidate_m3": 6.308531563207456
+    },
+    {
+      "band": "access_base_pattika",
+      "other": "access_stair_2",
+      "deployed_m3": 6.308566857953571,
+      "candidate_m3": 6.308531563207456
+    },
+    {
+      "band": "access_base_pattika",
+      "other": "access_stair_1",
+      "deployed_m3": 6.308566857953584,
+      "candidate_m3": 6.308531563207455
+    },
+    {
+      "band": "access_base_pattika",
+      "other": "access_stair_0",
+      "deployed_m3": 6.308566857953589,
+      "candidate_m3": 6.308531563207462
+    }
+  ]
+}
