@@ -10,7 +10,7 @@ The field is on the south-facing flank near the southeast return. The three cent
 
 ## Substrate and export checks
 
-The GLBs in the corrected-review directory had been regenerated since independent review. The reviewed full and web H1 files were reconstructed using the independent review's saved band arrays and the pinned parent exports. Both reconstructed files reproduced the independently recorded file SHA-256 values exactly. The generator checks these two hashes on every run. [Input and output hashes](exports.json)
+The carving generator uses the final full and web H1 substrates from revision `6e9ad90`. It verifies each file against the SHA-256 confirmed by the final independent review before editing any geometry. [Input and output hashes](exports.json)
 
 One plain triangle of the corrected kumbha receives the three recesses. The patch retains its entire triangular perimeter, and the nearest incision rim is 76.26 mm inside that perimeter. Every original vertex, all other oriented triangles of this band, and the remaining 1,177 mesh placements and their transforms are preserved. The modified field lies clear of the course joints, both bearing planes, the entrance and the returned corner.
 

@@ -10,8 +10,8 @@ import {ShapeUtils,Vector2,Vector3,Triangle} from 'three';
 import {digest,meshNodes,snapshot} from './glb-integration.mjs';
 
 const [source,output]=process.argv.slice(2);
-const hashes={full:'3c6f14d5bfce5a27ea19d4f6efc3f868c360a794bafacaafff904cd8d3889a39',
-  web:'07723eeaf0c342c71568a9caecda1f82bdb2a1cbabe754ec1d06a6d1ee532aba'};
+const hashes={full:'585a1a52e149544b0fd951d3e46e4e30222eec67dbb002a55f27e6609f9afb0e',
+  web:'32beccdbd6a7f9dfeabf78ce74ee7bbb5cb26608c8f71e6f8d52b947b52d0b95'};
 const sha=b=>createHash('sha256').update(b).digest('hex');
 await Promise.all([MeshoptEncoder.ready,MeshoptDecoder.ready]);
 const io=new NodeIO().registerExtensions([EXTMeshoptCompression]).registerDependencies({
