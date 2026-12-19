@@ -9,10 +9,10 @@ import {MeshoptDecoder,MeshoptEncoder} from 'meshoptimizer';
 import {ShapeUtils,Vector2,Vector3,Triangle} from 'three';
 import {digest,meshNodes,snapshot} from './glb-integration.mjs';
 
-const [source,output,placement="corner"]=process.argv.slice(2);
+const [source,output,placement="corner",h="h1"]=process.argv.slice(2);
 assert(['corner','centred'].includes(placement));
-const hashes={full:'585a1a52e149544b0fd951d3e46e4e30222eec67dbb002a55f27e6609f9afb0e',
-  web:'32beccdbd6a7f9dfeabf78ce74ee7bbb5cb26608c8f71e6f8d52b947b52d0b95'};
+assert(['h1','h2','h3'].includes(h));
+assert(h==='h1' || placement==='centred');
 const sha=b=>createHash('sha256').update(b).digest('hex');
 await Promise.all([MeshoptEncoder.ready,MeshoptDecoder.ready]);
 const io=new NodeIO().registerExtensions([EXTMeshoptCompression]).registerDependencies({
@@ -20,8 +20,11 @@ const io=new NodeIO().registerExtensions([EXTMeshoptCompression]).registerDepend
 const name='access_base_kumbha';
 const report=[];
 let expected;
-for(const [format,hash] of Object.entries(hashes)){
-  const bytes=await readFile(join(source,format+'-v11.1c-h1.glb'));
+for(const format of ['full','web']){
+  const fileName=format+'-v11.1c-'+h+'.glb';
+  const manifest=new URL('../docs/research/v11.1c/topology-correction/'+fileName+'.json',import.meta.url);
+  const {sha256:hash}=JSON.parse(await readFile(manifest));
+  const bytes=await readFile(join(source,fileName));
   assert.equal(sha(bytes),hash);
   const doc=await io.readBinary(bytes);
   const unchanged=snapshot(doc,new Set([name]));
@@ -42,7 +45,8 @@ for(const [format,hash] of Object.entries(hashes)){
   assert.equal(matches.length,1);
   const start=matches[0], host=indices.slice(start,start+3);
   const tri=new Triangle(...host.map(at)), normal=tri.getNormal(new Vector3());
-  const origin=corners[0], horizontal=new Vector3(1,0,0), vertical=normal.clone().cross(horizontal);
+  const origin=placement==='corner' ? corners[0] : at(host.find(i=>at(i).distanceTo(corners[0])<1e-7));
+  const horizontal=new Vector3(1,0,0), vertical=normal.clone().cross(horizontal);
   const uv=p=>new Vector2(p.x-origin.x,p.clone().sub(origin).dot(vertical));
   const boundary=[...host];
   let height=.17, centreX=10.78;
@@ -83,12 +87,17 @@ for(const [format,hash] of Object.entries(hashes)){
   for(let i=col.length;i<extended.length;i++)extended[i]=col[i%w];
   colors.setArray(extended);
   const target=digest(mesh);
+  if(h!=='h1'){
+    const approved=new URL('../docs/research/h1-carving/centred/exports.json',import.meta.url);
+    const [reference]=JSON.parse(await readFile(approved));
+    assert.equal(target,reference.meshDigest,'Propagated band differs from the accepted H1 mesh');
+  }
   expected??=target;assert.equal(target,expected);
   const encoded=await io.writeBinary(doc), decoded=await io.readBinary(encoded);
   const checked=meshNodes(decoded).find(n=>n.getName()===name);
   assert.equal(digest(checked.getMesh()),target);assert.deepEqual(checked.getWorldMatrix(),matrix);
   assert.deepEqual(snapshot(decoded,new Set([name])),unchanged);
-  const file=format+'-h1-carving.glb';
+  const file=format+'-'+h+'-carving.glb';
   await writeFile(join(output,file),encoded);
   report.push({file,sourceSHA256:hash,sha256:sha(encoded),bytes:encoded.length,unchangedPlacements:unchanged.size,
     removedFaces:matches.length,addedFaces:faces.length,addedVertices:vertices.length,meshDigest:target});
