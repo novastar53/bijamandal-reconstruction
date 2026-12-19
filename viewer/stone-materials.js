@@ -4,7 +4,7 @@ export const stonePresets = {
   clay: { label: 'Architectural clay' },
   basalt: {
     label: 'Black basalt',
-    note: 'Alternative visualisation. Basalt is not established for this reconstruction.',
+    note: 'Black basalt is present in the surviving architectural remains at Bijamaṇḍal.',
     surface: 'basalt', tile: .91, bump: .29, roughness: [.76, .91], variation: .075, sky: 1,
   },
   weathered: {
