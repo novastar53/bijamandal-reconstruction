@@ -1,0 +1,24 @@
+[
+  {
+    "file": "full-h1-carving.glb",
+    "sourceSHA256": "585a1a52e149544b0fd951d3e46e4e30222eec67dbb002a55f27e6609f9afb0e",
+    "sha256": "730d45544654c04e15e56327443f3692c882e0578e0dae8d69dd85352d1e9d77",
+    "bytes": 149527384,
+    "unchangedPlacements": 1177,
+    "removedFaces": 2,
+    "addedFaces": 32,
+    "addedVertices": 15,
+    "meshDigest": "dde343a562caf27785376d1e92d79c3ee46e58e698db48173d8db4b3687d99a1"
+  },
+  {
+    "file": "web-h1-carving.glb",
+    "sourceSHA256": "32beccdbd6a7f9dfeabf78ce74ee7bbb5cb26608c8f71e6f8d52b947b52d0b95",
+    "sha256": "e608beec719628a109d91a1c9e5509f09ef66611057957dcb19c1c1057c8703d",
+    "bytes": 54329720,
+    "unchangedPlacements": 1177,
+    "removedFaces": 2,
+    "addedFaces": 32,
+    "addedVertices": 15,
+    "meshDigest": "dde343a562caf27785376d1e92d79c3ee46e58e698db48173d8db4b3687d99a1"
+  }
+]

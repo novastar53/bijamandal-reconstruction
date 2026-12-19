@@ -1,0 +1,20 @@
+{
+  "left_right_below_above_mm": [
+    378.8318634033203,
+    378.83234094530826,
+    262.13134221548097,
+    262.131342215481
+  ],
+  "old_faces": 121564,
+  "new_faces": 121594,
+  "body_count": 4,
+  "depths_mm": [
+    7.999528658481314,
+    7.999528658481314,
+    7.999528658481314
+  ],
+  "removed_volume_cm3": 39.14423587048077,
+  "min_host_edge_margin_mm": 262.13134221548097,
+  "self_intersecting_faces": 0,
+  "welded_watertight": true
+}

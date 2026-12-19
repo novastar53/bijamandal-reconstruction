@@ -1,6 +1,23 @@
 # H1 south kumbha carving study
 
-**Review decision requested.** Do the spacing and depth of three incised lozenges suit a single kumbha course under diffuse and raking light? The motif and dimensions are a proposed modelling convention. Its use on the historical masonry is unverified.
+**Placement decision requested.** The motif, spacing and depth have passed review for this H1 study. The left panel shows the submitted arrangement and the right panel shows the centred alternative. Both use the same camera and lighting. The motif remains a proposed decorative convention with unverified historical placement.
+
+![Corner-weighted and centred H1 carving under raking light](centred/return-rake.webp)
+
+| Margin on the inclined stone face | Corner-weighted | Centred |
+| --- | ---: | ---: |
+| Left | 598 mm | 379 mm |
+| Right | 168 mm | 379 mm |
+| Below | 135 mm | 262 mm |
+| Above | 389 mm | 262 mm |
+
+The original placement draws the group toward the lower bed and the southeast return. The alternative centres the group between the beds and balances its side margins at motif mid-height, taking account of the sloping right edge. This moves the group 219 mm left and 127 mm up the inclined face. The generator retriangulates the two coplanar triangles spanning the field and preserves its outer boundary. The internal diagonal has no role in the design.
+
+Both full and web alternatives use the final verified substrate. Their carved meshes match after decoding and all 1,177 other placements are preserved. The centred patch covers the source field in projection. The exact-coordinate welded band is closed, consistently wound and free of duplicate, degenerate and self-intersecting faces. The reopened tip depths are 7.99953 mm. [Diffuse comparison](centred/return-diffuse.webp) · [Oblique raking comparison](centred/junction-rake.webp) · [Centred measurements](centred/geometry.json) · [Export hashes](centred/exports.json)
+
+To generate the alternative, pass `centred` as the third argument to the generator and use a separate output directory. The audit accepts `--centred` and reads the verified source from the output directory's `substrate/` path.
+
+## Original H1 study
 
 ![Matched south face under raking light](return-rake.webp)
 
