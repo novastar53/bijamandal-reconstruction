@@ -300,7 +300,7 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
   const clay = await canvas.screenshot();
   await expect(page.locator('#stone-daylight')).toBeHidden();
   await material.selectOption('basalt');
-  await expect(page.locator('#surface-note')).toHaveText('Alternative visualisation. Basalt is not established for this reconstruction.', { timeout: 30_000 });
+  await expect(page.locator('#surface-note')).toHaveText('Black basalt is present in the surviving architectural remains at Bijamaṇḍal.', { timeout: 30_000 });
   expect((await canvas.screenshot()).equals(clay)).toBe(false);
   await material.selectOption('weathered');
   await expect(page.locator('#surface-note')).toHaveText('Colour and patina informed by photographs of the Bijamaṇḍal remains.', { timeout: 30_000 });
@@ -337,7 +337,7 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
   await expect(page.getByRole('checkbox', { name: 'Mahānāsī', exact: true })).not.toBeChecked();
   expect(glbs).toHaveLength(1);
   await material.selectOption('basalt');
-  await expect(page.locator('#surface-note')).toHaveText('Alternative visualisation. Basalt is not established for this reconstruction.');
+  await expect(page.locator('#surface-note')).toHaveText('Black basalt is present in the surviving architectural remains at Bijamaṇḍal.');
   await page.getByLabel('Model version').selectOption('v10.8d-h1');
   await expect(page.locator('#status')).toBeEmpty();
   await expect(material).toHaveValue('basalt');
@@ -373,7 +373,7 @@ test('stone release shares lazy maps across rapid surface changes and repeated m
     await material.selectOption('fresh');
     await expect(page.locator('#surface-note')).toContainText('Loading stone maps');
     await material.selectOption('basalt');
-    await expect(page.locator('#surface-note')).toContainText('Alternative visualisation');
+    await expect(page.locator('#surface-note')).toContainText('Black basalt is present');
     await expect(quality).toHaveValue('standard');
     const freshResponse = page.waitForResponse(/fresh-albedo-.*\.webp$/);
     releaseFresh();
@@ -438,7 +438,7 @@ test('stone release recovers from texture errors and supports unavailable floati
   const fallback = page.waitForResponse(/basalt-albedo-.*\.webp$/);
   await material.selectOption('basalt');
   expect((await fallback).ok()).toBe(true);
-  await expect(page.locator('#surface-note')).toContainText('Alternative visualisation');
+  await expect(page.locator('#surface-note')).toContainText('Black basalt is present');
   await expect(page.locator('#stone-occlusion-note')).toBeVisible();
   await page.getByLabel('Rendering quality').selectOption('high');
   await expect(page.getByRole('checkbox', { name: 'Ambient occlusion' })).toBeDisabled();

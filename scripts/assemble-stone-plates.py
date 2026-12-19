@@ -10,7 +10,7 @@ CAPTURES = ROOT / "viewer/generated/stone-material-study/captures"
 FIGURES = ROOT / "docs/figures"
 
 PRESETS = [("clay", "Architectural clay", ""),
-           ("basalt", "Black basalt", "Alternative visualisation"),
+           ("basalt", "Black basalt", "Surviving architectural stone"),
            ("weathered", "Weathered dark sandstone", "Appearance guided by site photographs"),
            ("fresh", "Freshly carved sandstone", "")]
 

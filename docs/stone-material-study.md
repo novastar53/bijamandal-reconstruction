@@ -5,7 +5,7 @@ This branch adds four selectable surface treatments to the Three.js viewer. The 
 | Preset | Appearance |
 | --- | --- |
 | Architectural clay | Original GLB shading and the existing uniform-colour option. |
-| Black basalt | Fine-grained matte charcoal stone. This is an **alternative visualisation**. |
+| Black basalt | Fine-grained matte charcoal stone. Black basalt is present in the surviving architectural remains at Bijamaṇḍal. |
 | Weathered dark sandstone | Muted brown and grey mineral variation and restrained patina, graded with reference to photographs of the remains. |
 | Freshly carved sandstone | Warmer buff stone with quieter colour variation and a shallower surface normal effect. |
 
@@ -56,7 +56,7 @@ The asset-free build and the local build with all 14 catalogue entries passed. B
 
 ### Material and close-range scale
 
-The basalt grade is darker and closer to neutral, with stronger fine mineral grain, reduced broad mottling and a matte roughness range of 0.76–0.91. It remains an alternative visualisation. Weathered dark sandstone retains the accepted colour, variation, normal strength and 1.36 m tile. Fresh sandstone uses a slightly tighter tile, a shallow increase in fine surface relief, and lower sky and bounce contribution so that direct light reveals the carved edges. The original clay retains its original lighting and is the opening view.
+The basalt grade is darker and closer to neutral, with stronger fine mineral grain, reduced broad mottling and a matte roughness range of 0.76–0.91. Weathered dark sandstone retains the accepted colour, variation, normal strength and 1.36 m tile. Fresh sandstone uses a slightly tighter tile, a shallow increase in fine surface relief, and lower sky and bounce contribution so that direct light reveals the carved edges. The original clay retains its original lighting and is the opening view.
 
 The close-range scale trial compared tile lengths of 0.55×, 1× and 1.70× under identical diffuse light at the same cardinal jāla. The selected tile lengths are 0.91 m for basalt, 1.36 m for weathered sandstone and 0.80 m for fresh sandstone. Tile length measures the map footprint, which contains many grain features. Hardy's photographs of surviving Bijamaṇḍal carving show granular or pitted faces at a much smaller scale than the raised scrolls, with broad differences between sunlit planes and recesses. The larger visual breaks in those photographs also include edge loss and weathering. The coarse trial brought broad mottling too close to the scale of the ornament, while the fine trial made long runs read more uniformly. The selected grades keep band edges and recessed fields legible and leave structural and weathering damage out of the surface maps. The prints provide a visual reference for relative scale, texture and lighting. The tiles, roughness and normal strength remain study parameters. [Hardy, Figures 34 and 48](https://orca.cardiff.ac.uk/id/eprint/2155/) · [NMA site photographs, Annexure V](https://www.nma.gov.in/showfile.php?lang=2&level=2&lid=1875&ls_id=1533&nma_type=0#page=52)
 
