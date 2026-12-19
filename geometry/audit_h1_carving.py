@@ -19,9 +19,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("study", type=Path)
     parser.add_argument("--centred", action="store_true")
+    parser.add_argument("--hypothesis", choices=["h1","h2","h3"], default="h1")
     args = parser.parse_args()
-    old = load(args.study / "substrate/full-v11.1c-h1.glb")
-    new = load(args.study / "full-h1-carving.glb")
+    old = load(args.study / f"substrate/full-v11.1c-{args.hypothesis}.glb")
+    new = load(args.study / f"full-{args.hypothesis}-carving.glb")
     assert np.array_equal(new.vertices[:len(old.vertices)], old.vertices)
     # Canonicalize cyclic permutations while preserving winding.
     def faces(m):

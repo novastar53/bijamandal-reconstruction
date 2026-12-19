@@ -1,0 +1,47 @@
+{
+  "files": {
+    "retained": "web-v11.1c-h3.glb",
+    "jointed": "web-h3-carving.glb"
+  },
+  "views": {
+    "elevation": {
+      "eye": [
+        0,
+        46,
+        184
+      ],
+      "focus": [
+        0,
+        46,
+        0
+      ],
+      "orthographic": true
+    },
+    "return": {
+      "eye": [
+        10.56,
+        6.24,
+        13.0
+      ],
+      "focus": [
+        10.56,
+        6.24,
+        11.26
+      ],
+      "closeUp": true
+    },
+    "junction": {
+      "eye": [
+        11.15,
+        6.49,
+        13.32
+      ],
+      "focus": [
+        10.56,
+        6.24,
+        11.26
+      ],
+      "closeUp": true
+    }
+  }
+}
