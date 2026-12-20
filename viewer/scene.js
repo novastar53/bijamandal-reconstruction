@@ -92,15 +92,17 @@ function architectureGroups(source, study = false) {
   return { root, groups };
 }
 
-export function createStage(canvas, onFrame, { preferCompressed = true, profileFrame, geometryLOD } = {}) {
+export function createStage(canvas, onFrame, { preferCompressed = true, profileFrame, geometryLOD, shaderStudy = 'reference' } = {}) {
   const renderer = new THREE.WebGLRenderer({
     canvas, alpha: true, antialias: true, logarithmicDepthBuffer: true,
   });
   renderer.localClippingEnabled = true;
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
+  const nativeRatio = Math.min(window.devicePixelRatio, 1.5);
+  let studyRatio = 1;
+  renderer.setPixelRatio(nativeRatio);
   const occlusion = createStoneOcclusion(renderer);
   // Filtering the HDR sky requires the same float colour target as occlusion.
-  const stoneLibrary = createStoneLibrary(renderer, { preferCompressed, useEnvironment: Boolean(occlusion) });
+  const stoneLibrary = createStoneLibrary(renderer, { preferCompressed, useEnvironment: Boolean(occlusion), shaderStudy });
   const scene = new THREE.Scene();
   const perspective = new THREE.PerspectiveCamera(fov, 1, 0.05, 1000);
   const orthographic = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.05, 1000);
@@ -347,6 +349,13 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   return {
     controls,
     invalidate,
+    setStudyResolution(factor) {
+      if (!(factor >= .5 && factor <= 1)) throw new RangeError('Study scale must be .5–1');
+      if (studyRatio === factor) return;
+      studyRatio = factor;
+      renderer.setPixelRatio(nativeRatio * factor);
+      resize();
+    },
     setModel,
     setView,
     setOrthographic,

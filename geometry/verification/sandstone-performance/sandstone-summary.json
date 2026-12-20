@@ -1,0 +1,381 @@
+{
+  "sourceSHA256": "3c8e35e063466b1036f86bc5bc013ed65f80b5137cf3fd472c2972e3ce05995e",
+  "browser": "159.0.8154.59",
+  "adapter": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3 Pro, Unspecified Version)",
+  "tests": [
+    {
+      "camera": "overview",
+      "material": "weathered",
+      "shader": "reference",
+      "median_gpu_ms": 18.127458,
+      "p95_gpu_ms": 22.31855335,
+      "p99_gpu_ms": 24.23670525,
+      "queries": 32,
+      "draw_calls": 232,
+      "triangles": 23623886
+    },
+    {
+      "camera": "overview",
+      "material": "weathered",
+      "shader": "albedoOnly",
+      "median_gpu_ms": 14.166958000000001,
+      "p95_gpu_ms": 17.410475,
+      "p99_gpu_ms": 18.34022625,
+      "queries": 32,
+      "draw_calls": 232,
+      "triangles": 23623886
+    },
+    {
+      "camera": "overview",
+      "material": "weathered",
+      "shader": "axisBudget",
+      "median_gpu_ms": 18.281791,
+      "p95_gpu_ms": 21.4040952,
+      "p99_gpu_ms": 23.007510250000003,
+      "queries": 32,
+      "draw_calls": 232,
+      "triangles": 23623886
+    },
+    {
+      "camera": "overview",
+      "material": "fresh",
+      "shader": "reference",
+      "median_gpu_ms": 15.8270625,
+      "p95_gpu_ms": 18.30042455,
+      "p99_gpu_ms": 18.87452219,
+      "queries": 32,
+      "draw_calls": 232,
+      "triangles": 23623886
+    },
+    {
+      "camera": "overview",
+      "material": "fresh",
+      "shader": "albedoOnly",
+      "median_gpu_ms": 14.137624500000001,
+      "p95_gpu_ms": 16.7349122,
+      "p99_gpu_ms": 18.402813960000003,
+      "queries": 32,
+      "draw_calls": 232,
+      "triangles": 23623886
+    },
+    {
+      "camera": "overview",
+      "material": "fresh",
+      "shader": "axisBudget",
+      "median_gpu_ms": 16.2893745,
+      "p95_gpu_ms": 18.2284433,
+      "p99_gpu_ms": 18.880749690000002,
+      "queries": 32,
+      "draw_calls": 232,
+      "triangles": 23623886
+    },
+    {
+      "camera": "close",
+      "material": "weathered",
+      "shader": "reference",
+      "median_gpu_ms": 73.690687,
+      "p95_gpu_ms": 79.7854785,
+      "p99_gpu_ms": 81.40761327,
+      "queries": 32,
+      "draw_calls": 196,
+      "triangles": 17949002
+    },
+    {
+      "camera": "close",
+      "material": "weathered",
+      "shader": "albedoOnly",
+      "median_gpu_ms": 50.812582500000005,
+      "p95_gpu_ms": 54.69123695,
+      "p99_gpu_ms": 56.12006,
+      "queries": 32,
+      "draw_calls": 196,
+      "triangles": 17949002
+    },
+    {
+      "camera": "close",
+      "material": "weathered",
+      "shader": "axisBudget",
+      "median_gpu_ms": 64.965937,
+      "p95_gpu_ms": 69.7263288,
+      "p99_gpu_ms": 70.60482079,
+      "queries": 32,
+      "draw_calls": 196,
+      "triangles": 17949002
+    },
+    {
+      "camera": "close",
+      "material": "fresh",
+      "shader": "reference",
+      "median_gpu_ms": 77.8313745,
+      "p95_gpu_ms": 87.39019329999999,
+      "p99_gpu_ms": 88.79963094,
+      "queries": 32,
+      "draw_calls": 196,
+      "triangles": 17949002
+    },
+    {
+      "camera": "close",
+      "material": "fresh",
+      "shader": "albedoOnly",
+      "median_gpu_ms": 54.4247285,
+      "p95_gpu_ms": 58.82948925,
+      "p99_gpu_ms": 59.570325270000005,
+      "queries": 32,
+      "draw_calls": 196,
+      "triangles": 17949002
+    },
+    {
+      "camera": "close",
+      "material": "fresh",
+      "shader": "axisBudget",
+      "median_gpu_ms": 65.52920750000001,
+      "p95_gpu_ms": 69.68636845,
+      "p99_gpu_ms": 70.06328748,
+      "queries": 32,
+      "draw_calls": 196,
+      "triangles": 17949002
+    },
+    {
+      "camera": "cardinal",
+      "material": "weathered",
+      "shader": "reference",
+      "median_gpu_ms": 16.3022705,
+      "p95_gpu_ms": 17.830983,
+      "p99_gpu_ms": 17.920303790000002,
+      "queries": 32,
+      "draw_calls": 198,
+      "triangles": 19654138
+    },
+    {
+      "camera": "cardinal",
+      "material": "weathered",
+      "shader": "albedoOnly",
+      "median_gpu_ms": 14.3583115,
+      "p95_gpu_ms": 15.68478025,
+      "p99_gpu_ms": 16.422789690000002,
+      "queries": 32,
+      "draw_calls": 198,
+      "triangles": 19654138
+    },
+    {
+      "camera": "cardinal",
+      "material": "weathered",
+      "shader": "axisBudget",
+      "median_gpu_ms": 17.2806455,
+      "p95_gpu_ms": 19.2709891,
+      "p99_gpu_ms": 19.5428335,
+      "queries": 32,
+      "draw_calls": 198,
+      "triangles": 19654138
+    },
+    {
+      "camera": "cardinal",
+      "material": "fresh",
+      "shader": "reference",
+      "median_gpu_ms": 16.481499499999998,
+      "p95_gpu_ms": 22.61495815,
+      "p99_gpu_ms": 23.59882454,
+      "queries": 32,
+      "draw_calls": 198,
+      "triangles": 19654138
+    },
+    {
+      "camera": "cardinal",
+      "material": "fresh",
+      "shader": "albedoOnly",
+      "median_gpu_ms": 14.3673535,
+      "p95_gpu_ms": 15.712330249999999,
+      "p99_gpu_ms": 17.065390250000004,
+      "queries": 32,
+      "draw_calls": 198,
+      "triangles": 19654138
+    },
+    {
+      "camera": "cardinal",
+      "material": "fresh",
+      "shader": "axisBudget",
+      "median_gpu_ms": 18.6346665,
+      "p95_gpu_ms": 25.3506,
+      "p99_gpu_ms": 26.42367329,
+      "queries": 32,
+      "draw_calls": 198,
+      "triangles": 19654138
+    }
+  ],
+  "image_comparisons": [
+    {
+      "camera": "close",
+      "material": "weathered",
+      "shader": "albedoOnly",
+      "mean_absolute_foreground_rgb": 1.6477908361022138,
+      "p95_absolute_foreground_rgb": 5.0,
+      "foreground_pixels_changing_by_more_than_8": 5829,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "close",
+      "material": "weathered",
+      "shader": "axisBudget",
+      "mean_absolute_foreground_rgb": 0.052777771132996365,
+      "p95_absolute_foreground_rgb": 1.0,
+      "foreground_pixels_changing_by_more_than_8": 0,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "cardinal",
+      "material": "weathered",
+      "shader": "albedoOnly",
+      "mean_absolute_foreground_rgb": 1.7474706248131264,
+      "p95_absolute_foreground_rgb": 5.0,
+      "foreground_pixels_changing_by_more_than_8": 1522,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "cardinal",
+      "material": "weathered",
+      "shader": "axisBudget",
+      "mean_absolute_foreground_rgb": 0.05999440436029463,
+      "p95_absolute_foreground_rgb": 1.0,
+      "foreground_pixels_changing_by_more_than_8": 0,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "overview",
+      "material": "weathered",
+      "shader": "albedoOnly",
+      "mean_absolute_foreground_rgb": 1.6357721317063645,
+      "p95_absolute_foreground_rgb": 4.0,
+      "foreground_pixels_changing_by_more_than_8": 229,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "overview",
+      "material": "weathered",
+      "shader": "axisBudget",
+      "mean_absolute_foreground_rgb": 0.06691554390598266,
+      "p95_absolute_foreground_rgb": 1.0,
+      "foreground_pixels_changing_by_more_than_8": 0,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "close",
+      "material": "fresh",
+      "shader": "albedoOnly",
+      "mean_absolute_foreground_rgb": 0.9008987997132644,
+      "p95_absolute_foreground_rgb": 3.0,
+      "foreground_pixels_changing_by_more_than_8": 2274,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "close",
+      "material": "fresh",
+      "shader": "axisBudget",
+      "mean_absolute_foreground_rgb": 0.009964381313705181,
+      "p95_absolute_foreground_rgb": 0.0,
+      "foreground_pixels_changing_by_more_than_8": 0,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "cardinal",
+      "material": "fresh",
+      "shader": "albedoOnly",
+      "mean_absolute_foreground_rgb": 0.9652463119123329,
+      "p95_absolute_foreground_rgb": 3.0,
+      "foreground_pixels_changing_by_more_than_8": 190,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "cardinal",
+      "material": "fresh",
+      "shader": "axisBudget",
+      "mean_absolute_foreground_rgb": 0.015092085936112859,
+      "p95_absolute_foreground_rgb": 0.0,
+      "foreground_pixels_changing_by_more_than_8": 0,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "overview",
+      "material": "fresh",
+      "shader": "albedoOnly",
+      "mean_absolute_foreground_rgb": 0.871632959024613,
+      "p95_absolute_foreground_rgb": 3.0,
+      "foreground_pixels_changing_by_more_than_8": 63,
+      "changed_silhouette_mask_pixels": 0
+    },
+    {
+      "camera": "overview",
+      "material": "fresh",
+      "shader": "axisBudget",
+      "mean_absolute_foreground_rgb": 0.00730745936715019,
+      "p95_absolute_foreground_rgb": 0.0,
+      "foreground_pixels_changing_by_more_than_8": 0,
+      "changed_silhouette_mask_pixels": 0
+    }
+  ],
+  "adaptive_orbit": [
+    {
+      "ratio": 1,
+      "next": 0.82,
+      "buffer": [
+        1280,
+        820
+      ],
+      "median_gpu_ms": 76.558624
+    },
+    {
+      "ratio": 0.82,
+      "next": 0.67,
+      "buffer": [
+        1049,
+        672
+      ],
+      "median_gpu_ms": 57.125249
+    },
+    {
+      "ratio": 0.67,
+      "next": 0.5,
+      "buffer": [
+        857,
+        549
+      ],
+      "median_gpu_ms": 38.049624
+    },
+    {
+      "ratio": 0.5,
+      "next": 0.5,
+      "buffer": [
+        640,
+        410
+      ],
+      "median_gpu_ms": 17.299875
+    },
+    {
+      "ratio": 0.5,
+      "next": 0.5,
+      "buffer": [
+        640,
+        410
+      ],
+      "median_gpu_ms": 18.043833
+    }
+  ],
+  "settled_full_resolution_image_identical": true,
+  "fixed_reduced_resolution": [
+    {
+      "ratio": 0.67,
+      "median_gpu_ms": 37.718228499999995,
+      "buffer": [
+        857,
+        549
+      ]
+    },
+    {
+      "ratio": 0.5,
+      "median_gpu_ms": 16.633333,
+      "buffer": [
+        640,
+        410
+      ]
+    }
+  ]
+}
