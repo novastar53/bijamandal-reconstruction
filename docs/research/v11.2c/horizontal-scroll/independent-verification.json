@@ -1,0 +1,33 @@
+{
+  "sha256": "bf0cfd9f7df92007f782c1e37b2f2545fdc344e95c13d9727d51109a7c632a7b",
+  "closed": true,
+  "consistent": true,
+  "positive": true,
+  "bodies": 1,
+  "triangles": 1326880,
+  "degenerate": 0,
+  "bounds_mm": [
+    [
+      -375.0,
+      -54.999999701976776,
+      -4.000000189989805
+    ],
+    [
+      375.0,
+      54.999999701976776,
+      6.439223885536194
+    ]
+  ],
+  "peak_mm": 6.439223885536194,
+  "step_mm": 0.49999915063381195,
+  "pitch_mm": 125.0,
+  "repeat_mm": 250.0,
+  "mirrored_half_period_max_mm": 0.0,
+  "end_profile_delta_mm": 0.0,
+  "cap_triangles_at_seams": [
+    440,
+    0,
+    0,
+    440
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "triangles": 1326880,
+  "bodies": 1,
+  "closed": true,
+  "winding": true,
+  "positive_volume": true,
+  "max_trial_relief_mm": 6.439224076999947,
+  "pitch_mm": 125,
+  "repeat_mm": 250,
+  "length_mm": 750,
+  "height_mm": 110,
+  "end_profile_delta_mm": 0.0
+}

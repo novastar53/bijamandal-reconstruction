@@ -1,0 +1,10 @@
+{
+  "vertices": 109497,
+  "faces": 218990,
+  "watertight": true,
+  "consistent_winding": true,
+  "positive_volume": true,
+  "bodies": 1,
+  "degenerate": 0,
+  "duplicate": 0
+}

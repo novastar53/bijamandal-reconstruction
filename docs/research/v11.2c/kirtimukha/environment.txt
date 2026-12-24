@@ -1,0 +1,5 @@
+3.13.1 (main, Dec  3 2024, 17:59:52) [Clang 16.0.0 (clang-1600.0.26.4)]
+numpy 2.3.5
+scipy 1.17.0
+PIL 12.3.0
+trimesh 4.11.1
