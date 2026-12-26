@@ -1,21 +1,20 @@
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 import { verifiedLODAssets } from './scripts/verify-adaptive-lod-assets.mjs';
-import { activeModelCatalog, archivedModelCatalog } from './viewer/model-catalog.js';
+import { catalogFor } from './viewer/model-catalog.js';
 
 export default defineConfig(({ command, mode }) => {
-  const archiveReview = mode === 'review';
-  const adaptiveLOD = mode === 'lod-review' || mode === 'reconstruction-lod';
-  const includeModels = mode === 'reconstruction' || archiveReview || adaptiveLOD;
-  const modelCatalog = archiveReview ? [...activeModelCatalog, ...archivedModelCatalog] : activeModelCatalog;
+  const adaptiveLOD = ['lod-review', 'reconstruction-lod', 'revised-k-comparison'].includes(mode);
+  const includeModels = ['reconstruction', 'review', 'revised-k'].includes(mode) || adaptiveLOD;
+  const modelCatalog = catalogFor(mode);
   return {
     root: fileURLToPath(new URL('./viewer/', import.meta.url)),
     base: './',
     publicDir: false,
     define: {
       __MODEL_BUNDLE__: command === 'serve' || includeModels,
-      __ARCHIVE_REVIEW__: archiveReview,
       __ADAPTIVE_LOD__: adaptiveLOD,
     },
     build: {
@@ -34,9 +33,12 @@ export default defineConfig(({ command, mode }) => {
           }
         }
         if (!includeModels) return;
-        for (const { id } of modelCatalog) {
-          const fileName = `generated/${id}.glb`;
+        for (const { id, path, sha256 } of modelCatalog) {
+          const fileName = path ?? `generated/${id}.glb`;
           const source = await readFile(new URL(`./viewer/${fileName}`, import.meta.url));
+          if (sha256 && createHash('sha256').update(source).digest('hex') !== sha256) {
+            throw new Error(`Review model checksum mismatch at ${fileName}.`);
+          }
           if (source.toString('ascii', 0, 4) !== 'glTF') {
             throw new Error(`Invalid GLB at ${fileName}. Prepare the GLBs before building the viewer.`);
           }

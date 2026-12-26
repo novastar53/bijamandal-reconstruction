@@ -1,0 +1,47 @@
+{
+  "tag": "revised-k-portals-rc.1",
+  "status": "Conjectural architectural study for review",
+  "authority": "v10.9e",
+  "units": "m",
+  "stairSpanM": 71.5,
+  "pavingM": 5.14,
+  "sillRiseM": 0.2625,
+  "entrances": ["south", "east", "north", "west"],
+  "stonesPerEntrance": 27,
+  "upperThroughStonesPerEntrance": 5,
+  "models": [
+    {
+      "id": "revised-k-h1",
+      "file": "H1.glb",
+      "label": "H1 · Seven bhūmis",
+      "bhumis": 7,
+      "targetHeightM": 82.49,
+      "triangles": 2713882,
+      "placements": 352,
+      "bytes": 38457948,
+      "sha256": "ddab3cc49313e8df188a5fa3d9da729917ca39f076ebbf704dab2f8b58613636"
+    },
+    {
+      "id": "revised-k-h2",
+      "file": "H2.glb",
+      "label": "H2 · Seven bhūmis",
+      "bhumis": 7,
+      "targetHeightM": 85.758,
+      "triangles": 2711912,
+      "placements": 352,
+      "bytes": 38422516,
+      "sha256": "eddce64e61716c85b7c6ba940332267512778dac6c170934e520999dbf2b0db1"
+    },
+    {
+      "id": "revised-k-h3",
+      "file": "H3.glb",
+      "label": "H3 · Nine bhūmis",
+      "bhumis": 9,
+      "targetHeightM": 96.29,
+      "triangles": 2930380,
+      "placements": 354,
+      "bytes": 42356504,
+      "sha256": "549a033a68183cb4189aa757fcfbb8eb83f4d96aa1527571b7a49e464b77922c"
+    }
+  ]
+}
