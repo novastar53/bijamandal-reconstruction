@@ -49,6 +49,7 @@
           <select id="version"></select>
         </div>
       </div>
+      <p class="evidence" id="k-note" hidden>Conjectural study · v10.9e remains the architectural baseline.</p>
       <details id="model-archive">
         <summary>Archived models</summary>
         <p>Download an archived model and open it with <strong>Open local GLB</strong>.</p>
@@ -57,8 +58,8 @@
       </details>
       <dl class="metrics" id="metrics" hidden>
         <div><dt>Model height</dt><dd id="height"></dd></div>
-        <div data-canonical><dt>Platform</dt><dd>51 m</dd></div>
-        <div data-canonical><dt>Threshold</dt><dd>5.14 m</dd></div>
+        <div data-canonical><dt id="platform-label">Platform</dt><dd id="platform-size">51 m</dd></div>
+        <div data-canonical><dt id="paving-label">Threshold</dt><dd>5.14 m</dd></div>
         <div data-canonical><dt>Bhūmis</dt><dd id="bhumi-count"></dd></div>
       </dl>
       <div id="comparison-options" hidden>
@@ -67,6 +68,16 @@
           <div><dt>Diminution</dt><dd id="diminution"></dd></div>
           <div><dt>Vedī height</dt><dd id="vedi-units"></dd></div>
         </dl>
+      </div>
+      <div id="k-entrances" hidden>
+        <div class="toolbar" role="group" aria-label="Inspect an entrance">
+          <button type="button" data-view="south">South</button>
+          <button type="button" data-view="east">East</button>
+          <button type="button" data-view="north">North</button>
+          <button type="button" data-view="west">West</button>
+        </div>
+        <label class="toggle"><input type="checkbox" id="k-highlight"> Highlight five upper stones</label>
+        <p class="evidence">Four portals · 262.5 mm raised sill</p>
       </div>
       <details id="section-panel" hidden open>
         <summary>Cross-section</summary>

@@ -4,6 +4,10 @@ A procedural, comparative reconstruction of the lost Paramāra-period shrine at 
 
 ![v10.0 archival preview](viewer/poster.png)
 
+## Revised K review
+
+[Open the three-hypothesis viewer study](docs/revised-k/) for the revised jagatī, four entrances and five-block upper course. The review builds are separate from the live catalogue.
+
 ## Run the viewer
 
 Use Node.js 22.12 or later, Python 3.12 or 3.13, and Git LFS. From the repository root:

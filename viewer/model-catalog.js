@@ -1,4 +1,5 @@
 import study from '../geometry/bijamandal_v10_2_hypotheses.json' with { type: 'json' };
+import revisedK from '../docs/revised-k/manifest.json' with { type: 'json' };
 import archive from './model-archive.json' with { type: 'json' };
 
 // Add each approved architectural release at the top. The older releases stay
@@ -32,6 +33,20 @@ export const archivedModelCatalog = [
 export const archiveReleases = archive.releases.toReversed();
 export const approvedChecksums = '../docs/v11.1c-rc.1-production-models.sha256';
 export const defaultModel = activeModelCatalog[0].id;
+
+// Keep the review hypotheses out of the approved archive and the default Pages build.
+export const revisedKCatalog = revisedK.models.map(model => ({
+  ...model,
+  group: 'Revised K · conjectural portals',
+  path: 'generated/revised-k/' + model.file,
+}));
+
+export function catalogFor(mode) {
+  if (mode === 'revised-k') return revisedKCatalog;
+  if (mode === 'revised-k-comparison') return [...revisedKCatalog, ...activeModelCatalog];
+  if (mode === 'review') return [...activeModelCatalog, ...archivedModelCatalog];
+  return activeModelCatalog;
+}
 
 const archivedIds = new Set(archive.releases.flatMap(({ assets }) =>
   assets.map(({ url }) => new URL(url).pathname.split('/').at(-1).replace(/\.glb$/, ''))));

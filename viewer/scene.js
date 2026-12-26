@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { entranceDirections, revisedKLayer } from './revised-k.js';
 import { layerOf } from './architecture.js';
 import { createStoneLibrary } from './stone-materials.js';
 import { createStoneOcclusion, daylight, placeSun } from './stone-lighting.js';
@@ -30,7 +31,7 @@ export function disposeScene(root) {
   for (const resource of [...geometries, ...materials, ...textures]) resource.dispose();
 }
 
-function architectureGroups(source, study = false) {
+function architectureGroups(source, study, revisedK) {
   const root = new THREE.Group();
   const groups = new Map();
   const repeats = new Map();
@@ -41,7 +42,7 @@ function architectureGroups(source, study = false) {
   source.traverseVisible((mesh) => {
     if (!mesh.isMesh && !mesh.isLine && !mesh.isPoints) return;
     const name = study ? mesh.userData.studyNodeName ?? mesh.name : mesh.name;
-    const key = layerOf(mesh.name);
+    const key = revisedK ? revisedKLayer(mesh.userData.studyNodeName) : layerOf(mesh.name);
     if (!groups.has(key)) {
       const group = new THREE.Group();
       group.name = key;
@@ -84,12 +85,16 @@ function architectureGroups(source, study = false) {
     } else {
       const instances = new THREE.InstancedMesh(mesh.geometry, mesh.material, matrices.length);
       matrices.forEach((matrix, index) => instances.setMatrixAt(index, matrix));
+      if (group.name === 'through') {
+        // Each of the five blocks has four quarter-turned instances.
+        instances.userData.block = Number(mesh.userData.studyNodeName.slice(-1));
+      }
       instances.computeBoundingSphere();
       record(instances, names);
       group.add(instances);
     }
   }
-  return { root, groups };
+  return { root, groups, revisedK };
 }
 
 export function createStage(canvas, onFrame, { preferCompressed = true, profileFrame, geometryLOD } = {}) {
@@ -135,6 +140,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   let aspect = 1;
   let orthoHalfHeight = 1;
   let comparisonHeight = 0;
+  let comparisonHalfWidth = 32;
   let originalMaterials = new Map();
   let originalMeshes = new Map();
   const clippingPlane = new THREE.Plane();
@@ -160,7 +166,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
   function updateProjection() {
     perspective.aspect = aspect;
     perspective.updateProjectionMatrix();
-    const halfHeight = comparisonHeight ? Math.max(comparisonHeight * 0.57, 32 / aspect) : orthoHalfHeight;
+    const halfHeight = comparisonHeight ? Math.max(comparisonHeight * 0.57, comparisonHalfWidth / aspect) : orthoHalfHeight;
     orthographic.left = -halfHeight * aspect;
     orthographic.right = halfHeight * aspect;
     orthographic.top = halfHeight;
@@ -195,10 +201,13 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
       target.y = bounds.min.y + size.y * 0.19;
       target.z = bounds.min.z + size.z * 0.81;
     }
-    const framing = name === 'entrance' ? radius * 0.32 : radius;
-    const widthFactor = name === 'entrance' ? 1 : 0.75;
+    const doorway = model.revisedK && entranceDirections[name];
+    if (doorway) target.set(18 * doorway[0], 9.7, 18 * doorway[1]);
+    const direction = doorway ? [doorway[0], 0.023, doorway[1]] : presets[name];
+    const framing = doorway ? 6.4 : name === 'entrance' ? radius * 0.32 : radius;
+    const widthFactor = doorway ? 0.86 : name === 'entrance' ? 1 : 0.75;
     const distance = framing / (perspectiveSlope * Math.min(aspect / widthFactor, 1));
-    camera.position.copy(target).add(new THREE.Vector3(...presets[name]).normalize()
+    camera.position.copy(target).add(new THREE.Vector3(...direction).normalize()
       .multiplyScalar(reverse ? -distance : distance));
     controls.target.copy(target);
     orthoHalfHeight = distance * perspectiveSlope;
@@ -213,6 +222,11 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
       material.clippingPlanes = clipping ? [clippingPlane] : [];
       material.side = clipping ? THREE.DoubleSide : original.side;
       if (material.color) material.color.copy(useStone ? stone : original.color);
+      // The vertex-coloured portal GLB inherits the glTF metallic default.
+      if (model.revisedK && material.isMeshStandardMaterial) {
+        material.metalness = useStone ? 0 : original.metalness;
+        material.roughness = useStone ? 0.94 : original.roughness;
+      }
       material.vertexColors = !useStone && original.vertexColors;
       material.needsUpdate = true;
     }
@@ -267,8 +281,8 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     invalidate();
   }
 
-  function setModel(source, canonical, distanceSpec) {
-    const next = architectureGroups(source, Boolean(profileFrame || distanceSpec));
+  function setModel(source, canonical, distanceSpec, revisedK = false) {
+    const next = architectureGroups(source, Boolean(profileFrame || distanceSpec), revisedK);
     const nextBounds = new THREE.Box3().setFromObject(next.root);
     if (nextBounds.isEmpty() || !Number.isFinite(nextBounds.getSize(new THREE.Vector3()).length())) {
       disposeScene(next.root);
@@ -300,6 +314,8 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
             color: material.color?.clone(),
             side: canonical ? THREE.DoubleSide : material.side,
             vertexColors: material.vertexColors,
+            metalness: material.metalness,
+            roughness: material.roughness,
           });
         }
       }
@@ -350,8 +366,9 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     setModel,
     setView,
     setOrthographic,
-    setComparison(height) {
+    setComparison(height, halfWidth = 32) {
       comparisonHeight = height;
+      comparisonHalfWidth = halfWidth;
       controls.enabled = !height;
       if (height) {
         controls.autoRotate = false;
@@ -362,6 +379,15 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     setLayer(key, visible) {
       model.groups.get(key).visible = visible;
       updateShadow();
+      invalidate();
+    },
+    highlightBlocks(enabled) {
+      const colours = [0x63bedd, 0xffad60, 0x80d3ad, 0xf28c78, 0xa7acf4];
+      for (const batch of model.groups.get('through').children) {
+        const tint = new THREE.Color(enabled ? colours[batch.userData.block - 1] : 0xffffff);
+        for (let i = 0; i < batch.count; i++) batch.setColorAt(i, tint);
+        batch.instanceColor.needsUpdate = true;
+      }
       invalidate();
     },
     setStone(enabled) {

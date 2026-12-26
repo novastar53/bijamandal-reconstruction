@@ -1,6 +1,7 @@
 import { LoadingManager, Vector3 } from 'three';
 import { annotationsFor, layers } from './architecture.js';
-import { activeModelCatalog, archivedModelCatalog, archiveReleases, defaultModel } from './model-catalog.js';
+import { archiveReleases, catalogFor, revisedKCatalog } from './model-catalog.js';
+import { entranceDirections, revisedKLayers, revisedKNotes } from './revised-k.js';
 import { createStage, disposeScene } from './scene.js';
 import { daylight } from './stone-lighting.js';
 import { stonePresets } from './stone-materials.js';
@@ -14,12 +15,14 @@ const error = $('stage-error');
 const views = [...document.querySelectorAll('[data-view]')];
 const position = new Vector3();
 const projected = new Vector3();
-const modelCatalog = __ARCHIVE_REVIEW__ ? [...activeModelCatalog, ...archivedModelCatalog] : activeModelCatalog;
+const modelCatalog = catalogFor(import.meta.env.MODE);
+const hasK = modelCatalog.includes(revisedKCatalog[0]);
 const comparisonHeight = Math.max(...modelCatalog.map((model) => model.targetHeightM));
 const fractions = new Map([[0.25, '¼'], [0.375, '⅜'], [1.125, '1⅛'], [1.5, '1½'], [2, '2']]);
 let stage;
 let bounds;
 let modelKind;
+let currentK;
 let modelBytes;
 let activeLoad;
 let surfaceRequest = 0;
@@ -143,6 +146,12 @@ async function parseGLB(buffer) {
 
 function selectView(view, reverse = false) {
   if (comparing && (view !== 'front' || reverse)) setComparison(false);
+  if (currentK && view === 'entrance') view = 'south';
+  if (currentK && entranceDirections[view]) {
+    $('section-axis').value = '';
+    setSection();
+    $('spin').checked = stage.controls.autoRotate = false;
+  }
   stage.setView(view, reverse);
   for (const button of views) button.setAttribute('aria-pressed', button.dataset.view === view && !reverse);
 }
@@ -158,7 +167,7 @@ function setComparison(active) {
     $('section-axis').value = '';
     setSection();
   }
-  stage.setComparison(active ? comparisonHeight : 0);
+  stage.setComparison(active ? comparisonHeight : 0, hasK || currentK ? 40 : 32);
   if (active) selectView('front');
   else stage.setOrthographic($('ortho').checked);
 }
@@ -215,7 +224,8 @@ function makeAnnotations(version) {
   $('annotation-detail').hidden = true;
   markers = [];
   if (!version) return;
-  for (const annotation of annotationsFor(version)) {
+  const notes = currentK ? revisedKNotes(currentK) : annotationsFor(version);
+  for (const annotation of notes) {
     const note = annotation.id === 'mahanasi' && visible.has('mahanasi')
       ? { ...annotation, layer: 'mahanasi' } : annotation;
     if (!visible.has(note.layer)) continue;
@@ -235,13 +245,17 @@ function makeAnnotations(version) {
 function setLayer(key, enabled) {
   if (enabled) visible.add(key);
   else visible.delete(key);
+  if (key === 'through' && !enabled && $('k-highlight').checked) {
+    $('k-highlight').checked = false;
+    stage.highlightBlocks(false);
+  }
   stage.setLayer(key, enabled);
 }
 
 function makeLayers(keys) {
   visible = new Set(keys);
   $('layers').replaceChildren();
-  for (const [key, title] of Object.entries(layers)) {
+  for (const [key, title] of Object.entries(currentK ? revisedKLayers : layers)) {
     if (!visible.has(key)) continue;
     const label = document.createElement('label');
     label.className = 'toggle';
@@ -285,6 +299,20 @@ async function loadModel(name, version, getBuffer) {
     if (buffer.byteLength < 20 || new DataView(buffer).getUint32(0, true) !== 0x46546c67) {
       throw new Error('Choose a valid GLB file.');
     }
+    // Recognise local review files by content only. A renamed or unrelated GLB
+    // must never inherit dimensions or annotations from its filename.
+    let revisedK = revisedKCatalog.find(model => model.id === version);
+    if (revisedK) {
+      if (!globalThis.crypto?.subtle) throw new Error('Open the review on localhost or HTTPS for checksum verification.');
+      if (buffer.byteLength !== revisedK.bytes || await sha256(buffer) !== revisedK.sha256) {
+        throw new Error('Revised K model checksum mismatch.');
+      }
+    } else if (!version && globalThis.crypto?.subtle && revisedKCatalog.some(m => m.bytes === buffer.byteLength)) {
+      const digest = await sha256(buffer);
+      revisedK = revisedKCatalog.find(model => model.sha256 === digest);
+      version = revisedK?.id;
+    }
+    if (request.signal.aborted) return;
     const approvedDistance = geometryLOD && adaptiveCatalogue[version];
     const check = approvedDistance && globalThis.crypto?.subtle ? sha256(buffer).catch(() => '') : '';
     const [gltf,digest] = await Promise.all([parseGLB(buffer), check]);
@@ -295,19 +323,28 @@ async function loadModel(name, version, getBuffer) {
     const distanceSpec = approvedDistance && digest === approvedDistance.approvedSHA256
       ? {...approvedDistance, url: './adaptive-lod/' + version }
       : undefined;
-    if (distanceSpec) gltf.scene.traverse(mesh => {
+    if (distanceSpec || revisedK) gltf.scene.traverse(mesh => {
       const index = gltf.parser.associations.get(mesh)?.nodes;
       if (index !== undefined) mesh.userData.studyNodeName = gltf.parser.json.nodes[index].name;
     });
-    const model = stage.setModel(gltf.scene, Boolean(version), distanceSpec);
+    const model = stage.setModel(gltf.scene, Boolean(version), distanceSpec, Boolean(revisedK));
+    const previousEntrance = currentK && document.querySelector('#k-entrances [aria-pressed=true]')?.dataset.view;
+    currentK = revisedK;
+    if (revisedK && $('k-highlight').checked) stage.highlightBlocks(true);
     $('adaptive-lod-control').hidden = !distanceSpec;
     bounds = model.bounds;
     modelKind = version;
     modelBytes = buffer.byteLength;
-    const record = modelCatalog.find(({ id }) => id === version);
+    const record = revisedK ?? modelCatalog.find(({ id }) => id === version);
+    $('k-entrances').hidden = $('k-note').hidden = !revisedK;
+    $('platform-label').textContent = revisedK ? 'Stair span' : 'Platform';
+    $('platform-size').textContent = revisedK ? '71.50 m' : '51 m';
+    $('paving-label').textContent = revisedK ? 'Paving' : 'Threshold';
     makeLayers(model.keys);
     makeAnnotations(version);
-    $('model-title').textContent = version ? 'Reconstruction' : name;
+    $('model-title').textContent = revisedK
+      ? 'Revised K' + (hasK && __MODEL_BUNDLE__ ? '' : ' · ' + revisedK.label.slice(0, 2))
+      : version ? 'Reconstruction' : name;
     $('height').textContent = `${(bounds.max.y - bounds.min.y).toFixed(2)} m`;
     for (const id of ['metrics', 'section-panel', 'layer-panel', 'material-panel', 'display-panel']) $(id).hidden = false;
     for (const element of document.querySelectorAll('[data-canonical]')) element.hidden = !version;
@@ -325,7 +362,7 @@ async function loadModel(name, version, getBuffer) {
     setSection();
     $('version').value = version || '';
     setComparison(Boolean(version) && comparing);
-    if (!comparing) selectView('orbit');
+    if (!comparing) selectView(revisedK && previousEntrance ? previousEntrance : 'orbit');
     status.textContent = '';
   } catch (issue) {
     if (request.signal.aborted) return;
@@ -337,9 +374,10 @@ async function loadModel(name, version, getBuffer) {
 }
 
 function loadVersion(version) {
-  if (!modelCatalog.some(({ id }) => id === version)) return;
+  const entry = modelCatalog.find(({ id }) => id === version);
+  if (!entry) return;
   loadModel(version, version, async (signal) => {
-    const response = await fetch(`./generated/${version}.glb`, { signal });
+    const response = await fetch('./' + (entry.path ?? `generated/${version}.glb`), { signal });
     if (!response.ok || response.headers.get('content-type')?.includes('text/html')) {
       throw new Error(`The ${version} web model is unavailable.`);
     }
@@ -377,6 +415,17 @@ function initialize() {
   const preferCompressed = new URLSearchParams(window.location.search).get('stoneTextures') !== 'webp';
   stage = createStage(canvas, updateFrame, { preferCompressed, geometryLOD });
   bindDaylight();
+  if (hasK) {
+    $('clay').checked = true;
+    stage.setStone(true);
+  }
+  $('k-highlight').addEventListener('change', () => {
+    if ($('k-highlight').checked && !visible.has('through')) {
+      $('layer-through').checked = true;
+      setLayer('through', true);
+    }
+    stage.highlightBlocks($('k-highlight').checked);
+  });
   $('model-picker').hidden = !__MODEL_BUNDLE__;
   const groups = new Map();
   for (const model of modelCatalog) {
@@ -476,8 +525,10 @@ function initialize() {
     }
   });
   if (__MODEL_BUNDLE__) {
-    $('version').value = defaultModel;
-    loadVersion(defaultModel);
+    const requested = new URLSearchParams(location.search).get('model');
+    const initial = hasK && modelCatalog.some(m => m.id === requested) ? requested : modelCatalog[0].id;
+    $('version').value = initial;
+    loadVersion(initial);
   }
   else status.textContent = 'Open a local GLB to explore the model.';
 }

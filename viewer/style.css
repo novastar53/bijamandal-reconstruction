@@ -148,6 +148,9 @@ aside { overflow: auto; padding: 1.1rem; border: 1px solid var(--line); border-r
 .model-heading { display: flex; gap: 0.5rem; align-items: center; justify-content: space-between; }
 #model-picker { min-width: 0; }
 #version { max-width: 100%; }
+.model-heading:has(+ #k-note:not([hidden])) h2 { flex: none; }
+#k-entrances button { flex: 1; padding-inline: 0.35rem; }
+#k-entrances p, #k-note { margin: 0.45rem 0 0.8rem; }
 #comparison-options { margin-bottom: 0.85rem; }
 .elevation-metrics { margin-bottom: 0; }
 #comparison-options dd { font-size: 0.98rem; }
