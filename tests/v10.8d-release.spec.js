@@ -1,5 +1,6 @@
 import { existsSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
+import { productionStart } from './build.js';
 import { defaultModel } from '../viewer/model-catalog.js';
 
 test('v10.8d renders all three hypotheses with independent layers and sections', async ({ page }) => {
@@ -7,7 +8,7 @@ test('v10.8d renders all three hypotheses with independent layers and sections',
     'Requires the v10.8d model bundle.');
   const failures = [];
   page.on('pageerror', error => failures.push(error.message));
-  await page.goto('./');
+  await page.goto(productionStart);
   const choice = page.getByLabel('Model version');
   const stats = page.locator('#stats');
   await expect(choice).toHaveValue(defaultModel);

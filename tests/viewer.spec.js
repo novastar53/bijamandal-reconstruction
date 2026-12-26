@@ -1,7 +1,8 @@
 import { existsSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
-import { activeModelCatalog, archivedModelCatalog, defaultModel } from '../viewer/model-catalog.js';
+import { hasK, productionStart } from './build.js';
+import { activeModelCatalog, catalogFor, defaultModel } from '../viewer/model-catalog.js';
 import modelArchive from '../viewer/model-archive.json' with { type: 'json' };
 
 const live = Boolean(process.env.BIJAMANDAL_VIEWER_URL);
@@ -14,7 +15,7 @@ test('interface loads under the Pages project path and rejects an invalid file',
   page.on('pageerror', (error) => errors.push(error.message));
   await page.goto('./');
   await expect(page.getByRole('heading', { name: 'Bijamaṇḍal' })).toBeVisible();
-  if (!hasModels) {
+  if (!hasModels && !hasK) {
     await expect(page.getByRole('status')).toHaveText('Open a local GLB to explore the model.');
     await expect(page.getByLabel('Model version')).toBeHidden();
     expect((await page.request.get('./generated/v10.1.glb')).status()).toBe(404);
@@ -145,7 +146,7 @@ test('v10.1 renders, stops drawing when idle, and supports annotations, layers a
 });
 
 test('opens the original archival GLB locally without network upload', async ({ page }) => {
-  test.skip(hasModels, 'Validated against the asset-free build.');
+  test.skip(hasModels || hasK, 'Validated against the asset-free build.');
   const outbound = [];
   await page.route('**/*', (route) => {
     if (route.request().url().startsWith('http://localhost:4173/')) return route.continue();
@@ -226,7 +227,7 @@ test('production loads three heights, independently toggles ornament and opens a
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
   await page.setViewportSize({ width: 960, height: 700 });
-  await page.goto('./');
+  await page.goto(productionStart);
   const choice = page.getByLabel('Model version');
   const mahanasi = page.getByRole('checkbox', { name: 'Mahānāsī', exact: true });
   const jala = page.getByRole('checkbox', { name: 'Gavākṣa jāla', exact: true });
@@ -234,8 +235,9 @@ test('production loads three heights, independently toggles ornament and opens a
   const section = page.getByLabel('Cut plane');
   const calls = async () => Number((await page.locator('#stats').textContent()).match(/\d+(?= draw calls)/)?.[0] ?? 0);
   await expect(choice).toHaveValue(defaultModel);
-  const expectedModels = activeModelCatalog.length + (hasReviewModels ? archivedModelCatalog.length : 0);
-  await expect(choice.locator('option[value^="v10."]')).toHaveCount(expectedModels);
+  const expectedModels = catalogFor(hasK ? 'revised-k-comparison' : hasReviewModels ? 'review' : 'reconstruction');
+  expect(await choice.locator('option').evaluateAll(options => options.map(o => o.value)))
+    .toEqual(expectedModels.map(model => model.id));
   const currentRelease = defaultModel.slice(0, -3);
   for (const [id, height] of [['h1', '82.49 m'], ['h2', '85.76 m'], ['h3', '96.29 m']]) {
     const version = currentRelease + '-' + id;
@@ -291,7 +293,7 @@ test('PBR presets change the surface while keeping model dimensions, layers and 
   page.on('request', request => {
     if (request.url().endsWith('.glb')) glbs.push(request.url());
   });
-  await page.goto('./');
+  await page.goto(productionStart);
   const material = page.getByLabel('Surface material');
   await expect(page.locator('#height')).toHaveText('82.49 m');
   await expect(material).toHaveValue('clay');
@@ -362,7 +364,7 @@ test('stone release shares lazy maps across rapid surface changes and repeated m
     await route.continue();
   });
   try {
-    await page.goto('./?stoneTextures=webp');
+    await page.goto(productionStart + (hasK ? '&' : '?') + 'stoneTextures=webp');
     const material = page.getByLabel('Surface material');
     const quality = page.getByLabel('Rendering quality');
     const choice = page.getByLabel('Model version');
@@ -425,7 +427,7 @@ test('stone release recovers from texture errors and supports unavailable floati
   let failWebP = true;
   await page.route(/\.ktx2$/, route => route.abort());
   await page.route(/basalt-albedo-.*\.webp$/, route => failWebP ? route.abort() : route.continue());
-  await page.goto('./');
+  await page.goto(productionStart);
   await expect(page.locator('#height')).toHaveText('82.49 m');
   const material = page.getByLabel('Surface material');
   const canvas = page.locator('canvas');
@@ -458,7 +460,7 @@ test('stone release draws AO in both projections and regenerates shadows once on
   page.on('console', message => {
     if (message.type() === 'error' && /THREE|WebGL/.test(message.text())) errors.push(message.text());
   });
-  await page.goto('./');
+  await page.goto(productionStart);
   await expect(page.locator('#height')).toHaveText('82.49 m');
   const choice = page.getByLabel('Model version');
   await choice.selectOption('v10.8d-h3');
@@ -525,7 +527,7 @@ test('production jaṅghā toggles separately from its structural wall on all th
   test.setTimeout(240_000);
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
-  await page.goto('./');
+  await page.goto(productionStart);
   const choice = page.getByLabel('Model version');
   const jangha = page.getByRole('checkbox', { name: 'Jaṅghā detail', exact: true });
   const wall = page.getByRole('checkbox', { name: 'Wall & portals', exact: true });

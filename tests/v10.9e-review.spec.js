@@ -1,4 +1,5 @@
 import { existsSync } from 'node:fs';
+import { hasK, productionStart } from './build.js';
 import { basename, join } from 'node:path';
 import manifest from '../viewer/model-archive.json' with { type: 'json' };
 import { expect, test } from '@playwright/test';
@@ -10,11 +11,12 @@ test('v11.1c-rc.1 review renders the four-entrance models with independent archi
   test.setTimeout(180_000);
   const errors=[];
   page.on('pageerror',error => errors.push(error.message));
-  await page.goto('./');
+  await page.goto(productionStart);
   const model=page.getByLabel('Model version');
   const stats=page.locator('#stats');
   const initial=['v11.1c-rc.1','v11.0f','v10.9e','v10.8d'].flatMap(version =>
     ['h1','h2','h3'].map(hypothesis => version+'-'+hypothesis));
+  if (hasK) initial.unshift('revised-k-h1','revised-k-h2','revised-k-h3');
   await expect(model).toHaveValue('v11.1c-rc.1-h1');
   expect(await model.locator('option').evaluateAll(options => options.map(option => option.value))).toEqual(initial);
 
