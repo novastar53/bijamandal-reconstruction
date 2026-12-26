@@ -5,13 +5,22 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { activeModelCatalog, defaultModel, revisedKCatalog } from '../viewer/model-catalog.js';
 import { revisedKLayer, revisedKLayers, entranceDirections } from '../viewer/revised-k.js';
 
-const combined = existsSync('dist/generated/' + defaultModel + '.glb');
-test.skip(Boolean(process.env.BIJAMANDAL_VIEWER_URL) || !existsSync('dist/' + revisedKCatalog[0].path),
-  'Requires the local revised K review build.');
+import { hasK, live } from './build.js';
+
+const combined = live || existsSync('dist/generated/' + defaultModel + '.glb');
+test.skip(!hasK, 'Requires the revised K viewer.');
 
 test('each bundled GLB matches the ledger and groups all four portal assemblies', async () => {
+  test.setTimeout(240_000);
   for (const entry of revisedKCatalog) {
-    const buffer = readFileSync('dist/' + entry.path);
+    let buffer;
+    if (live) {
+      const response = await fetch(new URL(entry.path, process.env.BIJAMANDAL_VIEWER_URL));
+      expect(response.status).toBe(200);
+      buffer = Buffer.from(await response.arrayBuffer());
+    } else {
+      buffer = readFileSync('dist/' + entry.path);
+    }
     expect(buffer.length).toBe(entry.bytes);
     expect(createHash('sha256').update(buffer).digest('hex')).toBe(entry.sha256);
     const { scene, parser } = await new GLTFLoader().parseAsync(buffer.buffer, '');
@@ -126,7 +135,45 @@ test('inspect the four entrances, sections, materials and same-scale elevations'
   expect(errors).toEqual([]);
 });
 
+test('each K tower renders all four entrances and their five upper stones', async ({ page }, info) => {
+  test.setTimeout(300_000);
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  const stats = page.locator('#stats');
+  const canvas = page.locator('canvas');
+  await page.goto('./');
+  await expect(page.locator('#k-note')).toContainText('v10.9e', { timeout: 90_000 });
+  await page.locator('#labels').uncheck();
+  for (const model of revisedKCatalog) {
+    if (model !== revisedKCatalog[0]) await page.locator('#version').selectOption(model.id);
+    await expect(page.locator('#version')).toHaveValue(model.id);
+    await expect(page.locator('#height')).toHaveText(model.targetHeightM.toFixed(2) + ' m', { timeout: 90_000 });
+    await expect(page.locator('#bhumi-count')).toHaveText(String(model.bhumis));
+    await expect(page.locator('#stage-error')).toBeHidden();
+    await expect(page.locator('#adaptive-lod-control')).toHaveAttribute('hidden', '');
+    await page.locator('[data-view="front"]').click();
+    await expect(stats).toContainText(model.triangles.toLocaleString('en-US'));
+    const elevation = await canvas.screenshot({ path: info.outputPath(model.id + '-front.png') });
+    for (const side of Object.keys(entranceDirections)) {
+      const button = page.locator(`[data-view="${side}"]`);
+      await button.click();
+      await expect(button).toHaveAttribute('aria-pressed', 'true');
+      await page.locator('#k-highlight').check();
+      const full = await canvas.screenshot({ path: info.outputPath(model.id + '-' + side + '.png') });
+      expect(full.equals(elevation)).toBe(false);
+      const withStones = await stats.textContent();
+      await page.locator('#layer-through').uncheck();
+      await expect(stats).not.toHaveText(withStones);
+      expect((await canvas.screenshot()).equals(full)).toBe(false);
+      await page.locator('#layer-through').check();
+      await expect(stats).toHaveText(withStones);
+    }
+  }
+  expect(errors).toEqual([]);
+});
+
 test('refuse a mismatched review model and keep the previous assembly available', async ({ page }) => {
+  test.skip(live, 'The corrupted response and local file checks run only on a local build.');
   await page.goto('./?model=revised-k-h2');
   await expect(page.locator('#height')).toHaveText('85.76 m');
   await page.route('**/revised-k/H1.glb', route => {

@@ -4,9 +4,9 @@ A procedural, comparative reconstruction of the lost Paramāra-period shrine at 
 
 ![v10.0 archival preview](viewer/poster.png)
 
-## Revised K review
+## Revised K
 
-[Open the three-hypothesis viewer study](docs/revised-k/) for the revised jagatī, four entrances and five-block upper course. The review builds are separate from the live catalogue.
+[Open the viewer](https://blog.vikrampawar.com/bijamandal-reconstruction/) or [review the models and rollback instructions](docs/revised-k/). The public viewer opens on H1. H2 and H3 share its revised jagatī, four entrances and five-block upper course. These reconstructions are conjectural. v10.9e remains the architectural authority.
 
 ## Run the viewer
 
@@ -52,7 +52,7 @@ Blender Cycles renders offline presentation stills and animation from approved f
 
 ```sh
 npm run build          # App and local-file picker
-npm run build:models   # App and the nine active approved web GLBs
+npm run build:models   # App and the twelve pre-K web GLBs
 npm run preview
 ```
 
@@ -64,4 +64,4 @@ See the [v10.6e release verification](docs/v10.6e-release-verification.md) and t
 
 The workflow is manually dispatched from the default branch. On a Pages-eligible GitHub plan, select **GitHub Actions** under **Settings → Pages**, then run **Deploy viewer to Pages**. The default publishes the app with a local-file picker. It does not include the archived model, generated models, poster, or research material.
 
-Publishing the derived GLBs requires `PAGES_MODEL_PUBLIC_APPROVED=true` and the Pages **Include the approved web models and elevation hypotheses** option. Pages verifies the permanent archives before restoring and checking the nine active GLBs. Use the retention guide for the local build, archive workflow and rollback procedure. [Model retention and restoration](docs/model-retention.md) · [Archive manifest](viewer/model-archive.json) · [GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+Publishing the derived GLBs requires `PAGES_MODEL_PUBLIC_APPROVED=true` and the Pages **Include the approved web models and elevation hypotheses** option. Pages verifies the permanent archives, twelve existing GLBs, three revised K GLBs and adaptive assets before deployment. [Current deployment and rollback](docs/revised-k/#pages-and-rollback). Use the retention guide for the local build, archive workflow and rollback procedure. [Model retention and restoration](docs/model-retention.md) · [Archive manifest](viewer/model-archive.json) · [GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)

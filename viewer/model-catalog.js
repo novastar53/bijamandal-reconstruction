@@ -34,7 +34,7 @@ export const archiveReleases = archive.releases.toReversed();
 export const approvedChecksums = '../docs/v11.1c-rc.1-production-models.sha256';
 export const defaultModel = activeModelCatalog[0].id;
 
-// Keep the review hypotheses out of the approved archive and the default Pages build.
+// Pages adds K separately so the twelve RC1-era model hashes remain independently verifiable.
 export const revisedKCatalog = revisedK.models.map(model => ({
   ...model,
   group: 'Revised K · conjectural portals',
