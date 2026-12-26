@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f2ede4">
   <title>Bijamaṇḍal · Reconstruction explorer</title>
+  <script>
+    // The custom Pages host also serves HTTP. Web Crypto requires a secure origin.
+    if (location.origin === 'http://blog.vikrampawar.com') {
+      location.replace(location.href.replace(/^http:/, 'https:'));
+    }
+  </script>
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./viewer.js"></script>
 </head>

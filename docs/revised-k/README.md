@@ -2,7 +2,7 @@
 
 [Review notes](RELEASE-REVIEW.md) · [Model manifest](manifest.json) · [GitHub prerelease](https://github.com/novastar53/bijamandal-reconstruction/releases/tag/revised-k-portals-rc.1)
 
-The review builds use the normal Three.js explorer. The approved catalogue, Pages workflow, rollback and release checksums stay separate. The models are conjectural studies on the revised jagatī. v10.9e remains the architectural authority.
+The [public viewer](https://blog.vikrampawar.com/bijamandal-reconstruction/) opens on revised K [H1](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1). [H2](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h2) and [H3](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h3) retain the same four portals. All three are conjectural. v10.9e remains the architectural authority. The prerelease notes record the state before deployment.
 
 ## Run the three-model viewer
 
@@ -32,4 +32,16 @@ If the twelve approved models and the adaptive assets from the production workfl
 
 After either review build run `npm test -- tests/revised-k.spec.js` with Playwright Chromium installed, or set `BIJAMANDAL_CHROMIUM` to a local Chrome executable. The tests exercise the compiled viewer under the repository subpath. They check the three GLBs, all twelve entrance groups, marker and layer controls, the complete stair span, sections, fixed scale, material notes, local GLB recognition and a corrupted download. The comparison build also exercises the transition from an active RC1 distance proxy to full-detail K.
 
-The ordinary `npm run build` and production `npm run build -- --mode reconstruction-lod` commands retain their existing asset sets. Run the production tests on the latter build. No Pages workflow dispatch is needed for review.
+## Pages and rollback
+
+The Pages workflow on main requires `include_models=true` to publish a model bundle. With both rollback options off it downloads the three GLBs named in the release manifest and builds `revised-k-comparison`. Vite checks their hashes before bundling. `node scripts/model-archive.mjs verify-pages dist` checks all fifteen compiled files against the RC1 ledger and the separate K manifest. The workflow verifies the adaptive detail assets separately. K uses the original full geometry at all distances.
+
+To restore RC1, dispatch **Deploy viewer to Pages** on main with `include_models=true`, `rollback_rc1=true`, `rollback_v110f=false` and no archive run override. This checks out [22588ad](https://github.com/novastar53/bijamandal-reconstruction/commit/22588ad9d8dc6f01e76b7397d74ea8d9c6579ed3) from [the prior successful deployment](https://github.com/novastar53/bijamandal-reconstruction/actions/runs/50548181480). The workflow restores the twelve-model bundle with the corrected basalt attribution and its adaptive detail checks. The separate v11.0f rollback remains available. Restore K by dispatching the model build with both rollback switches off.
+
+After deploying K, run the live checks from this checkout with a trailing slash in the URL.
+
+```sh
+BIJAMANDAL_VIEWER_URL=https://blog.vikrampawar.com/bijamandal-reconstruction/ npm test -- tests/revised-k.spec.js
+```
+
+These checks download and decode H1–H3, validate all twelve portal assemblies and exercise each entrance in the browser. After an RC1 rollback, run `tests/v10.9e-review.spec.js` from the pinned RC1 checkout instead.

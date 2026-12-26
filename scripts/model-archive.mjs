@@ -7,7 +7,7 @@ import { basename, join, resolve } from 'node:path';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { promisify } from 'node:util';
-import { activeModelCatalog, approvedChecksums } from '../viewer/model-catalog.js';
+import { activeModelCatalog, approvedChecksums, revisedKCatalog } from '../viewer/model-catalog.js';
 import manifest from '../viewer/model-archive.json' with { type: 'json' };
 
 const exec = promisify(execFile);
@@ -278,15 +278,25 @@ async function verifyCatalogueContinuity() {
   console.log('Production checksum continuity verified against ' + ledgers.length + ' ledgers');
 }
 
-async function verifyDist(directory) {
+async function verifyDist(directory, withK) {
   const expected = await activeChecksums();
-  const entries = await readdir(join(directory, 'generated'), { withFileTypes: true });
-  const unexpected = entries.filter(entry => !entry.isFile() || !expected.has('generated/' + entry.name));
-  const names = new Set(entries.filter(entry => entry.isFile()).map(entry => 'generated/' + entry.name));
+  if (withK) {
+    for (const { path, sha256 } of revisedKCatalog) expected.set(path, sha256);
+  }
+  const names = new Set();
+  const unexpected = [];
+  async function checkDirectory(prefix) {
+    for (const entry of await readdir(join(directory, prefix), { withFileTypes: true })) {
+      const file = prefix + '/' + entry.name;
+      if (withK && file === 'generated/revised-k' && entry.isDirectory()) await checkDirectory(file);
+      else if (entry.isFile() && expected.has(file)) names.add(file);
+      else unexpected.push(file);
+    }
+  }
+  await checkDirectory('generated');
   const missing = [...expected.keys()].filter(file => !names.has(file));
   if (unexpected.length || missing.length) {
-    const extras = unexpected.map(entry => entry.name);
-    throw new Error('Unexpected active bundle contents. Extra: ' + extras.join(', ') + '. Missing: ' + missing.join(', '));
+    throw new Error('Unexpected active bundle contents. Extra: ' + unexpected.join(', ') + '. Missing: ' + missing.join(', '));
   }
   for (const [file, hash] of expected) {
     if (await digest(join(directory, file)) !== hash) throw new Error('Built model checksum mismatch for ' + file);
@@ -308,8 +318,8 @@ try {
   const [command, directory, ...modelIds] = process.argv.slice(2);
   if (command === 'active-checksums') {
     for (const [file, hash] of await activeChecksums()) console.log(hash + '  ' + file);
-  } else if (command === 'verify-dist') {
-    await verifyDist(directory || 'dist');
+  } else if (command === 'verify-dist' || command === 'verify-pages') {
+    await verifyDist(directory || 'dist', command === 'verify-pages');
   } else if (command === 'pending-paths') {
     await verifyHistoricalApprovals();
     await printPendingPaths();
@@ -324,7 +334,7 @@ try {
   } else if (command === 'publish' && directory) {
     await publish(resolve(directory));
   } else {
-    throw new Error('Usage: node scripts/model-archive.mjs active-checksums | verify-dist [DIRECTORY] | pending-paths | continuity | verify | restore DIRECTORY [MODEL_ID ...] | publish DIRECTORY');
+    throw new Error('Usage: node scripts/model-archive.mjs active-checksums | verify-dist [DIRECTORY] | verify-pages [DIRECTORY] | pending-paths | continuity | verify | restore DIRECTORY [MODEL_ID ...] | publish DIRECTORY');
   }
 } catch (error) {
   console.error(error.message);

@@ -7,6 +7,10 @@ on:
         description: Include the approved web models and elevation hypotheses
         type: boolean
         default: false
+      rollback_rc1:
+        description: Restore the v11.1c-rc.1 viewer with corrected basalt attribution
+        type: boolean
+        default: false
       rollback_v110f:
         description: Restore the verified v11.0f viewer and model archives
         type: boolean
@@ -29,6 +33,11 @@ jobs:
       contents: read
       pages: read
     steps:
+      - name: Reject ambiguous rollback requests
+        if: (inputs.rollback_rc1 && inputs.rollback_v110f) || ((inputs.rollback_rc1 || inputs.rollback_v110f) && !inputs.include_models)
+        run: |
+          echo "::error::Enable include_models and choose only one rollback target."
+          exit 1
       - name: Verify approval to publish the derived GLBs
         if: inputs.include_models && vars.PAGES_MODEL_PUBLIC_APPROVED != 'true'
         run: |
@@ -38,7 +47,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-          ref: ${{ inputs.rollback_v110f && 'e5abd4a25ba118a66fd7b225e5f0c54475107ffa' || github.sha }}
+          ref: ${{ inputs.rollback_rc1 && '22588ad9d8dc6f01e76b7397d74ea8d9c6579ed3' || inputs.rollback_v110f && 'e5abd4a25ba118a66fd7b225e5f0c54475107ffa' || github.sha }}
       - uses: actions/setup-node@v6
         with:
           node-version: 24
@@ -95,11 +104,26 @@ jobs:
             done
           fi
           (cd viewer && sha256sum --check "$checksums")
-          npm run build -- --mode reconstruction-lod
-      - name: Verify exact compiled active GLBs
-        if: inputs.include_models
+      - name: Restore the revised K models from the pinned release
+        if: inputs.include_models && !inputs.rollback_rc1 && !inputs.rollback_v110f
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
-          node scripts/model-archive.mjs verify-dist dist
+          tag=$(node -p "require('./docs/revised-k/manifest.json').tag")
+          gh release download "$tag" --pattern H1.glb --pattern H2.glb --pattern H3.glb --dir viewer/generated/revised-k
+      - name: Build the selected viewer and verify its exact model set
+        if: inputs.include_models
+        env:
+          ROLLBACK: ${{ inputs.rollback_rc1 || inputs.rollback_v110f }}
+        run: |
+          if [[ "$ROLLBACK" == "true" ]]; then
+            npm run build -- --mode reconstruction-lod
+            node scripts/model-archive.mjs verify-dist dist
+          else
+            npm run build:k-comparison
+            node scripts/model-archive.mjs verify-pages dist
+          fi
           node scripts/verify-adaptive-lod-assets.mjs dist/adaptive-lod
       - name: Build the local-file viewer
         if: '!inputs.include_models'
