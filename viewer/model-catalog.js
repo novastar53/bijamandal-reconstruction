@@ -1,4 +1,5 @@
 import study from '../geometry/bijamandal_v10_2_hypotheses.json' with { type: 'json' };
+import k2 from '../docs/revised-k2/manifest.json' with { type: 'json' };
 import revisedK from '../docs/revised-k/manifest.json' with { type: 'json' };
 import archive from './model-archive.json' with { type: 'json' };
 
@@ -41,9 +42,14 @@ export const revisedKCatalog = revisedK.models.map(model => ({
   path: 'generated/revised-k/' + model.file,
 }));
 
+export const revisedK2Catalog = k2.models.map(model => ({
+  ...model, k2: true, group: 'Revised K2 · 24Y platform', path: 'generated/revised-k2/' + model.file,
+}));
+export const portalCatalog = [...revisedK2Catalog, ...revisedKCatalog];
+
 export function catalogFor(mode) {
-  if (mode === 'revised-k') return revisedKCatalog;
-  if (mode === 'revised-k-comparison') return [...revisedKCatalog, ...activeModelCatalog];
+  if (mode === 'revised-k') return portalCatalog;
+  if (mode === 'revised-k-comparison') return [...portalCatalog, ...activeModelCatalog];
   if (mode === 'review') return [...activeModelCatalog, ...archivedModelCatalog];
   return activeModelCatalog;
 }

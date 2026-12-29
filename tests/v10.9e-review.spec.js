@@ -16,7 +16,7 @@ test('v11.1c-rc.1 review renders the four-entrance models with independent archi
   const stats=page.locator('#stats');
   const initial=['v11.1c-rc.1','v11.0f','v10.9e','v10.8d'].flatMap(version =>
     ['h1','h2','h3'].map(hypothesis => version+'-'+hypothesis));
-  if (hasK) initial.unshift('revised-k-h1','revised-k-h2','revised-k-h3');
+  if (hasK) initial.unshift('revised-k2-h1','revised-k2-h2','revised-k2-h3','revised-k-h1','revised-k-h2','revised-k-h3');
   await expect(model).toHaveValue('v11.1c-rc.1-h1');
   expect(await model.locator('option').evaluateAll(options => options.map(option => option.value))).toEqual(initial);
 

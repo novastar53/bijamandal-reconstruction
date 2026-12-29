@@ -7,7 +7,7 @@ import { basename, join, resolve } from 'node:path';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import { promisify } from 'node:util';
-import { activeModelCatalog, approvedChecksums, revisedKCatalog } from '../viewer/model-catalog.js';
+import { activeModelCatalog, approvedChecksums, portalCatalog } from '../viewer/model-catalog.js';
 import manifest from '../viewer/model-archive.json' with { type: 'json' };
 
 const exec = promisify(execFile);
@@ -281,14 +281,14 @@ async function verifyCatalogueContinuity() {
 async function verifyDist(directory, withK) {
   const expected = await activeChecksums();
   if (withK) {
-    for (const { path, sha256 } of revisedKCatalog) expected.set(path, sha256);
+    for (const { path, sha256 } of portalCatalog) expected.set(path, sha256);
   }
   const names = new Set();
   const unexpected = [];
   async function checkDirectory(prefix) {
     for (const entry of await readdir(join(directory, prefix), { withFileTypes: true })) {
       const file = prefix + '/' + entry.name;
-      if (withK && file === 'generated/revised-k' && entry.isDirectory()) await checkDirectory(file);
+      if (withK && ['generated/revised-k','generated/revised-k2'].includes(file) && entry.isDirectory()) await checkDirectory(file);
       else if (entry.isFile() && expected.has(file)) names.add(file);
       else unexpected.push(file);
     }

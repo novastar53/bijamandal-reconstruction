@@ -67,9 +67,9 @@ test('inspect the four entrances, sections, materials and same-scale elevations'
     await expect(page.locator('#adaptive-lod-control')).toBeHidden();
     await expect(page.locator('#stage-error')).toBeHidden();
   };
-  await page.goto('./');
+  await page.goto('./?model=revised-k-h1');
   await expect(picker).toHaveValue('revised-k-h1');
-  await expect(picker.locator('option')).toHaveCount(combined ? activeModelCatalog.length + 3 : 3);
+  await expect(picker.locator('option')).toHaveCount(combined ? activeModelCatalog.length + 6 : 6);
   await expect(page.locator('#platform-size')).toHaveText('71.50 m');
   await expect(page.locator('#paving-label')).toHaveText('Paving');
   await expect(page.locator('#k-note')).toContainText('Conjectural');
@@ -141,7 +141,7 @@ test('each K tower renders all four entrances and their five upper stones', asyn
   page.on('pageerror', error => errors.push(error.message));
   const stats = page.locator('#stats');
   const canvas = page.locator('canvas');
-  await page.goto('./');
+  await page.goto('./?model=revised-k-h1');
   await expect(page.locator('#k-note')).toContainText('v10.9e', { timeout: 90_000 });
   await page.locator('#labels').uncheck();
   for (const model of revisedKCatalog) {

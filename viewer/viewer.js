@@ -1,7 +1,7 @@
 import { LoadingManager, Vector3 } from 'three';
 import { createJagatiKey } from './jagati.js';
 import { annotationsFor, layers } from './architecture.js';
-import { archiveReleases, catalogFor, revisedKCatalog } from './model-catalog.js';
+import { archiveReleases, catalogFor, portalCatalog, revisedKCatalog } from './model-catalog.js';
 import { entranceDirections, revisedKLayers, revisedKNotes } from './revised-k.js';
 import { createStage, disposeScene } from './scene.js';
 import { daylight } from './stone-lighting.js';
@@ -306,15 +306,15 @@ async function loadModel(name, version, getBuffer) {
     }
     // Recognise local review files by content only. A renamed or unrelated GLB
     // must never inherit dimensions or annotations from its filename.
-    let revisedK = revisedKCatalog.find(model => model.id === version);
+    let revisedK = portalCatalog.find(model => model.id === version);
     if (revisedK) {
       if (!globalThis.crypto?.subtle) throw new Error('Open the review on localhost or HTTPS for checksum verification.');
       if (buffer.byteLength !== revisedK.bytes || await sha256(buffer) !== revisedK.sha256) {
         throw new Error('Revised K model checksum mismatch.');
       }
-    } else if (!version && globalThis.crypto?.subtle && revisedKCatalog.some(m => m.bytes === buffer.byteLength)) {
+    } else if (!version && globalThis.crypto?.subtle && portalCatalog.some(m => m.bytes === buffer.byteLength)) {
       const digest = await sha256(buffer);
-      revisedK = revisedKCatalog.find(model => model.sha256 === digest);
+      revisedK = portalCatalog.find(model => model.sha256 === digest);
       version = revisedK?.id;
     }
     if (request.signal.aborted) return;
@@ -330,9 +330,24 @@ async function loadModel(name, version, getBuffer) {
       : undefined;
     if (distanceSpec || revisedK) gltf.scene.traverse(mesh => {
       const index = gltf.parser.associations.get(mesh)?.nodes;
-      if (index !== undefined) mesh.userData.studyNodeName = gltf.parser.json.nodes[index].name;
+      // With multiple scenes Three can discard parser associations. K2 is
+      // checksum-pinned and GLTFLoader retains each raw name in userData.
+      if (revisedK?.k2 && mesh.isMesh) mesh.userData.studyNodeName = mesh.userData.name;
+      else if (index !== undefined) mesh.userData.studyNodeName = gltf.parser.json.nodes[index].name;
     });
-    const model = stage.setModel(gltf.scene, Boolean(version), distanceSpec, Boolean(revisedK));
+    const reliefs = new Map();
+    if (revisedK?.k2) {
+      gltf.scenes[1].traverse(mesh => {
+        if (mesh.isMesh) reliefs.set(mesh.userData.sourceNode, mesh.geometry);
+      });
+      if (reliefs.size !== 15) throw new Error('K2 distance scene is incomplete.');
+    }
+    const model = stage.setModel(gltf.scene, Boolean(version), distanceSpec, Boolean(revisedK), reliefs);
+    $('k2-detail').hidden = !revisedK?.k2;
+    $('paving-value').textContent = revisedK?.k2 ? '6.10 m' : '5.14 m';
+    $('k-note').textContent = revisedK?.k2
+      ? 'Revised K2 · 24Y platform. The 4.10 m pīṭha is conjectural. v10.9e remains the architectural baseline.'
+      : 'Conjectural study · v10.9e remains the architectural baseline.';
     const previousEntrance = currentK && document.querySelector('#k-entrances [aria-pressed=true]')?.dataset.view;
     currentK = revisedK;
     if (revisedK && $('k-highlight').checked) stage.highlightBlocks(true);
@@ -348,7 +363,7 @@ async function loadModel(name, version, getBuffer) {
     makeLayers(model.keys);
     makeAnnotations(version);
     $('model-title').textContent = revisedK
-      ? 'Revised K' + (hasK && __MODEL_BUNDLE__ ? '' : ' · ' + revisedK.label.slice(0, 2))
+      ? (revisedK.k2 ? 'Revised K2' : 'Revised K') + (hasK && __MODEL_BUNDLE__ ? '' : ' · ' + revisedK.label.slice(0, 2))
       : version ? 'Reconstruction' : name;
     $('height').textContent = `${(bounds.max.y - bounds.min.y).toFixed(2)} m`;
     for (const id of ['metrics', 'section-panel', 'layer-panel', 'material-panel', 'display-panel']) $(id).hidden = false;
@@ -368,7 +383,7 @@ async function loadModel(name, version, getBuffer) {
     $('version').value = version || '';
     setComparison(Boolean(version) && comparing);
     if (!comparing && !(revisedK && jagati.active)) selectView(revisedK && previousEntrance ? previousEntrance : 'orbit');
-    jagati.load(Boolean(revisedK), initialKey);
+    jagati.load(Boolean(revisedK), initialKey, revisedK?.k2);
     initialKey = null;
     status.textContent = '';
   } catch (issue) {
@@ -429,6 +444,7 @@ function initialize() {
     for (const button of views) button.setAttribute('aria-pressed', 'false');
     stage.frameDetail(target, direction, span);
   }, stage.invalidate);
+  $('k2-auto').onchange = () => stage.invalidate();
   bindDaylight();
   if (hasK) {
     $('clay').checked = true;
