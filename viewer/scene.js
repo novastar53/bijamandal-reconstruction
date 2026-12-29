@@ -31,12 +31,15 @@ export function disposeScene(root) {
   for (const resource of [...geometries, ...materials, ...textures]) resource.dispose();
 }
 
-function architectureGroups(source, study, revisedK) {
+function architectureGroups(source, study, revisedK, reliefs) {
+  const detail = [];
   const root = new THREE.Group();
   const groups = new Map();
   const repeats = new Map();
   function record(batch, names) {
     if (study) batch.userData.studySources = names;
+    const proxy = reliefs.get(batch.userData.studyNodeName);
+    if (proxy) detail.push({ batch, near: batch.geometry, far: proxy });
   }
   source.updateMatrixWorld(true);
   source.traverseVisible((mesh) => {
@@ -84,6 +87,7 @@ function architectureGroups(source, study, revisedK) {
       group.add(copy);
     } else {
       const instances = new THREE.InstancedMesh(mesh.geometry, mesh.material, matrices.length);
+      instances.userData.studyNodeName = mesh.userData.studyNodeName;
       matrices.forEach((matrix, index) => instances.setMatrixAt(index, matrix));
       if (group.name === 'through') {
         // Each of the five blocks has four quarter-turned instances.
@@ -94,7 +98,7 @@ function architectureGroups(source, study, revisedK) {
       group.add(instances);
     }
   }
-  return { root, groups, revisedK };
+  return { root, groups, revisedK, detail, k2: Boolean(reliefs.size) };
 }
 
 export function createStage(canvas, onFrame, { preferCompressed = true, profileFrame, geometryLOD } = {}) {
@@ -183,6 +187,20 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
         requiresOriginal: clipping || Boolean(comparisonHeight),
         shadowDirty: updateShadow, textures: renderer.info.memory.textures,
       };
+      if (model?.k2) {
+        const distance = camera.position.distanceTo(new THREE.Vector3(0, 3, 0));
+        const span = camera.isOrthographic ? (camera.top - camera.bottom) / camera.zoom
+          : 2 * perspectiveSlope * Math.max(0, distance - 36);
+        const far = document.getElementById('k2-auto').checked && !frameState.requiresOriginal &&
+          span > (model.distant ? 47 : 55);
+        if (model.distant !== far) {
+          for (const item of model.detail) item.batch.geometry = far ? item.far : item.near;
+          model.distant = far;
+          canvas.dataset.relief = far ? 'far' : 'near';
+          document.getElementById('k2-status').textContent = far ? 'Distance reliefs' : 'Close reliefs';
+          updateShadow();
+        }
+      }
       if (profileFrame) profileFrame(draw, frameState);
       else if (geometryLOD) geometryLOD.render(draw, frameState);
       else draw();
@@ -202,7 +220,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
       target.z = bounds.min.z + size.z * 0.81;
     }
     const doorway = model.revisedK && entranceDirections[name];
-    if (doorway) target.set(18 * doorway[0], 9.7, 18 * doorway[1]);
+    if (doorway) target.set(18 * doorway[0], model.k2 ? 10.66 : 9.7, 18 * doorway[1]);
     const direction = doorway ? [doorway[0], 0.023, doorway[1]] : presets[name];
     const framing = doorway ? 6.4 : name === 'entrance' ? radius * 0.32 : radius;
     const widthFactor = doorway ? 0.86 : name === 'entrance' ? 1 : 0.75;
@@ -281,8 +299,8 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     invalidate();
   }
 
-  function setModel(source, canonical, distanceSpec, revisedK = false) {
-    const next = architectureGroups(source, Boolean(profileFrame || distanceSpec), revisedK);
+  function setModel(source, canonical, distanceSpec, revisedK = false, reliefs = new Map()) {
+    const next = architectureGroups(source, Boolean(profileFrame || distanceSpec), revisedK, reliefs);
     const nextBounds = new THREE.Box3().setFromObject(next.root);
     if (nextBounds.isEmpty() || !Number.isFinite(nextBounds.getSize(new THREE.Vector3()).length())) {
       disposeScene(next.root);
@@ -290,10 +308,15 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     }
     geometryLOD?.setSource(distanceSpec, next.root, nextBounds);
     if (model) {
+      for (const {batch, near, far} of model.detail) {
+        batch.geometry = near;
+        far.dispose();
+      }
       scene.remove(model.root);
       for (const [mesh, original] of originalMeshes) mesh.material = original;
       disposeScene(model.root);
     }
+    delete canvas.dataset.relief;
     model = next;
     scene.add(model.root);
     bounds = nextBounds;

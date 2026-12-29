@@ -7,6 +7,10 @@ on:
         description: Include the approved web models and elevation hypotheses
         type: boolean
         default: false
+      rollback_k:
+        description: Restore Revised K with the jagatī labels
+        type: boolean
+        default: false
       rollback_rc1:
         description: Restore the v11.1c-rc.1 viewer with corrected basalt attribution
         type: boolean
@@ -34,7 +38,7 @@ jobs:
       pages: read
     steps:
       - name: Reject ambiguous rollback requests
-        if: (inputs.rollback_rc1 && inputs.rollback_v110f) || ((inputs.rollback_rc1 || inputs.rollback_v110f) && !inputs.include_models)
+        if: (inputs.rollback_k && (inputs.rollback_rc1 || inputs.rollback_v110f)) || (inputs.rollback_rc1 && inputs.rollback_v110f) || ((inputs.rollback_k || inputs.rollback_rc1 || inputs.rollback_v110f) && !inputs.include_models)
         run: |
           echo "::error::Enable include_models and choose only one rollback target."
           exit 1
@@ -47,7 +51,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-          ref: ${{ inputs.rollback_rc1 && '22588ad9d8dc6f01e76b7397d74ea8d9c6579ed3' || inputs.rollback_v110f && 'e5abd4a25ba118a66fd7b225e5f0c54475107ffa' || github.sha }}
+          ref: ${{ inputs.rollback_k && '94be63de4464cae8111310724b9262029fee3330' || inputs.rollback_rc1 && '22588ad9d8dc6f01e76b7397d74ea8d9c6579ed3' || inputs.rollback_v110f && 'e5abd4a25ba118a66fd7b225e5f0c54475107ffa' || github.sha }}
       - uses: actions/setup-node@v6
         with:
           node-version: 24
@@ -112,6 +116,14 @@ jobs:
         run: |
           tag=$(node -p "require('./docs/revised-k/manifest.json').tag")
           gh release download "$tag" --pattern H1.glb --pattern H2.glb --pattern H3.glb --dir viewer/generated/revised-k
+      - name: Restore the verified K2 web models
+        if: inputs.include_models && !inputs.rollback_k && !inputs.rollback_rc1 && !inputs.rollback_v110f
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag=$(node -p "require('./docs/revised-k2/manifest.json').tag")
+          gh release download "$tag" --pattern 'web-k2-h*.glb' --dir viewer/generated/revised-k2
       - name: Build the selected viewer and verify its exact model set
         if: inputs.include_models
         env:
@@ -125,6 +137,7 @@ jobs:
             node scripts/model-archive.mjs verify-pages dist
           fi
           node scripts/verify-adaptive-lod-assets.mjs dist/adaptive-lod
+          test "$(du -sb dist | cut -f1)" -lt 1000000000
       - name: Build the local-file viewer
         if: '!inputs.include_models'
         run: npm run build

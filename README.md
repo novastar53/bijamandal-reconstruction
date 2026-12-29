@@ -4,9 +4,15 @@ A procedural, comparative reconstruction of the lost Paramāra-period shrine at 
 
 ![v10.0 archival preview](viewer/poster.png)
 
+## Revised K2
+
+[Open the viewer](https://blog.vikrampawar.com/bijamandal-reconstruction/) · [H1](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k2-h1) · [H2](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k2-h2) · [H3](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k2-h3) · [Model notes and verification](docs/revised-k2/)
+
+The viewer opens on Revised K2 H1. All three hypotheses use the 24Y platform, with a conjectural 4.10 m pīṭha and paving at +6.10 m.
+
 ## Revised K
 
-[Open the viewer](https://blog.vikrampawar.com/bijamandal-reconstruction/) or [review the models and rollback instructions](docs/revised-k/). The public viewer opens on H1. H2 and H3 share its revised jagatī, four entrances and five-block upper course. These reconstructions are conjectural. v10.9e remains the architectural authority.
+[Open the previous H1](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1) or [review the earlier models](docs/revised-k/). H2 and H3 share its revised jagatī, four entrances and five-block upper course. These reconstructions are conjectural. v10.9e remains the architectural authority.
 
 ## Run the viewer
 

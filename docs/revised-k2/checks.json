@@ -1,0 +1,89 @@
+{
+  "geometry": [
+    {
+      "h": "H1",
+      "upper": 128,
+      "exact": 3945,
+      "changed": 142,
+      "tc": 12260326,
+      "far": 4264540,
+      "portalPieces": 108
+    },
+    {
+      "h": "H2",
+      "upper": 128,
+      "exact": 3945,
+      "changed": 142,
+      "tc": 12258356,
+      "far": 4262570,
+      "portalPieces": 108
+    },
+    {
+      "h": "H3",
+      "upper": 130,
+      "exact": 3945,
+      "changed": 142,
+      "tc": 12476824,
+      "far": 4481038,
+      "portalPieces": 108
+    }
+  ],
+  "distance_unit": "mm",
+  "directions": [
+    "archive to web",
+    "web to archive"
+  ],
+  "near": [
+    {
+      "direction": "archive to web",
+      "count": 3651824,
+      "p95": 0.6941,
+      "p99": 1.3274,
+      "maximum": 8.2021,
+      "worst_source_mesh": 1102
+    },
+    {
+      "direction": "web to archive",
+      "count": 3645391,
+      "p95": 0.6419,
+      "p99": 1.2202,
+      "maximum": 15.2958,
+      "worst_source_mesh": 322
+    },
+    {
+      "direction": "both",
+      "count": 7297215,
+      "p95": 0.6678,
+      "p99": 1.2767,
+      "maximum": 15.2958,
+      "worst_source_mesh": 322
+    }
+  ],
+  "far": [
+    {
+      "direction": "archive to web",
+      "count": 3651824,
+      "p95": 1.6854,
+      "p99": 3.4154,
+      "maximum": 28.5133,
+      "worst_source_mesh": 1076
+    },
+    {
+      "direction": "web to archive",
+      "count": 3625618,
+      "p95": 1.4129,
+      "p99": 2.6459,
+      "maximum": 23.5349,
+      "worst_source_mesh": 1076
+    },
+    {
+      "direction": "both",
+      "count": 7277442,
+      "p95": 1.5274,
+      "p99": 3.003,
+      "maximum": 28.5133,
+      "worst_source_mesh": 1076
+    }
+  ],
+  "degenerate_triangles_in_simplified_parts": 0
+}

@@ -1,3 +1,4 @@
+import { obscures } from './k2-visibility.js';
 import { Raycaster, Vector3 } from 'three';
 import { entranceDirections } from './revised-k.js';
 
@@ -79,6 +80,34 @@ export const jagatiViews = {
   },
 };
 
+// The photographed 24Y return keeps the T11 face as the projection datum.
+const k2Views = structuredClone(jagatiViews);
+const terrace = k2Views.terrace;
+terrace.target = [-5.9, 4.04, 21.85];
+terrace.span = [6.6, 6.4];
+const coursePins = [
+  ['TC · Crest', 5.556, 6.036], ['T11 · Upper rail', 5.556, 5.8],
+  ['T10 · Eave', 5.773, 5.27], ['T09 · Recess', 5.538, 4.94],
+  ['T08 · Fascia', 5.762, 4.55], ['T07 · Throat', 5.503, 4.285],
+  ['T06 · Roll', 5.883, 4.02], ['T05 · Fillet', 5.547, 3.76],
+  ['T04 · Hollow', 5.84, 3.526], ['T03 · Toe', 6.156, 3.2],
+  ['T02 · Second riser', 6.333, 2.75], ['T01 · First riser', 6.588, 2.25],
+];
+terrace.points = coursePins.map(([label, west, y]) => [label, 'base', -west, y, 21.85]);
+k2Views.stair.target[1] = 3.05;
+k2Views.stair.points.forEach((point, i) => {
+  point[3] = [6.1, 5.316, 4.24, 1.144, 0.858, 6.1, 3.926, 2.6833, 2.3417, 2][i];
+});
+k2Views.stair.points[8][4] = 29.6;
+k2Views.platform.points.forEach((point, i) => {
+  point[3] = [5.22, 2, 1.1, 1.1, 6.1, 3.15, 2][i];
+});
+k2Views.flank.target[1] = 4.1;
+k2Views.flank.span = [10, 7.4];
+k2Views.flank.points.forEach((point, i) => {
+  point[3] = [3.15, 6.16, 5.62, 5.32, 4.84, 4.28, 3.4, 2.25][i];
+});
+
 const sheets = import.meta.glob('./jagati/sheet-*.jpg', { eager: true, import: 'default' });
 const titles = ['Courses', 'Platform', 'Entrance', 'Carving', 'Junction', 'Profiles', 'Corners'];
 const rotate = ([x, y, z], [east, south]) => [x * south + z * east, y, z * south - x * east];
@@ -121,13 +150,14 @@ export function createJagatiKey(focus, invalidate) {
   const projected = new Vector3();
   const towards = new Vector3();
   const toolbar = document.querySelector('.stage-top');
+  let views = jagatiViews;
   let labels = [];
   let active = false;
   for (const [id, view] of Object.entries(jagatiViews)) group.add(new Option(view.title, id));
   for (const direction of Object.keys(entranceDirections)) side.add(new Option(direction[0].toUpperCase() + direction.slice(1), direction));
 
   function frame() {
-    const view = jagatiViews[group.value];
+    const view = views[group.value];
     const rotation = entranceDirections[side.value];
     overlay.replaceChildren();
     labels = view.points.map(([name, layer, x, y, z, right = 0]) => {
@@ -177,7 +207,7 @@ export function createJagatiKey(focus, invalidate) {
       if (!hide) {
         ray.setFromCamera(projected, camera);
         ray.far = towards.subVectors(at, ray.ray.origin).dot(ray.ray.direction) - 0.015;
-        hide = solids.some(o => ray.intersectObject(o).length > 0);
+        hide = solids.some(o => views === k2Views ? o.children.some(mesh => obscures(mesh, ray)) : ray.intersectObject(o).length > 0);
       }
       line.hidden = tag.hidden = Boolean(hide);
       if (!hide) rails[right].push({ tag, line, x, y });
@@ -207,7 +237,8 @@ export function createJagatiKey(focus, invalidate) {
     get active() { return active; },
     draw,
     hide() { if (active) set(false); },
-    load(isK, initial) {
+    load(isK, initial, isK2 = false) {
+      views = isK2 ? k2Views : jagatiViews;
       toggle.hidden = !isK;
       if (isK && Object.hasOwn(jagatiViews, initial)) group.value = initial;
       set(isK && (active || Object.hasOwn(jagatiViews, initial)));

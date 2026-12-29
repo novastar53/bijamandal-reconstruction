@@ -2,7 +2,7 @@
 
 [Review notes](RELEASE-REVIEW.md) · [Model manifest](manifest.json) · [GitHub prerelease](https://github.com/novastar53/bijamandal-reconstruction/releases/tag/revised-k-portals-rc.1)
 
-The [public viewer](https://blog.vikrampawar.com/bijamandal-reconstruction/) opens on revised K [H1](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1). [H2](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h2) and [H3](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h3) retain the same four portals. All three are conjectural. v10.9e remains the architectural authority. The prerelease notes record the state before deployment.
+The [public viewer](https://blog.vikrampawar.com/bijamandal-reconstruction/) retains revised K [H1](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1). [H2](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h2) and [H3](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h3) retain the same four portals. All three are conjectural. v10.9e remains the architectural authority. The prerelease notes record the state before deployment.
 
 ## Jagatī key
 
@@ -13,6 +13,8 @@ Switch on **Jagatī labels** in any revised K view. Choose an entrance and a det
 **Key** opens the related sheet. **Browse jagatī key** opens the full seven-sheet reference from the sidebar. The drawings include later 24R and 24S studies. The pins identify corresponding surfaces present on revised K. The T01–T11 codes identify terrace courses and T1–T5 identify portal through-stones.
 
 ## Run the three-model viewer
+
+These historical instructions apply to commit `94be63d`. For the current six-model build see [Revised K2](../revised-k2/).
 
 Use Node 22.12 or later, GitHub CLI and a checkout of this revision. From the repository root, run the following commands with a fresh output directory.
 
@@ -42,7 +44,9 @@ After either review build run `npm test -- tests/revised-k.spec.js` with Playwri
 
 ## Pages and rollback
 
-The Pages workflow on main requires `include_models=true` to publish a model bundle. With both rollback options off it downloads the three GLBs named in the release manifest and builds `revised-k-comparison`. Vite checks their hashes before bundling. `node scripts/model-archive.mjs verify-pages dist` checks all fifteen compiled files against the RC1 ledger and the separate K manifest. The workflow verifies the adaptive detail assets separately. K uses the original full geometry at all distances.
+See [Revised K2](../revised-k2/) for current publication and rollback instructions. The following describes the earlier deployment.
+
+The Pages workflow at 94be63d requires `include_models=true` to publish a model bundle. With both rollback options off it downloads the three GLBs named in the release manifest and builds `revised-k-comparison`. Vite checks their hashes before bundling. `node scripts/model-archive.mjs verify-pages dist` checks all fifteen compiled files against the RC1 ledger and the separate K manifest. The workflow verifies the adaptive detail assets separately. K uses the original full geometry at all distances.
 
 To restore RC1, dispatch **Deploy viewer to Pages** on main with `include_models=true`, `rollback_rc1=true`, `rollback_v110f=false` and no archive run override. This checks out [22588ad](https://github.com/novastar53/bijamandal-reconstruction/commit/22588ad9d8dc6f01e76b7397d74ea8d9c6579ed3) from [the prior successful deployment](https://github.com/novastar53/bijamandal-reconstruction/actions/runs/50548181480). The workflow restores the twelve-model bundle with the corrected basalt attribution and its adaptive detail checks. The separate v11.0f rollback remains available. Restore K by dispatching the model build with both rollback switches off.
 

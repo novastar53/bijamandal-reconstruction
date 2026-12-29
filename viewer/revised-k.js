@@ -35,21 +35,22 @@ export function revisedKLayer(name) {
 
 export function revisedKNotes(record) {
   const hypothesis = record.label.slice(0, 2);
+  const lift = record.k2 ? 0.96 : 0;
   const kind = 'Conjectural reconstruction';
   return [
     {
-      id: 'jagati', label: 'Jagatī K', kind, layer: 'base',
-      at: [14, 4, 22], view: 'orbit',
-      description: `The four staircases repeat at quarter turns. Opposite stair feet are ${study.stairSpanM.toFixed(2)} m apart. Paving is ${study.pavingM} m above them.`,
+      id: 'jagati', label: record.k2 ? 'Jagatī K2' : 'Jagatī K', kind, layer: 'base',
+      at: record.k2 ? [-8, 4, 18.16] : [14, 4, 22], view: 'orbit',
+      description: record.k2 ? 'The walk is at +2.00 m. The 4.10 m pīṭha meets the paving at +6.10 m. These levels are estimates. The four entrances share a 71.50 m span.' : `The four staircases repeat at quarter turns. Opposite stair feet are ${study.stairSpanM.toFixed(2)} m apart. Paving is ${study.pavingM} m above them.`,
     },
     {
       id: 'portal', label: 'Portal', kind, layer: 'portal',
-      at: [0, 10.7, 19.8], view: 'entrance',
+      at: [0, 10.7 + lift, 19.8], view: 'entrance',
       description: `Each entrance has ${study.stonesPerEntrance} solids, including the cap and five upper through-stones. The provisional sill rises ${study.sillRiseM * 1000} mm above paving. Clear passage measures 2.610 × 4.875 m.`,
     },
     {
       id: 'bhumis', label: 'Bhūmis', kind, layer: 'tower',
-      at: [8, 40, 12], view: 'orbit',
+      at: [8, 40 + lift, 12], view: 'orbit',
       description: `${hypothesis} has ${record.bhumis} bhūmis. All three studies share the first bhūmi. The towers diverge from the second tier upwards.`,
     },
     {

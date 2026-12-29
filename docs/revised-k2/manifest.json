@@ -1,0 +1,52 @@
+{
+  "tag": "revised-k2",
+  "status": "Conjectural reconstruction",
+  "units": "m",
+  "stairSpanM": 71.5,
+  "walkM": 2,
+  "pithaM": 4.1,
+  "pavingM": 6.1,
+  "sillRiseM": 0.2625,
+  "source24Y": "84d2b9347911fe057485c566da932a7b58c86baf94dbb23a9ace66d6a882e8ff",
+  "models": [
+    {
+      "id": "revised-k2-h1",
+      "file": "web-k2-h1.glb",
+      "label": "H1 · Seven bhūmis",
+      "bhumis": 7,
+      "targetHeightM": 83.45,
+      "archiveSha256": "59e6a75dad2b4e6597300e39e7ce3d4ca7602daacbfa5df48193c28b146ce647",
+      "bytes": 28599520,
+      "sha256": "a0ace956cbb20e44fff324910449eef0e1c9c1b5546dc51088077955c7b951a2",
+      "triangles": 12260326,
+      "placements": 166,
+      "distantTriangles": 4264540
+    },
+    {
+      "id": "revised-k2-h2",
+      "file": "web-k2-h2.glb",
+      "label": "H2 · Seven bhūmis",
+      "bhumis": 7,
+      "targetHeightM": 86.718,
+      "archiveSha256": "fd1df979bff7fa62e026c058eda32a8704798bea2dba8cabe3293a0dea74ae26",
+      "bytes": 28587912,
+      "sha256": "1a4013a6af64ab9998878c1cb2b2d97b2bedc74984f287b8b228d39a5c106c64",
+      "triangles": 12258356,
+      "placements": 166,
+      "distantTriangles": 4262570
+    },
+    {
+      "id": "revised-k2-h3",
+      "file": "web-k2-h3.glb",
+      "label": "H3 · Nine bhūmis",
+      "bhumis": 9,
+      "targetHeightM": 97.25,
+      "archiveSha256": "ba2709e721cdd38767552783b1c36d1ea8e279897d4667ec2aa97d148dea9aca",
+      "bytes": 30031832,
+      "sha256": "9b1c136416b7b15f562d3626ae4df98742e746a6eb8d9f1d6868d556025aec44",
+      "triangles": 12476824,
+      "placements": 168,
+      "distantTriangles": 4481038
+    }
+  ]
+}
