@@ -186,7 +186,7 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
       if (profileFrame) profileFrame(draw, frameState);
       else if (geometryLOD) geometryLOD.render(draw, frameState);
       else draw();
-      if (model) onFrame(camera, renderer.info.render, clipping ? clippingPlane : null);
+      if (model) onFrame(camera, renderer.info.render, clipping ? clippingPlane : null, model.groups);
       frame = null;
       if (model && controls.autoRotate) invalidate();
     });
@@ -366,6 +366,16 @@ export function createStage(canvas, onFrame, { preferCompressed = true, profileF
     setModel,
     setView,
     setOrthographic,
+    frameDetail(target, direction, [width, height]) {
+      orthoHalfHeight = Math.max(width / aspect, height) / 2;
+      controls.target.fromArray(target);
+      camera.position.fromArray(direction).normalize()
+        .multiplyScalar(orthoHalfHeight / perspectiveSlope).add(controls.target);
+      orthographic.zoom = 1;
+      updateProjection();
+      controls.update();
+      invalidate();
+    },
     setComparison(height, halfWidth = 32) {
       comparisonHeight = height;
       comparisonHalfWidth = halfWidth;

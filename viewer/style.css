@@ -194,3 +194,50 @@ footer { max-width: 1600px; margin: auto; padding: 0.6rem 1.6rem; }
   .stage-top { left: 0.55rem; right: 0.55rem; top: 0.55rem; }
   footer { padding-inline: 0.8rem; }
 }
+
+/* Revised K · projected key and reference plates */
+#jagati-toggle[aria-pressed=true], #jagati-sheets {
+  color: white; background: #155b56; border-color: #155b56;
+}
+#jagati-browse { width: 100%; margin-top: .5rem; color: #145a55; }
+#jagati-overlay {
+  position: absolute; inset: 0; pointer-events: none; --pin: #155b56;
+}
+#jagati-overlay[data-group=stair], #jagati-overlay[data-group=wall] { --pin: #304f73; }
+#jagati-overlay[data-group=flank] { --pin: #81394c; }
+.jagati-tag {
+  position: absolute; transform: translateY(-50%); z-index: 1;
+  background: var(--pin); color: #fff; padding: 4px 9px; font-size: 12px;
+  font-weight: 600; border-radius: 5px; box-shadow: 0 0 0 1px #fff9eb, 0 2px 6px #27190721;
+}
+.jagati-line {
+  position: absolute; height: 1.5px; background: var(--pin);
+  transform-origin: left center; box-shadow: 0 0 0 1px #fff9ebad;
+}
+.jagati-line::before {
+  content: ''; position: absolute; left: -4px; top: -4px; width: 7px; height: 7px;
+  border-radius: 50%; background: var(--pin); border: 1.5px solid #fff9eb;
+}
+#jagati-bar {
+  display: flex; position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
+  gap: 4px; padding: 5px; border: 1px solid var(--line); border-radius: 9px;
+  background: var(--panel); box-shadow: 0 2px 10px #27190726;
+}
+#jagati-bar:not([hidden]) ~ .hint { display: none; }
+#jagati-dialog {
+  padding: 12px; border: none; border-radius: 12px; color: inherit;
+  background: #faf7ef; width: min(96vw, 1500px); max-width: 98vw; max-height: 96dvh;
+}
+#jagati-dialog::backdrop { background: #191815be; }
+#jagati-dialog form { display: flex; justify-content: center; gap: 5px; }
+#jagati-dialog p { font-size: .78rem; text-align: center; margin: 8px 0; color: var(--muted); }
+#jagati-dialog div { overflow: auto; max-height: calc(94dvh - 125px); }
+#jagati-dialog img { display: block; margin: auto; max-width: 100%; max-height: calc(94dvh - 125px); }
+#jagati-dialog .enlarged { max-width: none; max-height: none; }
+@media (max-width: 820px), (max-height: 650px) {
+  #jagati-bar { gap: 2px; padding: 3px; }
+  #jagati-dialog { padding: 7px; }
+  #jagati-bar > *, #jagati-dialog form > * { padding: 6px 4px; font-size: 12px; }
+  .jagati-tag { padding: 2px 4px; font-size: 10px; }
+  .stage-top button { padding: 5px 7px; font-size: 12px; }
+}

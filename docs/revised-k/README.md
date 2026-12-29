@@ -4,6 +4,14 @@
 
 The [public viewer](https://blog.vikrampawar.com/bijamandal-reconstruction/) opens on revised K [H1](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1). [H2](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h2) and [H3](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h3) retain the same four portals. All three are conjectural. v10.9e remains the architectural authority. The prerelease notes record the state before deployment.
 
+## Jagatī key
+
+Switch on **Jagatī labels** in any revised K view. Choose an entrance and a detail, then orbit or zoom. **Refit** restores that detail. Switch the labels off to keep the camera position, or use **Reset** to see the whole model. Labels follow their architectural layers and disappear behind the masonry.
+
+[Stair approach](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1&jagati=stair) · [Platform corner](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1&jagati=platform) · [Upper courses](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1&jagati=terrace) · [Flank and return](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1&jagati=flank) · [Lower terrace](https://blog.vikrampawar.com/bijamandal-reconstruction/?model=revised-k-h1&jagati=wall)
+
+**Key** opens the related sheet. **Browse jagatī key** opens the full seven-sheet reference from the sidebar. The drawings include later 24R and 24S studies. The pins identify corresponding surfaces present on revised K. The T01–T11 codes identify terrace courses and T1–T5 identify portal through-stones.
+
 ## Run the three-model viewer
 
 Use Node 22.12 or later, GitHub CLI and a checkout of this revision. From the repository root, run the following commands with a fresh output directory.
