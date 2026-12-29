@@ -37,10 +37,29 @@
           <button type="button" data-view="entrance">Entrance</button>
         </div>
         <div class="toolbar stage-actions">
+          <button type="button" id="jagati-toggle" aria-pressed="false" hidden>Jagatī labels</button>
           <button type="button" id="reset">Reset</button>
           <button type="button" id="full">Fullscreen</button>
         </div>
       </div>
+      <div id="jagati-overlay" hidden></div>
+      <div id="jagati-bar" hidden>
+        <select id="jagati-side" aria-label="Entrance direction"></select>
+        <select id="jagati-view" aria-label="Label group"></select>
+        <button type="button" id="jagati-fit">Refit</button>
+        <button type="button" id="jagati-sheets">Key</button>
+      </div>
+      <dialog id="jagati-dialog" aria-label="Jagatī architectural key">
+        <form method="dialog">
+          <button type="button" data-step="-1" aria-label="Previous sheet">‹</button>
+          <select aria-label="Reference sheet"></select>
+          <button type="button" data-step="1" aria-label="Next sheet">›</button>
+          <button type="button" data-zoom>Zoom</button>
+          <button>Close</button>
+        </form>
+        <p>Study drawings · 24R and 24S show carvings and junctions absent from the earlier Revised K model.</p>
+        <div><img alt=""></div>
+      </dialog>
       <div id="markers" aria-label="Architectural markers"></div>
       <p id="scale-bar" hidden>10 m</p>
       <p id="status" role="status">Preparing the viewer…</p>
@@ -83,6 +102,7 @@
           <button type="button" data-view="west">West</button>
         </div>
         <label class="toggle"><input type="checkbox" id="k-highlight"> Highlight five upper stones</label>
+        <button type="button" id="jagati-browse">Browse jagatī key · 7 sheets</button>
         <p class="evidence">Four portals · 262.5 mm raised sill</p>
       </div>
       <details id="section-panel" hidden open>

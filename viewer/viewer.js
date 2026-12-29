@@ -1,4 +1,5 @@
 import { LoadingManager, Vector3 } from 'three';
+import { createJagatiKey } from './jagati.js';
 import { annotationsFor, layers } from './architecture.js';
 import { archiveReleases, catalogFor, revisedKCatalog } from './model-catalog.js';
 import { entranceDirections, revisedKLayers, revisedKNotes } from './revised-k.js';
@@ -20,6 +21,8 @@ const hasK = modelCatalog.includes(revisedKCatalog[0]);
 const comparisonHeight = Math.max(...modelCatalog.map((model) => model.targetHeightM));
 const fractions = new Map([[0.25, '¼'], [0.375, '⅜'], [1.125, '1⅛'], [1.5, '1½'], [2, '2']]);
 let stage;
+let jagati;
+let initialKey = new URLSearchParams(location.search).get('jagati');
 let bounds;
 let modelKind;
 let currentK;
@@ -145,6 +148,7 @@ async function parseGLB(buffer) {
 }
 
 function selectView(view, reverse = false) {
+  jagati.hide();
   if (comparing && (view !== 'front' || reverse)) setComparison(false);
   if (currentK && view === 'entrance') view = 'south';
   if (currentK && entranceDirections[view]) {
@@ -172,10 +176,11 @@ function setComparison(active) {
   else stage.setOrthographic($('ortho').checked);
 }
 
-function updateFrame(camera, renderInfo, plane) {
+function updateFrame(camera, renderInfo, plane, groups) {
   const { width, height } = canvas.getBoundingClientRect();
   if (comparing) $('scale-bar').style.width = `${10 * height / (camera.top - camera.bottom)}px`;
-  const showMarkers = $('labels').checked;
+  jagati.draw(camera, width, height, groups);
+  const showMarkers = $('labels').checked && !jagati.active;
   for (const { note, marker } of markers) {
     position.fromArray(note.at);
     if (note.id === 'crown') position.y += bounds.max.y - 82.49;
@@ -362,7 +367,9 @@ async function loadModel(name, version, getBuffer) {
     setSection();
     $('version').value = version || '';
     setComparison(Boolean(version) && comparing);
-    if (!comparing) selectView(revisedK && previousEntrance ? previousEntrance : 'orbit');
+    if (!comparing && !(revisedK && jagati.active)) selectView(revisedK && previousEntrance ? previousEntrance : 'orbit');
+    jagati.load(Boolean(revisedK), initialKey);
+    initialKey = null;
     status.textContent = '';
   } catch (issue) {
     if (request.signal.aborted) return;
@@ -414,6 +421,14 @@ function populateArchive() {
 function initialize() {
   const preferCompressed = new URLSearchParams(window.location.search).get('stoneTextures') !== 'webp';
   stage = createStage(canvas, updateFrame, { preferCompressed, geometryLOD });
+  jagati = createJagatiKey((target, direction, span) => {
+    if (comparing) setComparison(false);
+    $('section-axis').value = '';
+    setSection();
+    $('spin').checked = stage.controls.autoRotate = false;
+    for (const button of views) button.setAttribute('aria-pressed', 'false');
+    stage.frameDetail(target, direction, span);
+  }, stage.invalidate);
   bindDaylight();
   if (hasK) {
     $('clay').checked = true;
