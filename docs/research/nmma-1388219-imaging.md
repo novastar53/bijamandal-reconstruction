@@ -1,0 +1,32 @@
+# NMMA 1388219 — calibrated imaging brief
+
+**Object:** GM-BCP-MP-1388219, acquired around Bijamaṇḍal, Vidisha, and catalogued inside the Bijamandal Masjid. NMMA calls the red sandstone block *Sikahara* and lists length 30 cm, height 36 cm and thickness 62 cm. The width field is blank. These dimensions describe the surviving block in the catalogue’s coordinate convention. [NMMA object record](https://nmma.nic.in/nmma/antiqDetail.do?object=35&refId=1388219) · [NMMA architectural-remains index](https://nmma.nic.in/nmma/exploreObject.do?object=35&pager.offset=1500)
+
+## Evidence and access
+
+The catalogue records floral and temple designs, damaged Devanagari characters and holes on a surface labelled the top. It offers attachment as a possible function. We have yet to confirm the position of the holes relative to the characters and the bed, their shape and depth, and whether the inscription and any fixing belong to the same phase. “Top” identifies the catalogue face. Ancient orientation, architectural course and dedication remain unresolved.
+
+The catalogue identity was recoverable through its indexed entry and the earlier object-level record. The live detail and index returned no retrievable photograph during this check. Public searches by both catalogue identifiers, and a check of the published site views, yielded no labelled, scaled views of the hole mouths, marks, reverse or bearing faces. The public site photographs serve as context. [NMA site photographs and heritage by-laws](https://www.nma.gov.in/showfile.php?lang=2&level=2&lid=1875&ls_id=1533&nma_type=0#page=53) · [Public site photograph](https://commons.wikimedia.org/wiki/File:Bijamandal_Vidisha.jpg)
+
+The Bhopal Circle is the registering office. Ask the Circle to cross-reference the accession number with a local register, image or negative number and the object’s present storage location. Request existing full-resolution frames, original captions and permission terms through the ASI photograph route. If only one face was photographed, request supervised documentation of the remaining faces. Any new image package needs a recorded reuse decision before it is shared. [ASI circle directory](https://asi.nic.in/pages/Websites-of-ASI-Circle/HQ) · [ASI archive](https://asi.nic.in/pages/archive) · [ASI policy for supplying photographs](https://asi.nic.in/admin/whatsnew/download/518#page=1)
+
+## Object views in priority order
+
+| View ID | Required coverage | Evidence to record |
+| --- | --- | --- |
+| ID | Object and its accession label together, with an orientation sketch keyed to the current mount | Cross-reference the catalogue's “top,” visible carving, reverse, flanks, and any accessible beds. Give each surface a neutral face identifier. |
+| TOP | Diffuse overall view normal to the catalogue’s top, followed by low-angle sweeps and local views of each hole and the marks | Draw the measured hole centres on the scaled overall view. Record two mouth diameters, spacing, lip wear, tool marks, and whatever interior profile or depth is actually visible. Leave depth open where the seat is occluded or uncertain. |
+| INS | Overlapping, near-normal macro views of the reported inscription, plus the area surrounding it | Tie the suspected strokes to the bed, hole mouths, fractures and tooling. Record illumination and any missing surface. Preserve separate confidence for each proposed stroke and character. |
+| REV | Normal view and paired obliques of the reverse | Record flats, tool dressing, weathering, breaks, grooves, deposits, modern labels and any further holes. |
+| B1/B2 | Every intact possible bearing face, its edges and its junctions with carving, followed by the flanks and surviving corners | Record each bearing plane, edge chamfer, direction of bedding, irregular cavity and fracture contact. List inaccessible areas and whether a qualified conservator approved reorientation. |
+| FRT | Whole relief face and overlapping obliques, including two connections to bed and reverse | Establish the carved profiles and material ranges independently of the catalogue’s proposed architectural identification. |
+
+Use diffuse light for the record frames and separate close obliques for features. Include a metric bar in the photographed surface plane and a colour target in each reference setup. Record scale units, camera and lens, date, image identifiers, and estimated uncertainty for every measurement. For a non-planar face, locate two controls for scale and use a scaled photogrammetric or structured-light record if a metric surface or axial depth is needed. Record the object's position with the face labels in each sequence.
+
+## Directional light and RTI
+
+1. Start with matched raking-light photos from at least eight azimuths and two elevations. Keep the camera, focus and exposure fixed within each sequence. Save a diffuse reference and a lighting log. This is a useful fallback when a full Reflectance Transformation Imaging (RTI) capture is unavailable.
+2. For highlight RTI, photograph the possible inscription and the attachment face as separate fields where necessary. Place two stable reflective spheres beside the field in every frame. Move one light at constant radius across a hemisphere, with roughly 40–60 evenly distributed directions and additional low-angle frames where coverage requires them. Capture RAW in a stable, darkened setup.
+3. Preserve RAW files, derived inputs, light-direction table, calibrated reference frames, processing settings and an RTI output. Link them to the face identifiers and the accession. Compare the normal photograph, individual raking views and the relightable result before proposing any strokes. Retain the original wording of any accession record alongside a separate epigraphic reading. [Historic England H-RTI guidance](https://historicengland.org.uk/images-books/publications/multi-light-imaging-heritage-applications/) · [Library of Congress RTI format documentation](https://www.loc.gov/preservation/digital/formats/fdd/fdd000486.shtml)
+
+RTI provides comparative surface legibility. Use calibrated photography for planar dimensions and a separately validated metric survey for depth and fit. A plausible fastening proposal would require agreement among hole profile, edge wear, bedding orientation and a credible mating condition. A phase or dedication claim would additionally require an independent reading and documented archaeological context. Keep the Sūrya, Carcikā and Śiva evidence streams independent while those checks are open.
