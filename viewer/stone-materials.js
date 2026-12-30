@@ -81,7 +81,29 @@ const sampleStone = `
     dot(blend, vec3(detailX.a, detailY.a, detailZ.a)));
 `;
 
-function materialFor(preset, albedo, surface, flatShading) {
+// Bench diagnostics are selected only by the separate review fixture.
+const cutAtDetail = sampleStone.indexOf('  // Tangent XY');
+const albedoOnly = sampleStone.slice(0, cutAtDetail);
+const coordinates = '  vec3 albedo = blend.x';
+const gradient = `
+  vec2 dxX=dFdx(xyX), dyX=dFdy(xyX);
+  vec2 dxY=dFdx(xyY), dyY=dFdy(xyY);
+  vec2 dxZ=dFdx(xyZ), dyZ=dFdy(xyZ);
+  blend *= step(vec3(.035), blend);
+  blend /= dot(blend, vec3(1.0));
+`;
+let axisBudget = sampleStone.replace(coordinates, gradient + coordinates);
+for (const axis of ['x','y','z']) {
+  const upper=axis.toUpperCase();
+  for (const map of ['stoneAlbedo','stoneSurface']) {
+    const call='texture2D('+map+', xy'+upper+')';
+    const fetch='textureGrad('+map+', xy'+upper+', dx'+upper+', dy'+upper+')';
+    axisBudget=axisBudget.replace(call,'(blend.'+axis+' > 0.0 ? '+fetch+' : vec4(0.0))');
+  }
+}
+const shaderStudies={reference:sampleStone, albedoOnly, axisBudget};
+
+function materialFor(preset, albedo, surface, flatShading, shaderStudy) {
   const material = new THREE.MeshStandardMaterial({
     name: preset.label, color: 0xffffff, metalness: 0, roughness: 1,
     side: THREE.DoubleSide, shadowSide: THREE.DoubleSide, clipShadows: true, flatShading,
@@ -98,9 +120,9 @@ function materialFor(preset, albedo, surface, flatShading) {
       .replace('#include <project_vertex>', `#include <project_vertex>\n${worldPosition}`);
     shader.fragmentShader = shader.fragmentShader
       .replace('#include <common>', `#include <common>\n${stoneUniforms}`)
-      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>\n${sampleStone}`);
+      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>\n${shaderStudies[shaderStudy]}`);
   };
-  material.customProgramCacheKey = () => 'bijamandal-stone-triplanar';
+  material.customProgramCacheKey = () => 'bijamandal-stone-triplanar-' + shaderStudy;
   return material;
 }
 
@@ -114,7 +136,7 @@ function remember(cache, key, load) {
   return cache.get(key);
 }
 
-export function createStoneLibrary(renderer, { preferCompressed, useEnvironment }) {
+export function createStoneLibrary(renderer, { preferCompressed, useEnvironment, shaderStudy = 'reference' }) {
   const textures = new Map();
   const materials = new Map();
   const environment = new Map();
@@ -185,8 +207,8 @@ export function createStoneLibrary(renderer, { preferCompressed, useEnvironment 
           useEnvironment ? daylight() : null,
         ]);
         return {
-          smooth: materialFor(preset, albedo, surface, false),
-          flat: materialFor(preset, albedo, surface, true),
+          smooth: materialFor(preset, albedo, surface, false, shaderStudy),
+          flat: materialFor(preset, albedo, surface, true, shaderStudy),
           environment: sky?.texture,
           sky: preset.sky,
           maps: [albedo, surface],
